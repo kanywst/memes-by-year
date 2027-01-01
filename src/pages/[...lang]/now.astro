@@ -21,7 +21,7 @@ const order = ['rising', 'peaking', 'fading'];
   <ul class="now">
     {[...items].sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status)).map((i) => (
       <li id={i.id}>
-        {i.media?.length ? <figure><div class="shot"><Picture meme={i} lang={lang} /></div>{i.media.slice(0, 1).map((x) => <figcaption>{x.type === 'youtube' ? <>YouTube: <a href={`https://www.youtube.com/watch?v=${x.id}`}>{x.channel}</a></> : credits[x.file] && <><a href={credits[x.file].page}>{credits[x.file].author}</a>{lang === 'ja' ? '、' : ', '}{credits[x.file].license}</>}</figcaption>)}</figure> : <div />}
+        {i.media?.length ? <figure><div class="shot"><Picture meme={i} lang={lang} /></div>{i.media.slice(0, 1).map((x) => <figcaption>{x.alt[lang]}{lang === 'ja' ? '。' : '. '}{x.type === 'youtube' ? <>YouTube: <a href={`https://www.youtube.com/watch?v=${x.id}`}>{x.channel}</a></> : credits[x.file] && <><a href={credits[x.file].page}>{credits[x.file].author}</a>{lang === 'ja' ? '、' : ', '}{credits[x.file].license}</>}</figcaption>)}</figure> : <div />}
         <div><span class:list={['status', i.status]}>{STATUS[i.status][lang]}</span><h2>{i.name[lang]}</h2>{i.original && <p class="orig">{i.original}</p>}
           <p class="meta"><Flags codes={i.countries} lang={lang} /><span class="with"><Icon path={KIND_ICON[i.kind]} size={20} />{KIND[i.kind][lang]}</span><span class="with"><Icon {...platformIcon(i.platform)} />{i.platform}</span></p></div>
         <div><p>{i.summary[lang]}</p>
