@@ -15,6 +15,11 @@ items:
     why:
       en: "The original was posted on November 13, 2026 and passed 36 million views in six days. On December 24 ViralRemix counted about 24,800 new videos a day for the dance, 21% above its weekly average. New Engen still listed it on January 1, 2027."
       ja: "元動画は2026年11月13日の投稿で、6日間で3600万回を超えた。ViralRemixの12月24日の集計では、ダンス動画が1日に約2万4800本増え、直近1週間の平均を21%上回っている。New Engenの2027年1月1日版のトレンド一覧にも残っている。"
+    media:
+      - type: youtube
+        id: "_C4muhAyJNU"
+        channel: "Meme Encyclopedia"
+        alt: { en: "The blocky cartoon boy in a blue cap from the original clip, in a Know Your Meme video that explains it", ja: "元動画に出てくる青い帽子のブロック風キャラ。Know Your Memeによる解説動画" }
     sources:
       - { title: "Know Your Meme: Huss Huss Huss / In This Town Everybody Goes Out Partying Except Me", url: "https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me" }
       - { title: "ViralRemix: Current TikTok Trends Today (December 24, 2026)", url: "https://viralremix.org/tiktok-trends" }
@@ -37,6 +42,10 @@ items:
     why:
       en: "An animation of the legend posted on TikTok on December 20, 2026 passed 40 million views in nine days. A follow-up joke posted on December 22 got 6 million views in a week. By December 30 a Korean meme dictionary had an entry too."
       ja: "2026年12月20日にTikTokへ投稿された伝説の解説アニメが、9日間で4000万回を超えた。12月22日のネタ動画も1週間で600万回再生されている。12月30日には韓国のミーム辞典にも載った。"
+    media:
+      - type: commons
+        file: "File:El Silbón.JPG"
+        alt: { en: "A monument to El Silbón at a theme park in Mérida, Venezuela, not the viral animation", ja: "ベネズエラ・メリダ州のテーマパークにあるエル・シルボンの像。バズったアニメそのものではない" }
     sources:
       - { title: "Know Your Meme: El Silbón", url: "https://knowyourmeme.com/memes/el-silbon" }
       - { title: "Trendhaus: El Silbón TikTok trend", url: "https://trendhaus.ai/tiktok-trends/el-silbon-meme" }
@@ -56,11 +65,17 @@ items:
       en: "A group skit of 10 to 20 seconds. Someone says \"Huh? Where are my shoes?\" and everyone hunts for their own pair. The last person is left with a missing or mismatched shoe, and says it is their own fault for being last."
       ja: "10〜20秒ほどの集団コント。誰かが「あれ、私の靴どこ?」と言い、みんなで自分の靴を探す。最後の人だけ靴が片方なかったり左右ちぐはぐだったりして、「最後になった自分が悪い」と締める。"
     why:
-      en: "A 16-second Short with an AI-made character, posted on December 27, 2026, passed 28 million views in two days and 40 million by December 30. Cut Marketing's Korean Shorts list first included the challenge on December 29 and had it at the top on January 1, 2027."
-      ja: "2026年12月27日に公開された、AIキャラクターによる16秒のショート動画が2日で2800万回、12月30日には4000万回を超えた。Cut Marketingの韓国ショート動画の流行一覧には12月29日に初登場し、2027年1月1日の時点で先頭に載っている。"
+      en: "A 16-second Short with an AI-made character, posted on December 27, 2026, passed 28 million views in two days and had 52.5 million on January 2, 2027. Cut Marketing's Korean Shorts list first included the challenge on December 29 and had it at the top on January 1, 2027."
+      ja: "2026年12月27日に公開された、AIキャラクターによる16秒のショート動画が2日で2800万回を超え、2027年1月2日には5250万回に達した。Cut Marketingの韓国ショート動画の流行一覧には12月29日に初登場し、2027年1月1日の時点で先頭に載っている。"
+    media:
+      - type: youtube
+        id: "ESDH8vkTreo"
+        channel: "뮤즈제이 MuseJ"
+        alt: { en: "The AI-made video that set off the trend: a woman in white socks reaches for a blue slipper on the street", ja: "流行のきっかけになったAI動画。白い靴下の女性が、路上で青いスリッパに足を伸ばしている" }
     sources:
       - { title: "컷마케팅: 이번 주 쇼츠·릴스 트렌드 (2027년 1월 1일)", url: "https://cutmarketing.app/ko/trends" }
       - { title: "밈밈 연구소: 최신 밈 도감", url: "https://www.mimmimlab.com/memes.html" }
+      - { title: "MuseJ (YouTube): 어? 내 신발 어딨어?", url: "https://www.youtube.com/watch?v=ESDH8vkTreo" }
 
   - id: i-make-this-choice
     name: { en: "\"And Here I Go and Make This Choice\"", ja: "「私はここで? こんな選択をしちゃう」" }
@@ -76,11 +91,17 @@ items:
       en: "You say \"Me, here?\", pause as if facing a huge decision, then say \"I go and make this choice\" and do something tiny, like buying a second iced coffee. It copies a TV producer in a Korean mock documentary who explains a silly caption in a very serious voice."
       ja: "「私はここで?」と大きな決断を迫られたように間を置き、「こんな選択をしちゃう」と続けて、アイスコーヒーをもう1杯買うようなささいなことをする。韓国のフェイクドキュメンタリーで、プロデューサーがしょうもない字幕の付け方を大まじめに語る場面のまね。"
     why:
-      en: "The episode came out on November 18, 2026. A 40-second clip of the line had over 8.26 million views by December 15. Careet wrote on December 9 that baseball clubs and broadcasters were already using it in video titles."
-      ja: "元の回は2026年11月18日に公開された。このセリフを切り抜いた40秒の動画は、12月15日の時点で826万回を超えている。韓国のトレンドメディア「キャリット」は12月9日の記事で、プロ野球の球団やテレビ局の公式チャンネルも動画タイトルに使っていると紹介した。"
+      en: "The episode came out on November 18, 2026. A 40-second clip of the line had over 8.73 million views on January 2, 2027. Careet wrote on December 9 that baseball clubs and broadcasters were already using it in video titles."
+      ja: "元の回は2026年11月18日に公開された。このセリフを切り抜いた40秒の動画は、2027年1月2日の時点で873万回を超えている。韓国のトレンドメディア「キャリット」は12月9日の記事で、プロ野球の球団やテレビ局の公式チャンネルも動画タイトルに使っていると紹介した。"
+    media:
+      - type: youtube
+        id: "EGBG1uEet-o"
+        channel: "710house"
+        alt: { en: "The clip with the line, posted by the channel that made the mock documentary", ja: "元のフェイクドキュメンタリーを制作したチャンネルが公開した、セリフの切り抜き動画" }
     sources:
       - { title: "캐릿: 플랫폼별로 인기 급상승 중인 밈 알려드림", url: "https://www.careet.net/2057" }
       - { title: "밈밈 연구소: 최신 밈 도감", url: "https://www.mimmimlab.com/memes.html" }
+      - { title: "710house (YouTube): 방송에서 편집으로 주작하는 법", url: "https://www.youtube.com/watch?v=EGBG1uEet-o" }
 
   - id: haru-haru-running-challenge
     name: { en: "Haru Haru Running Challenge", ja: "「HARU HARU」全力疾走チャレンジ" }
@@ -98,8 +119,14 @@ items:
     why:
       en: "A video from April 2026 already used the idea, but it spread widely from late November to December. Leeseo of IVE and the cast of the TVING show \"The Great Escape\" have made versions, and the Trend Award newsletter featured it on December 23, 2026."
       ja: "2026年4月にも同じ型の動画はあったが、大きく広がったのは11月末から12月にかけて。IVEのイソや、TVINGのバラエティ『大脱出』の出演者も挑戦している。2026年12月23日には韓国のニュースレター「トレンドアワード」が取り上げた。"
+    media:
+      - type: youtube
+        id: "t3_oIjYY2-c"
+        channel: "IVE"
+        alt: { en: "Leeseo of IVE leans on a wall in her version, from the group's official channel", ja: "IVEのイソが壁にもたれるチャレンジ動画。グループの公式チャンネルより" }
     sources:
       - { title: "인스타공백닷컴: 빅뱅 하루하루 챌린지", url: "https://www.instablank.com/meme/365" }
+      - { title: "IVE (YouTube): 떠의 하루하루 (December 19, 2026)", url: "https://www.youtube.com/watch?v=t3_oIjYY2-c" }
 
   - id: hyodo-jjal
     name: { en: "Filial Piety GIFs (Hyodo-jjal)", ja: "親孝行画像 (ヒョドチャル)" }
@@ -117,6 +144,11 @@ items:
     why:
       en: "It took off on X in late December 2026. One post was shared more than 10,000 times and seen more than 9.4 million times, according to figures from Careet quoted in a December 30 entry."
       ja: "2026年12月末にXで火がついた。12月30日付の解説が引用したキャリットの記事によると、関連する投稿は1万回以上シェアされ、表示回数は940万回を超えた。"
+    media:
+      - type: youtube
+        id: "wdrfth16sFQ"
+        channel: "스브스뉴스 SUBUSUNEWS"
+        alt: { en: "Bright flower-framed message pictures that older Koreans send, the style this trend copies, in an SBS news video about the person who makes them", ja: "韓国の親世代が送り合う、花で縁取った派手なメッセージ画像。このミームがまねる元のスタイルで、作者を取材したSBSのニュース動画より" }
     sources:
       - { title: "인스타공백닷컴: 효도짤, 뜻과 유래", url: "https://www.instablank.com/meme/378" }
 
@@ -135,6 +167,11 @@ items:
     why:
       en: "On YouTube's weekly chart of songs used in Shorts in Japan, it rose from 13th to 5th in the week of December 18 to 24, 2026, its fifth week on the chart. NiziU and SWEET STEADY have danced it."
       ja: "YouTubeショートで使われた曲の国内週間ランキングで、2026年12月18日〜24日の週に13位から5位へ上がった。ランクインは5週目。NiziUやSWEET STEADYも踊っている。"
+    media:
+      - type: youtube
+        id: "n0e0y01w92A"
+        channel: "Official髭男dism"
+        alt: { en: "The four members of Official HIGE DANdism line up in the official video for the song", ja: "曲の公式ビデオで一列に並ぶOfficial髭男dismの4人" }
     sources:
       - { title: "HA-LU: トレンドレポート 2026年12月号", url: "https://ha-lu.jp/column/trend-report-2026-12" }
       - { title: "THE FIRST TIMES: 今バズっている20曲", url: "https://www.thefirsttimes.jp/column/0000613389/" }
@@ -153,10 +190,17 @@ items:
       en: "A hand dance to Roy's song about a \"mamachari\", the everyday Japanese bicycle with a front basket, and a sun visor. You hold a hand beside your face like the brim of a visor, then pretend to grip the handlebars. Friends match the first raised hand."
       ja: "ロイの曲「ママチャリサンバイザー」に合わせた手振りダンス。顔の横に手を添えてサンバイザーのつばに見立て、自転車のハンドルを握るしぐさをする。友達と踊るときは、最初に手を上げるタイミングをそろえるときれいに見える。"
     why:
-      en: "The song came out on November 30, 2026, and Roy posted several videos with it on December 2. The mascot Chiitan followed on December 8 and the group ME:I on December 11."
-      ja: "曲の配信は2026年11月30日。12月2日にロイ本人が動画を続けて投稿し、12月8日にちぃたん☆、12月11日にはME:Iの公式アカウントも続いた。"
+      en: "The song came out on November 30, 2026. The groups CUTIE STREET and ME:I posted their versions on December 10 and 11, and it entered Oricon's weekly TikTok chart at number 21. By December 25 more than 10,000 TikTok videos used the official sound. The music video had 2.81 million views on January 2, 2027."
+      ja: "曲の配信は2026年11月30日。12月10〜11日にCUTIE STREETとME:Iの公式アカウントが動画を投稿し、オリコンの週間TikTok音楽チャートにも21位で初登場した。12月25日の時点で、公式音源を使ったTikTok動画は1万本を超えている。公式MVは2027年1月2日の時点で281万回再生。"
+    media:
+      - type: youtube
+        id: "1UfKxc6iSHA"
+        channel: "ロイ / ROYROY NETWORK"
+        alt: { en: "Roy with a fan and pearls in the official music video for the song", ja: "扇子とパールを身につけたロイ。「ママチャリサンバイザー」の公式ミュージックビデオ" }
     sources:
       - { title: "slangverse: 「ママチャリサンバイザー」元ネタとは?", url: "https://slangverse.jp/mamachari-sunvisor-original-source/" }
+      - { title: "虹と満月: 「ママチャリサンバイザー」とは?", url: "https://nizi-to-mangetsu-and.com/posts/mamachari_sunvisor" }
+      - { title: "BuzzTok NEWS: ママチャリサンバイザー", url: "https://buzz-tok.com/tag/%E3%83%9E%E3%83%9E%E3%83%81%E3%83%A3%E3%83%AA%E3%82%B5%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B6%E3%83%BC/" }
 
   - id: patrick-rabbit
     name: { en: "Patrick the Rabbit", ja: "うさぎのパトリック" }
@@ -173,46 +217,38 @@ items:
     why:
       en: "The clip first went up on Instagram in August 2026 but became a meme after a TikTok repost on November 18, which got 7.3 million views in two weeks. Juventus posted an edit on November 24 that passed 9.7 million views. New versions were still going up on December 22."
       ja: "最初の投稿は2026年8月のInstagramだが、ミームになったのは11月18日にTikTokへ転載されてから。転載動画は2週間で730万回再生された。11月24日にはサッカークラブのユベントスが編集動画を出し、970万回を超えた。12月22日にも新しい動画が上がっている。"
+    media:
+      - type: commons
+        file: "File:Lapin geant des flandres.JPG"
+        alt: { en: "A Flemish Giant, a very large breed of rabbit. This is not Patrick himself", ja: "とても大きくなるうさぎの品種、フレミッシュ・ジャイアント。パトリック本人ではない" }
     sources:
       - { title: "Know Your Meme: Patrick Rabbit / Patryk Rabbit", url: "https://knowyourmeme.com/memes/patrick-rabbit-patryk-rabbit" }
       - { title: "Trendhaus: Patrick Rabbit TikTok trend", url: "https://trendhaus.ai/tiktok-trends/patrick-rabbit-petryk" }
 
-  - id: nene-malo-simpsons
-    name: { en: "Nene Malo Simpsons Edits", ja: "ネネ・マロ×シンプソンズ" }
-    original: "Nene Malo y Los Simpson"
-    countries: [AR]
-    platform: TikTok
-    kind: format
-    labels: [music, film-tv, absurd]
-    status: rising
-    firstSeen: 2026-12-24
-    checked: 2027-01-02
-    summary:
-      en: "Editors take a scene from The Simpsons and replace every spoken line with a snippet of a song by Nene Malo, an Argentine cumbia group. The snippets are timed to the mouths and gestures, so the characters seem to be having a real, senseless conversation."
-      ja: "『ザ・シンプソンズ』の場面のセリフを、アルゼンチンのクンビアグループ、ネネ・マロの曲の断片に丸ごと差し替える編集動画。口の動きや身ぶりに歌を合わせるので、意味不明なのに会話が成り立っているように見える。"
-    why:
-      en: "Trendhaus dates the start to December 2026. Videos it found include one from December 3 with 267,300 views and one from December 14 with 531,100 views. The edits have spread to other shows too."
-      ja: "Trendhausによると始まりは2026年12月。同サイトが見つけた動画では、12月3日の投稿が26万7300回、12月14日の投稿が53万1100回再生されている。シンプソンズ以外の作品を使う編集も出てきた。"
-    sources:
-      - { title: "Trendhaus: Nene Malo Simpsons edits TikTok trend", url: "https://trendhaus.ai/tiktok-trends/meme-de-nene-malo-y-los-simpson" }
-
   - id: freekitiew
     name: { en: "Freekitiew", ja: "フリーキティウ (Freekitiew)" }
     countries: [ID]
-    platform: TikTok
+    platform: Threads
     kind: phrase
     labels: [celebrities, nostalgia, music]
     status: rising
-    firstSeen: 2026-12-31
+    firstSeen: 2026-12-18
     checked: 2027-01-02
     summary:
-      en: "\"Freekitiew\" is a new spelling of \"Prikitiw\", the old catchphrase of Indonesian comedian Sule. People put photos and clips of his funny faces on everyday situations. Many TikTok videos use his comedy song \"Susis\", about a husband who is scared of his wife."
-      ja: "インドネシアのコメディアン、スレの昔の決めゼリフ「プリキティウ (Prikitiw)」をもじった言葉。スレの変顔の写真や動画を、日常のおかしな場面に当てはめて使う。TikTokでは、妻を怖がる夫を歌った彼のコミックソング「Susis」をBGMにした動画も多い。"
+      en: "\"Freekitiew\" is a new spelling of \"Prikitiw\", the old catchphrase of Indonesian comedian Sule, mixed with the English word \"free\". People paste an old photo of him in heavy makeup and headphones into offices, planes and cinemas. A common joke is a sarcastic reply to a boss who asks if you are free to do more work."
+      ja: "インドネシアのコメディアン、スレの決めゼリフ「プリキティウ (Prikitiw)」に、英語の「free (暇)」を掛けた言葉。濃いメイクにヘッドホン姿の昔の写真を、オフィスや飛行機、映画館の画像に貼り付ける。「今、手は空いてる?」と仕事を振ってくる上司への皮肉な返事としてもよく使われる。"
     why:
-      en: "Radar Semarang reported on December 31, 2026 that the meme had spread across several platforms in late December and brought the 2010s song back into use on TikTok. The report gives no view counts."
-      ja: "地元紙のRadar Semarangが2026年12月31日に、このミームが12月末に複数のSNSへ広がり、2010年代の曲「Susis」がTikTokで再び使われるようになったと報じた。再生回数は記事に出ていない。"
+      en: "It spread on Threads in mid-December 2026. On December 18 Sule joined in and posted about 40 more funny photos of himself for people to use. By December 31 it had reached several platforms and brought his 2010s song \"Susis\" back on TikTok. None of the reports gives view counts."
+      ja: "2026年12月半ばにThreadsで広がった。12月18日にはスレ本人が「素材に使って」と自分の変顔写真を約40枚追加で投稿した。12月31日の報道では複数のSNSに広がり、2010年代の曲「Susis」もTikTokで再び使われている。再生回数を示した記事はない。"
+    media:
+      - type: commons
+        file: "File:Sule Sutisna, Ini Talk Show, 07.21.jpg"
+        alt: { en: "Sule hosting Ini Talkshow, the show the meme picture is traced to. The meme itself uses a shot of him in heavy makeup", ja: "『Ini Talkshow』で司会をするスレ。ミームの写真もこの番組のものとされるが、そちらは濃いメイク姿" }
     sources:
       - { title: "Radar Semarang: Lagu SUSIS Sule Kembali Viral di TikTok, Meme Freekitiew", url: "https://radarsemarang.jawapos.com/lifestyle/2612310049/lagu-susis-sule-kembali-viral-di-tiktok-meme-freekitiew-bikin-warganet-nostalgia" }
+      - { title: "IDN Times: Asal Usul Meme Freekitiew", url: "https://www.idntimes.com/hype/viral/asal-usul-meme-freekitiew-muka-sule-ada-di-mana-mana-00-hwff8-99d7p7" }
+      - { title: "Solo Balapan: Asal-usul Meme Freeketiew Sule (December 18, 2026)", url: "https://solobalapan.jawapos.com/entertainment/2612180028/asal-usul-meme-freeketiew-sule-yang-ramai-di-threads-sang-komedian-justru-bagikan-40-foto-tambahan" }
+      - { title: "Progres.id: Sule Kembali Viral, Tren Meme Freekitiew", url: "https://progres.id/entertainment/sule-viral-meme-freekitiew-prikitiw.html" }
 
   - id: randy-dance
     name: { en: "Randy Dance", ja: "ランディダンス" }
@@ -229,9 +265,15 @@ items:
     why:
       en: "The scene is from 2006, but the loop with music was posted on YouTube on November 25, 2026. A version from December 20 has 581,500 views on TikTok. Cut Marketing's US Shorts list still had the dance on January 1, 2027, with Roblox versions."
       ja: "場面そのものは2006年の放送だが、曲を付けたループ動画がYouTubeに出たのは2026年11月25日。TikTokでは12月20日投稿の版が58万1500回再生されている。Cut Marketingの米国ショート動画の流行一覧にも、2027年1月1日の時点でRoblox版などが載っている。"
+    media:
+      - type: youtube
+        id: "2mfDf195lq4"
+        channel: "SumiiTheSomething"
+        alt: { en: "Randy Marsh dances in a bar in the looped video that started the trend", ja: "流行の元になったループ動画。ランディ・マーシュがバーで踊っている" }
     sources:
       - { title: "Trendhaus: Randy Marsh Dance TikTok trend", url: "https://trendhaus.ai/tiktok-trends/randy-marsh-dance" }
       - { title: "Cut Marketing: US Shorts trends (January 1, 2027)", url: "https://cutmarketing.app/trends" }
+      - { title: "Know Your Meme: Randy Marsh Dance", url: "https://knowyourmeme.com/memes/randy-marsh-dance" }
 
   - id: doom-demands-a-banana-split
     name: { en: "Doom Demands a Banana Split", ja: "「ドゥームはバナナスプリットを要求する」" }
@@ -248,6 +290,11 @@ items:
     why:
       en: "Avengers: Doomsday opened in December 2026 and made the old clip popular again. Two TikToks posted on December 20 reached 1.9 million and 1.6 million views in nine days. Know Your Meme published an explainer on December 30."
       ja: "2026年12月に『ドゥームズデイ』が公開され、昔の場面が掘り起こされた。12月20日に投稿されたTikTok動画2本は、9日間で190万回と160万回に達した。Know Your Memeは12月30日に解説記事を出している。"
+    media:
+      - type: youtube
+        id: "6qSeiuxn-Tc"
+        channel: "Marvel HQ"
+        alt: { en: "Doctor Doom in another Marvel cartoon, from Marvel's official channel. This is not the banana split scene", ja: "マーベル公式チャンネルの別のアニメに登場するドクター・ドゥーム。バナナスプリットの場面ではない" }
     sources:
       - { title: "Know Your Meme: Doom Demands a Banana Split", url: "https://knowyourmeme.com/memes/doom-demands-a-banana-split" }
       - { title: "Know Your Meme: What Is The 'Doom Demands A Banana Split' Meme?", url: "https://knowyourmeme.com/editorials/guides/what-is-the-doom-demands-a-banana-split-meme-the-context-of-the-viral-avengers-doomsday-memes-explained" }
@@ -267,6 +314,10 @@ items:
     why:
       en: "The main wave ran from December 20 to 24, 2026. One TikTok from December 22 has 2.6 million views. The videos reached Korean forums on December 26 and a Korean meme dictionary on December 30."
       ja: "2026年12月20日から24日にかけて動画が相次いだ。12月22日のTikTok動画は260万回再生されている。12月26日には韓国の掲示板に広がり、30日には韓国のミーム辞典にも載った。"
+    media:
+      - type: commons
+        file: "File:NYCC 2016 - Super Saiyan Blue Goku (30227483945).jpg"
+        alt: { en: "A cosplayer dressed as a Super Saiyan Goku at New York Comic Con in 2016, standing in for the AI videos", ja: "2016年のニューヨーク・コミコンで、超サイヤ人の悟空に扮したコスプレイヤー。AI動画の代わりに掲載" }
     sources:
       - { title: "Trendhaus: Goku saving the animeverse TikTok trend", url: "https://trendhaus.ai/tiktok-trends/goku-salvando-el-animeverso" }
       - { title: "밈밈 연구소: 최신 밈 도감", url: "https://www.mimmimlab.com/memes.html" }
@@ -286,6 +337,208 @@ items:
     why:
       en: "Virlo first saw the format on October 27, 2026, but it jumped at the end of the year: 168 creators posted one in the seven days to January 1, 2027, up from 40 the week before. The 350 videos it counted have 184 million views in total."
       ja: "Virloが最初に確認したのは2026年10月27日だが、伸びたのは年末だ。2027年1月1日までの7日間に168人が投稿し、前の週の40人から4倍以上に増えた。集計した350本の再生回数は合計1億8400万回に上る。"
+    media:
+      - type: youtube
+        id: "kvhyEzF74_o"
+        channel: "FeetToBeat"
+        alt: { en: "A toe rhythm game with left and right lanes, by FeetToBeat, one of its most-watched makers", ja: "左右のレーンに印が流れてくる足の指リズムゲーム。人気の作り手の一つ、FeetToBeatの動画" }
     sources:
       - { title: "Virlo: The Curl Your Toes Rhythm Game Trend on TikTok", url: "https://virlo.ai/trends/curl-your-toes-rhythm-game" }
       - { title: "Virlo: TikTok Trends This Week (January 2027)", url: "https://virlo.ai/trends" }
+
+  - id: 2027-bird
+    name: { en: "2027 Bird (Opium Bird)", ja: "2027年の鳥 (オピウムバード)" }
+    countries: [INT]
+    platform: TikTok
+    kind: image
+    labels: [ai-generated, hoax-legend, absurd]
+    status: peaking
+    firstSeen: 2026-09-26
+    checked: 2027-01-02
+    summary:
+      en: "An AI-made picture of a tall, shaggy white bird on a snowy mountain, captioned \"you will understand this in 2027\". There was never a hidden meaning. Now that 2027 is here, people post it and either claim they finally get it or admit they still do not."
+      ja: "雪山に立つ、毛むくじゃらで背の高い白い鳥のAI画像。「2027年になればこのミームの意味が分かる」という一言が付く。隠された意味はもともとない。2027年になった今は「やっと分かった」ととぼけるか、「まだ分からない」と白状するのがお約束。"
+    why:
+      en: "The bird dates from September 2023, but the deadline made it peak again. Countdown posts filled TikTok in late December 2026. A video about it by Lessons in Meme Culture, posted on December 29, had 525,000 views on January 2, 2027."
+      ja: "鳥の画像は2023年9月のものだが、約束の年が来て再び盛り上がった。2026年12月末のTikTokにはカウントダウン投稿があふれた。Lessons in Meme Cultureが12月29日に公開した動画は、2027年1月2日の時点で52万5000回再生されている。"
+    media:
+      - type: youtube
+        id: "F2wa5MLef50"
+        channel: "Lessons in Meme Culture"
+        alt: { en: "The white bird with the caption \"this is a new meme from 2027, you won't understand\", in a video about the meme", ja: "「これは2027年の新しいミーム。君には分からない」と書かれた白い鳥の画像。このミームを取り上げた動画より" }
+    sources:
+      - { title: "TrendRundown: What is the 2027 bird meme?", url: "https://trendrundown.com/x/what-is-the-2027-bird-meme" }
+      - { title: "stupidDOPE: The 2027 Bird Meme, Explained (January 1, 2027)", url: "https://stupiddope.com/2027/01/2027-bird-meme-opium-bird-explained/" }
+      - { title: "Know Your Meme: Erosion Bird / Opium Bird", url: "https://knowyourmeme.com/memes/erosion-bird-opium-bird" }
+      - { title: "Trendhaus: Erosion Bird / Opium Bird", url: "https://trendhaus.ai/tiktok-trends/erosion-bird-opium-bird" }
+
+  - id: santa-mouse
+    name: { en: "Santa Mouse (\"I Will Read the Book Now\")", ja: "サンタマウス (メラニア夫人の読み聞かせ)" }
+    countries: [US]
+    platform: TikTok
+    kind: sound
+    labels: [politics, celebrities, absurd]
+    status: peaking
+    firstSeen: 2026-12-23
+    checked: 2027-01-02
+    summary:
+      en: "Melania Trump, reading a children's Christmas book at a hospital, says in a flat voice, \"I will read the book now. Santa Mouse.\" People lip-sync the clip, copy her accent, or put it over AI videos and dance remixes."
+      ja: "メラニア・トランプ大統領夫人が病院での読み聞かせで、抑揚のない声で「今から本を読みます。サンタマウス」と言った場面。その音声に口パクを合わせたり、話し方をまねたり、AI動画やダンス曲のリミックスに使ったりする。"
+    why:
+      en: "The reading was on December 8, 2026, and a dance remix on December 13 pushed it further. By December 30 the hashtag had 13,900 TikTok videos and 103.9 million views, and ranked 28th in the United States. It may fade now that Christmas is over."
+      ja: "読み聞かせは2026年12月8日。13日に出たダンスリミックスでさらに広がった。12月30日の時点で、TikTokのハッシュタグは動画1万3900本、再生1億390万回に達し、米国のハッシュタグ順位で28位に入っている。クリスマスの題材なので、これから勢いが落ちる可能性はある。"
+    media:
+      - type: commons
+        file: "File:Melania Trump’s Official White House Portrait (2025).jpg"
+        alt: { en: "Melania Trump's official White House portrait from 2025, not the book reading", ja: "2025年に公開されたメラニア・トランプ夫人の公式肖像写真。読み聞かせの場面ではない" }
+    sources:
+      - { title: "Know Your Meme: I Will Read The Book Now / Melania Trump Reading Santa Mouse", url: "https://knowyourmeme.com/memes/i-will-read-the-book-now-melania-trump-reading-santa-mouse" }
+      - { title: "Trendhaus: Santa Mouse TikTok trend", url: "https://trendhaus.ai/tiktok-trends/santa-mouse" }
+
+  - id: me-no-fat-me-fluffy
+    name: { en: "\"Me No Fat, Me Fluffy\"", ja: "「太ってない、ふわふわなだけ」" }
+    countries: [INT]
+    platform: TikTok
+    kind: sound
+    labels: [animals, wholesome]
+    status: peaking
+    firstSeen: 2026-12-22
+    checked: 2027-01-02
+    summary:
+      en: "A voice speaks for a round cat in Jamaican-style English: \"Mommy say me fat. Me no fat, me fluffy.\" People play it over videos of their own chubby or very furry pets."
+      ja: "丸々とした猫になりきった声が、ジャマイカ風の英語で「ママは太ってるって言うけど、太ってない。ふわふわなだけ」と言い張る音声。ぽっちゃりした、または毛の多い自分のペットの動画に重ねる。"
+    why:
+      en: "The sound was posted on December 18, 2026. Virlo counted 274 creators using it in the seven days to January 1, 2027, the most of any trend on its list, and 116.1 million views in total. New posts were highest on December 27 and have slowed since."
+      ja: "音声の初出は2026年12月18日。Virloの集計では、2027年1月1日までの7日間に274人が使い、同サイトの一覧で最多だった。再生回数は合計1億1610万回。新しい投稿は12月27日が最も多く、その後は減っている。"
+    media:
+      - type: commons
+        file: "File:Fat Cat Sleeping.jpg"
+        alt: { en: "A round calico cat asleep on its back on a sofa, the kind of pet the sound is used for", ja: "ソファであおむけに眠る、丸々とした三毛猫。この音声が使われるのはこうしたペットの動画だ" }
+    sources:
+      - { title: "Virlo: Mommy Say Me Fat Me No Fat Me Fluffy Trend", url: "https://virlo.ai/trends/mommy-say-me-fat-me-no-fat-me" }
+      - { title: "TrendRundown: What is the \"Me no fat, me fluffy\" cat sound?", url: "https://trendrundown.com/x/what-is-the-me-no-fat-me-fluffy-cat-sound" }
+
+  - id: blue-gigabart
+    name: { en: "Blue Gigabart", ja: "ブルー・ギガバート" }
+    countries: [INT]
+    platform: TikTok
+    kind: character
+    labels: [ai-generated, film-tv, absurd]
+    status: rising
+    firstSeen: 2026-12-23
+    checked: 2027-01-02
+    summary:
+      en: "An AI-made mix of Bart Simpson and the muscular GigaChad: blue skin, a huge jaw and a very long neck. He looks frightening but talks with extreme politeness, explaining every small feeling."
+      ja: "『ザ・シンプソンズ』のバートと、筋肉質な「ギガチャド」を混ぜたAIキャラ。青い肌に巨大なあご、やたらと長い首を持つ。見た目は怖いのに、ささいな気持ちまでいちいち説明する、ばか丁寧な話し方をする。"
+    why:
+      en: "The AI videos began in mid-December 2026 and spread across TikTok and X. Trendhaus counts 936 TikTok videos and 20 million views under the hashtag. A video about him from December 23 had 212,000 views on January 2, 2027."
+      ja: "AI動画は2026年12月半ばに現れ、TikTokとXに広がった。Trendhausの集計では、TikTokのハッシュタグに動画936本、再生2000万回が集まっている。12月23日に公開された解説動画は、2027年1月2日の時点で21万2000回再生された。"
+    media:
+      - type: youtube
+        id: "QLXLbKvjH1Q"
+        channel: "Lessons in Meme Culture"
+        alt: { en: "Blue Gigabart's blue face, in a video about the character by Lessons in Meme Culture", ja: "ブルー・ギガバートの青い顔。Lessons in Meme Cultureによる解説動画" }
+    sources:
+      - { title: "TrendRundown: What is the Blue Gigabart meme?", url: "https://trendrundown.com/x/what-is-the-blue-gigabart-meme" }
+      - { title: "Trendhaus: Blue Giga Bart TikTok trend", url: "https://trendhaus.ai/tiktok-trends/blue-giga-bart" }
+
+  - id: i-hate-chess
+    name: { en: "\"I Hate Chess\"", ja: "「チェスなんか大嫌いだ」" }
+    countries: [INT]
+    platform: TikTok
+    kind: format
+    labels: [games, sports, reaction]
+    status: peaking
+    firstSeen: 2026-12-30
+    checked: 2027-01-02
+    summary:
+      en: "A 1972 photo of chess champion Bobby Fischer slumped against a wall, paired with his later words \"I hate chess\". People copy the pose and swap in the hobby that is wearing them out, often with their own poor score beside it."
+      ja: "壁にもたれてぐったりする1972年のチェス王者ボビー・フィッシャーの写真に、彼が後年語った「チェスなんか大嫌いだ」を添える。同じポーズをまねて、自分を疲れさせている趣味に言い換え、ぱっとしない自分の成績を並べることも多い。"
+    why:
+      en: "A TikTok from November 21, 2026 passed 803,000 views in about two weeks, and a version from November 28 got 1.4 million in three days. It spread from chess to other games and pets. TrendRundown wrote on December 30 that people were still looking it up."
+      ja: "2026年11月21日のTikTok動画が約2週間で80万3000回、11月28日の動画が3日で140万回を超えた。チェスからほかのゲームやペットのネタにも広がっている。TrendRundownは12月30日の記事で、今も検索されていると書いた。"
+    media:
+      - type: commons
+        file: "File:Bobby Fischer 1972.jpg"
+        alt: { en: "Bobby Fischer in 1972, the year of the meme photo. This is a different picture", ja: "1972年のボビー・フィッシャー。ミームに使われた写真と同じ年だが、別の写真" }
+    sources:
+      - { title: "Know Your Meme: I Hate Chess", url: "https://knowyourmeme.com/memes/i-hate-chess" }
+      - { title: "TrendRundown: What is the \"I hate chess\" meme?", url: "https://trendrundown.com/x/what-is-the-i-hate-chess-meme" }
+
+  - id: santa-karina-test
+    name: { en: "Santa Karina Test", ja: "サンタ・カリナ・テスト" }
+    original: "산타 카리나 봤어?"
+    countries: [KR]
+    platform: YouTube Shorts
+    kind: challenge
+    labels: [relationships, celebrities, music]
+    status: peaking
+    firstSeen: 2026-12-08
+    checked: 2027-01-02
+    summary:
+      en: "You casually ask your boyfriend or husband, \"Did you see Santa Karina?\", meaning the aespa singer's stage in a Santa dress. Then you film whether he plays dumb or admits it. Some partners hit back by naming a male idol."
+      ja: "恋人や夫に「サンタ・カリナ、見た?」とさりげなく聞く。サンタ衣装で話題になったaespaのカリナのステージのことで、相手がとぼけるか、正直に認めるかを撮影する。男性アイドルの名前を出して言い返す人もいる。"
+    why:
+      en: "The stage was at a fan meeting on November 28 and 29, 2026, and one fan video passed 9.5 million views by December 8. Seoul Shinmun covered the test that day and Herald Muse on December 14. It was still in the news in late December."
+      ja: "ステージは2026年11月28〜29日のファンミーティングで披露され、ファンが撮った動画の1本は12月8日までに950万回を超えた。同日にソウル新聞、14日にヘラルドミューズがこの遊びを取り上げ、12月下旬にも関連する報道が続いた。"
+    media:
+      - type: youtube
+        id: "ULpl_xBEBu0"
+        channel: "aespa"
+        alt: { en: "aespa sing \"Santa Baby\" at the November 2026 fan meeting, the stage the question is about", ja: "2026年11月のファンミーティングで「Santa Baby」を歌うaespa。質問の元になったステージ" }
+    sources:
+      - { title: "서울신문: \"여보, 산타 카리나 봤어?\" (2026년 12월 8일)", url: "https://m.seoul.co.kr/news/life/2026/12/08/20261208500103" }
+      - { title: "헤럴드뮤즈: 산타 카리나? 그럼 넌 리본 최산 봤어?", url: "https://www.heraldmuse.com/article/10969138" }
+      - { title: "인스타공백닷컴: 산타 카리나 테스트 밈", url: "https://www.instablank.com/meme/314" }
+      - { title: "밈밈 연구소: 최신 밈 도감", url: "https://www.mimmimlab.com/memes.html" }
+
+  - id: musubi-dance
+    name: { en: "Musubi Dance", ja: "「結び」ダンス" }
+    original: "結び"
+    countries: [JP, KR]
+    platform: TikTok
+    kind: dance
+    labels: [music, celebrities]
+    status: peaking
+    firstSeen: 2026-11-28
+    checked: 2027-01-02
+    summary:
+      en: "A short dance to \"Musubi\", a love song by Ayumu Imazu whose title means \"tie\" or \"knot\". Many idols have filmed it side by side with the singer himself."
+      ja: "Ayumu Imazuのラブソング「結び」に合わせた短いダンス。アイドルがImazu本人と並んで踊る動画も多い。"
+    why:
+      en: "In the week of December 18 to 24, 2026 it rose from 5th to 4th among songs used in YouTube Shorts in Japan, its 12th week on the chart. It has crossed to South Korea, where members of ILLIT, IVE and LE SSERAFIM danced it and a meme dictionary listed it in December."
+      ja: "YouTubeショートで使われた曲の国内週間ランキングで、2026年12月18日〜24日の週に5位から4位へ上がった。ランクインは12週目。韓国にも広がり、ILLIT、IVE、LE SSERAFIMのメンバーが踊ったほか、12月には現地のミーム辞典にも載った。"
+    media:
+      - type: youtube
+        id: "Gu1R9xNW7jM"
+        channel: "Ayumu Imazu"
+        alt: { en: "Ayumu Imazu on a stage set in the official music video for \"Musubi\"", ja: "「結び」の公式ミュージックビデオで、舞台のようなセットに立つAyumu Imazu" }
+    sources:
+      - { title: "HA-LU: トレンドレポート 2026年12月号", url: "https://ha-lu.jp/column/trend-report-2026-12" }
+      - { title: "BuzzTok NEWS: Ayumu Imazu「結び」がTikTokで3位", url: "https://buzz-tok.com/3795/" }
+      - { title: "밈밈 연구소: 최신 밈 도감", url: "https://www.mimmimlab.com/memes.html" }
+
+  - id: anupamaa-no-cap-bro
+    name: { en: "Anupamaa's \"No Cap, Bro\"", ja: "アヌパマーの「No cap, bro」" }
+    countries: [IN]
+    platform: Instagram
+    kind: video
+    labels: [film-tv, slang, music]
+    status: peaking
+    firstSeen: 2026-12-08
+    checked: 2027-01-02
+    summary:
+      en: "In the Hindi TV drama Anupamaa, the middle-aged heroine answers a student with a flood of Gen Z slang: \"rizz\", \"salty\", \"aura farming\" and finally \"no cap, bro\". People share it as a joke, act it out, and dance to a remix."
+      ja: "ヒンディー語の連続ドラマ『Anupamaa』で、中年の主人公が学生に「rizz」「salty」「aura farming」とZ世代の俗語を連発し、最後に「no cap, bro (うそじゃないよ)」と決める場面。ネタとして広まり、演技をまねたり、リミックスで踊ったりする。"
+    why:
+      en: "The scene spread in early December 2026. Music producer Yashraj Mukhate had turned it into a dance track by December 8, and Mumbai Police used it in an anti-drug message. On December 24 the official streaming service JioHotstar posted a compilation of her sharpest comebacks."
+      ja: "2026年12月初めに広まり、12月8日までに音楽プロデューサーのヤシュラージ・ムカーテがダンス曲に仕立てた。ムンバイ警察も薬物防止の呼びかけに使っている。12月24日には公式の配信サービスJioHotstarが、彼女が言い返す場面をまとめた動画を公開した。"
+    media:
+      - type: youtube
+        id: "QuFWJABig9s"
+        channel: "JioHotstar"
+        alt: { en: "Rupali Ganguly as Anupamaa, in a compilation of her comebacks from the show's official streaming service", ja: "アヌパマー役のルパリ・ガングリー。公式配信サービスがまとめた、言い返す場面の総集編より" }
+    sources:
+      - { title: "ETV Bharat: Yearender 2026 (December 31, 2026)", url: "https://www.etvbharat.com/en/bharat/yearender-2026-the-people-trends-and-moments-the-internet-obsessed-over-enn26123001770" }
+      - { title: "Newsband: Yashraj Mukhate gives Anupamaa's 'No Cap Bro' dialogue a rap twist", url: "https://www.newsband.in/article_detail/yashraj-mukhate-gives-anupamaas-no-cap-bro-dialogue-a-rap-twist" }
+      - { title: "WallMag: Gen Z Garba", url: "https://magazine.wallmag.io/yashraj-mukhate-anupamaa-gen-z-garba-remix/" }

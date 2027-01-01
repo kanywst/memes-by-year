@@ -19,6 +19,12 @@ origin:
 usage:
   en: "Tell a friend to type the words and press \"I'm Feeling Lucky\". Opponents answered in kind: in 2004 \"waffles\" led to John Kerry."
   ja: 友人に検索させ、「I'm Feeling Lucky」を押させて驚かせる。反対派もやり返し、2004年には「waffles（優柔不断）」でジョン・ケリーのサイトが出るようにした。
+media:
+  - type: commons
+    file: File:George-W-Bush.jpeg
+    alt:
+      en: George W. Bush in his official portrait. The search led to his White House biography
+      ja: ジョージ・W・ブッシュの公式肖像写真。検索するとホワイトハウスにある彼の経歴ページが出た
 sources:
   - title: "'Miserable failure' links to Bush - BBC News (2003)"
     url: http://news.bbc.co.uk/2/hi/americas/3298443.stm

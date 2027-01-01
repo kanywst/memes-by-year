@@ -18,6 +18,12 @@ origin:
 usage:
   en: "Forward the link without comment, or tell people to search for the weapons on Google. It said what many thought: the reason for the war could not be found."
   ja: 何も言わずにリンクを送るか、「Googleで大量破壊兵器を探してみて」と勧める。戦争の理由とされた兵器が見つからないことへの皮肉だ。
+media:
+  - type: commons
+    file: File:Hans Blix in Vienna 2002.jpg
+    alt:
+      en: Hans Blix, the chief UN weapons inspector, in 2002. An article about his work in Iraq inspired the page
+      ja: 国連の査察団を率いたハンス・ブリクス（2002年）。イラク査察の記事がこのページのきっかけになった
 sources:
   - title: The war on the web, by Anthony Cox - The Guardian (2003, archived)
     url: https://web.archive.org/web/20040601/http://www.guardian.co.uk/online/story/0,3605,994676,00.html

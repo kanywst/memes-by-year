@@ -19,6 +19,12 @@ origin:
 usage:
   en: People pasted the puppy into other pictures and redrew it. It worked as the badge of DC Inside regulars.
   ja: ほかの写真に合成したり、絵に描き直したりして遊んだ。DCインサイドの常連の目印でもあった。
+media:
+  - type: commons
+    file: File:White Jindo Puppy.jpg
+    alt:
+      en: A Jindo puppy, a Korean breed. This is not the dog in the meme
+      ja: 韓国原産の珍島犬の子犬。ミームになった犬とは別（元の写真は自由に使えない）
 sources:
   - title: 추억의 스타 '개죽이' 지금은... - Money Today (2009)
     url: http://www.mt.co.kr/view/mtview.php?type=1&no=2009042416153570569&outlink=1

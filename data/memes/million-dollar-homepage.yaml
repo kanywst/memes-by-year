@@ -19,6 +19,13 @@ origin:
 usage:
   en: Copies appeared within months, selling pixels, pennies and even tattoos. The page is still online as a crowded snapshot of the web in 2005.
   ja: 数か月のうちに、ピクセルだけでなく入れ墨まで売る類似サイトが次々に現れた。ページは今も残り、2005年のネットをそのまま見せている。
+media:
+  - type: youtube
+    id: MTZ8N2VJyl4
+    channel: Web Design Museum
+    alt:
+      en: The page as it looked in 2005, recorded by the Web Design Museum
+      ja: ウェブデザイン博物館が記録した、2005年当時のページ
 sources:
   - title: The million-dollar student - BBC News (2006)
     url: http://news.bbc.co.uk/2/hi/technology/4585026.stm

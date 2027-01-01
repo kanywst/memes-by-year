@@ -35,6 +35,11 @@ const nav = [
     <meta property="og:type" content="website" />
     <meta property="og:image" content={abs(image ?? `${base}/og.png`)} />
     <meta name="twitter:card" content="summary_large_image" />
+    <!-- Page views, counted without cookies. The host is in the path because all my sites share one account. -->
+    <script is:inline>
+      window.goatcounter = { path: (p) => location.host + p };
+    </script>
+    <script is:inline async data-goatcounter="https://kanywst.goatcounter.com/count" src="https://gc.zgo.at/count.v5.js" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ" crossorigin="anonymous"></script>
   </head>
   <body>
     <a class="skip" href="#main">{lang === 'ja' ? '本文へ' : 'Skip to content'}</a>

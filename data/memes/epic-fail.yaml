@@ -18,6 +18,12 @@ origin:
 usage:
   en: Say "fail" about any blunder, your own included. The opposite is "epic win". You can also attach it to a name, as in "CNNfail".
   ja: 他人でも自分でも、失敗を見たら「フェイル」と言う。反対語は「エピック・ウィン」。「CNNfail」のように名前の後ろに付けることもある。
+media:
+  - type: commons
+    file: File:Train wreck at Montparnasse 1895.jpg
+    alt:
+      en: The 1895 train wreck at Montparnasse station in Paris, an example of the kind of picture people stamp FAIL
+      ja: 1895年、パリのモンパルナス駅で起きた列車事故。「FAIL」と書き込まれる写真の一例
 sources:
   - title: "Epic Win: Goodbye, schadenfreude; hello, fail - Slate (2008, archived)"
     url: https://web.archive.org/web/2009/http://www.slate.com/id/2202262/

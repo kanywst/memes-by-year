@@ -21,6 +21,12 @@ usage:
   ja: 最初は怒りの言葉として使われた。やがて「〇〇は△△のことなんて気にしちゃいない」という形で、誰かを無視する人や会社をからかう決まり文句になった。
 sample: |
   George Bush doesn't care about black people.
+media:
+  - type: commons
+    file: File:Kanye West in Portland.jpg
+    alt:
+      en: Kanye West on stage in Portland in December 2005, three months after he said it
+      ja: 発言から3か月後の2005年12月、ポートランドで歌うカニエ・ウェスト
 sources:
   - title: Rapper Blasts Bush Over Katrina - CBS News (2005)
     url: https://www.cbsnews.com/news/rapper-blasts-bush-over-katrina/

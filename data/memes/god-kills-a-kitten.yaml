@@ -21,6 +21,12 @@ usage:
 note:
   en: NHK had nothing to do with the picture.
   ja: 画像はNHKとは無関係に作られた。
+media:
+  - type: commons
+    file: File:Anime Expo 2011 - Domo and friend.jpg
+    alt:
+      en: A fan dressed as Domo-kun at Anime Expo 2011. Two Domo dolls chase the kitten in the original picture
+      ja: 2011年のアニメエキスポでどーもくんに扮した人。元の画像では人形のどーもくん2体が子猫を追う
 sources:
   - title: Consumed - The New York Times Magazine (2007, archived)
     url: https://web.archive.org/web/20231031221913/https://www.nytimes.com/2007/07/22/magazine/22wwln-consumed-t.html
