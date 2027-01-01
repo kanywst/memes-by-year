@@ -1,0 +1,22 @@
+name: { en: "¿Y si sí? (What if yes?)", ja: イ・シ・シ？（もし、いけたら？） }
+original: ¿Y si sí?
+year: 2026
+month: 6
+countries: [MX]
+platform: TikTok
+kind: phrase
+labels: [sports, wholesome]
+summary:
+  en: '"And what if we do?" Three short words with which Mexicans allowed themselves to hope during the World Cup they co-hosted.'
+  ja: 「で、もし本当にいけたら？」という意味の短い一言。自国も開催地となったワールドカップで、メキシコの人々が期待を口にする合言葉になった。
+origin:
+  en: In the spring 2026 league play-offs the Pumas coach Efraín Juárez was asked about winning the title and answered "¿Y si sí? ¿Y si Pumas sí es campeón?". Pumas lost the final to Cruz Azul. Fans cut the line together with Juan Gabriel's "Hasta que te conocí", the national team used it in its squad video, and by the match against Ecuador at the end of June the whole stadium was chanting it.
+  ja: 2026年春のリーグ優勝決定戦の時期、プーマスの監督エフライン・フアレスが優勝の可能性を聞かれ、「¿Y si sí? もしプーマスが本当に優勝したら？」と答えた。チームは決勝でクルス・アスルに敗れたが、フアン・ガブリエルの曲に乗せた動画が広まり、代表チームもメンバー発表の映像に使った。6月末のエクアドル戦では、スタジアム中がこの言葉を叫んだ。
+usage:
+  en: Said before anything unlikely, from a cup final to an exam or a text to your ex. It promises nothing.
+  ja: 決勝戦でも試験でも告白でも、望みの薄いことに挑む前に言う。約束はしないが、あきらめてもいない。
+sample: ¿Y si sí?
+sources:
+  - { title: "Excélsior: ¿Y si sí? El origen de la frase viral (30 June 2026)", url: "https://www.excelsior.com.mx/redes-sociales/y-si-si-origen-frase-viral-mexico-mundial-2026" }
+  - { title: "Vanguardia: “¿Y si sí?” (1 July 2026)", url: "https://vanguardia.com.mx/deportes/y-si-si-el-origen-de-la-frase-que-ilusiona-a-millones-de-mexicanos-durante-el-mundial-2026-OJ21829744" }
+  - { title: "Infobae: la frase que marcó el Mundial 2026 (September 2026)", url: "https://www.infobae.com/mexico/deportes/2026/09/21/el-origen-de-y-si-si-la-frase-que-marco-el-mundial-2026-con-narracion-de-andres-vaca/" }

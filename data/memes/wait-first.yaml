@@ -1,0 +1,25 @@
+name: { en: Wait first, ja: ウェイト・ファースト（ちょっと待て） }
+year: 2026
+month: 8
+countries: [NG]
+platform: X
+kind: image
+labels: [politics, reaction]
+summary:
+  en: A Nigerian governor in sunglasses lifts one palm from his sofa, as if to say "hold on a moment". In Nigerian English that is "wait first".
+  ja: サングラスをかけたナイジェリアの州知事が、ソファに座ったまま片手をすっと上げて「待て」と制する GIF。ナイジェリア英語で「wait first」は「まず待って」の意味。
+origin:
+  en: The man is Ademola Adeleke, governor of Osun State. In mid-August 2026 he was filmed at home with supporters while the results that confirmed his re-election were read out. The clip ran on GoldMyneTV's YouTube channel, and from 16 August it was all over X. Brands such as Indomie and PiggyVest made versions, and Adeleke used it himself.
+  ja: 映っているのはオスン州知事アデモラ・アデレケ。2026年8月中旬、自宅で支持者と開票結果を聞き、再選が決まる場面だった。GoldMyneTV が YouTube に載せた映像が元で、8月16日から X に広まった。インドミーや PiggyVest などの企業も自社版を作り、アデレケ本人も使った。
+usage:
+  en: Posted to stop somebody before they spend, text, marry or argue, and make them think again. A doctor used it for health warnings.
+  ja: 買う、連絡する、結婚する、言い返す、その前に一度考えろと止めるときに貼る。医師が健康の注意喚起に使った例もある。
+sample: Wait first
+media:
+  - type: youtube
+    id: G1NWyN25HPI
+    channel: GoldMyneTV
+    alt: { en: The source footage of Governor Adeleke hearing the result, ja: アデレケ知事が当選の知らせを聞く元の映像 }
+sources:
+  - { title: "FactSpace West Africa: 'Wait first' meme (20 August 2026)", url: "https://factspace.org/wait-first-meme-how-a-nigerian-governors-viral-gesture-has-become-a-loved-gif/" }
+  - { title: "Goldmyne TV: 10 Nigerian moments of 2026", url: "https://goldmyne.tv/memes-wins-and-viral-rebukes-10-nigerian-moments-we-couldnt-stop-replaying-in-2026/" }

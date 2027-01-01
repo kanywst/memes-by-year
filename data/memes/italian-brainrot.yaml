@@ -1,0 +1,31 @@
+name: { en: Italian brainrot, ja: イタリアンブレインロット }
+year: 2025
+month: 1
+countries: [IT, ID, INT]
+platform: TikTok
+kind: character
+labels: [ai-generated, animals, absurd]
+summary:
+  en: AI-made creatures, half animal and half object, introduced by a robotic Italian voice reciting nonsense rhymes. The first star was Tralalero Tralala, a shark with three legs and sneakers.
+  ja: 動物と物を合体させた AI 生成の生き物を、機械音声のイタリア語がでたらめな韻で紹介する動画。最初の人気者は、3本足にスニーカーを履いたサメのトララレロ・トララ。
+origin:
+  en: The first clips appeared among Italian TikTok users in mid-January 2025, and nobody knows for certain who made them. Others soon added Bombardiro Crocodilo, a crocodile bomber plane, and Ballerina Cappuccina, a dancer with a coffee cup for a head. Tung Tung Tung Sahur, a log with a bat, came from Indonesia in February. By summer children worldwide were collecting them as toys and cards and in the Roblox game Steal a Brainrot.
+  ja: 2025年1月中旬、イタリアの TikTok ユーザーの間に最初の動画が現れた。作者ははっきり分かっていない。すぐにワニの爆撃機ボンバルディロ・クロコディロや、頭がコーヒーカップのバレリーナ・カプチーナが加わり、2月にはインドネシアから、バットを持った丸太のトゥントゥントゥン・サフールが登場した。夏には世界中の子どもがおもちゃやカード、Roblox のゲーム「Steal a Brainrot」で集めるようになった。
+usage:
+  en: Children quiz each other on the names and argue about which one would win a fight. Adults make new ones by gluing two things together and adding "-ini" or "-ello".
+  ja: 子どもは名前を言い当て合い、どれが一番強いかで言い争う。大人は何か2つをくっつけ、イタリア語っぽい語尾を付けて新作を作る。
+sample: Tralalero Tralala
+note:
+  en: The rhyme in the first audio contains blasphemy, and some Bombardiro clips joke about bombing Gaza. Many viewers did not know, because they do not speak Italian.
+  ja: 最初の音声には神を冒涜する言葉が含まれ、ボンバルディロにはガザ爆撃を茶化した動画もある。イタリア語が分からず、知らないまま見ていた人も多い。
+media:
+  - type: commons
+    file: "File:Italian brainrot characters.png"
+    alt: { en: "Four characters: Tralalero Tralala, Tung Tung Tung Sahur, Brr Brr Patapim and Bombardiro Crocodilo", ja: トララレロ・トララ、トゥントゥントゥン・サフール、ブルルブルル・パタピム、ボンバルディロ・クロコディロの4体 }
+  - type: commons
+    file: "File:Ballerina Cappuccina.png"
+    alt: { en: Ballerina Cappuccina, a ballerina with a coffee cup for a head, ja: 頭がコーヒーカップのバレリーナ・カプチーナ }
+sources:
+  - { title: "Il Post: italian brainrot (15 April 2025)", url: "https://www.ilpost.it/2025/04/15/meme-italian-brainrot/" }
+  - { title: "Brand Analytics: топ-25 мемов 2025 года", url: "https://brandanalytics.ru/blog/brand-analytics-memes-2025-popular" }
+  - { title: "Wikipedia: Italian brainrot", url: "https://en.wikipedia.org/wiki/Italian_brainrot" }

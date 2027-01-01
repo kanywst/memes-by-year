@@ -1,0 +1,24 @@
+name: { en: Just buying soy sauce, ja: 醤油を買いに来ただけ（打醤油） }
+original: 打酱油
+year: 2008
+countries: [CN]
+platform: Chinese forums
+kind: phrase
+labels: [slang, news, politics]
+summary:
+  en: '"I''m just here to buy soy sauce" means "this has nothing to do with me, I''m only passing by".'
+  ja: 「醤油を買いに来ただけ」と言って、「自分には関係ない、通りすがりだ」と伝える言い回し。
+origin:
+  en: In 2008 a Guangzhou TV reporter asked a man in the street about the leaked photos of the actor Edison Chen, the scandal everyone was talking about. He answered that it was none of his business and that he was just out buying soy sauce. Forum users took the line up at once.
+  ja: 2008年、広州のテレビ局が街頭で、当時騒ぎになっていた俳優エディソン・チャンの写真流出について男性に尋ねた。男性は「おれに何の関係がある。醤油を買いに来ただけだ」と答えた。この一言が掲示板ですぐに広まった。
+usage:
+  en: Said when you don't want to take a side, or can't safely comment, on a hot topic. It can also poke fun at a public that looks away.
+  ja: 話題の騒動に関わりたくないときや、うかつに意見を言えないときに使う。見て見ぬふりをする世間への皮肉にもなる。
+sample: 关我什么事，我是出来打酱油的
+note:
+  en: The exact wording of the original answer varies between accounts.
+  ja: 元の答えの正確な言い回しは、資料によって違う。
+sources:
+  - { title: "Get soy sauce - China Digital Times", url: "https://chinadigitaltimes.net/space/Get_soy_sauce" }
+  - { title: "I'm just here to buy soy sauce - Hidden Harmonies", url: "https://blog.hiddenharmonies.org/2008/05/29/im-just-here-to-buy-soy-sauce/" }
+  - { title: "China's Internet fad - Los Angeles Times", url: "https://www.latimes.com/archives/la-xpm-2009-sep-05-fi-china-internet-fad5-story.html" }

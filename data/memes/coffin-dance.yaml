@@ -1,0 +1,33 @@
+name: { en: Coffin Dance, ja: 棺桶ダンス }
+original: Dada awu
+year: 2020
+month: 2
+countries: [GH, INT]
+platform: TikTok
+kind: video
+labels: [music, reaction]
+summary:
+  en: Somebody is about to have a bad accident. Just before it happens the video cuts to smartly dressed Ghanaian pallbearers dancing with a coffin on their shoulders to electronic music.
+  ja: 誰かが大けがをしそうになる。その直前で映像が切り替わり、正装したガーナの男たちが棺を担いで電子音楽に合わせて踊る。
+origin:
+  en: The dancers are Benjamin Aidoo's pallbearing company from Prampram in Ghana, which the BBC filmed in 2017. In late February 2020 TikTok users joined the footage to the tune "Astronomia" by the Russian producer Tony Igy, and with the pandemic it spread everywhere. A version uploaded on 30 March has more than 470 million views.
+  ja: 踊っているのはガーナのプランプラムにあるベンジャミン・アイドゥーの葬儀会社で、2017年に BBC が取材していた。2020年2月末、TikTok でロシアの Tony Igy の曲「Astronomia」と組み合わされ、コロナ禍とともに世界中へ広まった。3月30日に投稿された版は再生4億7000万回を超えている。
+usage:
+  en: The cut means "and then he died". During the pandemic, police and city councils from Brazil to India used the dancers to tell people to stay at home.
+  ja: 映像の切り替わりが「そして死んだ」を意味する。コロナ禍では、ブラジルやインドなどの警察や自治体が「家にいないとこうなる」という呼びかけに使った。
+note:
+  en: In Ghana a lively funeral is a way to honour the dead, and families pay for the dancing. The group welcomed the fame and made its own "stay home or dance with us" video.
+  ja: ガーナでは、にぎやかに送り出すのも死者への敬意で、踊りは遺族が依頼する。本人たちも人気を歓迎し、「家にいるか、我々と踊るか」という動画を出した。
+media:
+  - type: youtube
+    id: EroOICwfD3g
+    channel: BBC News Africa
+    alt: { en: BBC report on the dancing pallbearers, the footage used in the meme, ja: 踊る棺担ぎを取材したBBCの映像。ミームの素材になった }
+  - type: youtube
+    id: j9V78UbdzWI
+    channel: DigiNeko
+    alt: { en: The Astronomia edit uploaded in March 2020, ja: 2020年3月に投稿された「Astronomia」との組み合わせ動画 }
+sources:
+  - { title: "The Ghana Report: How Prampram pallbearers became a meme (2020)", url: "https://www.theghanareport.com/how-prampram-pallbearers-became-an-international-sensation-and-a-meme/" }
+  - { title: "Vice: The Ghanaian Pallbearers Have Come For Trump (2020)", url: "https://www.vice.com/en/article/the-ghanaian-pallbearers-have-come-for-trump/" }
+  - { title: "Wikipedia: Dancing Pallbearers", url: "https://en.wikipedia.org/wiki/Dancing_Pallbearers" }

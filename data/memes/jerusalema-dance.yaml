@@ -1,0 +1,29 @@
+name: { en: Jerusalema dance challenge, ja: エルサレマ・ダンスチャレンジ }
+original: "#JerusalemaDanceChallenge"
+year: 2020
+month: 2
+countries: [AO, ZA, INT]
+platform: YouTube
+kind: dance
+labels: [music, wholesome]
+summary:
+  en: A relaxed line dance to a South African gospel-house song. Groups of nurses, priests, police officers and airport staff all over the world filmed themselves doing it during the pandemic.
+  ja: 南アフリカのゴスペル調ハウス曲に合わせて、列になってゆったり踊るダンス。コロナ禍に、看護師、神父、警官、空港職員などのグループが世界中で動画を撮った。
+origin:
+  en: Master KG and the singer Nomcebo Zikode released "Jerusalema" in late 2019. On 18 February 2020 the Angolan group Fenómenos do Semba posted a video in which friends in a Luanda backyard dance to it without putting down their lunch plates. It reached Portugal first and then, by the summer, Europe and the rest of the world.
+  ja: 曲はマスターKGと歌手ノムセボ・ジコデが2019年末に出した「Jerusalema」。2020年2月18日、アンゴラのダンスグループ Fenómenos do Semba が、ルアンダの裏庭で昼食の皿を持ったまま踊る動画を投稿した。まずポルトガルに伝わり、夏までにヨーロッパや世界各地へ広まった。
+usage:
+  en: A workplace or village learned the steps together and posted the result to cheer others up. The Swiss police challenged the Irish police, who accepted.
+  ja: 職場や村の全員で振り付けを覚え、励ましとして投稿する。スイスの警察がアイルランドの警察に挑戦状を送り、相手が受けて立ったこともある。
+note:
+  en: The steps are disputed. The Angolan group describes a mix of kuduro and Afrobeats, while Master KG sees a South African party dance.
+  ja: 振り付けの由来には諸説ある。アンゴラ側はクドゥーロとアフロビーツの混合だと言い、マスターKGは南アフリカのパーティーの踊りだと言う。
+media:
+  - type: youtube
+    id: 613A9d6Doac
+    channel: Maiza
+    alt: { en: "The original video: dancers in a Luanda backyard, plates in hand", ja: 元の動画。ルアンダの裏庭で皿を持ったまま踊る人たち }
+sources:
+  - { title: "Music In Africa: The Angolan dancers who helped SA's Jerusalema go viral (2020)", url: "https://musicinafrica.net/magazine/angolan-dancers-who-helped-sas-jerusalema-go-viral/" }
+  - { title: "TimesLIVE: Master KG on Jerusalema going global (20 July 2020)", url: "https://www.timeslive.co.za/tshisa-live/tshisa-live/2020-07-20-it-reminds-me-of-the-macarena-master-kg-on-jerusalema-going-global/" }
+  - { title: "Wikipedia: Jerusalema (song)", url: "https://en.wikipedia.org/wiki/Jerusalema_(song)" }

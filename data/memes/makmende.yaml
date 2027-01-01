@@ -1,0 +1,27 @@
+name: { en: Makmende, ja: マクメンデ }
+original: Makmende Amerudi
+year: 2010
+month: 3
+countries: [KE]
+platform: YouTube
+kind: character
+labels: [music, film-tv]
+summary:
+  en: A Kenyan superhero with an Afro and aviator sunglasses from a music video styled like a 1970s action film. Kenyans gave him Chuck Norris-style facts.
+  ja: 1970年代のアクション映画風ミュージックビデオから生まれた、アフロにサングラスのケニアのスーパーヒーロー。「マクメンデならこうだ」という最強伝説のネタが大量に作られた。
+origin:
+  en: In Nairobi in the 1980s "makmende", from Clint Eastwood's "make my day", was what you called a boy who thought he was tough. The band Just a Band brought the name back in March 2010 as the hero of its video "Ha-He". Fans made fake magazine covers, a 10,000-shilling note and a school textbook, and foreign media called him Kenya's first viral internet sensation.
+  ja: 1980年代のナイロビでは、強がる男の子を「マクメンデ」と呼んだ。クリント・イーストウッドの台詞「make my day」がなまったもの。2010年3月、バンドの Just a Band が「Ha-He」のビデオの主人公としてこの名を復活させた。ファンは偽の雑誌の表紙や1万シリング札、教科書を作り、海外メディアは「ケニア初のバイラル現象」と報じた。
+usage:
+  en: '"Makmende hangs his clothes on a Safaricom line to dry." The joke is that Safaricom is a mobile phone company and has no lines.'
+  ja: 「マクメンデはサファリコムの電話線に洗濯物を干す」のように使う。サファリコムは携帯電話会社なので、電話線など存在しないというのがオチ。
+sample: Makmende hangs his clothes on a Safaricom line to dry.
+media:
+  - type: youtube
+    id: _mG1vIeETHc
+    channel: Just a Band
+    alt: { en: The Ha-He video, in which Makmende returns, ja: マクメンデが帰ってくる「Ha-He」のミュージックビデオ }
+sources:
+  - { title: "Ethan Zuckerman: From Weird to Wide (Spreadable Media)", url: "http://spreadablemedia.org/essays/zuckerman/index.html" }
+  - { title: "Bibliolore (RILM): Makmende, a Kenyan global pop icon superhero (2024)", url: "https://bibliolore.org/2024/04/12/makmende-a-kenyan-global-pop-icon-superhero/" }
+  - { title: "Wikipedia: Makmende", url: "https://en.wikipedia.org/wiki/Makmende" }

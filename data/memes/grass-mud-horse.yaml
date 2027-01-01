@@ -1,0 +1,26 @@
+name: { en: Grass Mud Horse, ja: 草泥馬（ツァオニーマー） }
+original: 草泥马
+year: 2009
+month: 2
+countries: [CN]
+platform: Baidu Baike
+kind: character
+labels: [politics, slang]
+summary:
+  en: An imaginary animal, drawn as an alpaca, whose name sounds almost like a very rude insult about someone's mother. It was a way to swear past the censors, and at them.
+  ja: アルパカの姿で描かれる架空の動物。名前の発音が、母親を侮辱するひどい罵り言葉とほぼ同じ。検閲をすり抜けて悪態をつくために使われた。
+origin:
+  en: In early 2009 joke entries about mythical creatures appeared on the online encyclopedia Baidu Baike, and this was the favourite. In the story it lives in a desert and is threatened by river crabs. "River crab" (河蟹) sounds like "harmonise", the official word behind deleting posts. A children's choir style song drew 1.4 million views.
+  ja: 2009年初め、ネット百科「百度百科」に架空の動物の冗談記事が並び、その一番人気がこれだった。砂漠にすみ、「河蟹（カワガニ）」に脅かされているという設定。河蟹は、投稿削除の口実に使われる「和諧（調和）」と発音が近い。童謡風の歌は140万回再生された。
+usage:
+  en: Posted as a picture, toy or pun to curse or to complain about censorship without using a banned word.
+  ja: 禁止語を使わずに悪態をつくときや、検閲に文句を言うときに、絵やぬいぐるみ、語呂合わせとして出す。
+sample: 草泥马
+media:
+  - type: commons
+    file: "File:Grass Mud Horse Seal.svg"
+    alt: { en: "An invented character that merges the three characters of the animal's name", ja: "「草泥馬」の3文字を一つに合わせた創作漢字" }
+sources:
+  - { title: "China: Goodbye Grass Mud Horse - Global Voices", url: "https://globalvoices.org/2009/03/18/china-goodbye-grass-mud-horse/" }
+  - { title: "Grass-mud horse - China Digital Times", url: "https://chinadigitaltimes.net/space/Grass-mud_horse" }
+  - { title: "Grass Mud Horse - Wikipedia", url: "https://en.wikipedia.org/wiki/Grass_Mud_Horse" }

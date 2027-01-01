@@ -1,0 +1,30 @@
+name: { en: The Bus Uncle, ja: バスおじさん（巴士阿叔） }
+original: 巴士阿叔
+year: 2006
+month: 5
+countries: [HK]
+platform: YouTube
+kind: video
+labels: [slang, celebrities]
+summary:
+  en: Phone footage of a man on a Hong Kong night bus shouting for six minutes at a younger passenger who had asked him to lower his voice. Lines from the rant became everyday jokes.
+  ja: 香港の夜のバスで、電話の声を小さくしてほしいと頼まれた男性が、頼んだ若い乗客を6分近くどなり続ける携帯動画。せりふが日常の冗談として広まった。
+origin:
+  en: It happened around 11 p.m. on 27 April 2006, on a bus to Yuen Long. Another passenger filmed it and it went online. It was the most viewed YouTube video of May 2006. Karaoke, rap and disco remixes followed, along with T-shirts.
+  ja: 2006年4月27日の午後11時ごろ、元朗行きのバスで起きた。別の乗客が撮った映像がネットに上がり、2006年5月にYouTubeでもっとも再生された動画になった。カラオケ版、ラップ版、ディスコ版やTシャツも作られた。
+usage:
+  en: "\"I've got pressure, you've got pressure\" is quoted when everyone is stressed. \"It's not settled!\" is quoted when someone refuses to let an argument go."
+  ja: みんなが疲れている場面で「你有壓力，我有壓力（あんたもストレス、おれもストレス）」、話を終わらせない人に「未解決！（まだ終わってない）」と引用する。
+sample: |
+  你有壓力，我有壓力
+  未解決！
+note:
+  en: The man, Roger Chan, later gave press interviews. He was beaten up at his workplace in June 2006.
+  ja: 本人のロジャー・チャンは後に取材に応じた。2006年6月には職場で襲われてけがをしている。
+media:
+  - type: commons
+    file: "File:3ASV31 KMB 68X.jpg"
+    alt: { en: "A double-decker bus on route 68X, the line where the clip was filmed", ja: "動画が撮られた路線、68X系統の2階建てバス" }
+sources:
+  - { title: "Hong Kong's Bus Uncle - CNN", url: "https://edition.cnn.com/2006/WORLD/asiapcf/06/07/hk.uncle/" }
+  - { title: "The Bus Uncle - Wikipedia", url: "https://en.wikipedia.org/wiki/The_Bus_Uncle" }

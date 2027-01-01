@@ -1,0 +1,24 @@
+name: { en: "Except Luiza, who is in Canada", ja: カナダにいるルイーザ以外 }
+original: Menos a Luiza, que está no Canadá
+year: 2012
+month: 1
+countries: [BR]
+platform: Twitter
+kind: phrase
+labels: [advertising, absurd]
+summary:
+  en: A pointless detail from a local TV advert. A father presents his whole family, "except Luiza, who is in Canada", and all of Brazil started to repeat it.
+  ja: 地方 CM に出てきた、どうでもいい一言。父親が家族全員を紹介し、「カナダにいるルイーザ以外」と付け加える。それをブラジル中がまねした。
+origin:
+  en: The advert for a block of flats in João Pessoa, in the state of Paraíba, first aired on 11 January 2012. The society columnist Gerardo Rabello explained why his 17-year-old daughter was missing, because locals knew the family and would notice. Within days it led Brazil's Twitter trends, the singer Lenine joked about it on stage, and Luiza flew home early to meet the press.
+  ja: 2012年1月11日、パライバ州ジョアンペソアでマンションの CM が流れた。地元で知られた社交欄コラムニストのジェラルド・ハベーロが、17歳の娘が映っていない理由を説明した一言だった。数日でブラジルの Twitter トレンド1位になり、歌手レニーニもステージでネタにし、ルイーザは予定を早めて帰国して取材を受けた。
+usage:
+  en: Added to any sentence with "everyone" in it. "The whole office is here, except Luiza, who is in Canada."
+  ja: 「みんな」が出てくる文の後ろに付ける。「全員そろいました、カナダにいるルイーザ以外は」。
+sample: Menos a Luiza, que está no Canadá.
+note:
+  en: Luiza said in 2022 that the attention bothered her at first, but that she does not mind being recognised for it. She became a dentist.
+  ja: ルイーザは2022年の取材で、最初は戸惑ったが今は気にしていないと話している。その後、歯科医になった。
+sources:
+  - { title: "TechTudo: Entenda o meme Luiza está no Canadá (January 2012)", url: "https://www.techtudo.com.br/noticias/2012/01/entenda-o-meme-luiza-no-canada.ghtml" }
+  - { title: "Leia Notícias: meme faz 10 anos (2022)", url: "https://leianoticias.com.br/nunca-deixarei-de-ser-a-luiza-que-esta-no-canada-meme-faz-10-anos/" }

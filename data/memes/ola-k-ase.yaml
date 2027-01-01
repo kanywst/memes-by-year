@@ -1,0 +1,24 @@
+name: { en: Ola k ase, ja: オラ・ケ・アセ }
+original: Ola ke ase
+year: 2012
+month: 11
+countries: [ES, MX, INT]
+platform: ForoCoches
+kind: image
+labels: [animals, slang]
+summary:
+  en: A llama pushing its toothy face into the camera and saying "ola ke ase", a badly misspelled "Hola, ¿qué hace?" (hi, what's up?).
+  ja: カメラに顔を突き出した歯むき出しのラマが「ola ke ase」と話しかけてくる画像。「やあ、何してんの？（Hola, ¿qué hace?）」を、ひどい誤字で書いたもの。
+origin:
+  en: The llama spread from a thread on the Spanish forum ForoCoches in early November 2012, though forum users point to a tweet of 27 October. The spelling makes fun of how canis, a Spanish youth stereotype, were said to write. By early December it was trending in Mexico too, and columnists were writing explainers.
+  ja: 2012年11月初め、スペインの掲示板 ForoCoches のスレッドから広まった。10月27日のツイートが先だという声もある。誤字だらけのつづりは、スペインの不良っぽい若者「カニ」の書き方をからかったもの。12月初めにはメキシコのニュースサイトにも解説記事が出た。
+usage:
+  en: 'The pattern is a greeting plus a silly either-or: "Ola k ase, ¿estudia o k ase?" (are you studying or what?). People filled in whatever you should have been doing.'
+  ja: 「オラ・ケ・アセ、勉強中か、それとも何してんの」のように、挨拶のあとへ、相手が本当はやるべきことを入れて冷やかす。
+sample: Ola ke ase
+note:
+  en: The joke rests on a class stereotype, as some articles pointed out at the time.
+  ja: 階層への偏見を含む笑いだという指摘は、当時の記事にもある。
+sources:
+  - { title: "Guioteca: Ola ke ase, ¿cuál es el origen del meme? (2013)", url: "https://www.guioteca.com/redes-sociales/ola-ke-ase-%C2%BFcual-es-el-origen-del-meme/" }
+  - { title: "SDP Noticias: El origen del \"ola k ase\" (2 December 2012)", url: "http://www.sdpnoticias.com/columnas/2012/12/02/el-origen-del-ola-k-ase" }

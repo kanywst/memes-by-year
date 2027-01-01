@@ -1,0 +1,24 @@
+name: { en: Listenbourg, ja: リスタンブール }
+original: Le Listenbourg
+year: 2022
+month: 10
+countries: [FR]
+platform: Twitter
+kind: event
+labels: [hoax-legend, absurd, internet-culture]
+summary:
+  en: A European country that does not exist. French internet users gave it a flag, an anthem, a president and a weather forecast within a few days.
+  ja: 存在しないヨーロッパの国。フランスのネットユーザーが、国旗、国歌、大統領、天気予報まで数日でそろえてしまった。
+origin:
+  en: On 30 October 2022 Gaspard Hoelscher tweeted a map of Europe with an extra piece of land stuck to Portugal and Spain, saying he was sure Americans did not even know this country's name. A reply called it Listenbourg. The Paris 2024 account announced a 207th delegation, Ryanair a new base, and the channel TF1 broadcast its weather.
+  ja: 2022年10月30日、ガスパール・ヘルシャーが、ポルトガルとスペインの脇に余計な陸地を足した欧州地図を載せ、「アメリカ人はこの国の名前も知らないはず」と書いた。返信の一つが「リスタンブール」と名付けた。パリ五輪の公式アカウントは207番目の選手団を発表し、ライアンエアーは新拠点を告知し、テレビ局 TF1 は天気予報を流した。
+usage:
+  en: The rule was to keep a straight face. You posted as a citizen or minister of Listenbourg and explained its history to anyone who asked.
+  ja: 真顔で通すのが決まり。国民や大臣のふりをして投稿し、聞かれたら歴史や名物を説明する。
+media:
+  - type: commons
+    file: "File:Europe with and without Listenbourg fictional country.svg"
+    alt: { en: Map of Europe with the invented country on the left and the real coastline on the right, ja: 左が架空の国を足した地図、右が本物の海岸線のヨーロッパ地図 }
+sources:
+  - { title: "Insider via Yahoo: The internet is going wild over Listenbourg (2022)", url: "https://www.yahoo.com/entertainment/internet-going-wild-over-listenbourg-185443232.html" }
+  - { title: "Wikipedia: Listenbourg", url: "https://en.wikipedia.org/wiki/Listenbourg" }

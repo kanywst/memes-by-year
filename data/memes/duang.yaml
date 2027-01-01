@@ -1,0 +1,26 @@
+name: { en: Duang, ja: duang（ドゥアン） }
+original: duang
+year: 2015
+month: 2
+countries: [CN]
+platform: Bilibili
+kind: sound
+labels: [advertising, celebrities, slang]
+summary:
+  en: A made-up sound effect from Jackie Chan, used for anything that suddenly gets a flashy "special effect". It has no standard Chinese character.
+  ja: ジャッキー・チェンが口にした擬音。何かに急に派手な「特殊効果」が付く様子を表す。正式な漢字はない。
+origin:
+  en: In a 2004 shampoo advert Chan described his hair with the word "duang". On 20 February 2015 a remix on Bilibili set the advert to the song "My Skate Shoes" and had him talk about adding special effects. The word was mentioned about 8 million times on Weibo by early March. Fans wrote it as a new character stacking the two parts of Chan's stage name.
+  ja: 2004年のシャンプー広告で、ジャッキーが髪の様子を「duang」と表現した。2015年2月20日、この広告を「私のスケートシューズ（我的滑板鞋）」に乗せた替え歌動画がBilibiliに上がり、「特殊効果を加える」という話に仕立てられた。3月初めまでにWeiboで約800万回言及された。芸名の「成」と「龍」を上下に重ねた新しい漢字まで作られた。
+usage:
+  en: Dropped into a sentence at the moment something changes dramatically, or to say that a photo has clearly been touched up.
+  ja: 何かが劇的に変わる瞬間に入れる。写真などが明らかに加工されているとからかうときにも使う。
+sample: duang
+media:
+  - type: commons
+    file: "File:Duang traditional.png"
+    alt: { en: "The invented character for duang, made by stacking the two characters of Jackie Chan's stage name", ja: "「成」と「龍」を上下に重ねた、duangを表す創作漢字" }
+sources:
+  - { title: "The word that broke the Chinese internet - BBC", url: "https://www.bbc.com/news/blogs-trending-31689148" }
+  - { title: "Duang - Language Log", url: "https://languagelog.ldc.upenn.edu/nll/?p=17913" }
+  - { title: "Duang - Wikipedia", url: "https://en.wikipedia.org/wiki/Duang" }

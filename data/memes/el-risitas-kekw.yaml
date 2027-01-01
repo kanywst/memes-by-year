@@ -1,0 +1,28 @@
+name: { en: "El Risitas (Spanish Laughing Guy, KEKW)", ja: エル・リシタス（KEKW） }
+original: El Risitas
+year: 2015
+month: 3
+countries: [ES, EG, INT]
+platform: YouTube
+kind: video
+labels: [tech, film-tv, reaction]
+summary:
+  en: A nearly toothless Spanish comedian laughs so hard at his own story that he cannot speak. Fake subtitles turn him into an insider revealing how bad some product is.
+  ja: 歯のほとんどないスペインのコメディアンが、自分の話に笑いすぎて話せなくなる。そこへ嘘の字幕を付けて、製品のひどい内幕を暴露する関係者に仕立てる動画。
+origin:
+  en: Juan Joya Borja, known as El Risitas (the giggles), told Jesús Quintero's show Ratones Coloraos how he left paella pans in the sea overnight to clean them and lost them all to the tide. Egyptian activists subtitled the clip against el-Sisi in 2014. In March 2015 a version with him as an engineer of the new MacBook passed five million views within a month.
+  ja: 「エル・リシタス（くすくす笑い）」ことフアン・ホヤ・ボルハが、ヘスス・キンテロの番組で、パエリア鍋を洗おうと一晩海に浸けたら全部波にさらわれたと語った映像。2014年にエジプトでシシ批判の字幕を付けた版が作られ、2015年3月、新型 MacBook の技術者に見立てた版が1か月で500万回再生されて世界に広まった。
+usage:
+  en: The subtitled version is for mocking a launch or a company decision. His face alone is the Twitch emote KEKW, typed by the thousand when something goes wrong on stream.
+  ja: 字幕版は、新製品や会社の判断をこき下ろすときに使う。顔だけを切り取った Twitch のスタンプが「KEKW」で、配信で何か失敗が起きると一斉に流れる。
+note:
+  en: Sources disagree on when the interview was filmed, 2001 or 2007. It was on YouTube by June 2007. Joya died in April 2021, and a French website had raised money for his medical care the year before.
+  ja: インタビューの収録は2001年説と2007年説がある。YouTube には2007年6月に上がっている。ホヤは2021年4月に亡くなった。前年にはフランスのサイトが治療費の募金を集めていた。
+media:
+  - type: commons
+    file: "File:Risitas.jpg"
+    alt: { en: Juan Joya Borja, El Risitas, ja: エル・リシタスことフアン・ホヤ・ボルハ }
+sources:
+  - { title: "Trung Phan: The Greatest Meme Template Ever", url: "https://www.readtrung.com/p/the-greatest-meme-template-ever-ad8" }
+  - { title: "Tech Times: 'El Risitas' dies at 65 (2021)", url: "https://www.techtimes.com/articles/259708/20210429/el-risitas-man-viral-meme-spanish-laughing-guy-dies-65.htm" }
+  - { title: "Wikipedia: El Risitas", url: "https://en.wikipedia.org/wiki/El_Risitas" }

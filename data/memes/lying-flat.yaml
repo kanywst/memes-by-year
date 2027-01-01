@@ -1,0 +1,22 @@
+name: { en: Lying flat (tang ping), ja: 寝そべり族（躺平） }
+original: 躺平
+year: 2021
+month: 4
+countries: [CN]
+platform: Baidu Tieba
+kind: phrase
+labels: [work-school, politics, slang]
+summary:
+  en: Doing the bare minimum on purpose. Young people said they would rather lie down than chase a career, a flat and a marriage.
+  ja: あえて最低限しか頑張らない生き方。出世、マイホーム、結婚を追いかけるより寝そべっていたい、という若者の言葉。
+origin:
+  en: In April 2021 Luo Huazhong, who had quit his factory job and cycled from Sichuan to Tibet, posted "Lying flat is justice" on Baidu Tieba. He lived on very little money and occasional work. The phrase spread to Weibo and Douban, and some posts and groups were then removed.
+  ja: 2021年4月、工場を辞めて四川からチベットまで自転車で旅した駱華忠が、百度貼吧に「躺平即是正義（寝そべりは正義だ）」と投稿した。わずかな金とたまの仕事で暮らす話だった。言葉はWeiboや豆瓣に広がり、やがて投稿やグループの一部が削除された。
+usage:
+  en: Posted with a picture of someone or some animal lying down, to say "I'm opting out". It is the usual answer to neijuan, endless competition.
+  ja: 人や動物が寝転ぶ画像を添えて「もう降ります」と伝える。終わりのない競争を指す「内巻」への返事でもある。
+sample: 躺平即是正义
+sources:
+  - { title: "China's new 'tang ping' trend - BBC", url: "https://www.bbc.com/news/world-asia-china-57348406" }
+  - { title: "Tired of Running in Place, Young Chinese 'Lie Down' - Sixth Tone", url: "https://www.sixthtone.com/news/1007589/tired-of-running-in-place%2C-young-chinese-lie-down" }
+  - { title: "Tang ping - Wikipedia", url: "https://en.wikipedia.org/wiki/Tang_ping" }

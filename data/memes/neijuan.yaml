@@ -1,0 +1,21 @@
+name: { en: Involution (neijuan), ja: 内巻（ネイジュエン） }
+original: 内卷
+year: 2020
+month: 9
+countries: [CN]
+platform: Douban
+kind: phrase
+labels: [work-school, slang]
+summary:
+  en: '"Rolling inward". A word for competition where everyone works harder and harder and nobody ends up better off.'
+  ja: 「内側に巻く」という意味。全員が必死に頑張るほど競争がきつくなり、誰も得をしない状態を指す。
+origin:
+  en: It is the Chinese translation of "involution", a term from anthropology. In 2020 students on the forum Douban used it for their own lives. That September a photo of a Tsinghua University student using a laptop while riding a bicycle went viral, and he was named "Tsinghua's Involuted King".
+  ja: もとは人類学の用語「involution」の中国語訳。2020年、掲示板「豆瓣」の学生たちが自分たちの状況を表す言葉として使い始めた。同年9月、自転車に乗りながらノートPCを使う清華大学の学生の写真が広まり、「清華の内巻王」と呼ばれた。
+usage:
+  en: Said of cram schools, overtime and résumé padding. It works as a verb too, so a classmate who overdoes the homework is "rolling" everyone else.
+  ja: 塾通い、残業、経歴の盛り合いなどに対して言う。動詞にもなり、課題をやりすぎる同級生は周りを「巻いている」と責められる。
+sample: 内卷
+sources:
+  - { title: "China's \"Involuted\" Generation - The New Yorker", url: "https://www.newyorker.com/culture/cultural-comment/chinas-involuted-generation" }
+  - { title: "Neijuan - Wikipedia", url: "https://en.wikipedia.org/wiki/Neijuan" }

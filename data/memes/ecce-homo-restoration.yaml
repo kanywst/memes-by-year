@@ -1,0 +1,27 @@
+name: { en: Ecce Homo restoration (Monkey Christ), ja: スペインのキリスト画「修復」（サルのキリスト） }
+original: Ecce Homo de Borja
+year: 2012
+month: 8
+countries: [ES, INT]
+platform: News media
+kind: image
+labels: [art-design, news]
+summary:
+  en: A church painting of Jesus repaired by an elderly parishioner, who turned it into a soft, round, startled face that people compared to a monkey.
+  ja: 教会にあったキリストの壁画を高齢の信者が直したところ、輪郭のぼやけた丸い顔になり、「サルのよう」と評判になった。
+origin:
+  en: Elías García Martínez painted the small fresco in a church in Borja, near Zaragoza, around 1930. Cecilia Giménez, then 81, tried to save the flaking paint and said the priest knew. In August 2012 the before-and-after pictures went around the world under names such as "Ecce Mono" (behold the monkey).
+  ja: 元の絵は1930年ごろ、サラゴサ近郊ボルハの教会にエリアス・ガルシア・マルティネスが描いた小さな壁画。剥がれていく絵を当時81歳のセシリア・ヒメネスが直そうとし、本人は「神父も知っていた」と話した。2012年8月、修復前後の写真が「エッケ・モノ（このサルを見よ）」などの名前で世界中に広まった。
+usage:
+  en: The face was pasted onto other famous paintings, and the before-and-after pair is still used for any repair, update or remake that made things worse.
+  ja: ほかの名画に顔を貼り付ける遊びが流行した。修理や改修、リメイクで前よりひどくなったものを見せるとき、今も「修復前・修復後」の画像が引き合いに出される。
+note:
+  en: Giménez always said the work was unfinished. The town drew about 57,000 visitors in a year, she received a share of the merchandise income. She died in December 2025, aged 94.
+  ja: ヒメネスは「まだ途中だった」と言い続けた。その後1年で約5万7千人が町を訪れ、彼女はグッズ収入の一部を受け取るようになった。2025年12月に94歳で亡くなった。
+media:
+  - type: commons
+    file: "File:Elias Garcia Martinez - Ecce Homo.jpg"
+    alt: { en: The original painting before the 2012 restoration attempt, ja: 2012年の修復前の元の絵 }
+sources:
+  - { title: "CBS News: Cecilia Giménez dies at 94 (2025)", url: "https://www.cbsnews.com/amp/news/cecilia-gimenez-dies-age-94-botched-fresco" }
+  - { title: "Wikipedia: Ecce Homo (García Martínez and Giménez)", url: "https://en.wikipedia.org/wiki/Ecce_Homo_(Garc%C3%ADa_Mart%C3%ADnez_and_Gim%C3%A9nez)" }

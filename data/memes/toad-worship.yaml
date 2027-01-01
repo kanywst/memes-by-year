@@ -1,0 +1,29 @@
+name: { en: Toad worship, ja: 膜蛤（江沢民ミーム） }
+original: 膜蛤
+year: 2014
+month: 11
+countries: [CN]
+platform: WeChat and Weibo
+kind: character
+labels: [politics, celebrities]
+summary:
+  en: Young Chinese people imitated and mock-worshipped the retired leader Jiang Zemin, nicknamed "the Toad" for his looks. What began as mockery turned into something like affection.
+  ja: 引退した江沢民を、見た目から「ガマガエル（蛤）」と呼び、崇拝するふりをして口まねする遊び。からかいから始まり、親しみに近いものへ変わった。
+origin:
+  en: Much of the material comes from October 2000, when Jiang scolded a Hong Kong reporter on camera and called the press "too young, too simple". The jokes grew into a subculture around 2014. For his 90th birthday on 17 August 2016 fans filled social media with greetings, and many posts were deleted.
+  ja: 元ネタの多くは2000年10月の映像。江沢民が香港の記者を叱り、「too young, too simple」と英語で言い放った。2014年ごろに一つの文化としてまとまる。2016年8月17日の90歳の誕生日には祝いの投稿があふれ、多くが削除された。
+usage:
+  en: Fans quote his mixed Chinese and English lines, or post "+1s" to give a second of their own life to him. Many read it as an indirect complaint about the stricter present.
+  ja: 中国語と英語の混じった発言を引用したり、自分の寿命を1秒ささげる意味で「+1s」と書き込んだりする。締め付けの強い現在への遠回しな不満とも受け取られている。
+sample: too young, too simple, sometimes naive
+note:
+  en: Jiang died on 30 November 2022. In China posts of this kind are often censored.
+  ja: 江沢民は2022年11月30日に死去した。中国ではこの種の投稿がしばしば検閲される。
+media:
+  - type: commons
+    file: "File:Moha example.svg"
+    alt: { en: "A black and white drawing of Jiang Zemin reduced to his thick glasses, with the word naive", ja: "太い黒縁眼鏡を強調した江沢民の白黒イラスト。「naïve」の文字が入る" }
+sources:
+  - { title: "China's Jiang Zemin and toad worship - BBC", url: "https://www.bbc.com/news/world-asia-china-37127656" }
+  - { title: "大陸膜蛤文化 - 端傳媒", url: "https://theinitium.com/article/20160824-mainland-toadworship/" }
+  - { title: "Moha (meme) - Wikipedia", url: "https://en.wikipedia.org/wiki/Moha_(meme)" }

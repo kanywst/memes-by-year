@@ -1,0 +1,24 @@
+name: { en: "Jia Junpeng, your mother wants you home for dinner", ja: 賈君鵬、お母さんがご飯に帰ってこいって }
+original: 贾君鹏你妈妈喊你回家吃饭
+year: 2009
+month: 7
+countries: [CN]
+platform: Baidu Tieba
+kind: phrase
+labels: [games, absurd, internet-culture]
+summary:
+  en: A forum post with almost nothing in it except its title, calling an unknown boy home to eat. It drew more than 300,000 replies.
+  ja: 「賈君鵬、お母さんがご飯に帰ってこいって」という題名だけで、中身がほとんどない掲示板の投稿。30万件を超える返信が付いた。
+origin:
+  en: It appeared on the World of Warcraft board of Baidu Tieba on 16 July 2009, when the game had been offline in China for weeks and players were bored. About 17,000 replies came in six hours. Users made accounts posing as the boy's mother, father and other relatives.
+  ja: 2009年7月16日、百度貼吧の『World of Warcraft』板に投稿された。当時、中国ではゲームの停止が何週間も続き、プレイヤーは暇を持て余していた。6時間で約1万7千件の返信が集まり、母親や父親、親戚を名乗るアカウントも次々に現れた。
+usage:
+  en: Used to call someone away from a screen, or with the name swapped as a slogan. Shops and advertisers copied it within weeks.
+  ja: 画面に張り付いている人を呼び戻すときに言う。名前を入れ替えて標語のようにも使う。店や広告もすぐにまねた。
+sample: 贾君鹏，你妈妈喊你回家吃饭
+note:
+  en: A PR man later claimed he had staged the thread. The claim is disputed.
+  ja: 後にPR業者が自分の仕掛けだと名乗り出たが、真偽は争われている。
+sources:
+  - { title: "China's Internet fad - Los Angeles Times", url: "https://www.latimes.com/archives/la-xpm-2009-sep-05-fi-china-internet-fad5-story.html" }
+  - { title: "Jia Junpeng - Wikipedia", url: "https://en.wikipedia.org/wiki/Jia_Junpeng" }

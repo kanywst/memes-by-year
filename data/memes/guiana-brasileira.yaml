@@ -1,0 +1,28 @@
+name: { en: Guiana Brasileira (Brazilian Guiana), ja: ブラジル領ギアナ（＝ポルトガル） }
+original: Guiana Brasileira
+year: 2025
+month: 4
+countries: [BR, PT]
+platform: X
+kind: phrase
+labels: [politics, internet-culture]
+summary:
+  en: Brazilians call Portugal "Brazilian Guiana", as if the old colonial power were now a small overseas territory of Brazil. It copies the name of French Guiana.
+  ja: ブラジル人がポルトガルを「ブラジル領ギアナ」と呼ぶネタ。フランス領ギアナになぞらえて、かつての宗主国をブラジルの小さな海外領土扱いする。
+origin:
+  en: Articles trace it to FC Barcelona's women's team, which greeted the Portuguese player Kika Nazareth with the Brazilian phrase "Fala, galera!". Portuguese fans complained about the Brazilian wording and Brazilians hit back. In April 2025 it exploded on X and TikTok, with a flag, an anthem, a fake Google Maps pin and fake Wikipedia pages.
+  ja: 発端は、FCバルセロナ女子がポルトガル人選手キカ・ナザレトを「Fala, galera!（よう、みんな）」というブラジル風の言い回しで紹介したことだとされる。ポルトガルのファンが文句を言い、ブラジル側が言い返した。2025年4月に X と TikTok で爆発し、旗や国歌、Google マップの偽の地点、偽の Wikipedia ページまで作られた。
+usage:
+  en: Used under anything Portuguese. Other nicknames are "Faixa de Gajos" (a pun on the Gaza Strip and gajo, Portuguese for guy) and "Pernambuco standing up", because the country has that shape.
+  ja: ポルトガル関連の投稿に書き込む。「立てたペルナンブコ州」（国の形が州を縦にしたように見える）などの別名も次々に生まれた。
+note:
+  en: Many Brazilians call it an answer to the prejudice that immigrants meet in Portugal. Some Portuguese laughed along and others found it disrespectful.
+  ja: ポルトガルで移民が受ける偏見への仕返しだと言うブラジル人も多い。ポルトガル側は、一緒に笑う人と、無礼だと怒る人に分かれた。
+media:
+  - type: commons
+    file: "File:Guiana Brasileira.svg"
+    alt: { en: Joke map with Brazil in green and Portugal in yellow as its territory, ja: ブラジルを緑、その「領土」ポルトガルを黄色で塗った冗談の地図 }
+sources:
+  - { title: "Correio Braziliense: Entenda o meme da 'Guiana Brasileira' (April 2025)", url: "https://www.correiobraziliense.com.br/mundo/2025/04/7117343-brasil-ganhou-um-novo-territorio-entenda-o-meme-da-guiana-brasileira.html" }
+  - { title: "Fashion Bubbles: Guiana Brasileira (April 2025)", url: "https://www.fashionbubbles.com/redes-sociais/meme-guiana-brasileira/" }
+  - { title: "Wikipedia: Guiana Brasileira (meme)", url: "https://en.wikipedia.org/wiki/Guiana_Brasileira_(meme)" }

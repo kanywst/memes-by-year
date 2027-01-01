@@ -1,0 +1,31 @@
+name: { en: "Bóbr, kurwa! (Bober)", ja: ボブル・クルヴァ（Bober） }
+original: Bóbr, kurwa!
+year: 2023
+countries: [PL, INT]
+platform: TikTok
+kind: video
+labels: [animals, slang]
+summary:
+  en: Shaky phone videos of Polish men chasing a beaver through the grass and shouting "Bóbr! Kurwa!", which is roughly "A beaver! Holy fuck!".
+  ja: ポーランドの男たちが草むらでビーバーを追いかけ、「ボブル！クルヴァ！」と大声で叫ぶスマホ動画。意味は「ビーバーだ！やべえ！」ぐらいで、クルヴァはポーランド語の強い罵り言葉。
+origin:
+  en: Poles have been posting such encounters on YouTube since at least October 2012, and a 2014 clip by Marcin Kalinowski is often named as the source. The Daily Dot links the boom to the recovery of Europe's beavers. In 2023 the old clips reached TikTok, where a video of a man greeting a wombat with "bobr kurwa" got 5.4 million views, and searches peaked in March 2024.
+  ja: こうした動画は遅くとも2012年10月から YouTube にあり、2014年のマルチン・カリノフスキの動画が元ネタとされることが多い。Daily Dot は、欧州でビーバーの数が回復したことも背景に挙げている。2023年に昔の動画が TikTok へ広まり、ウォンバットに「ボブル・クルヴァ」と呼びかける動画が540万回再生された。検索のピークは2024年3月。
+usage:
+  en: Shouted or typed with great joy at a beaver, and then at any round animal that is clearly not a beaver. English speakers write it as "bober".
+  ja: ビーバーを見た喜びを全力で表す言葉。やがて、どう見てもビーバーではない丸っこい動物にも使われるようになった。英語圏では「bober」と書く。
+sample: Bóbr! Kurwa, bóbr!
+note:
+  en: The videos date from the 2010s. 2023 is the year they became an international meme. Cornered beavers bite, and the man in the 2014 clip found out.
+  ja: 動画自体は2010年代のもの。2023年は国際的なミームになった年。追い詰められたビーバーは噛むので、2014年の動画の男性も噛まれている。
+media:
+  - type: youtube
+    id: 733l4TJ9WP4
+    channel: Krowi
+    alt: { en: A calm 2012 Polish beaver video, the earliest known example, ja: 最も古い例とされる2012年のポーランドのビーバー動画。まだ叫んでいない }
+  - type: commons
+    file: "File:Polandball and Bóbval.png"
+    alt: { en: A Polandball drawing of the beaver meme, ja: このビーバーのミームをポーランドボールで描いた絵 }
+sources:
+  - { title: "The Daily Dot: Explaining 'Bobr Kurwa', the Polish beaver meme (2024)", url: "https://www.dailydot.com/memes/bobr-kurwa-meme/" }
+  - { title: "YouTube: Krowi, Normalnie ... Bóbr! (5 October 2012)", url: "https://www.youtube.com/watch?v=733l4TJ9WP4" }

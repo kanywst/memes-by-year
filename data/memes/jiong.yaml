@@ -1,0 +1,31 @@
+name: { en: "囧 (jiong)", ja: "囧" }
+original: "囧"
+year: 2005
+month: 1
+countries: [TW, HK, CN]
+platform: Taiwanese message boards
+kind: text-art
+labels: [slang, reaction]
+summary:
+  en: An old, rarely used Chinese character that happens to look like a face with drooping eyebrows and an open mouth. People type it to mean "I'm embarrassed" or "this is hopeless".
+  ja: めったに使われない古い漢字が、眉を下げて口を開けた困り顔に見えることから広まった。「気まずい」「もうだめだ」という気持ちを一文字で表す。
+origin:
+  en: The character originally had to do with a bright window. A Taiwanese news article about orz was already mentioning it in January 2005. It then spread to Hong Kong, and in 2008 it boomed in mainland China, where it also gained from sounding like 窘, "embarrassed". Films such as "Lost on Journey" (人在囧途) put it in their titles.
+  ja: もとは窓や明るさに関わる字だった。2005年1月には、orzを取り上げた台湾のニュース記事に登場している。香港を経て、2008年に中国本土で大流行した。「困る」を意味する「窘」と発音が同じことも後押しした。映画『人在囧途』のように題名にも使われている。
+usage:
+  en: Typed alone or at the end of a sentence when something is awkward, unlucky or absurd. Swapping it in for the head of orz gives 囧rz, the same kneeling figure with a face.
+  ja: 気まずいとき、ついていないとき、あきれたときに、単独か文末に置く。orzの頭を差し替えて「囧rz」とすると、膝をつく人に顔が付く。
+sample: |
+  囧
+  囧rz
+note:
+  en: The year is that of the earliest documented use in Taiwan. The mainland Chinese boom came in 2008.
+  ja: 年は台湾で確認できる早い用例に合わせた。中国本土での流行は2008年。
+media:
+  - type: commons
+    file: "File:囧 - PingFangSC.png"
+    alt: { en: "The character 囧, which looks like a sad square face", ja: "困った四角い顔に見える漢字「囧」" }
+sources:
+  - { title: "A New Face of Despair: Jiong and Orz Posture - Georgia Tech", url: "https://sites.gatech.edu/china-cultural-odyssey/2026/02/25/a-new-face-of-despair-jiong-%E5%9B%A7-and-orz-posture/" }
+  - { title: "Jiong - Wikipedia", url: "https://en.wikipedia.org/wiki/Jiong" }
+  - { title: "囧 - 维基百科", url: "https://zh.wikipedia.org/wiki/囧" }

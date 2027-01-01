@@ -1,0 +1,21 @@
+name: { en: Niu Lai, ja: 牛来（ニウライ） }
+original: 牛来
+year: 2026
+month: 8
+countries: [CN]
+platform: Weibo
+kind: event
+labels: [film-tv, absurd]
+summary:
+  en: A very crude home-made computer-animated film that almost nobody saw, until people rushed to cinemas precisely because it was so bad.
+  ja: ほぼ誰も見ていなかった、粗い手作りの長編CGアニメ。ひどすぎると話題になり、それを目当てに客が映画館へ押し寄せた。
+origin:
+  en: Xin Yumeng and his mother Sun Lifang spent about five years on the 86-minute film. It opened on 5 August 2026 and had taken 7,352 yuan in nine days. On 14 August that figure trended on Weibo, and screenings jumped from 21 to 359 within a day. By 1 September it had sold more than 2 million tickets.
+  ja: 辛雨萌と母の孫麗芳が、約5年かけて86分の作品を作った。2026年8月5日に公開され、9日間の興行収入は7352元（約15万円）だった。8月14日にこの数字がWeiboで話題になり、上映回数は1日で21回から359回に増える。9月1日までに200万人以上が見た。
+usage:
+  en: People went in groups to laugh, redrew other films' posters in its style, and praised it as something obviously made by humans rather than AI.
+  ja: 仲間と笑いに行き、ほかの映画のポスターをこの絵柄で描き直して遊ぶ。「AIではなく人が作ったとわかる」とほめる声も多い。
+sources:
+  - { title: "Niu Lai Chinese box office update - Cartoon Brew", url: "https://www.cartoonbrew.com/box-office-report/niu-lai-chinese-box-office-update-266198.html" }
+  - { title: "牛来 - 新京报", url: "https://www.bjnews.com.cn/detail/1786783512168828.html" }
+  - { title: "Niu Lai - Wikipedia", url: "https://en.wikipedia.org/wiki/Niu_Lai" }

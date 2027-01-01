@@ -1,0 +1,27 @@
+name: { en: Cala boca Galvão, ja: カラ・ボカ・ガルヴォン（黙れガルヴォン） }
+original: CALA BOCA GALVÃO
+year: 2010
+month: 6
+countries: [BR, INT]
+platform: Twitter
+kind: phrase
+labels: [sports, hoax-legend, internet-culture]
+summary:
+  en: '"Shut up, Galvão", aimed at a Brazilian football commentator, topped Twitter''s world trends. Brazilians told curious foreigners it meant "save the Galvão bird".'
+  ja: ブラジルのサッカー実況アナに向けた「黙れガルヴォン」が、Twitter の世界トレンド1位になった。意味を聞く外国人に、ブラジル人は「ガルヴォンという鳥を救おう、という意味だ」と教えた。
+origin:
+  en: Viewers were tired of TV Globo's Galvão Bueno when the 2010 World Cup opened on 11 June. Two days later a slick video in English appeared on YouTube, claiming that the rare Galvão parrot was being killed for carnival feathers and that every tweet would give ten cents to save it. Another rumour said it was a new Lady Gaga single. Foreigners joined in by the thousand.
+  ja: 2010年6月11日にワールドカップが開幕すると、TVグローボのガルヴォン・ブエノの実況にうんざりした視聴者がつぶやき始めた。2日後、「希少なオウムのガルヴォンがカーニバルの羽根飾りのために殺されている。1ツイートにつき10セントが保護に回る」という、よくできた英語の嘘動画が YouTube に出た。レディー・ガガの新曲だという嘘も流れ、大勢の外国人が信じて参加した。
+usage:
+  en: First a real complaint, then a private joke of a whole country at the expense of the rest of the internet.
+  ja: 最初は本気の苦情で、途中からは国ぐるみで世界をからかう内輪の冗談になった。
+sample: CALA BOCA GALVAO
+media:
+  - type: youtube
+    id: bdTadK9p14A
+    channel: NerdsKamikaze
+    alt: { en: The June 2010 hoax video about saving the Galvão bird, ja: 「ガルヴォン鳥を救おう」という2010年6月の嘘のキャンペーン動画 }
+sources:
+  - { title: "Ethan Zuckerman: Save the Galvao (16 June 2010)", url: "https://ethanzuckerman.com/2010/06/16/save-the-galvao-the-world-cup-and-good-natured-global-taunting/" }
+  - { title: "ScienceBlogs: The Truth Behind the 'Cala Boca Galvão' Campaign (June 2010)", url: "https://scienceblogs.com/grrlscientist/2010/06/21/the-truth-behind-the-cala-boca" }
+  - { title: "YouTube: Save Galvao Birds Campaign (13 June 2010)", url: "https://www.youtube.com/watch?v=bdTadK9p14A" }

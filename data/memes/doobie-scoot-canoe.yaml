@@ -1,0 +1,27 @@
+name: { en: "Doobie Scoot Canoe (Du bist gut genug)", ja: ドゥービー・スクート・カヌー（Du bist gut genug） }
+original: Du bist gut genug
+year: 2026
+month: 6
+countries: [DE, US]
+platform: TikTok
+kind: sound
+labels: [music]
+summary:
+  en: The falsetto hook of a German pop song, "Du bist gut genug" (you are good enough), as heard by Americans who know no German.
+  ja: ドイツのポップソングの裏声のサビ「Du bist gut genug（君は今のままで十分）」が、ドイツ語を知らないアメリカ人には「ドゥービー・スクート・カヌー」と聞こえた。
+origin:
+  en: The song is "Gut Genug" by KitschKrieg with Blumengarten and Shirin David, released on 22 May 2026. In early June American TikTok users began to sing Rayan Djima's line as "Doobie Scoot Canoe", and the band joined in with posters and subtitles using the wrong words. It reached number one in Germany, and by 10 July more than 3.3 million TikTok videos used the sound.
+  ja: 曲は KitschKrieg が Blumengarten とシリン・ダヴィドを迎えて2026年5月22日に出した「Gut Genug」。6月初め、アメリカの TikTok でライアン・ジマの歌うサビが空耳のまま歌われ始め、本人たちも間違った歌詞のポスターや字幕を出して乗った。ドイツで1位になり、7月10日の時点で330万本以上の動画に使われた。
+usage:
+  en: Lip-synced with full confidence and no idea what it means. Lizzo and Wiz Khalifa used it too.
+  ja: 意味も分からないまま自信満々で口パクする。歌手のリゾやウィズ・カリファも動画で使った。
+sample: Du bist gut genug
+media:
+  - type: youtube
+    id: 0GnA8VYOfko
+    channel: KITSCHKRIEG
+    alt: { en: The official video for Gut Genug, ja: 「Gut Genug」の公式ミュージックビデオ }
+sources:
+  - { title: "deutschland.de: Du bist gut genug, how four words became a viral hit (2026)", url: "https://www.deutschland.de/en/topic/culture/kitschkrieg-du-bist-gut-genug" }
+  - { title: "Musikexpress: „Doobie Scoot Canoe“ (11 June 2026)", url: "https://www.musikexpress.de/doobie-scoot-canoe-kitschkrieg-viral-3207153/" }
+  - { title: "Wikipedia: Gut genug", url: "https://en.wikipedia.org/wiki/Gut_genug" }

@@ -1,0 +1,21 @@
+name: { en: "Qué mirás, bobo", ja: ケ・ミラス・ボボ（何見てんだ、バカ） }
+original: Qué mirás, bobo. Andá pa' allá
+year: 2022
+month: 12
+countries: [AR]
+platform: Twitter
+kind: phrase
+labels: [sports, celebrities]
+summary:
+  en: '"What are you looking at, fool? Get lost." The usually polite Lionel Messi snapped this at an opponent while a TV interview was starting.'
+  ja: 「何見てんだ、バカ。あっち行け」。普段は穏やかなリオネル・メッシが、テレビの取材が始まったところで相手選手に言い放った一言。
+origin:
+  en: On 9 December 2022 Argentina beat the Netherlands on penalties in a bad-tempered World Cup quarter-final. As TyC Sports began to interview him, Messi said the line to Wout Weghorst, who had scored both Dutch goals and says he only wanted to shake hands. By the next day hundreds of mugs and T-shirts with it were on sale on Mercado Libre, and Argentina went on to win the cup.
+  ja: 2022年12月9日、荒れたワールドカップ準々決勝で、アルゼンチンが PK 戦の末オランダを破った。TyC スポーツの取材が始まるとき、メッシはオランダの2得点を決めたワウト・ウェフホルストにこう言った。本人は握手したかっただけだと話している。翌日には通販サイトにこの言葉入りのマグカップやTシャツが何百点も並び、アルゼンチンはそのまま優勝した。
+usage:
+  en: Argentines say it in Messi's exact tone to a nosy friend, a cat or a mirror. "Bobo" is a mild, almost childish insult, which is part of the fun.
+  ja: じろじろ見てくる友達や猫に、メッシの口調をまねて言う。「ボボ」は子どもが使うような軽い悪口で、大スターの口から出たのがおかしい。
+sample: Qué mirás, bobo. Andá pa' allá.
+sources:
+  - { title: "Infobae: ya es furor el merchandising (10 December 2022)", url: "https://www.infobae.com/sociedad/2022/12/10/que-miras-bobo-ya-es-furor-el-merchandising-con-la-frase-del-enojo-de-messi/" }
+  - { title: "Infobae: tallado desde hace 450 años en un monasterio español (22 December 2022)", url: "https://www.infobae.com/deportes/2022/12/22/el-que-miras-bobo-de-messi-esta-tallado-desde-hace-450-anos-en-el-techo-de-un-monasterio-espanol-la-historia-detras-del-misterio/" }
