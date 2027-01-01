@@ -20,6 +20,11 @@ usage:
   en: You say it flatly to end an argument, or as a joke when a friend says the ramen is too salty. Used seriously, it is rude.
   ja: 議論を打ち切るときに真顔で言う。「このラーメン味濃いね」に返すような冗談にも使う。本気で言うと、かなり失礼。
 sample: それってあなたの感想ですよね？
+media:
+  - type: youtube
+    id: "pZUcL0iNZ04"
+    channel: "ABEMA Prime #アベプラ【公式】"
+    alt: { en: "Hiroyuki (right) and Keisuke Honda in an ABEMA debate about children who keep using the line", ja: "このせりふを使う子どもが増えていることを議論するABEMAの番組。右がひろゆき、左は本田圭佑" }
 sources:
   - title: 小学生の流行語、2022年の1位は「それってあなたの感想ですよね？」 - マイナビニュース
     url: https://news.mynavi.jp/article/20221205-2530199/

@@ -16,6 +16,11 @@ usage:
   en: Said of cram schools, overtime and résumé padding. It works as a verb too, so a classmate who overdoes the homework is "rolling" everyone else.
   ja: 塾通い、残業、経歴の盛り合いなどに対して言う。動詞にもなり、課題をやりすぎる同級生は周りを「巻いている」と責められる。
 sample: 内卷
+media:
+  - type: youtube
+    id: "Y12F3lc3SLU"
+    channel: "Bloomberg Television"
+    alt: { en: "A Bloomberg report on China's later \"anti-involution\" campaign against price wars. It shows a car showroom, not the 2020 student meme", ja: "中国政府がのちに始めた「反内巻」キャンペーンを伝えるブルームバーグの番組。映っているのは自動車の販売店で、2020年の学生のミームそのものではない" }
 sources:
   - { title: "China's \"Involuted\" Generation - The New Yorker", url: "https://www.newyorker.com/culture/cultural-comment/chinas-involuted-generation" }
   - { title: "Neijuan - Wikipedia", url: "https://en.wikipedia.org/wiki/Neijuan" }

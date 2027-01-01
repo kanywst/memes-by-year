@@ -16,6 +16,11 @@ usage:
   en: Keep the pattern "if I had X, I could do Y" and change the words, to flirt or to talk nonsense with a straight face.
   ja: 「もしXがあればYできる」の型を残して言葉を入れ替え、口説き文句や、真顔で言うばかげた冗談に使う。
 sample: 如果我有一千萬，我就能買一棟房子。
+media:
+  - type: youtube
+    id: "1AWyuYCFbUs"
+    channel: "劇團臺灣戲劇表演家"
+    alt: { en: "An actor from the Taiwanese stage version of \"The First Intimate Contact\", the novel this letter opens, holding a board with its title. The 1998 posts are not shown", ja: "この文が冒頭に出てくる小説『第一次的親密接触』の舞台版で、題名を書いた黒板を持つ台湾の俳優。1998年の投稿の画面ではない" }
 sources:
   - { title: "一半一半: 《第一次親密接觸》回顧", url: "https://halfhalf.tw/first-intimate-contact-review/" }
   - { title: "Wikipedia: 第一次的親密接觸", url: "https://zh.wikipedia.org/wiki/第一次的親密接觸" }

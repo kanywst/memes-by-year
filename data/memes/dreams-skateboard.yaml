@@ -20,6 +20,11 @@ origin:
 usage:
   en: People filmed tributes with the same song, a board and a bottle of juice. TikTok counted 134,000 of them by mid-October.
   ja: 同じ曲とボードとジュースで真似をした動画が作られた。TikTokによると10月半ばまでに13万4千本。
+media:
+  - type: youtube
+    id: "4DXeXocaqSc"
+    channel: "KTVB"
+    alt: { en: "Nathan Apodaca's video, shown by the Idaho TV station KTVB", ja: "アイダホ州のテレビ局KTVBが紹介した、ネイサン・アポダカの動画" }
 sources:
   - title: How the Fleetwood Mac Skateboarder Is Dealing With Viral Fame (TIME)
     url: https://time.com/5896905/skateboarder-fleetwood-mac/

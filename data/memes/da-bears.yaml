@@ -16,6 +16,11 @@ usage:
   ja: 応援の掛け声として叫ぶ。シカゴのものなら何にでも「Da」を付けてよく、2025年にシカゴ出身のレオ14世が教皇に選ばれると「Da Pope」のTシャツが出回った。
 sample: |
   Da Bears.
+media:
+  - type: youtube
+    id: "B9NO24hbe8Q"
+    channel: "Saturday Night Live"
+    alt: { en: "The Superfans in one of the Saturday Night Live sketches", ja: "『サタデー・ナイト・ライブ』のコント「スーパーファンズ」の一場面" }
 sources:
   - { title: "The Ringer: Da Story of Da Bears", url: "https://www.theringer.com/2018/09/27/tv/da-bears-saturday-night-live-george-wendt-robert-smigel" }
   - { title: "Wikipedia: Bill Swerski's Superfans", url: "https://en.wikipedia.org/wiki/Bill_Swerski's_Superfans" }

@@ -22,6 +22,11 @@ usage:
 sample: |
   How often do you think about the Roman Empire?
   This is my Roman Empire.
+media:
+  - type: youtube
+    id: "snWbEfAtFL4"
+    channel: "TODAY"
+    alt: { en: "A TODAY report on the trend, with a statue of a Roman emperor", ja: "流行を伝えるアメリカの番組『TODAY』。映っているのはローマ皇帝の像" }
 sources:
   - title: "The Roman Empire TikTok trend: why are people asking men how often they think about it? (CBS News)"
     url: https://www.cbsnews.com/news/the-roman-empire-tiktok-trend-why-are-people-asking-men-how-often-think/

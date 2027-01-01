@@ -23,6 +23,11 @@ usage:
 note:
   en: Some skits copy the form of real racist abuse with robots in the role of the victims, and have been criticised for it.
   ja: 現実の人種差別をそのままロボットに置き換えた寸劇もあり、批判されている。
+media:
+  - type: youtube
+    id: "nHUtAMeZpck"
+    channel: "CBC News"
+    alt: { en: "A humanoid robot in a CBC News programme about the word \"clanker\"", ja: "「クランカー」という言葉を取り上げたカナダCBCの番組。映っているのは人型ロボット" }
 sources:
   - title: AI backlash is brewing. 'Clanker' says so (NBC News)
     url: https://www.nbcnews.com/tech/internet/ai-backlash-brewing-clanker-says-growing-frustrations-emerging-tech-rcna222231

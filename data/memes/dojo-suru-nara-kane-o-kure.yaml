@@ -14,6 +14,15 @@ usage:
   en: People say it, half joking, when they get kind words but no real help.
   ja: 口先だけで助けてくれない相手に、半分冗談で言い返すときに使う。
 sample: 同情するなら金をくれ！
+media:
+  - type: youtube
+    id: "7F_rsVHgedk"
+    channel: "【entax】編集部🪄"
+    alt: { en: "Yumi Adachi, who said the line as a child, at an event years later. She calls \"Ie Naki Ko\" her turning point. This is not the drama itself", ja: "子役時代にこのせりふを言った安達祐実。後年のイベントで『家なき子』が転機だったと語る映像で、ドラマの場面ではない" }
+  - type: youtube
+    id: "vprgNkrpnOc"
+    channel: "Akira Senju - Topic"
+    alt: { en: "The cover of the drama's original soundtrack, with a track named after the line", ja: "ドラマのオリジナル・サウンドトラックのジャケット。せりふと同じ題の曲が入っている" }
 sources:
   - { title: "新語・流行語大賞 第11回 1994年 授賞語", url: "https://www.jiyu.co.jp/singo/index.php?eid=00011" }
   - { title: "Wikipedia: 家なき子 (1994年のテレビドラマ)", url: "https://ja.wikipedia.org/wiki/家なき子_(1994年のテレビドラマ)" }

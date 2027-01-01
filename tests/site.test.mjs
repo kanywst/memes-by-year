@@ -44,7 +44,7 @@ test('ranks follow the score, and equal scores share a place', () => {
   const w = { spread: 30, lasting: 25, known: 20, offshoots: 15, joinable: 10 };
   const total = (id) => Object.entries(w).reduce((t, [k, v]) => t + (scores[id][k] / 5) * v, 0);
   const text = html.get('overall/index.html');
-  const shown = [...text.matchAll(/<tr[^>]*>\s*<td class="place"[^>]*>(=?\d+)<\/td>.*?memes\/([a-z0-9-]+)\/.*?<td class="total"[^>]*>(\d+)<\/td>/gs)].map((m) => ({ place: m[1], id: m[2], total: Number(m[3]) }));
+  const shown = [...text.matchAll(/<tr[^>]*>\s*<td class="place"[^>]*>(=?\d+)<\/td>.*?memes\/([a-z0-9-]+)\/.*?<td class="total"[^>]*>(\d+)</gs)].map((m) => ({ place: m[1], id: m[2], total: Number(m[3]) }));
   assert.ok(shown.length > 50, `${shown.length} rows found`);
   for (const r of shown) {
     assert.equal(r.total, total(r.id), r.id);

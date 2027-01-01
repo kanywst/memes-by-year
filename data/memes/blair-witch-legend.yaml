@@ -14,6 +14,11 @@ origin:
 usage:
   en: Fans passed on the link and the missing-person details as a true story. Film studios then copied the trick with fake websites of their own.
   ja: リンクや失踪の話が実話として人から人へ伝わった。映画会社はその後、同じ手口の偽サイトをこぞって作った。
+media:
+  - type: youtube
+    id: "UX1fwbUSpu8"
+    channel: "Imprint Films"
+    alt: { en: "A Blu-ray trailer for \"The Blair Witch Project\", the film the website was advertising. The website itself is not shown", ja: "サイトが宣伝していた映画『ブレア・ウィッチ・プロジェクト』のブルーレイ版予告編。サイトの画面ではない" }
 sources:
   - { title: "Museum of Hoaxes: The Blair Witch Project", url: "https://hoaxes.org/archive/permalink/the_blair_witch_project" }
   - { title: "Wikipedia: The Blair Witch Project", url: "https://en.wikipedia.org/wiki/The_Blair_Witch_Project" }

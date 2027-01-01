@@ -23,6 +23,11 @@ usage:
 note:
   en: Artists objected to the imitation. The White House drew criticism for a picture in this style of a woman being arrested for deportation.
   ja: 無断の模倣だとして画家やファンから反発があった。強制送還のため拘束された女性をこの絵柄で描いたホワイトハウスの投稿も批判された。
+media:
+  - type: youtube
+    id: "KbYu85euDvY"
+    channel: "Firstpost"
+    alt: { en: "A Firstpost news report on the trend, with a photo turned into a Ghibli-style picture", ja: "流行を伝えるFirstpostのニュース。写真をジブリ風に変えた例が映る" }
 sources:
   - title: OpenAI, GKIDS Respond After Studio Ghibli-Style AI Kerfuffle (Anime News Network)
     url: https://www.animenewsnetwork.com/interest/2025-03-31/openai-gkids-respond-after-studio-ghibli-style-ai-kerfuffle/.223014

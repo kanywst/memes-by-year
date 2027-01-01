@@ -20,6 +20,11 @@ usage:
   en: You wait with the word typed and press send together with everyone else. It happens again at each broadcast, and turns watching TV alone into a crowd event.
   ja: 文字を打って待ち、みんなと同時に送信する。放送のたびにくり返され、離れた場所の視聴者が同じ瞬間を共有する行事になった。
 sample: バルス！
+media:
+  - type: youtube
+    id: "OwBQAgJZnDA"
+    channel: "日テレ公式チャンネル"
+    alt: { en: "Nippon TV's own trailer for a broadcast of Castle in the Sky, the film viewers tweet along to", ja: "放送のたびに「バルス」が飛び交う『天空の城ラピュタ』。日本テレビによる金曜ロードショーの予告" }
 sources:
   - title: 「バルス」が再び世界新記録を樹立！ - シネマトゥデイ
     url: https://www.cinematoday.jp/news/N0055315

@@ -15,6 +15,11 @@ origin:
 usage:
   en: People went in groups to laugh, redrew other films' posters in its style, and praised it as something obviously made by humans rather than AI.
   ja: 仲間と笑いに行き、ほかの映画のポスターをこの絵柄で描き直して遊ぶ。「AIではなく人が作ったとわかる」とほめる声も多い。
+media:
+  - type: youtube
+    id: "oo1y71a8mR4"
+    channel: "AFP News Agency"
+    alt: { en: "An AFP news report on the film, with filmgoers and a still of the character", ja: "映画を見に来た人たちと作中のキャラクター。AFP通信のニュースから" }
 sources:
   - { title: "Niu Lai Chinese box office update - Cartoon Brew", url: "https://www.cartoonbrew.com/box-office-report/niu-lai-chinese-box-office-update-266198.html" }
   - { title: "牛来 - 新京报", url: "https://www.bjnews.com.cn/detail/1786783512168828.html" }

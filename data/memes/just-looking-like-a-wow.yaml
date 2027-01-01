@@ -18,6 +18,11 @@ sample: So beautiful, so elegant, just looking like a wow!
 note:
   en: Kaur welcomed the attention and it brought her customers.
   ja: カウル本人は話題を歓迎し、客も増えた。
+media:
+  - type: youtube
+    id: "x5NiZHGuyi4"
+    channel: "SHOWSHA"
+    alt: { en: "Jasmeen Kaur (centre) talks about the meme in an interview with News18's Showsha", ja: "News18系の番組「Showsha」でミームについて語るジャスミーン・カウル（中央）" }
 sources:
   - { title: "The woman behind the 'looking like a wow' meme - Rest of World", url: "https://restofworld.org/2023/looking-like-a-wow-meme-origin/" }
   - { title: "So beautiful, so elegant. Just looking like a wow! - Wikipedia", url: "https://en.wikipedia.org/wiki/So_beautiful,_so_elegant._Just_looking_like_a_wow!" }

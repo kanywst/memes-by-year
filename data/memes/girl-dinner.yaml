@@ -22,6 +22,11 @@ usage:
 note:
   en: Critics said some of the posts made eating very little look normal.
   ja: ごく少量しか食べないことを普通に見せる投稿もあり、批判された。
+media:
+  - type: youtube
+    id: "Ad-IjWNXviw"
+    channel: "TODAY Food"
+    alt: { en: "A plate of crackers, cheese, olives and pickles in a TODAY report on girl dinner", ja: "『TODAY』の特集に出てきたガールディナーの皿。クラッカー、チーズ、オリーブ、ピクルスが並ぶ" }
 sources:
   - title: girl dinner (Dictionary.com)
     url: https://www.dictionary.com/culture/pop-culture/girl-dinner

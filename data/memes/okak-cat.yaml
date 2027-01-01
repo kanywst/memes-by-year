@@ -16,6 +16,11 @@ usage:
   en: Dropped in at the moment a story takes an unexpected turn and there is nothing sensible left to say.
   ja: 話が思わぬ方向に転んで、もう何も言うことがない瞬間に差し込む。驚きと諦めが半分ずつ混じった反応。
 sample: окак
+media:
+  - type: youtube
+    id: "M2vKkHfz5jE"
+    channel: "небуди"
+    alt: { en: "The cat in the hood with the word \"окак\", from a Russian explainer about where the meme came from", ja: "フードをかぶった猫と「окак」の文字。ミームの出どころを解説するロシア語の動画から" }
 sources:
   - { title: "РБК Тренды: Окак: что значит мем (2025)", url: "https://trends.rbc.ru/trends/social/682490859a794720e9f99a7e" }
   - { title: "Brand Analytics: топ-25 самых популярных мемов 2025 года", url: "https://brandanalytics.ru/blog/brand-analytics-memes-2025-popular" }

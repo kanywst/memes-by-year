@@ -18,6 +18,11 @@ origin:
 usage:
   en: Take a song in a language you do not know, write down what it seems to say, and animate that with the silliest pictures you can find.
   ja: 知らない言語の歌を選び、聞こえたとおりの歌詞を付け、できるだけばかばかしい画像を動かす。空耳とコラージュの遊びだ。
+media:
+  - type: youtube
+    id: "EqO5lNS094M"
+    channel: "AlbinoBlackSheep"
+    alt: { en: "The cartoon, on the channel of Albino Blacksheep, a site known for hosting Flash cartoons", ja: "作品の映像。Flashアニメの投稿サイトとして知られるAlbino Blacksheepのチャンネルから" }
 sources:
   - title: All hail Neil Cicierega - Salon (2001)
     url: https://www.salon.com/2001/04/26/animation_4/

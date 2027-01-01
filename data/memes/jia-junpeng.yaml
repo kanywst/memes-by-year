@@ -19,6 +19,11 @@ sample: 贾君鹏，你妈妈喊你回家吃饭
 note:
   en: A PR man later claimed he had staged the thread. The claim is disputed.
   ja: 後にPR業者が自分の仕掛けだと名乗り出たが、真偽は争われている。
+media:
+  - type: youtube
+    id: "BCr7y4SLhck"
+    channel: "World of Warcraft"
+    alt: { en: "A trailer for World of Warcraft, the game whose bored Chinese players filled the thread. The thread itself is not shown", ja: "スレッドを埋めたのは『World of Warcraft』が遊べず暇だった中国のプレイヤーたち。これはそのゲームの予告編で、スレッドの画面ではない" }
 sources:
   - { title: "China's Internet fad - Los Angeles Times", url: "https://www.latimes.com/archives/la-xpm-2009-sep-05-fi-china-internet-fad5-story.html" }
   - { title: "Jia Junpeng - Wikipedia", url: "https://en.wikipedia.org/wiki/Jia_Junpeng" }

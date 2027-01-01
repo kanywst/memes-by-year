@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Champion from '../../components/Champion.astro';
+import RunnersUp from '../../components/RunnersUp.astro';
 import Table from '../../components/Table.astro';
 import { overall, type Lang } from '../../lib/data';
 import { bothLangs } from '../../lib/i18n';
@@ -12,5 +13,6 @@ const title = lang === 'ja' ? '総合ランキング' : 'The overall ranking';
 <Base lang={lang} path="overall/" title={title} here="overall">
   <h1 class="head">{title}</h1>
   <Champion meme={rows[0].meme} lang={lang} title={lang === 'ja' ? '総合1位' : 'No. 1 of all time'} />
-  <Table rows={rows.slice(1)} all={overall.map((r) => r.place)} lang={lang} showYear caption={title} />
+  <RunnersUp rows={rows.slice(1, 3)} all={overall.map((r) => r.place)} lang={lang} showYear />
+  <Table rows={rows.slice(3)} all={overall.map((r) => r.place)} lang={lang} showYear caption={title} />
 </Base>

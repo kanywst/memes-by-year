@@ -17,6 +17,11 @@ usage:
 sample: |
   here come dat boi!!!!!!
   o shit waddup!
+media:
+  - type: youtube
+    id: "wMS7IBS4qB8"
+    channel: "The Daily Dot"
+    alt: { en: "The frog on its unicycle, in a Daily Dot video about the meme's history", ja: "一輪車に乗ったカエル。ミームの歴史をたどるThe Daily Dotの動画から" }
 sources:
   - { title: "Vox: Dat boi, explained (2016)", url: "https://www.vox.com/2016/5/27/11789968/dat-boi-o-shit-waddup" }
   - { title: "Know Your Meme: Dat Boi", url: "https://knowyourmeme.com/memes/dat-boi" }

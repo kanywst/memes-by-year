@@ -20,6 +20,11 @@ origin:
 usage:
   en: People passed the cartoons around and bought the rabbit as dolls, key rings and phone charms. It stood for "yeopgi", the taste for weird and shocking jokes that ran through the Korean web at the time.
   ja: アニメを回し見し、人形やキーホルダー、携帯ストラップを買った。当時の韓国のネットで流行していた「猟奇（ヨプキ）」、つまり変で度を越した笑いを代表するキャラクターだった。
+media:
+  - type: youtube
+    id: "wazgBmnxhVc"
+    channel: "크랩 KLAB"
+    alt: { en: "Mashimaro dolls, in a look back at the craze by KBS's channel KLAB", ja: "マシマロのぬいぐるみ。韓国KBSのチャンネルKLABが当時のブームを振り返った動画から" }
 sources:
   - title: 요즘 인터넷 스타제조기 - Korea Economic Daily (2001)
     url: https://n.news.naver.com/mnews/article/015/0000358444?sid=102

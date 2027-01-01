@@ -16,6 +16,11 @@ usage:
   ja: 「有名人に卵が勝つ」という冗談に加わるために、いいねを押して広めた。
 sample: |
   Let's set a world record together and get the most liked post on Instagram.
+media:
+  - type: youtube
+    id: "sZ3y1dOUxn8"
+    channel: "Good Morning America"
+    alt: { en: "The egg post on Instagram, shown on Good Morning America", ja: "アメリカの番組『グッド・モーニング・アメリカ』で紹介された、Instagramの卵の投稿" }
 sources:
   - { title: "Guinness World Records: Egg photo breaks Kylie Jenner's record (2019)", url: "https://www.guinnessworldrecords.com/news/2019/1/egg-photo-breaks-kylie-jenners-record-for-most-liked-image-on-instagram-554801" }
   - { title: "Wikipedia: World record egg", url: "https://en.wikipedia.org/wiki/World_record_egg" }

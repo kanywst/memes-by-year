@@ -1,0 +1,25 @@
+---
+// Second and third place, side by side with large pictures.
+import { hasPicture, type Lang, type Meme } from '../lib/data';
+import { KIND, href, placeText, yearIn } from '../lib/i18n';
+import { KIND_ICON, platformIcon } from '../lib/icons';
+import Bar from './Bar.astro';
+import Flags from './Flags.astro';
+import Icon from './Icon.astro';
+import Picture from './Picture.astro';
+interface Props { rows: { meme: Meme; place: number }[]; all: number[]; lang: Lang; showYear?: boolean }
+const { rows, all, lang, showYear = false } = Astro.props;
+---
+<ol class="runners">
+  {rows.map(({ meme, place }) => (
+    <li>
+      <a class="shot" href={href(lang, `memes/${meme.id}/`)} tabindex="-1" aria-hidden="true">{hasPicture(meme) && <Picture meme={meme} lang={lang} eager decorative />}</a>
+      <b class="place">{placeText(place, all)}</b>
+      <div>
+        <h3><a href={href(lang, `memes/${meme.id}/`)}>{meme.name[lang]}</a></h3>
+        <p class="meta"><Flags codes={meme.countries} lang={lang} />{showYear && <span>{yearIn(meme.year, lang)}</span>}<span class="with"><Icon path={KIND_ICON[meme.kind]} />{KIND[meme.kind][lang]}</span><span class="with"><Icon {...platformIcon(meme.platform)} size={16} />{meme.platform}</span></p>
+      </div>
+      <div class="sum"><strong>{meme.total}</strong><Bar meme={meme} /></div>
+    </li>
+  ))}
+</ol>

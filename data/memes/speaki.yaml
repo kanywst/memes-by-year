@@ -24,6 +24,11 @@ usage:
 note:
   en: Most reports say it began with Korean fans. A few sites credit Japanese players.
   ja: 韓国発とする記事が多いが、日本のプレイヤーが始めたとするサイトもある。
+media:
+  - type: youtube
+    id: "aKJONzOK2AQ"
+    channel: "EPIDGames"
+    alt: { en: "Speaki, the ghost girl from Trickcal, in a video by the game's own studio. She is the character the fan-made creature was based on", ja: "『トリッカル』のキャラクター、スピッキー。開発元による動画で、ファンが作った「ｽﾋﾟｷ」の元になった姿" }
 sources:
   - title: ネット流行語100、2026年度の年間大賞は「超かぐや姫！」に決定 - 電ファミニコゲーマー
     url: https://news.denfaminicogamer.jp/news/261215x

@@ -22,6 +22,11 @@ usage:
   ja: 友達に「これ、あなた」と送る。自分の欠点を軽く打ち明けるときに貼る。
 sample: |
   Little Miss Replies In Her Head And Forgets To Text Back
+media:
+  - type: youtube
+    id: "K-8AF5GPIos"
+    channel: "CBS TEXAS"
+    alt: { en: "A Little Miss meme made by a weather forecaster, in a CBS Texas report on the trend", ja: "流行を伝えるCBSテキサスの番組。気象予報士を題材にしたリトルミスの画像が映る" }
 sources:
   - title: Little Miss meme (Wikipedia)
     url: https://en.wikipedia.org/wiki/Little_Miss_meme

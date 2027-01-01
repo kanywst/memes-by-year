@@ -16,6 +16,11 @@ usage:
   en: Argentines say it in Messi's exact tone to a nosy friend, a cat or a mirror. "Bobo" is a mild, almost childish insult, which is part of the fun.
   ja: じろじろ見てくる友達や猫に、メッシの口調をまねて言う。「ボボ」は子どもが使うような軽い悪口で、大スターの口から出たのがおかしい。
 sample: Qué mirás, bobo. Andá pa' allá.
+media:
+  - type: youtube
+    id: "qdCYkeRUpxo"
+    channel: "TyC Sports"
+    alt: { en: "Messi with the TyC Sports reporter Gastón Edul, who tells the story of that interview", ja: "メッシとTyCスポーツの記者ガストン・エドゥル。この記者があのインタビューの裏側を語る" }
 sources:
   - { title: "Infobae: ya es furor el merchandising (10 December 2022)", url: "https://www.infobae.com/sociedad/2022/12/10/que-miras-bobo-ya-es-furor-el-merchandising-con-la-frase-del-enojo-de-messi/" }
   - { title: "Infobae: tallado desde hace 450 años en un monasterio español (22 December 2022)", url: "https://www.infobae.com/deportes/2022/12/22/el-que-miras-bobo-de-messi-esta-tallado-desde-hace-450-anos-en-el-techo-de-un-monasterio-espanol-la-historia-detras-del-misterio/" }

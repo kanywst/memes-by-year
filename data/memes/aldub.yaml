@@ -14,6 +14,11 @@ origin:
 usage:
   en: Fans tweeted each day's hashtag together and copied the couple's hand-written signs and small wave.
   ja: ファンは毎日決まるハッシュタグを一斉に投稿し、手書きの紙や小さく手を振るしぐさをまねた。
+media:
+  - type: youtube
+    id: "-1JnvuwSaRg"
+    channel: "GMA News"
+    alt: { en: "Alden and Yaya Dub meeting, in a GMA News report", ja: "アルデンとヤヤ・ダブの対面を伝えるGMAニュース" }
 sources:
   - { title: "AlDub - BBC", url: "https://www.bbc.com/news/world-asia-34645078" }
   - { title: "AlDub - Wikipedia", url: "https://en.wikipedia.org/wiki/AlDub" }

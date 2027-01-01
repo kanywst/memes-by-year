@@ -15,6 +15,11 @@ usage:
   en: Put on a clip or caption to admit something that is plainly true and a bit embarrassing, for example about being late or not finishing your thesis.
   ja: 遅刻ばかり、論文が終わらないなど、否定しようのない少し情けない事実を、堂々と認めるときに付ける。
 sample: Sometimes too slow, for sure, and needs to be reformed, for sure.
+media:
+  - type: youtube
+    id: "6Lvu6WPuRS0"
+    channel: "FRANCE 24 English"
+    alt: { en: "Macron's speech at Davos on 20 January 2026, broadcast by France 24", ja: "2026年1月20日、ダボス会議でのマクロンの演説。フランス24の映像" }
 sources:
   - { title: "The Daily Dot: 25 of the best \"foshur\" memes (2026)", url: "https://dailydot.com/foshur-memes-macrons-davos-speech-for-sure" }
   - { title: "Gulf News: Social media turns Macron's 'for sure' into memes (2026)", url: "https://gulfnews.com/entertainment/social-media-turns-emmanuel-macrons-for-sure-into-hilarious-memes-1.500423328" }

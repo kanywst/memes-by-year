@@ -19,6 +19,11 @@ sample: |
 note:
   en: Yeganeh has said the show was unfair to him, and he objects to the episode's nickname for him, "the Soup Nazi".
   ja: イェガネー本人は番組の描き方を不当だと批判し、作中のあだ名「スープ・ナチ」にも抗議している。
+media:
+  - type: youtube
+    id: "RqlQYBcsq54"
+    channel: "Seinfeld"
+    alt: { en: "The soup seller, played by Larry Thomas, in the original Seinfeld episode", ja: "元になった『となりのサインフェルド』の回。スープ屋の店主を演じるラリー・トーマス" }
 sources:
   - { title: "CBS News: Original \"Soup Nazi\" Store Back in Business", url: "https://www.cbsnews.com/news/original-soup-nazi-store-back-in-business/" }
   - { title: "Wikipedia: The Soup Nazi", url: "https://en.wikipedia.org/wiki/The_Soup_Nazi" }

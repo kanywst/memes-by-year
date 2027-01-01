@@ -22,6 +22,11 @@ usage:
 note:
   en: Tashiro talked about the vote himself in a live show on Niconico on April 1, 2009.
   ja: 田代本人は2009年4月1日、ニコニコ生放送で西村博之と対談し、この投票について語っている。
+media:
+  - type: youtube
+    id: "5UlnJg9E9Bw"
+    channel: "MARCY'Sちゃんねる"
+    alt: { en: "Masashi Tashiro talks about his setbacks and recovery on his own channel, years later. The Time poll is not shown", ja: "後年、自分のチャンネルで挫折と再生を語る田代まさし。タイム誌の投票画面ではない" }
 sources:
   - title: 1位はなんと？TIME「PERSON OF THE YEAR」投票にネットの“力” - ITmedia (2001)
     url: https://www.itmedia.co.jp/news/bursts/0112/21/10.html

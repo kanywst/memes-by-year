@@ -19,6 +19,11 @@ origin:
 usage:
   en: Forwarded as an angry petition by people who thought it was real, and passed around as a joke by people who knew. It became a stock example of an internet hoax.
   ja: 信じた人は抗議の署名として、ネタだと知る人は冗談として転送した。ネットのデマを語るときの定番の例になっている。
+media:
+  - type: youtube
+    id: "YiQejxCEpgM"
+    channel: "Whang!"
+    alt: { en: "An episode about the hoax in the internet history series \"Tales From the Internet\"", ja: "ネットの昔話を扱うシリーズ「Tales From the Internet」で、このいたずらサイトを解説した回" }
 sources:
   - title: FBI Goes After Bonsaikitten.com - Wired
     url: https://www.wired.com/2001/02/fbi-goes-after-bonsaikitten-com/

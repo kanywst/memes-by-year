@@ -14,6 +14,11 @@ origin:
 usage:
   en: People wrote joke lyrics such as "Overtime Three Brothers", shops sold "three brothers" goods, and three politicians were nicknamed the dumpling brothers of parliament.
   ja: 「残業3兄弟」「談合3兄弟」といった替え歌が作られ、便乗商品も並んだ。国会では3人の国対委員長が「永田町のだんご3兄弟」と呼ばれた。
+media:
+  - type: youtube
+    id: "4BOF0hfGvnc"
+    channel: "高取ヒデアキ"
+    alt: { en: "Kentaro Hayami, one of the original singers, in a later version with the band ZETKI. This is not the NHK recording", ja: "当時歌っていた速水けんたろうが、バンドのZETKIとあらためて歌った動画。NHKで流れた元の映像ではない" }
 sources:
   - { title: "新語・流行語大賞 第16回 1999年 授賞語", url: "https://www.jiyu.co.jp/singo/index.php?eid=00016" }
   - { title: "Wikipedia: だんご3兄弟", url: "https://ja.wikipedia.org/wiki/だんご3兄弟" }

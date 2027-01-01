@@ -15,6 +15,11 @@ origin:
 usage:
   en: Played over moments of comic despair, or typed as a mysterious answer by people who don't speak Chinese.
   ja: 大げさに絶望してみせる場面で流す。中国語を知らない人が、意味ありげな返事として書き込むことも多い。
+media:
+  - type: youtube
+    id: "e9U249EPq_M"
+    channel: "費玉清 Fei Yu Qing | 東尼機構官方頻道"
+    alt: { en: "The official lyric video for Fei Yu-ching's \"Yi Jian Mei\", the song being sung. It is not Brother Egg's clip", ja: "歌われている費玉清「一剪梅」の公式リリックビデオ。卵形の頭の男性の動画ではない" }
 sources:
   - { title: "How Fei Yu-ching Became a TikTok Sensation - RADII", url: "https://radii.co/article/fei-yu-ching-tiktok-sensation" }
   - { title: "Yi Jian Mei (song) - Wikipedia", url: "https://en.wikipedia.org/wiki/Yi_Jian_Mei_(song)" }

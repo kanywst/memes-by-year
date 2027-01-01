@@ -34,7 +34,7 @@ h2.head { font-size: clamp(28px, 3.6vw, 42px); padding-top: 60px; }
 .yearbar [aria-current] { background: var(--blue); color: var(--bg); font-weight: 600; }
 
 .pic { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; background: var(--tile); }
-.pic.video { object-fit: cover; aspect-ratio: 16 / 9; }
+.pic.video { object-fit: cover; object-position: center; aspect-ratio: 16 / 9; }
 .pic.words { display: flex; align-items: center; justify-content: center; text-align: center; padding: 6%; overflow: hidden; container-type: size; color: var(--ink); font-weight: 600; line-height: 1.15; }
 .pic.words span { font-size: var(--fs); overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 .pic.words.art span { display: block; white-space: pre; font: 400 var(--fs)/1.1 'MS PGothic', 'IPAMonaPGothic', 'Mona', 'Hiragino Kaku Gothic ProN', sans-serif; }
@@ -109,6 +109,10 @@ blockquote { font-size: 24px; line-height: 1.4; padding-left: 20px; border-left:
 .with { display: inline-flex; align-items: center; gap: 6px; }
 .flag { display: inline-block; flex: none; box-shadow: 0 0 0 1px var(--line); } .flag-item { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; } a.flag-item:hover { text-decoration: underline; } .flags { display: inline-flex; flex-wrap: wrap; gap: 4px 14px; }
 .meta { display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: center; color: var(--soft); } .ranking .meta { font-size: 16px; font-weight: 400; margin-top: 5px; } .champion .meta { margin-bottom: 12px; font-size: 18px; color: var(--ink); } :is(.meta, .facts) .flag-item { color: var(--ink); }
+.phone { display: none; }
+.bar5 { display: flex; gap: 2px; width: 150px; } .bar5 i { height: 8px; background: linear-gradient(var(--ink) 0 0) 0 / calc(var(--v) * 100%) 100% no-repeat var(--line); }
+.runners { display: grid; grid-template-columns: 1fr 1fr; gap: 0 clamp(20px, 3.4vw, 46px); padding: 4px var(--pad) 26px; } .runners li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 0 16px; align-items: start; } .runners .shot { grid-column: 1 / -1; aspect-ratio: 16 / 9; max-height: 300px; width: 100%; overflow: hidden; background: var(--tile); text-decoration: none; } .runners .place { font-size: 46px; line-height: 1.15; font-weight: 600; } .runners h3 { font-size: 27px; margin: 11px 0 6px; } .runners h3 a { text-decoration: none; } .runners li:hover h3 a { text-decoration: underline; } .runners .sum { padding-top: 8px; } .runners .sum strong { display: block; font-size: 34px; line-height: 1.15; font-weight: 600; text-align: right; }
+details summary { cursor: pointer; margin-top: 10px; text-decoration: underline; text-underline-offset: 3px; }
 .meter { display: block; height: 5px; margin-top: 3px; margin-left: auto; width: 44px; background: linear-gradient(var(--ink) 0 0) 0 / calc(var(--v) * 100%) 100% no-repeat var(--line); }
 .ranking thead .part .ic { display: block; margin: 0 0 3px auto; } .tag .flag { margin-left: 7px; vertical-align: 1px; }
 .now .shot { aspect-ratio: 16 / 10; overflow: hidden; } .now figcaption { font-size: 16px; color: var(--soft); padding-top: 5px; overflow-wrap: anywhere; }
@@ -119,11 +123,13 @@ blockquote { font-size: 24px; line-height: 1.4; padding-left: 20px; border-left:
 @media (min-width: 1001px) { .yearbar { flex-wrap: wrap; } .yearbar a { padding-inline: 9.5px; } }
 @media (max-width: 1000px) { .ranking .part { display: none; } }
 @media (max-width: 800px) {
+  .phone { display: inline; } .ranking .meta { gap: 2px 12px; } .meta .with.on { display: none; } .champion .meta .with.on, .runners .meta .with.on { display: inline-flex; } .ranking .total .bar5 { width: 64px; margin-top: 5px; gap: 1px; } .ranking .total .bar5 i { height: 6px; }
+  .runners { grid-template-columns: minmax(0, 1fr); gap: 24px; } .runners .bar5 { width: 92px; gap: 1px; } .runners h3 { font-size: 23px; } .runners .place { font-size: 38px; }
   header.site nav { order: 3; flex-basis: 100%; }
   .champion, .meme, .now > li, .in-year, .in-year .champion { grid-template-columns: minmax(0, 1fr); }
   .champion { padding-top: 0; } .champion.plain { grid-template-columns: minmax(0, 1fr); } .champion.plain h2 { font-size: clamp(44px, 9vw, 124px); line-height: .95; }
 .champion .shot { margin: 0 calc(-1 * var(--pad)); }
-  .in-year > h2 { position: static; margin-bottom: 10px; } .in-year .champion .shot { margin: 0; } .flagged .flag { width: 56px; height: 42px; } .ranking .where { display: none; } .ranking .place { width: 52px; font-size: 24px; padding-left: 0; } .ranking tbody th { font-size: 18px; } .ranking .thumb { width: 84px; } .ranking .thumb .pic { width: 72px; height: 48px; } .ranking tbody :is(th, td) { padding-inline: 5px; }
+  .in-year > h2 { position: static; margin-bottom: 10px; } .in-year .champion .shot { margin: 0; } .flagged .flag { width: 56px; height: 42px; } .ranking .where { display: none; } .ranking .place { width: 52px; font-size: 24px; padding-left: 0; } .ranking tbody th { font-size: 18px; } .ranking .thumb { width: 96px; vertical-align: top; } .ranking .thumb .pic { width: 84px; height: 62px; } .ranking tbody :is(th, td) { padding-inline: 5px; }
   .wall { grid-template-columns: 1fr 1fr; } .wall a { height: 168px; } .tag { font-size: 15px; } .lands > li { grid-template-columns: minmax(0, 1fr); } .lands ol { grid-template-columns: repeat(5, 150px); overflow-x: auto; margin-right: calc(-1 * var(--pad)); } .cards { grid-template-columns: 1fr 1fr; gap: 20px 12px; }
   .detail .bar { display: none; } .detail td:last-child { font-size: 16px; } .tests { grid-template-columns: minmax(0, 1fr); } .meme .what { font-size: 19px; } .places b { font-size: 34px; } .find legend { float: none; width: 100%; }
 }

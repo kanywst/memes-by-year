@@ -17,6 +17,11 @@ usage:
 note:
   en: Accounts of the start differ. CBS News credits the designer Errolson Hugh, and John Mayer also said Hugh did it first.
   ja: 発端については説が分かれる。CBSニュースはデザイナーのエロルソン・ヒューが始めたと伝え、メイヤーも最初に成功させたのはヒューだと書いている。
+media:
+  - type: youtube
+    id: "zvvvjy7uYcY"
+    channel: "CBS New York"
+    alt: { en: "John Mayer's kick, shown in a CBS New York news report", ja: "CBSニューヨークのニュースで紹介された、ジョン・メイヤーのキック" }
 sources:
   - { title: "The Bottle Cap Challenge: Jason Statham, John Mayer join the latest viral challenge - CBS News (2019)", url: "https://www.cbsnews.com/news/the-bottle-cap-challenge-jason-statham-john-mayer-join-the-latest-viral-challenge" }
   - { title: "The #BottleCapChallenge Everyone's Doing - The Technovore (2019)", url: "https://thetechnovore.com/2019/07/03/the-bottlecapchallenge-everyone-doing/" }

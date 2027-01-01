@@ -20,6 +20,11 @@ origin:
 usage:
   en: Posted for no reason at all, or to celebrate. The dancing banana also lives on by itself as an emoticon.
   ja: 特に意味もなく、あるいはお祝いとして貼る。踊るバナナは単体の絵文字としても使われ続けている。
+media:
+  - type: youtube
+    id: "_nKzSdlTZz0"
+    channel: "Buckwheat Boyz - Topic"
+    alt: { en: "The song by the Buckwheat Boyz. The picture is a peanut butter and jelly sandwich, not the dancing banana", ja: "元になったバックウィート・ボーイズの曲。画像はピーナッツバターとジャムのサンドイッチで、踊るバナナではない" }
 sources:
   - title: Here's How Videos Went Viral Before YouTube And Social Media - MakeUseOf
     url: https://www.makeuseof.com/tag/heres-videos-went-viral-youtube-social-media/

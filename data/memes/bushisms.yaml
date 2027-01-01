@@ -20,6 +20,11 @@ usage:
   ja: 大統領をからかうために引用したり、わざと「misunderestimate」を使って笑いを取ったりした。ほかの政治家の語録にも「〜イズム」の形が使われた。
 sample: |
   They misunderestimated me.
+media:
+  - type: youtube
+    id: "iV4lJr6AhJA"
+    channel: "CBS News"
+    alt: { en: "George W. Bush in a CBS News collection of eight years of Bushisms", ja: "8年分のブッシュイズムをまとめたCBSニュースの映像に出てくるジョージ・W・ブッシュ" }
 sources:
   - title: The Complete Bushisms - Slate
     url: https://slate.com/news-and-politics/2000/03/the-complete-bushisms.html

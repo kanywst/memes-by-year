@@ -21,6 +21,11 @@ usage:
   ja: 「今週末はゴブリンモードでいく」のように使う。部屋の惨状を謝る代わりに言う。
 sample: |
   I'm in goblin mode.
+media:
+  - type: youtube
+    id: "CnQ4EAu2hgs"
+    channel: "CBS News"
+    alt: { en: "Oxford's definition of goblin mode, in a CBS News report on the 2022 Word of the Year", ja: "2022年の「今年の言葉」を伝えるCBSニュース。オックスフォードによるゴブリンモードの定義が映る" }
 sources:
   - title: Goblin mode (Wikipedia)
     url: https://en.wikipedia.org/wiki/Goblin_mode

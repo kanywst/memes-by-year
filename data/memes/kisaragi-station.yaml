@@ -22,6 +22,15 @@ usage:
 note:
   en: The story is widely taken to be fiction. Fans visit Saginomiya Station in Hamamatsu as its model, but the poster never confirmed that.
   ja: 創作とみる人が多い。浜松市のさぎの宮駅がモデルといわれて訪れる人もいるが、投稿者が認めた記録はない。
+media:
+  - type: youtube
+    id: "zDmrXNSLuVE"
+    channel: "SBSnews6"
+    alt: { en: "A prop \"Kisaragi Station\" sign on a real train in Shizuoka, in local news about the 2022 film. It is not from the 2004 thread", ja: "2022年の映画に合わせて静岡の電車内に置かれた「きさらぎ駅」の駅名標。地元局のニュースで、2004年の投稿にあった写真ではない" }
+  - type: youtube
+    id: "EDVq6pJQGD8"
+    channel: "イオンシネマチャンネル"
+    alt: { en: "Trailer for the 2022 film based on the story", ja: "この話をもとにした2022年の映画『きさらぎ駅』の予告編" }
 sources:
   - title: きさらぎ駅とは？2ch元スレの内容・真相 - Daily Drops
     url: https://daily-drops.com/articles/kisaragi-station-origin
