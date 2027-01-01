@@ -16,6 +16,11 @@ usage:
   en: Say "Bielefeld? There is no such place" whenever the city is mentioned. Angela Merkel joked along in 2012, and in 2019 the city offered a million euros to anyone who could prove it does not exist. Nobody won.
   ja: ビーレフェルトの名前が出たら「そんな街ないよ」と返す。2012年にはメルケル首相も乗り、2019年には市が「存在しないと証明できたら100万ユーロ」という懸賞を出した。受賞者はいなかった。
 sample: Bielefeld? Gibt es doch gar nicht!
+media:
+  - type: youtube
+    id: "CfeGpB3z2lg"
+    channel: "DW News"
+    alt: { en: "The German broadcaster DW asking people whether Bielefeld exists", ja: "ビーレフェルトは実在するのかを取材したドイツの放送局DWの番組" }
 sources:
   - { title: "Bielefeld Marketing: #Bielefeldmillion press release (2019)", url: "https://www.citybielefeld.de/pressemeldung/bielefeldmillion-ende-verschwoerung" }
   - { title: "Wikipedia (de): Bielefeld-Verschwörung", url: "https://de.wikipedia.org/wiki/Bielefeld-Verschw%C3%B6rung" }

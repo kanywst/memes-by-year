@@ -22,6 +22,11 @@ usage:
 note:
   en: The sister video "Ansiktsburk", made by the web agency Kramgo from the same tape, spread at the same time. The Swedish Internet Museum calls it the country's first viral hit.
   ja: 同じカセットから生まれた「Ansiktsburk」も同じ時期に広まった。ウェブ制作会社クラムゴーの作で、スウェーデンのインターネット博物館は同国初のバイラルヒットと呼んでいる。
+media:
+  - type: youtube
+    id: "eUHN4iq1Y4s"
+    channel: "Azar Habib - Topic"
+    alt: { en: "The cover of Azar Habib's album with \"Miin Ma Kenti\", the song heard as Swedish", ja: "スウェーデン語に聞こえた元の曲、アザール・ハビブ「Miin Ma Kenti」のアルバムジャケット" }
 sources:
   - title: Fylleskämt blev folkrörelse - Aftonbladet (2001, archived)
     url: https://web.archive.org/web/2012/http://www.aftonbladet.se/pryl/dator/article10207575.ab

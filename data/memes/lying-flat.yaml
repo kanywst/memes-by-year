@@ -16,6 +16,11 @@ usage:
   en: Posted with a picture of someone or some animal lying down, to say "I'm opting out". It is the usual answer to neijuan, endless competition.
   ja: 人や動物が寝転ぶ画像を添えて「もう降ります」と伝える。終わりのない競争を指す「内巻」への返事でもある。
 sample: 躺平即是正义
+media:
+  - type: youtube
+    id: "_gwsrH8mczI"
+    channel: "South China Morning Post"
+    alt: { en: "A South China Morning Post explainer on why the Chinese government worries about lying flat", ja: "中国政府が「寝そべり」を警戒する理由を解説するサウスチャイナ・モーニング・ポストの動画" }
 sources:
   - { title: "China's new 'tang ping' trend - BBC", url: "https://www.bbc.com/news/world-asia-china-57348406" }
   - { title: "Tired of Running in Place, Young Chinese 'Lie Down' - Sixth Tone", url: "https://www.sixthtone.com/news/1007589/tired-of-running-in-place%2C-young-chinese-lie-down" }

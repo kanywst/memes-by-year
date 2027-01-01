@@ -21,6 +21,11 @@ usage:
   ja: 口説き文句がうまければ「rizzがある」、外せば「rizzゼロ」。「rizzler」のような派生もある。
 sample: |
   limited rizz
+media:
+  - type: youtube
+    id: "WuGgDf7GTCQ"
+    channel: "News24"
+    alt: { en: "Tom Holland with Zendaya, in a News24 report on \"rizz\" becoming Oxford's Word of the Year", ja: "「rizz」がオックスフォードの今年の単語に選ばれたと伝えるNews24の動画。写っているのはトム・ホランドとゼンデイヤ" }
 sources:
   - title: Rizz crowned Oxford Word of the Year 2023 (Oxford University Press)
     url: https://corp.oup.com/news/rizz-crowned-oxford-word-of-the-year-2023/

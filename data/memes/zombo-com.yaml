@@ -19,6 +19,11 @@ sample: |
 note:
   en: The address now shows a different page by a new owner.
   ja: 現在このアドレスには、新しい所有者による別のページが置かれている。
+media:
+  - type: youtube
+    id: "-3Xxy0tU65Y"
+    channel: "Web Design Museum"
+    alt: { en: "The original Zombo.com intro, recorded by the Web Design Museum", ja: "ウェブデザイン・ミュージアムが記録した、当時のZombo.comの画面" }
 sources:
   - { title: "ABC News / PC World: the most useless websites", url: "https://abcnews.com/Technology/PCWorld/story?id=5934184" }
   - { title: "Wikipedia: Zombo.com", url: "https://en.wikipedia.org/wiki/Zombo.com" }

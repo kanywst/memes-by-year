@@ -17,6 +17,11 @@ sample: 僕は死にましぇん！
 note:
   en: The script says "shinimasen". The spelling "shinimashen" copies how people heard it.
   ja: せりふは「死にません」。「死にましぇん」は、聞こえたとおりに書いた表記である。
+media:
+  - type: youtube
+    id: "7cIae2SPXEY"
+    channel: "MANTAN TV"
+    alt: { en: "Tetsuya Takeda (left) at a 2013 event for the film version, where the famous line was acted out. It is not the 1991 drama", ja: "2013年、映画版のイベントに登場した武田鉄矢（左）。あのせりふの実演もあった。1991年のドラマの映像ではない" }
 sources:
   - { title: "新語・流行語大賞 第8回 1991年 授賞語", url: "https://www.jiyu.co.jp/singo/index.php?eid=00008" }
   - { title: "Wikipedia: 101回目のプロポーズ", url: "https://ja.wikipedia.org/wiki/101回目のプロポーズ" }

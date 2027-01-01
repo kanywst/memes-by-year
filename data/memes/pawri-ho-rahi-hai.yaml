@@ -16,6 +16,11 @@ usage:
   en: Point the camera at three things in turn and name them, ending with the "pawri". The third is often anything but a party, such as homework or an office.
   ja: カメラを三つのものに順に向けて紹介し、最後を「パーリー」で締める。宿題や職場など、まるでパーティーではないものを出すのが定番。
 sample: یہ ہماری کار ہے، یہ ہم ہیں، اور یہ ہماری پاوری ہو رہی ہے
+media:
+  - type: youtube
+    id: "pjgg2pMKilE"
+    channel: "Dananeer Mobeen"
+    alt: { en: "The original clip on Dananeer Mobeen's own channel", ja: "ダナニール・モビーン本人のチャンネルにある元の動画" }
 sources:
   - { title: "'Yeh hamari pawri ho rahi hai' video goes viral - The Nation", url: "https://nation.com.pk/12-Feb-2021/yeh-hamari-party-ho-rahi-hai-video-goes-viral-on-social-media" }
   - { title: "List of Internet phenomena in Pakistan - Wikipedia", url: "https://en.wikipedia.org/wiki/List_of_Internet_phenomena_in_Pakistan" }

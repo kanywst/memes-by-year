@@ -46,14 +46,16 @@ export function ranked(list: Meme[]): { meme: Meme; place: number }[] {
 export const overall = ranked(memes);
 for (const { meme, place } of overall) meme.overall = place;
 
-export const countries = [...new Set(memes.flatMap((m) => m.countries))].filter((c) => c !== 'INT').sort();
+/** The country a meme is ranked under: the first one listed, where it took off first. */
+export const home = (m: Meme) => m.countries[0];
+export const countries = [...new Set(memes.map(home))].filter((c) => c !== 'INT').sort();
 /** Before this year there is at most a meme or two per year, so they share one ranking, kept under year 0. */
 export const FIRST_YEAR = 1990;
 export const EARLY = 0;
 export const bucket = (year: number) => (year < FIRST_YEAR ? EARLY : year);
 /** Each country's ranking, year by year, newest first. */
 export const byCountry = new Map(countries.map((c) => {
-  const own = memes.filter((m) => m.countries.includes(c));
+  const own = memes.filter((m) => home(m) === c);
   const ys = [...new Set(own.map((m) => bucket(m.year)))].sort((a, b) => b - a);
   return [c, ys.map((year) => ({ year, rows: ranked(own.filter((m) => bucket(m.year) === year)) }))] as const;
 }));
@@ -75,7 +77,7 @@ export const overridden = (y: number) => Boolean(order[y]?.length);
 export const watch: { year: number; updated: string; items: Watch[] }[] = readdirSync(join(data, 'watch')).filter((f) => f.endsWith('.yaml')).sort().reverse()
   .map((f) => ({ year: Number(f.slice(0, 4)), ...read(`watch/${f}`) }));
 
-export const flagCodes = [...new Set([...countries, ...watch.flatMap((w) => w.items.flatMap((i) => i.countries))])].filter((c) => c !== 'INT');
+export const flagCodes = [...new Set([...memes.flatMap((m) => m.countries), ...watch.flatMap((w) => w.items.flatMap((i) => i.countries))])].filter((c) => c !== 'INT');
 
 /** False when a meme has neither a picture nor words of its own, so a tile could only repeat its name. */
 export const hasPicture = (m: Meme) => Boolean(m.sample) || m.media.some((x) => x.type === 'youtube' || credits[x.file]);

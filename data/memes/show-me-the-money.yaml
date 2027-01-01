@@ -18,6 +18,11 @@ sample: |
 note:
   en: The film opened in late 1996. We list it under 1997, when the line spread. The American Film Institute ranked it 25th among film quotes in 2005.
   ja: 公開は1996年末だが、せりふが広まった1997年に置いた。2005年にはアメリカ映画協会の名せりふ100選で25位に入った。
+media:
+  - type: youtube
+    id: "uY3sHy9hbbk"
+    channel: "Sony Pictures Entertainment India"
+    alt: { en: "Tom Cruise shouting down the phone in \"Jerry Maguire\", from the studio's own clip of the scene", ja: "「ザ・エージェント」で電話に向かって叫ぶトム・クルーズ。映画会社が公開している名場面" }
 sources:
   - { title: "Richard Crouse: Best Lines Ever, \"Show me the money\"", url: "https://richardcrouse.ca/best-lines-ever-show-me-the-money-oh-ho-ho-show-me-the-money-rod-tidwell-cuba-gooding-jr-in-jerry-maguire-1996/" }
   - { title: "Wikipedia: Jerry Maguire", url: "https://en.wikipedia.org/wiki/Jerry_Maguire" }

@@ -19,6 +19,11 @@ origin:
 usage:
   en: Draw up battle formations, or swap in new sides. It is a safe thing to argue about with anyone.
   ja: 陣形を考える。別の組み合わせに置き換える。誰とでも平和に言い争える話題だ。
+media:
+  - type: youtube
+    id: "7RpjI55ccA0"
+    channel: "NBC News"
+    alt: { en: "A gorilla, in an NBC News report where a scientist answers the question", ja: "科学者がこの問いに答えるNBCニュースの動画。写っているのはゴリラ" }
 sources:
   - title: "100 men fight 1 gorilla: the viral question, explained (NBC News)"
     url: https://www.nbcnews.com/pop-culture/pop-culture-news/100-men-fight-gorrilla-viral-question-rcna203764

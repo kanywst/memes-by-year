@@ -102,7 +102,8 @@ export const yearName = (year: number, lang: Lang) => (bucket(year) === EARLY ? 
 export const yearIn = (year: number, lang: Lang) => (bucket(year) === EARLY ? (lang === 'ja' ? `${FIRST_YEAR - 1}年以前` : `before ${FIRST_YEAR}`) : lang === 'ja' ? `${year}年` : String(year));
 
 const regions = { en: new Intl.DisplayNames('en', { type: 'region' }), ja: new Intl.DisplayNames('ja', { type: 'region' }) };
-export const country = (code: string, lang: Lang) => regions[lang].of(code) ?? code;
+const short: Record<string, string> = { US: 'アメリカ', GB: 'イギリス', HK: '香港' };
+export const country = (code: string, lang: Lang) => (lang === 'ja' && short[code]) || (regions[lang].of(code) ?? code);
 export const places = (m: { countries: string[] }, lang: Lang) => {
   const named = m.countries.filter((c) => c !== 'INT').map((c) => country(c, lang));
   return named.length ? named.join(lang === 'ja' ? '、' : ', ') : ui.notYear[lang];

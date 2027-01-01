@@ -19,6 +19,11 @@ sample: 给力！
 note:
   en: The newspaper used the word in its older sense, "to empower". China's press regulator later banned coinages such as "geilivable" from publications.
   ja: 人民日報の見出しは「力を与える」という元の意味だった。その後、中国の出版当局は「geilivable」のような造語を出版物で使うことを禁じた。
+media:
+  - type: youtube
+    id: "RBfakSF4yc0"
+    channel: "集英社DeNAプロジェクツ 公式チャンネル"
+    alt: { en: "Trailer for the 2025 series of \"Gag Manga Biyori\", the anime whose Chinese dub spread the word. It is not the 2010 dub", ja: "中国語吹き替え版がこの言葉を広めたアニメ「ギャグマンガ日和」の2025年版PV。2010年の吹き替え版ではない" }
 sources:
   - { title: "The rise of Net buzzword 'gelivable' - China.org.cn (2010)", url: "http://www.china.org.cn/china/2010-11/12/content_21327924.htm" }
   - { title: "The secret language of the web - Global Times (2010)", url: "https://www.globaltimes.cn/content/600517.shtml" }

@@ -18,6 +18,11 @@ sample: |
 note:
   en: It started as a reaction picture in 2011, which is the year given here, but it was far bigger in 2018.
   ja: 反応画像として出回り始めた2011年を年とした。規模がずっと大きかったのは2018年。
+media:
+  - type: youtube
+    id: "xcVYF3q71NI"
+    channel: "サンライズ  SUNRISE Official "
+    alt: { en: "Episode 1 of The Brave Fighter of Sun Fighbird on the studio's channel. The butterfly scene itself is in episode 3", ja: "サンライズ公式が公開している「太陽の勇者ファイバード」第1話。蝶の場面は第3話に出てくる" }
 sources:
   - { title: "BBC News: Is this a pigeon? A 2011 meme reincarnated in 2018", url: "https://www.bbc.com/news/blogs-trending-44108850" }
   - { title: "Wikipedia: The Brave Fighter of Sun Fighbird", url: "https://en.wikipedia.org/wiki/The_Brave_Fighter_of_Sun_Fighbird" }

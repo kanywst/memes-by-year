@@ -16,6 +16,11 @@ usage:
   ja: 大勢がばらばらに動いてなぜかうまくいったとき、あとは運に任せるしかないときに「Praise Helix（ヘリックスを讃えよ）」と書く。
 sample: |
   Praise Helix!
+media:
+  - type: youtube
+    id: "rfoG7KSRxxI"
+    channel: "TwitchPlaysPokemon"
+    alt: { en: "The moment the Helix Fossil was taken back out of the PC, in a highlight clip made with the streamer's permission", ja: "パソコンに預けた「かいのカセキ」を引き出した場面。配信者の許可を得て作られた名場面集から" }
 sources:
   - { title: "Kotaku: Rejoice, For Twitch Plays Pokémon Has Revived The Helix Fossil (2014)", url: "https://kotaku.com/rejoice-for-twitch-plays-pokemon-has-revived-the-hel-1529832673" }
   - { title: "Wikipedia: Twitch Plays Pokémon", url: "https://en.wikipedia.org/wiki/Twitch_Plays_Pok%C3%A9mon" }

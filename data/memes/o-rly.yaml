@@ -23,6 +23,11 @@ sample: |-
   O RLY?
   YA RLY
   NO WAI!!
+media:
+  - type: youtube
+    id: "4dJGmSyYKbE"
+    channel: "Know Your Meme"
+    alt: { en: "The O RLY? owl in Know Your Meme's explainer video", ja: "Know Your Memeの解説動画に出てくるO RLY?のフクロウ" }
 sources:
   - title: 14 Pop Culture Easter Eggs in World of Warcraft - Wired
     url: https://www.wired.com/2008/01/14-pop-culture/

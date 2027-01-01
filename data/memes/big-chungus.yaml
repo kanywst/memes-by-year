@@ -17,6 +17,11 @@ usage:
 note:
   en: Warner Bros. took it up. The character appears briefly in the 2021 film Space Jam A New Legacy, and the studio filed for a trademark in 2022.
   ja: 権利元のワーナーも乗った。2021年の映画『スペース・プレイヤーズ』に一瞬登場し、2022年には商標を出願した。
+media:
+  - type: youtube
+    id: "uwaPJnLKme4"
+    channel: "Warner Bros. Classics"
+    alt: { en: "Bugs Bunny and Elmer Fudd in an official Looney Tunes compilation. This is ordinary Bugs, not the fat Big Chungus drawing", ja: "ワーナー公式の「ルーニー・テューンズ」傑作選のバッグス・バニーとエルマー・ファッド。太ったビッグ・チャンガスの絵ではなく、普段の姿" }
 sources:
   - { title: "Vice: Warner Bros Is Trying to Trademark Big Chungus (2022)", url: "https://www.vice.com/en/article/warner-bros-is-trying-to-trademark-big-chungus/" }
   - { title: "Know Your Meme: Big Chungus", url: "https://knowyourmeme.com/memes/big-chungus" }

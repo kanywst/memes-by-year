@@ -21,6 +21,11 @@ sample: |
 note:
   en: Nobody knows who started it. The hacker group Cult of the Dead Cow claimed it in 1997.
   ja: 誰が始めたのかは不明。1997年にハッカー集団「Cult of the Dead Cow」が自分たちの仕業だと名乗った。
+media:
+  - type: youtube
+    id: "B_Fi6g0p_Eo"
+    channel: "Nostalgia Nerd"
+    alt: { en: "A Nostalgia Nerd documentary on the virus hoaxes of the early internet, with a hoax stamp over a warning email", ja: "初期インターネットのデマウイルスを扱ったNostalgia Nerdの解説動画。警告メールの文面に「HOAX（デマ）」の判が押されている" }
 sources:
   - { title: "Les Jones: Good Times Virus Hoax FAQ", url: "http://fgouget.free.fr/goodtimes/goodtimes.html" }
   - { title: "Wikipedia: Goodtimes virus", url: "https://en.wikipedia.org/wiki/Goodtimes_virus" }

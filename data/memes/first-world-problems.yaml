@@ -15,6 +15,11 @@ usage:
   ja: 自分の愚痴につければ「ぜいたくな悩みなのは分かっている」という断りになり、他人の愚痴につければ皮肉になる。
 sample: |
   #firstworldproblems
+media:
+  - type: youtube
+    id: "bwvlbJ0h35A"
+    channel: "alyankovicVEVO"
+    alt: { en: "\"Weird Al\" Yankovic's official video for his song \"First World Problems\", made after the meme", ja: "ミームの流行後に作られた「ウィアード・アル」ヤンコビックの曲「First World Problems」の公式ビデオ" }
 sources:
   - { title: "NZ Herald: Kiwis complain about first world problems (2012)", url: "https://www.nzherald.co.nz/nz/kiwis-complain-about-first-world-problems/3FLMDWTMKZCOAPHZRGPQAQUBKI/" }
   - { title: "Know Your Meme: First World Problems", url: "https://knowyourmeme.com/memes/first-world-problems" }

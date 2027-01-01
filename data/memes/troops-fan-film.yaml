@@ -14,6 +14,11 @@ origin:
 usage:
   en: Fans passed the file around, and others picked up cameras and made their own.
   ja: ファンの間でファイルが回り、自分でも撮ってみようという人が続いた。
+media:
+  - type: youtube
+    id: "jlp9DHKDg6c"
+    channel: "Kevin Rubio"
+    alt: { en: "TROOPS on director Kevin Rubio's own channel", ja: "監督ケヴィン・ルビオ本人のチャンネルで公開されている「TROOPS」" }
 sources:
   - { title: "TheForce.Net: TROOPS, Ten Years Later", url: "https://www.theforce.net/fanfilms/story/TROOPS_Ten_Years_Later_112870.asp" }
   - { title: "Wikipedia: Troops (film)", url: "https://en.wikipedia.org/wiki/Troops_(film)" }

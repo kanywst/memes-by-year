@@ -16,6 +16,11 @@ usage:
 note:
   en: The Darwin Awards site lists it as a 1995 winner that fooled the judges. MythBusters tested it in its 2003 pilot and the car did not fly.
   ja: ダーウィン賞のサイトは、審査員もだまされた1995年の受賞作として載せている。2003年には番組「怪しい伝説」の第1回が検証し、車は飛ばなかった。
+media:
+  - type: youtube
+    id: "krDyE5pUmLw"
+    channel: "MythBusters"
+    alt: { en: "MythBusters testing the rocket car legend in the desert", ja: "砂漠でロケットカー伝説を検証する「怪しい伝説」（MythBusters）" }
 sources:
   - { title: "Darwin Awards: JATO Rocket Car (1995 urban legend)", url: "https://darwinawards.com/darwin/darwin1995-04.html" }
   - { title: "Wikipedia: JATO Rocket Car", url: "https://en.wikipedia.org/wiki/JATO_Rocket_Car" }

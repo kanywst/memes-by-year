@@ -20,6 +20,11 @@ origin:
 usage:
   en: Argue about which fruit should be voted out, or use it to show how odd AI video had become.
   ja: どの果物を脱落させるかで言い争う。AI動画がどこまで奇妙になったかの例にも挙がる。
+media:
+  - type: youtube
+    id: "-n0h7Fer32Q"
+    channel: "Taylor Lorenz"
+    alt: { en: "The journalist Taylor Lorenz on AI fruit videos, with AI-made fruit characters behind her", ja: "AIフルーツ動画の流行を取り上げたジャーナリスト、テイラー・ロレンツの動画。背景にAI製のフルーツのキャラクターが見える" }
 sources:
   - title: AI series 'Fruit Love Island' creator rage quits (The Daily Dot)
     url: https://dailydot.com/ai-series-fruit-love-island-creator-rage-quits

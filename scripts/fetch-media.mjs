@@ -32,6 +32,8 @@ let failed = 0;
 const result = {};
 for (const file of [...wanted].sort()) if (known[file]) result[file] = known[file];
 const save = () => writeFileSync(index, JSON.stringify(Object.fromEntries(Object.entries(result).sort()), null, 2) + '\n');
+// A file narrower than 960 comes back as the original, which Commons serves far less freely than a thumbnail.
+const small = (u, width) => (u.includes('/thumb/') || u.endsWith('.gif') || width <= 500 ? u : u.replace('/commons/', '/commons/thumb/') + '/500px-' + u.split('/').pop());
 const pause = (ms) => new Promise((s) => setTimeout(s, ms));
 
 // First the credits, 50 files to a request. Until its copy is here, a picture is shown from Commons itself.
@@ -45,7 +47,7 @@ for (let i = 0; i < unknown.length; i += 50) {
     const info = Object.values(query.pages).find((p) => p.title === (title.get(file) ?? file))?.imageinfo?.[0];
     if (!info) { failed++; console.error(`${file}: not on Commons`); continue; }
     const x = info.extmetadata;
-    const remote = (info.mime === 'image/gif' ? info.url : info.thumburl).split('?')[0];
+    const remote = small((info.mime === 'image/gif' ? info.url : info.thumburl).split('?')[0], info.width);
     result[file] = { src: null, remote, width: info.thumbwidth, height: info.thumbheight, author: plain(x.Artist?.value) || 'Unknown author', license: plain(x.LicenseShortName?.value), licenseUrl: x.LicenseUrl?.value ?? null, page: info.descriptionurl };
   }
   save();

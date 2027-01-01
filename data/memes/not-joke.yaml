@@ -16,6 +16,11 @@ usage:
   ja: 文の最後に付けて、本心は逆だと示す。全盛期は90年代だった。
 sample: |
   Nice shirt... NOT!
+media:
+  - type: youtube
+    id: "o2uy-EW2Dmc"
+    channel: "Saturday Night Live"
+    alt: { en: "Wayne and Garth in a \"Wayne's World\" sketch on Saturday Night Live", ja: "「サタデー・ナイト・ライブ」のコント「ウェインズ・ワールド」のウェインとガース" }
 sources:
   - { title: "The Seattle Times: Wayne And Garth Invented Teen Slang Expression (Not!)", url: "https://archive.seattletimes.com/archive/19920214/1475791/wayne-and-garth-invented-teen-slang-expression-not" }
   - { title: "American Dialect Society: All of the Words of the Year, 1990 to Present", url: "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/" }

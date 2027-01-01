@@ -24,6 +24,11 @@ sample: |
 note:
   en: The words spread through the manosphere and incel forums before reaching everyone else.
   ja: 一般に広まる前は、「マノスフィア」やインセルの掲示板で使われていた言葉である。
+media:
+  - type: youtube
+    id: "Uwdgjw6s55s"
+    channel: "The Independent"
+    alt: { en: "The Independent explaining \"mogging\" after it became a word of the year", ja: "今年の単語に選ばれた「mogging」の意味を解説するインディペンデント紙の動画" }
 sources:
   - title: "Collins Word of the Year 2026: a year of being outdone (Collins Dictionary)"
     url: https://blog.collinsdictionary.com/language-lovers/collins-word-of-the-year-2026-a-year-of-being-outdone/

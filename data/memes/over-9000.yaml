@@ -20,6 +20,11 @@ usage:
   en: Use it as the answer to any "how many?" question. In 2008 Oprah Winfrey took a troll's "over 9000" message at face value and read it on air.
   ja: 「いくつ？」と聞かれたら、何でもこう答える。2008年には、司会者オプラ・ウィンフリーが番組で「9000以上」と書かれた荒らしの投稿を本気にして読み上げた。
 sample: It's over 9000!
+media:
+  - type: youtube
+    id: "TBtpyeLxVkI"
+    channel: "Kajetokun"
+    alt: { en: "The video Kajetokun uploaded on October 17, 2006, which started the meme", ja: "ミームの発端になった動画。Kajetokun本人が2006年10月17日に投稿したもの" }
 sources:
   - title: "It's Over 9000: Dragon Ball Z's Most Famous Line Is A Mistranslation - Screen Rant"
     url: https://screenrant.com/dragon-ball-z-its-over-9000-line-origin-mistranslation/

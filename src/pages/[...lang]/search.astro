@@ -18,8 +18,8 @@ const labels = Object.keys(LABEL).map((k) => [k, LABEL[k][lang], count((m) => m.
     <select name="year" aria-label={ui.year[lang]}><option value="">{ja ? 'すべての年' : 'Any year'}</option>{years.map((y) => <option value={y}>{yearName(y, lang)}</option>)}</select>
     <select name="country" aria-label={ui.countries[lang]}><option value="">{ja ? 'すべての国' : 'Any country'}</option>{countries.map((c) => [c, country(c, lang)]).sort((a, b) => a[1].localeCompare(b[1], lang)).map(([c, n]) => <option value={c}>{n}</option>)}</select>
     <fieldset><legend>{ui.form[lang]}</legend>{forms.map(([k, n, c]) => <label><input type="radio" name="form" value={k} />{n} <i>{c}</i></label>)}</fieldset>
-    <fieldset><legend>{ui.labels[lang]}</legend>{labels.map(([k, n, c]) => <label><input type="radio" name="label" value={k} />{n} <i>{c}</i></label>)}</fieldset>
-    <p class="count"><output data-one={ja ? '件' : ' meme'} data-many={ja ? '件' : ' memes'}>{memes.length}{ja ? '件' : ' memes'}</output> <button type="reset">{ja ? '条件を消す' : 'Clear'}</button></p>
+    <details><summary>{ja ? 'ラベルで絞る' : 'Filter by label'}</summary><fieldset><legend class="vh">{ui.labels[lang]}</legend>{labels.map(([k, n, c]) => <label><input type="radio" name="label" value={k} />{n} <i>{c}</i></label>)}</fieldset></details>
+    <p class="count"><output data-one={ja ? '件' : ' meme'} data-many={ja ? '件' : ' memes'}>{memes.length}{ja ? '件' : ' memes'}</output> <button type="reset" hidden>{ja ? '条件を消す' : 'Clear'}</button></p>
   </form>
   <ul class="cards">
     {overall.map(({ meme: m }) => (
@@ -45,6 +45,7 @@ const labels = Object.keys(LABEL).map((k) => [k, LABEL[k][lang], count((m) => m.
       li.hidden = !ok;
       if (ok) n++;
     }
+    form.querySelector('button')!.hidden = !fields.some((f) => v[f]);
     out.textContent = n + (n === 1 ? out.dataset.one! : out.dataset.many!);
     if (!save) return;
     const p = new URLSearchParams(fields.filter((f) => v[f]).map((f) => [f, v[f]]));
@@ -57,6 +58,7 @@ const labels = Object.keys(LABEL).map((k) => [k, LABEL[k][lang], count((m) => m.
     const el = form.elements.namedItem(f);
     if (el instanceof RadioNodeList || el instanceof HTMLInputElement || el instanceof HTMLSelectElement) el.value = val;
   }
+  if (q.get('label')) form.querySelector('details')!.open = true;
   apply(false);
   form.addEventListener('input', () => apply());
   form.addEventListener('submit', (e) => { e.preventDefault(); apply(); });

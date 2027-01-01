@@ -20,6 +20,11 @@ origin:
 usage:
   en: You tell a story of a bad day at work or a trip gone wrong. Each cat has a fixed feeling and its own tune, so viewers know the mood at once.
   ja: 仕事の失敗や旅行のトラブルなどの体験談を語るのに使う。猫ごとに感情と音楽が決まっているので、見ればすぐ気持ちが伝わる。
+media:
+  - type: youtube
+    id: "dhvg7Mqrnak"
+    channel: "Lessons in Meme Culture"
+    alt: { en: "Maxwell, one of the cats used in the videos, in an explainer by Lessons in Meme Culture", ja: "猫ミームに使われる猫の一匹、マクスウェル。Lessons in Meme Cultureの解説動画から" }
 sources:
   - title: 「SNS流行語大賞2024」発表 - ITmedia NEWS
     url: https://www.itmedia.co.jp/news/articles/2411/28/news181.html

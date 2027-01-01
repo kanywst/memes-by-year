@@ -20,6 +20,11 @@ usage:
   en: Post it with a photo of the pot before it makes sense. Swap the name for anyone you have no choice but to trust.
   ja: 途中の鍋の写真と一緒に投稿する。名前を入れ替えて、もう信じるしかない相手なら誰にでも使える。
 sample: あかり、信じてるからな
+media:
+  - type: youtube
+    id: "9785PnKp_Ys"
+    channel: "日テレNEWSカルチャー【公式】"
+    alt: { en: "Akari Hasegawa at the 2026 buzzword awards, saying she never said the line herself", ja: "2026年の新語・流行語大賞の表彰式に出た長谷川あかり。自分では「言ったことない」と話した" }
 sources:
   - title: 「あかり、信じてるからな」が流行語大賞候補も… - Togetter
     url: https://togetter.com/li/2767353

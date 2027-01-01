@@ -14,6 +14,11 @@ usage:
   en: You said it about a test, a date or a person, instead of "great" or "awful". By 1998 it was already called a dead word, and now people say it to make fun of the 1990s.
   ja: テストでも人でも、「サイコー」「サイテー」の代わりに言う。1998年にはもう死語とされ、今は90年代をネタにするときに使われる。
 sample: チョベリバ！
+media:
+  - type: youtube
+    id: "RpiigZFhASc"
+    channel: "ANNnewsCH"
+    alt: { en: "High school girls in loose socks in Shibuya in 1997, from a TV news archive. They are the generation that used the word", ja: "1997年の渋谷、ルーズソックスの女子高生。この言葉を使っていた世代を写したANNの記録映像" }
 sources:
   - { title: "新語・流行語大賞 第13回 1996年 授賞語", url: "https://www.jiyu.co.jp/singo/index.php?eid=00013" }
   - { title: "Wikipedia: チョベリバ", url: "https://ja.wikipedia.org/wiki/チョベリバ" }

@@ -19,7 +19,7 @@ const { rows, all, lang, showYear = false } = Astro.props;
         <h3><a href={href(lang, `memes/${meme.id}/`)}>{meme.name[lang]}</a></h3>
         <p class="meta"><Flags codes={meme.countries} lang={lang} />{showYear && <span>{yearIn(meme.year, lang)}</span>}<span class="with"><Icon path={KIND_ICON[meme.kind]} />{KIND[meme.kind][lang]}</span><span class="with"><Icon {...platformIcon(meme.platform)} size={16} />{meme.platform}</span></p>
       </div>
-      <div class="sum"><strong>{meme.total}</strong><Bar meme={meme} /></div>
+      <div class="sum"><strong>{meme.total}</strong><Bar total={meme.total} /></div>
     </li>
   ))}
 </ol>

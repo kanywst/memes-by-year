@@ -16,6 +16,11 @@ usage:
   ja: 卒業する人に送ったり、同じ形で自分なりの助言集を書いたりする。
 sample: |
   Ladies and gentlemen of the class of '97: Wear sunscreen.
+media:
+  - type: youtube
+    id: "bV2a0rMY4A4"
+    channel: "Pomona College"
+    alt: { en: "Mary Schmich, who wrote the column, talking about her job at Pomona College", ja: "元のコラムを書いたメアリー・シュミック。ポモナ大学で仕事について語る動画" }
 sources:
   - { title: "Open Culture: Wear Sunscreen, the Commencement Speech That Kurt Vonnegut Never Wrote", url: "http://www.openculture.com/2013/11/wear-sunscreen-the-story-behind-the-commencement-speech-that-kurt-vonnegut-never-wrote.html" }
   - { title: "Wikipedia: Wear Sunscreen", url: "https://en.wikipedia.org/wiki/Wear_Sunscreen" }

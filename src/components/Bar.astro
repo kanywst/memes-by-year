@@ -1,7 +1,6 @@
 ---
-// The five scores as one bar: each part is as wide as its weight and filled to its score.
-import { WEIGHTS, type Field, type Meme } from '../lib/data';
-interface Props { meme: Meme }
-const { meme } = Astro.props;
+// The total as a bar.
+interface Props { total: number }
+const { total } = Astro.props;
 ---
-<span class="bar5" aria-hidden="true">{(Object.keys(WEIGHTS) as Field[]).map((k) => <i style={`flex:${WEIGHTS[k]};--v:${(meme.scores?.[k] ?? 0) / 5}`}></i>)}</span>
+<span class="total-bar" style={`--v:${total / 100}`} aria-hidden="true"></span>

@@ -16,6 +16,11 @@ usage:
   en: Said before anything unlikely, from a cup final to an exam or a text to your ex. It promises nothing.
   ja: 決勝戦でも試験でも告白でも、望みの薄いことに挑む前に言う。約束はしないが、あきらめてもいない。
 sample: ¿Y si sí?
+media:
+  - type: youtube
+    id: "OMkH3iYi7tA"
+    channel: "El Universal"
+    alt: { en: "The newspaper El Universal on where the phrase came from, with Mexico fans", ja: "フレーズの由来を伝えるメキシコ紙エル・ウニベルサルの動画。代表チームのサポーターが写っている" }
 sources:
   - { title: "Excélsior: ¿Y si sí? El origen de la frase viral (30 June 2026)", url: "https://www.excelsior.com.mx/redes-sociales/y-si-si-origen-frase-viral-mexico-mundial-2026" }
   - { title: "Vanguardia: “¿Y si sí?” (1 July 2026)", url: "https://vanguardia.com.mx/deportes/y-si-si-el-origen-de-la-frase-que-ilusiona-a-millones-de-mexicanos-durante-el-mundial-2026-OJ21829744" }

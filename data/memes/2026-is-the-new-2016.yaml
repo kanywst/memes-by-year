@@ -22,6 +22,11 @@ usage:
 note:
   en: Critics said the trend left out how divided and anxious 2016 felt to many people.
   ja: 2016年の政治的な対立や不安を忘れている、という批判もあった。
+media:
+  - type: youtube
+    id: "BBvzfjwMfFA"
+    channel: "ABC News"
+    alt: { en: "An ABC News report on people turning the clock back to 2016", ja: "SNSで2016年に戻る流行を伝えるABCニュースの動画" }
 sources:
   - title: 2026 is the new 2016 (Wikipedia)
     url: https://en.wikipedia.org/wiki/2026_is_the_new_2016

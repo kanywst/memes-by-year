@@ -14,6 +14,11 @@ usage:
   en: People struck the pose and said the line to get a laugh.
   ja: ポーズをまねながら言って、笑いを取った。
 sample: だっちゅーの！
+media:
+  - type: youtube
+    id: "bQcwTEc9Xjc"
+    channel: "BSAsahi"
+    alt: { en: "Konomi Asada of Pirates with the actress Rei Yoshii in a 2019 TV preview. It does not show the gag", ja: "2019年の番組予告に出たパイレーツの浅田好未と俳優の吉井怜。「だっちゅーの」の場面ではない" }
 sources:
   - { title: "新語・流行語大賞 第15回 1998年 授賞語", url: "https://www.jiyu.co.jp/singo/index.php?eid=00015" }
   - { title: "双葉社 THE CHANGE: 西本はるかインタビュー", url: "https://futabasha-change.com/articles/-/1898?page=2" }

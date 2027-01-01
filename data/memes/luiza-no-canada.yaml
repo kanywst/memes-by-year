@@ -19,6 +19,11 @@ sample: Menos a Luiza, que está no Canadá.
 note:
   en: Luiza said in 2022 that the attention bothered her at first, but that she does not mind being recognised for it. She became a dentist.
   ja: ルイーザは2022年の取材で、最初は戸惑ったが今は気にしていないと話している。その後、歯科医になった。
+media:
+  - type: youtube
+    id: "E0RJE7wpD5M"
+    channel: "g1"
+    alt: { en: "The Brazilian news site g1 looking back at the advert ten years later", ja: "10年後にこのCMを振り返るブラジルのニュースサイトg1の動画" }
 sources:
   - { title: "TechTudo: Entenda o meme Luiza está no Canadá (January 2012)", url: "https://www.techtudo.com.br/noticias/2012/01/entenda-o-meme-luiza-no-canada.ghtml" }
   - { title: "Leia Notícias: meme faz 10 anos (2022)", url: "https://leianoticias.com.br/nunca-deixarei-de-ser-a-luiza-que-esta-no-canada-meme-faz-10-anos/" }

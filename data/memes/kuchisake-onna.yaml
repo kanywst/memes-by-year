@@ -21,6 +21,11 @@ usage:
 note:
   en: Sources disagree about the first newspaper report. Japanese Wikipedia names the Gifu Nichinichi Shimbun of 26 January 1979, but the Chunichi Shimbun cites the Nagoya Times of 22 January.
   ja: 最初の新聞記事には諸説ある。Wikipediaは1979年1月26日の岐阜日日新聞とするが、中日新聞は1月22日付の名古屋タイムズを挙げている。
+media:
+  - type: youtube
+    id: "ra-klEsqGzc"
+    channel: "ホリプロ"
+    alt: { en: "Trailer for a 2012 horror film based on the legend, not a picture from the 1979 scare", ja: "口裂け女を題材にした2012年のホラー映画「口裂け女リターンズ」の予告。1979年の騒動当時のものではない" }
 sources:
   - title: 「口裂け女」のうわさは、やがて尾ひれがついて… - 中日新聞Web
     url: https://www.chunichi.co.jp/article/1166094

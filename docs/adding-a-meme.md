@@ -7,7 +7,7 @@ name: { en: Dancing Baby, ja: ダンシング・ベイビー }
 original: ~            # native-script name when it is neither English nor Japanese; omit otherwise
 year: 1996             # the year it became a meme (started spreading), not the year of the source material
 month: 10              # omit when no source gives it
-countries: [US]        # where it took off. ISO alpha-2, or INT
+countries: [US]        # where it took off, first country first: that is the one it is ranked under. ISO alpha-2, or INT
 platform: Email        # where it first spread: 4chan, Usenet, 2channel, Vine, TikTok...
 kind: video            # image video phrase text-art copypasta dance pose challenge character sound format event
 labels: [tech]         # what it is about: 1 to 3 from LABELS in scripts/validate.mjs, strongest first

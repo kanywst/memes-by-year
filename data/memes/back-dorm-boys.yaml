@@ -15,6 +15,11 @@ origin:
 usage:
   en: People passed the clip around as a pick-me-up, then filmed their own straight-faced lip-syncs in the same style. It is an ancestor of today's lip-sync videos.
   ja: 元気の出る動画として回し見され、同じ調子の口パクをまねて撮る人が続いた。いまの口パク動画の先祖にあたる。
+media:
+  - type: youtube
+    id: "4fndeDfaWCg"
+    channel: "BackstreetBoysVEVO"
+    alt: { en: "The Backstreet Boys' official video for \"I Want It That Way\", the song the two students lip-synced to", ja: "2人が口パクで歌った曲、バックストリート・ボーイズ「I Want It That Way」の公式ビデオ" }
 sources:
   - { title: "Lip-synching Duo Look Beyond YouTube Fame - China.org.cn", url: "http://www.china.org.cn/english/entertainment/192439.htm" }
   - { title: "Back Dorm Boys - Wikipedia", url: "https://en.wikipedia.org/wiki/Back_Dorm_Boys" }

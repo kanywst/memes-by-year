@@ -17,6 +17,11 @@ usage:
 note:
   en: Brown said he would give much of the money to a fund against hunger and homelessness in central Ohio.
   ja: ブラウンは、集まった金の多くをオハイオ州中部の飢餓とホームレス問題に取り組む基金に寄付すると話した。
+media:
+  - type: youtube
+    id: "gmP4EgfxOGg"
+    channel: "TheColumbusDispatch"
+    alt: { en: "The Columbus Dispatch reporting on Zack Brown's potato salad campaign in July 2014", ja: "2014年7月、ザック・ブラウンのポテトサラダ企画を伝える地元紙コロンバス・ディスパッチの動画" }
 sources:
   - { title: "Kickstarter Serves Up Potato Salad By The Numbers - TechCrunch (2014)", url: "https://techcrunch.com/2014/08/05/kickstarter-serves-up-potato-salad-by-the-numbers/" }
   - { title: "Potato salad Kickstarter project closes with over US$55,000 in funding - Silicon Republic (2014)", url: "https://www.siliconrepublic.com/start-ups/potato-salad-kickstarter-project-closes-with-over-us55000-in-funding" }
