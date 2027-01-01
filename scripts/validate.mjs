@@ -68,7 +68,8 @@ if (!only.length) {
   for (const id of ids) if (!scores[id]) errors.push(`scores.yaml: no scores for ${id}`);
   for (const [id, s] of Object.entries(scores)) {
     if (!ids.has(id)) errors.push(`scores.yaml: no meme called ${id}`);
-    for (const k of ['reach', 'press', 'lasting', 'offshoots']) if (!Number.isInteger(s[k]) || s[k] < 0 || s[k] > 5) errors.push(`scores.yaml: ${id}.${k} must be 0-5`);
+    if (!both(s.because)) errors.push(`scores.yaml: ${id}.because needs en and ja`);
+    for (const k of ['spread', 'lasting', 'known', 'offshoots', 'joinable']) if (!Number.isInteger(s[k]) || s[k] < 0 || s[k] > 5) errors.push(`scores.yaml: ${id}.${k} must be 0-5`);
   }
   for (const [y, list] of Object.entries(load('order.yaml')))
     for (const id of list) if (all.find(([i]) => i === id)?.[1].year !== Number(y)) errors.push(`order.yaml: ${id} is not a ${y} meme`);

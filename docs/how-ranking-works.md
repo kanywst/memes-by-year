@@ -1,16 +1,33 @@
-# How the yearly ranking works
+# How the rankings work
 
-Each meme is ranked in the year it took off. Four things are scored from 0 to 5 in `data/scores.yaml`, each judged from the sources in the meme's own file.
+There are three rankings, all from the same score:
 
-| Field | 0 | 3 | 5 |
-| --- | --- | --- | --- |
-| `reach` | one community | several countries or platforms | most of the connected world |
-| `press` | no coverage | national news | news worldwide, or research about it |
-| `lasting` | gone within weeks | recognised years later | still used today |
-| `offshoots` | none | many remixes | started a genre, or changed language, law or business |
+- **By year**: memes that took off that year.
+- **By country**: memes that took off in that country. A meme that took off in two countries counts in both. Memes with no clear home (`INT`) are only in the other two.
+- **Overall**: every year and every country.
 
-The total, out of 20, sets the order. Ties go to the higher `reach`, then `lasting`, then the earlier month. For a meme less than a year old, `lasting` is at most 3, because nobody can know yet.
+## The score
 
-`data/order.yaml` overrides the computed order for a year when the maintainer disagrees with it. The site marks those years.
+Five things are scored from 0 to 5 in `data/scores.yaml`. The weights add up to 100.
 
-The scores are a judgement, not a measurement. They favour memes that left sources we could open, so memes from closed apps and smaller languages are probably ranked too low.
+| Field | Weight | 0 | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `spread`: how far it travelled | 30 | one community | one platform | one country, several platforms | several countries | most regions of the world | nearly everywhere people are online |
+| `lasting`: how long people kept using it | 25 | days | weeks | months | 1 to 3 years | 4 to 9 years | 10 years or more |
+| `known`: how far it got outside the internet | 20 | not at all | trade or niche press | national news | TV, ads or politicians used it | news in many countries | people who are never online know it |
+| `offshoots`: what it gave birth to | 15 | nothing | a few variants | many remixes | its own format or sub-genre | other famous memes came from it | it changed a language, a law or a business |
+| `joinable`: whether ordinary people did it themselves | 10 | only watched | shared as is | captioned or quoted | remade by many | remade by millions | anyone could do it, with no tools |
+
+Score = the sum of (points ÷ 5 × weight). Equal scores share a place.
+
+## Rules for scoring
+
+- Score from the sources in the meme's file, not from how funny it is.
+- `because` says in one sentence, in both languages, what decided the score.
+- `lasting` counts only time that has already passed, so a new meme starts low and can climb. Scores are reviewed every year.
+- Two people or agents score separately. Where they differ by 2 or more on a field, they go back to the sources and settle it.
+- The same bar applies to every country. A meme known by everyone in one country gets `spread: 2`, however big that country is.
+
+`data/order.yaml` lets the maintainer overrule the order for a year. The site marks those years.
+
+The scores are a judgement, not a measurement. Memes from closed apps and smaller languages leave fewer sources we can open, so they are probably ranked too low.

@@ -7,12 +7,15 @@ export type Text = Record<Lang, string>;
 export type Media =
   | { type: 'commons'; file: string; alt: Text }
   | { type: 'youtube'; id: string; channel: string; alt: Text };
-export interface Scores { reach: number; press: number; lasting: number; offshoots: number }
+export const WEIGHTS = { spread: 30, lasting: 25, known: 20, offshoots: 15, joinable: 10 } as const;
+export type Field = keyof typeof WEIGHTS;
+export type Scores = Record<Field, number> & { because: Text };
 export interface Source { title: string; url: string }
 export interface Meme {
   id: string; name: Text; original?: string; year: number; month?: number; countries: string[]; platform: string;
   kind: string; labels: string[]; summary: Text; origin: Text; usage: Text; sample?: string; note?: Text;
-  media: Media[]; sources: Source[]; scores?: Scores; total: number; rank: number; of: number;
+  media: Media[]; sources: Source[]; scores?: Scores; total: number;
+  rank: number; of: number; overall: number;
 }
 export interface Watch {
   id: string; name: Text; original?: string; countries: string[]; platform: string; kind: string; labels: string[];
@@ -29,19 +32,33 @@ export const credits: Record<string, Credit> = existsSync(join(data, 'media.json
 export const memes: Meme[] = readdirSync(join(data, 'memes')).filter((f) => f.endsWith('.yaml')).map((f) => {
   const id = f.slice(0, -5);
   const s = scores[id];
-  return { media: [], ...read(`memes/${f}`), id, scores: s, total: s ? s.reach + s.press + s.lasting + s.offshoots : 0, rank: 0, of: 0 };
+  return { media: [], ...read(`memes/${f}`), id, scores: s, total: s ? (Object.keys(WEIGHTS) as Field[]).reduce((t, k) => t + (s[k] / 5) * WEIGHTS[k], 0) : 0, rank: 0, of: 0, overall: 0 };
 });
+
+const byScore = (a: Meme, b: Meme) => b.total - a.total || a.year - b.year || a.id.localeCompare(b.id);
+/** Sorts by score. Equal scores share a place: 1, 2, 2, 4. */
+export function ranked(list: Meme[]): { meme: Meme; place: number }[] {
+  const sorted = [...list].sort(byScore);
+  return sorted.map((meme) => ({ meme, place: sorted.findIndex((m) => m.total === meme.total) + 1 }));
+}
+
+export const overall = ranked(memes);
+for (const { meme, place } of overall) meme.overall = place;
+
+export const countries = [...new Set(memes.flatMap((m) => m.countries))].filter((c) => c !== 'INT').sort();
+export const byCountry = new Map(countries.map((c) => [c, ranked(memes.filter((m) => m.countries.includes(c)))]));
 
 export const years = [...new Set(memes.map((m) => m.year))].sort((a, b) => b - a);
 export const byYear = new Map<number, Meme[]>();
 for (const y of years) {
   const own = order[y] ?? [];
-  const place = (m: Meme) => { const i = own.indexOf(m.id); return i < 0 ? Infinity : i; };
-  const list = memes.filter((m) => m.year === y).sort((a, b) =>
-    (place(a) === place(b) ? 0 : place(a) - place(b)) || b.total - a.total ||
-    (b.scores?.reach ?? 0) - (a.scores?.reach ?? 0) || (b.scores?.lasting ?? 0) - (a.scores?.lasting ?? 0) ||
-    (a.month ?? 13) - (b.month ?? 13) || a.id.localeCompare(b.id));
-  list.forEach((m, i) => { m.rank = i + 1; m.of = list.length; });
+  const auto = ranked(memes.filter((m) => m.year === y));
+  const first = own.map((id) => auto.find((r) => r.meme.id === id)!);
+  const rest = auto.filter((r) => !own.includes(r.meme.id));
+  first.forEach((r, i) => { r.meme.rank = i + 1; });
+  rest.forEach((r) => { r.meme.rank = own.length + rest.findIndex((x) => x.meme.total === r.meme.total) + 1; });
+  const list = [...first, ...rest].map((r) => r.meme);
+  for (const m of list) m.of = list.length;
   byYear.set(y, list);
 }
 export const overridden = (y: number) => Boolean(order[y]?.length);
