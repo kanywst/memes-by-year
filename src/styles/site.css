@@ -29,7 +29,7 @@ h2.head { font-size: clamp(28px, 3.6vw, 42px); padding-top: 60px; }
 .lead { padding: 0 var(--pad) 24px; max-width: 46em; font-size: 19px; }
 .more { padding: 18px var(--pad) 0; font-size: 18px; } .aside { padding: 0 var(--pad) 16px; }
 
-.yearbar { display: flex; overflow-x: auto; border-block: 1px solid var(--ink); padding: 0 calc(var(--pad) - 12px); scrollbar-width: thin; position: relative; }
+.yearbar { display: flex; overflow-x: auto; border-block: 1px solid var(--ink); padding: 0 calc(var(--pad) - 12px); scrollbar-width: none; position: relative; }
 .yearbar a { padding: 10px 12px; text-decoration: none; font-variant-numeric: tabular-nums; }
 .yearbar [aria-current] { background: var(--blue); color: var(--bg); font-weight: 600; }
 
@@ -40,7 +40,8 @@ h2.head { font-size: clamp(28px, 3.6vw, 42px); padding-top: 60px; }
 .pic.words.art span { display: block; white-space: pre; font: 400 var(--fs)/1.1 'MS PGothic', 'IPAMonaPGothic', 'Mona', 'Hiragino Kaku Gothic ProN', sans-serif; }
 
 .champion { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(20px, 3.4vw, 46px); padding: 32px var(--pad) 30px; align-items: center; }
-.champion .shot { aspect-ratio: 5 / 3; overflow: hidden; display: block; }
+.champion.plain { grid-template-columns: minmax(0, 1fr); } .champion.plain h2 { font-size: clamp(44px, 9vw, 124px); line-height: .95; }
+.champion .shot { aspect-ratio: 5 / 3; overflow: hidden; display: block; text-decoration: none; }
 .champion .no { color: var(--blue); font-size: 24px; font-weight: 600; }
 .champion h2 { font-size: clamp(36px, 5.2vw, 68px); letter-spacing: -.025em; margin: 2px 0 12px; }
 :lang(ja) .champion h2 { font-size: clamp(30px, 4vw, 52px); letter-spacing: 0; }
@@ -102,11 +103,13 @@ blockquote { font-size: 24px; line-height: 1.4; padding-left: 20px; border-left:
 .count { flex-basis: 100%; font-size: 21px; font-weight: 600; } .count button { background: none; border: 0; text-decoration: underline; cursor: pointer; font-size: 17px; font-weight: 400; margin-left: 8px; }
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 24px 18px; padding: 12px var(--pad) 0; } .cards li[hidden] { display: none; } .cards a { display: block; text-decoration: none; } .cards .pic { height: 132px; display: flex; } .cards img.pic { display: block; } .cards b { display: block; font-weight: 600; font-size: 19px; line-height: 1.25; padding-top: 7px; } .cards a > span:last-child { color: var(--soft); font-size: 16px; } .cards a:hover b { text-decoration: underline; }
 
+@media (min-width: 1001px) { .yearbar { flex-wrap: wrap; } }
 @media (max-width: 1000px) { .ranking .part { display: none; } }
 @media (max-width: 800px) {
   header.site nav { order: 3; flex-basis: 100%; }
   .champion, .meme, .now > li { grid-template-columns: minmax(0, 1fr); }
-  .champion { padding-top: 0; } .champion .shot { margin: 0 calc(-1 * var(--pad)); }
+  .champion { padding-top: 0; } .champion.plain { grid-template-columns: minmax(0, 1fr); } .champion.plain h2 { font-size: clamp(44px, 9vw, 124px); line-height: .95; }
+.champion .shot { margin: 0 calc(-1 * var(--pad)); }
   .ranking .where { display: none; } .ranking .place { width: 52px; font-size: 24px; padding-left: 0; } .ranking tbody th { font-size: 18px; } .ranking .thumb { width: 84px; } .ranking .thumb .pic { width: 72px; height: 48px; } .ranking tbody :is(th, td) { padding-inline: 5px; }
   .wall { grid-template-columns: 1fr 1fr; } .wall a { height: 168px; } .tag { font-size: 15px; } .lands, .cards { grid-template-columns: 1fr 1fr; gap: 20px 12px; } .lands .pic { height: 104px; } .lands span:not(.words, .words *) { font-size: 18px; }
   .detail .bar { display: none; } .detail td:last-child { font-size: 16px; } .tests { grid-template-columns: minmax(0, 1fr); } .meme .what { font-size: 19px; } .places b { font-size: 34px; } .find legend { float: none; width: 100%; }

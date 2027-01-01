@@ -1,7 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Picture from '../../../components/Picture.astro';
-import { WEIGHTS, credits, memes, type Field, type Lang, type Meme } from '../../../lib/data';
+import { WEIGHTS, credits, hasPicture, memes, type Field, type Lang, type Meme } from '../../../lib/data';
 import { FIELD_LONG, KIND, LABEL, STEPS, base, bothLangs, country, href, points, ui, when, yearIn, yearSlug } from '../../../lib/i18n';
 export const getStaticPaths = () => bothLangs().flatMap(({ params, props }) => memes.map((meme) => ({ params: { ...params, id: meme.id }, props: { ...props, meme } })));
 const { lang, meme: m } = Astro.props as { lang: Lang; meme: Meme };
@@ -23,7 +23,7 @@ const first = m.media.find((x) => x.type === 'commons' && credits[x.file]);
       </ul>
     </header>
     <div class="media">
-      {shown.length === 0 && <Picture meme={m} lang={lang} />}
+      {shown.length === 0 && hasPicture(m) && <Picture meme={m} lang={lang} />}
       {shown.map((x) => x.type === 'commons'
         ? <figure><img src={`${base}/media/${credits[x.file].src}`} width={credits[x.file].width} height={credits[x.file].height} alt={x.alt[lang]} />
             <figcaption>{x.alt[lang]}{ja ? '。' : '. '}<a href={credits[x.file].page}>{credits[x.file].author}</a>{ja ? '、' : ', '}{credits[x.file].licenseUrl ? <a href={credits[x.file].licenseUrl}>{credits[x.file].license}</a> : credits[x.file].license}</figcaption></figure>

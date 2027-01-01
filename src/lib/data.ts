@@ -69,3 +69,6 @@ for (const y of years) {
 export const overridden = (y: number) => Boolean(order[y]?.length);
 export const watch: { year: number; updated: string; items: Watch[] }[] = readdirSync(join(data, 'watch')).filter((f) => f.endsWith('.yaml')).sort().reverse()
   .map((f) => ({ year: Number(f.slice(0, 4)), ...read(`watch/${f}`) }));
+
+/** False when a meme has neither a picture nor words of its own, so a tile could only repeat its name. */
+export const hasPicture = (m: Meme) => Boolean(m.sample) || m.media.some((x) => x.type === 'youtube' || credits[x.file]);

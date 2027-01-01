@@ -1,14 +1,14 @@
 ---
 // The No. 1 of a list, presented with its picture, reason and score.
-import type { Lang, Meme } from '../lib/data';
+import { hasPicture, type Lang, type Meme } from '../lib/data';
 import { href } from '../lib/i18n';
 import Picture from './Picture.astro';
 import Scores from './Scores.astro';
 interface Props { meme: Meme; lang: Lang; title: string; level?: 1 | 2 }
 const { meme, lang, title } = Astro.props;
 ---
-<section class="champion">
-  <a class="shot" href={href(lang, `memes/${meme.id}/`)} tabindex="-1"><Picture meme={meme} lang={lang} eager /></a>
+<section class:list={['champion', { plain: !hasPicture(meme) }]}>
+  {hasPicture(meme) && <a class="shot" href={href(lang, `memes/${meme.id}/`)} tabindex="-1" aria-hidden="true"><Picture meme={meme} lang={lang} eager decorative /></a>}
   <div>
     <p class="no">{title}</p>
     <h2><a href={href(lang, `memes/${meme.id}/`)}>{meme.name[lang]}</a></h2>
