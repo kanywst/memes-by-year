@@ -32,6 +32,7 @@ for (const file of [...wanted].sort()) {
   if (known[file] && existsSync(new URL(known[file].src, out))) result[file] = known[file];
   else missing.push(file);
 }
+const save = () => writeFileSync(index, JSON.stringify(Object.fromEntries(Object.entries(result).sort()), null, 2) + '\n');
 const pause = (ms) => new Promise((s) => setTimeout(s, ms));
 // Commons limits unregistered clients, so ask about 50 files at a time and download one by one.
 for (let i = 0; i < missing.length; i += 50) {
@@ -50,11 +51,12 @@ for (let i = 0; i < missing.length; i += 50) {
       const src = `${createHash('sha1').update(file).digest('hex').slice(0, 12)}.webp`;
       writeFileSync(new URL(src, out), data);
       result[file] = { src, width: meta.width, height: meta.pageHeight ?? meta.height, author: plain(x.Artist?.value) || 'Unknown author', license: plain(x.LicenseShortName?.value), licenseUrl: x.LicenseUrl?.value ?? null, page: info.descriptionurl };
-      await pause(400);
+      save(); // so an interrupted run picks up where it stopped
+      await pause(1500);
     } catch (e) { failed++; console.error(`${file}: ${e.message}`); }
   }
 }
-writeFileSync(index, JSON.stringify(Object.fromEntries(Object.entries(result).sort()), null, 2) + '\n');
+save();
 const keep = new Set(Object.values(result).map((r) => r.src));
 if (!failed) for (const f of readdirSync(out)) if (!keep.has(f)) rmSync(new URL(f, out));
 console.log(`${Object.keys(result).length} images, ${failed} failed`);
