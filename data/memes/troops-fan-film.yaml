@@ -1,0 +1,19 @@
+name: { en: Troops, ja: "TROOPS（スター・ウォーズのファン映画）" }
+year: 1997
+month: 7
+countries: [US]
+platform: Fan sites
+kind: video
+labels: [film-tv, internet-culture]
+summary:
+  en: A ten-minute fan film that follows Star Wars stormtroopers on patrol in the style of the police reality show "Cops".
+  ja: 「スター・ウォーズ」の帝国兵の巡回に、警察密着番組「COPS」風のカメラが同行する10分のファン映画。
+origin:
+  en: Kevin Rubio first showed it at San Diego Comic-Con on July 18, 1997. The fan site TheForce.Net then put it online, and people spent more than 24 hours downloading it over slow lines. It set off the boom in Star Wars fan films.
+  ja: ケヴィン・ルビオが監督し、1997年7月18日にサンディエゴ・コミコンで初公開した。その後ファンサイトTheForce.Netが公開し、人々は遅い回線で丸1日以上かけてダウンロードした。スター・ウォーズのファン映画ブームの火付け役である。
+usage:
+  en: Fans passed the file around, and others picked up cameras and made their own.
+  ja: ファンの間でファイルが回り、自分でも撮ってみようという人が続いた。
+sources:
+  - { title: "TheForce.Net: TROOPS, Ten Years Later", url: "https://www.theforce.net/fanfilms/story/TROOPS_Ten_Years_Later_112870.asp" }
+  - { title: "Wikipedia: Troops (film)", url: "https://en.wikipedia.org/wiki/Troops_(film)" }

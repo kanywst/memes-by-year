@@ -1,0 +1,22 @@
+name: { en: "Boku wa shinimashen (I won't die!)", ja: 僕は死にましぇん }
+year: 1991
+countries: [JP]
+platform: TV
+kind: phrase
+labels: [film-tv, relationships]
+summary:
+  en: A middle-aged man jumps in front of a truck, survives, and shouts "I won't die!" to the woman he loves. Japan copied the line and the accent.
+  ja: さえない中年男が走ってくるダンプカーの前に飛び出し、愛する女性に向かって「僕は死にません」と叫ぶドラマの名場面。なまった言い方ごと日本中がまねした。
+origin:
+  en: The scene closes episode 6 of the Fuji TV drama "101st Proposal", shown in the summer of 1991. Tetsuya Takeda played the man. The woman has lost a fiance and is afraid of losing someone again. The line won a prize in the 1991 New Words and Buzzwords Awards, whose jury said girls found it cute.
+  ja: 1991年夏に放送されたフジテレビのドラマ「101回目のプロポーズ」第6話の終盤の場面。武田鉄矢演じる男が、恋人を失うことをまた恐れるヒロインに体を張って訴える。同年の新語・流行語大賞で大衆部門・金賞を受賞し、選評は少女たちに「カッワイイ」と大流行したと記している。
+usage:
+  en: People act out the scene, arms spread in front of something, or say the line after a narrow escape.
+  ja: 何かの前に飛び出して場面を再現したり、危ない目にあって助かったときに言ったりする。
+sample: 僕は死にましぇん！
+note:
+  en: The script says "shinimasen". The spelling "shinimashen" copies how people heard it.
+  ja: せりふは「死にません」。「死にましぇん」は、聞こえたとおりに書いた表記である。
+sources:
+  - { title: "新語・流行語大賞 第8回 1991年 授賞語", url: "https://www.jiyu.co.jp/singo/index.php?eid=00008" }
+  - { title: "Wikipedia: 101回目のプロポーズ", url: "https://ja.wikipedia.org/wiki/101回目のプロポーズ" }

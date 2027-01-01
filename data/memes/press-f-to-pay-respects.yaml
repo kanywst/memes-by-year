@@ -16,6 +16,11 @@ usage:
   ja: 配信者がゲームでやられたり、データが消えたりすると、チャットが F で埋まる。2018年にジャクソンビルのゲーム大会で起きた銃撃事件の追悼配信では、本気の弔意として打たれた。
 sample: |
   F
+media:
+  - type: youtube
+    id: sFu5qXMuaJU
+    channel: "Call of Duty"
+    alt: { en: "Reveal trailer for Call of Duty: Advanced Warfare, the game the line comes from", ja: "この言葉の元になったゲーム『コール オブ デューティ アドバンスド・ウォーフェア』の発表時の予告編" }
 sources:
   - { title: "Kotaku: Five Years of F to Pay Respects (2019)", url: "https://kotaku.com/five-years-of-f-to-pay-respects-1839604767" }
   - { title: "Wikipedia: Press F to pay respects", url: "https://en.wikipedia.org/wiki/Press_F_to_pay_respects" }

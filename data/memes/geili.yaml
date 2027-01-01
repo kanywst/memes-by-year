@@ -1,0 +1,25 @@
+name: { en: Geili, ja: 給力（ゲイリー） }
+original: 给力
+year: 2010
+month: 5
+countries: [CN]
+platform: Web
+kind: phrase
+labels: [slang, anime-manga, news]
+summary:
+  en: Chinese slang that literally means "to give strength". Online it meant "awesome". The negative, bugeili, meant dull or disappointing.
+  ja: 直訳すると「力を与える」。ネットでは「すごい」「最高」の意味で使われた中国語。否定形の「不給力」は「つまらない」「がっかり」を指す。
+origin:
+  en: 'The negative form came first. In May 2010 a Chinese dub of the Japanese comedy anime "Gag Manga Biyori" appeared online, and its Monkey King reached India and complained that it was not geili at all. On 10 November 2010 the People''s Daily put "geili" in a front-page headline. Web users were delighted to see the Communist Party newspaper use their word.'
+  ja: 先に広まったのは否定形だった。2010年5月、日本のギャグアニメ「ギャグマンガ日和」の中国語吹き替え版がネットに出回り、天竺に着いた孫悟空が「全然、給力じゃない」とぼやいた。同年11月10日には共産党機関紙「人民日報」が1面の見出しに「給力」を使い、ネット民を喜ばせた。
+usage:
+  en: Said of anything impressive, or with "bu" in front of anything that lets you down. People also made mock foreign versions, such as "gelivable", "ungelivable" and the French-looking "très guélile".
+  ja: すごいと思ったものに「給力」、期待外れのものに「不給力」と言う。英語風の「gelivable」「ungelivable」や、フランス語風の「très guélile」という造語も生まれた。
+sample: 给力！
+note:
+  en: The newspaper used the word in its older sense, "to empower". China's press regulator later banned coinages such as "geilivable" from publications.
+  ja: 人民日報の見出しは「力を与える」という元の意味だった。その後、中国の出版当局は「geilivable」のような造語を出版物で使うことを禁じた。
+sources:
+  - { title: "The rise of Net buzzword 'gelivable' - China.org.cn (2010)", url: "http://www.china.org.cn/china/2010-11/12/content_21327924.htm" }
+  - { title: "The secret language of the web - Global Times (2010)", url: "https://www.globaltimes.cn/content/600517.shtml" }
+  - { title: "From House Slaves to Banana People - Foreign Policy (2012)", url: "https://foreignpolicy.com/2012/07/19/from-house-slaves-to-banana-people/" }

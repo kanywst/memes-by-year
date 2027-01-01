@@ -1,0 +1,28 @@
+name: { en: "On the Internet, Nobody Knows You're a Dog", ja: インターネットでは誰もあなたが犬だとは知らない }
+year: 1993
+month: 7
+countries: [US]
+platform: Magazine
+kind: phrase
+labels: [internet-culture, animals, art-design]
+summary:
+  en: A cartoon of two dogs at a computer. One tells the other that nobody online can tell it is a dog.
+  ja: パソコンの前にいる2匹の犬を描いた一コマ漫画。1匹がもう1匹に、ネットでは誰も自分が犬だと気づかないと教えている。
+origin:
+  en: Peter Steiner drew it for The New Yorker, which printed it on July 5, 1993. It drew little attention at first. As more people got online, it became the magazine's most reprinted cartoon, and the original drawing sold for 175,000 dollars in 2023.
+  ja: ピーター・スタイナーの作品で、1993年7月5日発行の「ザ・ニューヨーカー」に載った。当初の反響は小さかったが、ネットの普及とともに同誌で最も多く転載された漫画になった。原画は2023年に17万5000ドルで落札された。
+usage:
+  en: People quote it when they talk about hiding who you are online, for fun or for fraud.
+  ja: ネットでは正体を隠せるという話で、面白がるときにも警告するときにも引用される。
+sample: |
+  On the Internet, nobody knows you're a dog.
+note:
+  en: Steiner says the cartoon was not really about the internet but about feeling like an impostor.
+  ja: スタイナー本人は、ネットの話というより、自分が偽者のように感じる気持ちを描いたものだと語っている。
+media:
+  - type: commons
+    file: "File:MPOTY 2014 Social media opens doors for meeting new people.jpg"
+    alt: { en: "A dog using a laptop, in a US military photo from 2014 that plays on the same idea", ja: ノートパソコンに向かう犬。同じ発想で2014年に作られた米軍の啓発写真 }
+sources:
+  - { title: "Fine Books & Collections: New Yorker's Most Reprinted Cartoon Sold for $175,000", url: "https://www.finebooksmagazine.com/fine-books-news/new-yorkers-most-reprinted-cartoon-sold-175000-become-worlds-most-valuable-single" }
+  - { title: "Wikipedia: On the Internet, nobody knows you're a dog", url: "https://en.wikipedia.org/wiki/On_the_Internet,_nobody_knows_you're_a_dog" }

@@ -1,0 +1,27 @@
+name: { en: Macarena, ja: 恋のマカレナ }
+year: 1996
+month: 8
+countries: [ES, US, INT]
+platform: Clubs and radio
+kind: dance
+labels: [music, nostalgia]
+summary:
+  en: A line of people put out their arms, touch their shoulders, head and hips in turn, then swing their hips and jump to face another way.
+  ja: 両腕を前に出し、肩、頭、腰に順に手を当て、最後に腰を振って向きを変えるダンス。列になって全員で踊る。
+origin:
+  en: The Spanish duo Los del Rio recorded the song in 1993. In 1995 the Bayside Boys of Miami added a beat and English words after clubgoers kept asking a DJ for it. That remix reached number 1 in the US in August 1996 and stayed there for 14 weeks while the dance spread around the world.
+  ja: スペインの2人組ロス・デル・リオが1993年に録音した曲。クラブで何度もリクエストされたことから、1995年にマイアミのベイサイド・ボーイズがビートと英語の歌詞を足した。このリミックスが1996年8月に全米1位となって14週続き、踊りも世界中に広まった。
+usage:
+  en: Play the song at a wedding, a school party or a stadium and people fall into line. Everyone over a certain age knows the steps.
+  ja: 結婚式や学校行事、スタジアムで曲が流れると、自然に列ができて踊り出す。一定以上の年齢の人なら、たいてい振りを覚えている。
+media:
+  - type: youtube
+    id: zWaymcVmJ-A
+    channel: LosDelRioVEVO
+    alt: { en: "The official video for the Bayside Boys remix", ja: ベイサイド・ボーイズ・リミックスの公式ミュージックビデオ }
+  - type: commons
+    file: "File:Los del Río.jpg"
+    alt: { en: "Los del Rio on stage in Madrid in 2009", ja: 2009年、マドリードの舞台に立つロス・デル・リオ }
+sources:
+  - { title: "MPR News: Macarena was number one 20 years ago", url: "https://www.mprnews.org/story/2016/10/04/macarena-number-one-20-years-ago" }
+  - { title: "Wikipedia: Macarena", url: "https://en.wikipedia.org/wiki/Macarena" }

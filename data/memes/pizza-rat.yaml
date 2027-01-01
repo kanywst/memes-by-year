@@ -1,0 +1,27 @@
+name: { en: Pizza Rat, ja: ピザ・ラット（ピザを運ぶネズミ） }
+year: 2015
+month: 9
+countries: [US]
+platform: YouTube
+kind: video
+labels: [animals, food, news]
+summary:
+  en: A 15-second video of a rat dragging a whole slice of pizza down the steps of a New York subway station.
+  ja: ニューヨークの地下鉄の階段で、ネズミが大きなピザを1切れ引きずって下りていく15秒の動画。
+origin:
+  en: The comedian Matt Little filmed it at the First Avenue station in Manhattan and put it on Instagram and YouTube on 21 September 2015. Within hours the hashtag was trending on Twitter, and two days later the clip had more than five million views.
+  ja: コメディアンのマット・リトルがマンハッタンの1番街駅で撮り、2015年9月21日にInstagramとYouTubeへ投稿した。数時間でTwitterのトレンドに入り、2日後には500万回以上再生されていた。
+usage:
+  en: Shared as a small portrait of life in New York, where even the rats eat pizza. People dressed as Pizza Rat that Halloween.
+  ja: 「ネズミまでピザを食べる」ニューヨークらしい光景として広まった。その年のハロウィーンにはピザ・ラットの仮装も登場した。
+note:
+  en: A performance artist called Zardulu later said she had staged the video. Little denies it.
+  ja: のちにパフォーマンスアーティストのザーデュルーが自分の仕込みだと主張したが、リトルは否定している。
+media:
+  - type: youtube
+    id: UPXUG8q4jKU
+    channel: Matt Little
+    alt: { en: "The original video", ja: "元の動画" }
+sources:
+  - { title: "WATCH: 'Pizza Rat' Drags Giant Slice Down Subway Steps - NBC New York (2015)", url: "https://www.nbcnewyork.com/news/local/pizza-rat-subway-new-york-city/1091761/" }
+  - { title: "Pizza Rat - Wikipedia", url: "https://en.wikipedia.org/wiki/Pizza_Rat" }

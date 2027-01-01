@@ -17,6 +17,11 @@ usage:
 note:
   en: Akhtar has said he enjoys the meme and that people thank him for making them smile.
   ja: アクタル本人はミームを楽しんでいて、「笑顔にしてくれてありがとう」とよく言われると話している。
+media:
+  - type: youtube
+    id: SoSyGyBuukI
+    channel: "Brut India"
+    alt: { en: "Brut India's video introducing the fan, Muhammad Sarim Akhtar", ja: "「がっかりファン」本人、ムハンマド・サリム・アクタルを紹介するBrut Indiaの動画" }
 sources:
   - { title: "Pakistan's 'disappointed fan' says fame still growing as viral meme enters museum - Arab News", url: "https://www.arabnews.pk/pakistan/pakistans-disappointed-fan-says-fame-still-growing-as-viral-meme-enters-museum-1911481" }
   - { title: "Disappointed Muhammad Sarim Akhtar - Know Your Meme", url: "https://knowyourmeme.com/memes/disappointed-muhammad-sarim-akhtar" }

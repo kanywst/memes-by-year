@@ -16,6 +16,11 @@ usage:
   ja: 嫌味を言ったあと、自分はただ見ているだけだという顔をするために貼る。最後はカエルとコップの絵だけで通じるようになった。
 sample: |
   But that's none of my business.
+media:
+  - type: youtube
+    id: MpgRfxoce9k
+    channel: "Framestore"
+    alt: { en: "The 2014 Lipton \"Be More Tea\" advert with Kermit, posted by Framestore, the studio that worked on it", ja: "元になった2014年のリプトンのCM「Be More Tea」。制作に参加したスタジオFramestoreが公開している" }
 sources:
   - { title: "Bustle: Kermit the Frog #ButThatsNoneofMyBusinessTho Memes (2014)", url: "http://www.bustle.com/articles/29201-kermit-the-frog-butthatsnoneofmybusinesstho-memes-are-annoyingly-taking-over-the-internet" }
   - { title: "Know Your Meme: But That's None of My Business", url: "https://knowyourmeme.com/memes/but-thats-none-of-my-business" }

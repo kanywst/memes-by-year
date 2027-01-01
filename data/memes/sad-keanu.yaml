@@ -17,6 +17,11 @@ usage:
 note:
   en: Reeves said on television in December 2021 that he was only eating and was hungry.
   ja: リーブスは2021年12月のテレビ番組で、ただ腹が減って食べていただけだと話した。
+media:
+  - type: youtube
+    id: rZM5Fb-9dto
+    channel: "The Late Show with Stephen Colbert"
+    alt: { en: "Keanu Reeves explains the photo on The Late Show with Stephen Colbert", ja: "『ザ・レイト・ショー・ウィズ・スティーヴン・コルベア』で写真の真相を話すキアヌ・リーブス" }
 sources:
   - { title: "W Magazine: Keanu Reeves on the Sad Keanu meme (2021)", url: "https://www.wmagazine.com/culture/keanu-reeves-sad-keanu-meme" }
   - { title: "Know Your Meme: Sad Keanu", url: "https://knowyourmeme.com/memes/sad-keanu" }

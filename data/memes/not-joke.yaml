@@ -1,0 +1,21 @@
+name: { en: "... Not!", ja: "〜、ノット！（Not!）" }
+year: 1992
+month: 2
+countries: [US]
+platform: TV and film
+kind: phrase
+labels: [slang, film-tv, reaction]
+summary:
+  en: Say something nice, wait a moment, then shout "Not!" to take it all back.
+  ja: まず褒めておいて、ひと呼吸おいてから「Not!（うそだよ）」と全部ひっくり返す言い方。
+origin:
+  en: The joke is older, but Wayne and Garth of Saturday Night Live made it famous, and their film "Wayne's World" opened on February 14, 1992. The linguist Pamela Munro had already heard it from UCLA students in 1988, and Steve Martin said it on the same show in 1978. The American Dialect Society named "Not!" its word of the year for 1992.
+  ja: 言い方そのものは古いが、有名にしたのは「サタデー・ナイト・ライブ」のウェインとガースで、2人の映画「ウェインズ・ワールド」は1992年2月14日に公開された。言語学者パメラ・マンローは1988年にUCLAの学生から採集しており、1978年には同じ番組でスティーヴ・マーティンも使っていた。アメリカ方言学会は1992年の「今年の言葉」に「Not!」を選んだ。
+usage:
+  en: You add it to the end of a sentence to show you meant the opposite. Its great days were the 1990s.
+  ja: 文の最後に付けて、本心は逆だと示す。全盛期は90年代だった。
+sample: |
+  Nice shirt... NOT!
+sources:
+  - { title: "The Seattle Times: Wayne And Garth Invented Teen Slang Expression (Not!)", url: "https://archive.seattletimes.com/archive/19920214/1475791/wayne-and-garth-invented-teen-slang-expression-not" }
+  - { title: "American Dialect Society: All of the Words of the Year, 1990 to Present", url: "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/" }

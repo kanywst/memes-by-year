@@ -1,0 +1,25 @@
+name: { en: "Diamond hands (GameStop, to the moon)", ja: ダイヤモンドハンド（ゲームストップ株騒動） }
+year: 2021
+month: 1
+countries: [US, INT]
+platform: Reddit
+kind: phrase
+labels: [slang, internet-culture, news]
+summary:
+  en: 'Slang for refusing to sell a share however wildly the price moves, often written as a diamond and two hands. The opposite is "paper hands".'
+  ja: 株価がどれだけ乱高下しても売らずに持ち続けること。ダイヤと手の絵文字で書くことが多い。すぐ売ってしまう人は「ペーパーハンド（紙の手）」と呼ばれる。
+origin:
+  en: It was the language of the Reddit forum r/wallstreetbets. In January 2021 its members piled into the shop chain GameStop, which hedge funds had bet against. The price went from 17 dollars at the start of the month to a high of 483 on 28 January, the day the app Robinhood stopped its users from buying. News sites printed glossaries, and Congress held a hearing on 18 February.
+  ja: Redditの掲示板「r/wallstreetbets」の仲間内の言葉だった。2021年1月、利用者たちが、ヘッジファンドの空売りの的だったゲーム販売店ゲームストップの株を一斉に買った。月初に17ドルだった株価は28日に483ドルの高値を付け、同じ日に取引アプリのロビンフッドが買い注文を止めた。報道各社が用語集を載せ、2月18日には米議会が公聴会を開いた。
+usage:
+  en: 'Posted with rocket emoji and "to the moon" to tell others to hold on.'
+  ja: ロケットの絵文字や「to the moon（月まで行くぞ）」と一緒に書き、仲間に「売るな」と呼びかける。
+sample: 💎🙌 🚀🚀🚀
+media:
+  - type: commons
+    file: "File:GameStop (14666287269).jpg"
+    alt: { en: "A GameStop shop in 2014", ja: "2014年のゲームストップの店舗" }
+sources:
+  - { title: "The GameStop Stock Market Saga Explainer Dictionary - The Ringer (2021)", url: "https://www.theringer.com/2021/01/28/national-affairs/game-stop-stock-market-saga-robinhood-wall-street-bets-reddit" }
+  - { title: "Factbox: Stonks in Washington - Reuters via WHBL (2021)", url: "https://whbl.com/2021/02/18/factbox-stonks-in-washington-deciphering-reddits-wallstreetbets-lingo/" }
+  - { title: "GameStop short squeeze - Wikipedia", url: "https://en.wikipedia.org/wiki/GameStop_short_squeeze" }

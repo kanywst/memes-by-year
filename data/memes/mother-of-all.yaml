@@ -1,0 +1,21 @@
+name: { en: "The Mother of All ...", ja: "マザー・オブ・オール〜" }
+year: 1991
+month: 1
+countries: [US, IQ]
+platform: TV and newspapers
+kind: phrase
+labels: [politics, news, slang]
+summary:
+  en: A ready-made phrase for the biggest or worst of its kind. You fill in the last word, as in "the mother of all traffic jams".
+  ja: 「史上最大の〜」「とんでもない〜」を表す決まり文句。最後の単語を入れ替えて「あらゆる渋滞の母」のように使う。
+origin:
+  en: Iraqi leaders warned in September 1990 that a war over Kuwait would be "the mother of all battles", and Saddam Hussein repeated it as the Gulf War began in January 1991. English speakers took up the pattern at once. The American Dialect Society chose "mother of all" as its word of the year for 1991.
+  ja: 1990年9月、イラク指導部はクウェートをめぐる戦争が「あらゆる戦いの母」になると警告し、サダム・フセインも1991年1月の湾岸戦争開戦時に同じ言葉を使った。英語圏ではすぐに言い回しだけが独り歩きし、アメリカ方言学会は1991年の「今年の言葉」に「mother of all」を選んだ。
+usage:
+  en: People use it to exaggerate, usually as a joke. It is also serious military slang, since a huge American bomb was nicknamed the "mother of all bombs".
+  ja: 大げさに言って笑わせるときに使うことが多い。のちにアメリカ軍の巨大爆弾が「すべての爆弾の母」と呼ばれるなど、真面目な場面にも残った。
+sample: |
+  the mother of all battles
+sources:
+  - { title: "American Dialect Society: All of the Words of the Year, 1990 to Present", url: "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/" }
+  - { title: "Wikipedia: Snowclone", url: "https://en.wikipedia.org/wiki/Snowclone" }

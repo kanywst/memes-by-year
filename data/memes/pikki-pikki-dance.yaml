@@ -15,6 +15,11 @@ origin:
 usage:
   en: Put your thumbs up at chest height and move the two hands up and down in turn to the beat, with no expression. People start from something ordinary, such as make-up or a phone, and go back to it when the dance ends.
   ja: 胸の前で両手の親指を立て、無表情のままビートに合わせて左右交互に上下させる。化粧やスマホなど普段の動作から急に踊り始め、終わると何事もなかったように戻る。
+media:
+  - type: youtube
+    id: ZcyWwUt_qUA
+    channel: "연합뉴스 Yonhapnews"
+    alt: { en: "Yonhap News report on the dance and the cheerleader Lee Ju-eun", ja: "ダンスとチアリーダーのイ・ジュウンを伝える聯合ニュースの映像" }
 sources:
   - { title: "The Korea Herald: Pikki Pikki dance goes global (23 September 2024)", url: "https://www.koreaherald.com/view.php?ud=20240923050655" }
   - { title: "Viet Nam News: South Korean cheerleader dance takes social media by storm (September 2024)", url: "https://vietnamnews.vn/world/1664089/pikki-pikki-dance-south-korean-cheerleader-dance-routine-takes-social-media-by-storm.html" }

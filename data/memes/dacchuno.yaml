@@ -1,0 +1,19 @@
+name: { en: "Dacchuno", ja: だっちゅーの }
+year: 1998
+countries: [JP]
+platform: TV
+kind: pose
+labels: [film-tv, celebrities]
+summary:
+  en: The closing line of a Japanese comedy duo. They lean forward, press their arms together and say "Dacchuno!", roughly "I'm telling you!"
+  ja: お笑いコンビ「パイレーツ」の決めぜりふ。前かがみになって両腕で胸を寄せるポーズを取りながら言う。「だと言っているの」を崩した言い方である。
+origin:
+  en: Haruka Nishimoto and Konomi Asada formed the duo Pirates in 1997 and became known on the Fuji TV show "Bokyabura Tengoku". Their jokes fell flat until the last line. In 1998 it was one of the three grand prize winners of the New Words and Buzzwords Awards, which said everyone from children to old people used it.
+  ja: 西本はるかと浅田好未が1997年にコンビを結成し、フジテレビの「ボキャブラ天国」で人気が出た。本人によると、ネタの途中はまったくウケず、最後のこの一言で笑いが起きたという。1998年の新語・流行語大賞で年間大賞の一つに選ばれ、老人から子供まで口にした流行語と評された。
+usage:
+  en: People struck the pose and said the line to get a laugh.
+  ja: ポーズをまねながら言って、笑いを取った。
+sample: だっちゅーの！
+sources:
+  - { title: "新語・流行語大賞 第15回 1998年 授賞語", url: "https://www.jiyu.co.jp/singo/index.php?eid=00015" }
+  - { title: "双葉社 THE CHANGE: 西本はるかインタビュー", url: "https://futabasha-change.com/articles/-/1898?page=2" }

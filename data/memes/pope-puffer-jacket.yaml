@@ -20,6 +20,11 @@ origin:
 usage:
   en: It is the standard example of the moment AI pictures became good enough to fool people who were not looking closely.
   ja: AI画像が「ぱっと見では見抜けない」水準に達した瞬間の例として、いまもよく引かれる。
+media:
+  - type: youtube
+    id: lZoNpSOAxps
+    channel: "KTLA 5"
+    alt: { en: "KTLA 5 report on the AI-made picture of the Pope in a white coat", ja: "白いコートを着た教皇のAI画像を伝えるテレビ局KTLA 5のニュース" }
 sources:
   - title: We Spoke To The Guy Who Created The Viral AI Image Of The Pope (BuzzFeed News)
     url: https://www.buzzfeednews.com/article/chrisstokelwalker/pope-puffy-jacket-ai-midjourney-image-creator-interview

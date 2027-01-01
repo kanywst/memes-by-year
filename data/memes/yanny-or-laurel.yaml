@@ -14,6 +14,11 @@ origin:
 usage:
   en: Play it to people near you and argue. Hearing one or the other depends on whether your ears and speakers favour high or low sounds.
   ja: 周りの人に聞かせて言い争う。高い音と低い音のどちらを強く拾うかで、聞こえ方が変わる。
+media:
+  - type: youtube
+    id: "7X_WvGAhMlQ"
+    channel: "Guardian News"
+    alt: { en: "The recording itself, posted by Guardian News: which name do you hear?", ja: "Guardian Newsが公開した実際の音声。どちらの名前に聞こえるか" }
 sources:
   - { title: "TIME: Meet the Voice Behind That Laurel (or Yanny) Clip (2018)", url: "https://time.com/5281287/jay-aubrey-jones-laurel-yanny-voice/" }
   - { title: "Wikipedia: Yanny or Laurel", url: "https://en.wikipedia.org/wiki/Yanny_or_Laurel" }

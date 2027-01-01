@@ -1,0 +1,22 @@
+name: { en: "Tuhao, let's be friends", ja: 土豪（トゥーハオ） }
+original: 土豪
+year: 2013
+month: 9
+countries: [CN]
+platform: Weibo
+kind: phrase
+labels: [slang, internet-culture]
+summary:
+  en: A mocking name for people with a lot of money and little taste. An old word for bullying landowners came back as a joke about China's new rich.
+  ja: 金はあるが趣味の悪い人をからかう言葉。もとは農民をいじめる地主を指したが、中国の新興富裕層をネタにする言葉としてよみがえった。
+origin:
+  en: 'Gamers were already using it for players who spent money carelessly. In 2013 a joke went around Weibo. A rich but unhappy young man asks a Zen master for advice, and the master replies "Tuhao, can we be friends?" In September the new gold iPhone 5s was nicknamed "tuhao gold", and by November an editor at the Oxford English Dictionary said the word might be added.'
+  ja: もともとゲームやアニメのファンが、金を惜しみなく使う人をこう呼んでいた。2013年、Weiboで小話が広まる。金持ちなのに幸せでない若者が禅師に相談すると、禅師が「土豪、友達になろう」と答えるというもの。9月に出た金色のiPhone 5sは「土豪金」と呼ばれ、11月にはオックスフォード英語辞典の編集者が収録の可能性に触れた。
+usage:
+  en: 'Said about gold cars, gold buildings and other loud luxury. Under a friend''s post about an expensive purchase, "Tuhao, let''s be friends" is half a joke and half envy.'
+  ja: 金ぴかの車や建物など、派手なぜいたくに対して言う。高い買い物を自慢する友人には、うらやましさ半分で「土豪、友達になろう」と返す。
+sample: 土豪，我们做朋友吧！
+sources:
+  - { title: "China has a word for its crass new rich - CNBC (2013)", url: "https://www.cnbc.com/2013/11/15/china-has-a-word-for-its-crass-new-rich.html" }
+  - { title: "'Tuhao' may become part of English glossary - China.org.cn (2013)", url: "http://www.china.org.cn/arts/2013-11/15/content_30606933.htm" }
+  - { title: "Tuhao - Wikipedia", url: "https://en.wikipedia.org/wiki/Tuhao" }

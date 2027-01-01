@@ -1,0 +1,19 @@
+name: { en: "Dango San Kyodai (Three Dumpling Brothers)", ja: だんご3兄弟 }
+year: 1999
+month: 3
+countries: [JP]
+platform: TV
+kind: character
+labels: [music, food]
+summary:
+  en: Three rice dumplings on a skewer who are brothers and sing a tango. All of Japan sang it, then renamed every group of three after it.
+  ja: 串に刺さった3つのだんごが兄弟という設定のタンゴ調の歌。日本中が歌い、3つ並んだものは何でも「○○3兄弟」と呼ばれた。
+origin:
+  en: Masahiko Sato wrote the words for the NHK children's show "Okaasan to Issho", which played it as its song of the month in January 1999. Up to 250 calls a day came in, and when the CD came out on March 3 about 2.5 million copies were shipped in three days. It made the top ten of that year's New Words and Buzzwords Awards.
+  ja: 佐藤雅彦が作詞し、NHK「おかあさんといっしょ」が1999年1月の歌として放送した。問い合わせは多い日で250本に達し、3月3日に発売されたCDの出荷は3日目で250万枚を超えた。同年の新語・流行語大賞でもトップテンに入った。
+usage:
+  en: People wrote joke lyrics such as "Overtime Three Brothers", shops sold "three brothers" goods, and three politicians were nicknamed the dumpling brothers of parliament.
+  ja: 「残業3兄弟」「談合3兄弟」といった替え歌が作られ、便乗商品も並んだ。国会では3人の国対委員長が「永田町のだんご3兄弟」と呼ばれた。
+sources:
+  - { title: "新語・流行語大賞 第16回 1999年 授賞語", url: "https://www.jiyu.co.jp/singo/index.php?eid=00016" }
+  - { title: "Wikipedia: だんご3兄弟", url: "https://ja.wikipedia.org/wiki/だんご3兄弟" }

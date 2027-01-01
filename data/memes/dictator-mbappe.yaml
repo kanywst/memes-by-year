@@ -18,6 +18,11 @@ usage:
 note:
   en: There is no evidence that he controlled any team. The joke is an exaggeration.
   ja: 実際にチームを支配していたという証拠はない。あくまで誇張したネタ。
+media:
+  - type: youtube
+    id: SamO94RUALI
+    channel: "Le Parisien"
+    alt: { en: "Le Parisien report on the kebab shop dispute between Mohamed Henni and Mbappé", ja: "モハメド・エニとエムバペのケバブ店をめぐる争いを伝えるル・パリジャンの映像" }
 sources:
   - { title: "Complex: IShowSpeed discovers the Mbappé 'Dictator' meme (2026)", url: "https://www.complex.com/sports/a/markelibert/ishowspeed-mbappe-dictator-meme-world-cup-2026" }
   - { title: "O Tempo: veja os memes que bombaram em 2026", url: "https://www.otempo.com.br/brasil/2026/12/22/67-mbappe-ditador-e-sabor-energetico-veja-os-memes-que-bombaram-em-2026" }

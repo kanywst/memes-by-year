@@ -1,0 +1,19 @@
+name: { en: "Dojo suru nara kane o kure (If you pity me, give me money)", ja: 同情するなら金をくれ }
+year: 1994
+countries: [JP]
+platform: TV
+kind: phrase
+labels: [film-tv, relationships]
+summary:
+  en: A poor little girl in a TV drama throws pity back in the adults' faces and asks for cash.
+  ja: ドラマの主人公である貧しい少女が、哀れむ大人に向かって言い放つせりふ。
+origin:
+  en: It comes from the Nippon TV drama "Ie Naki Ko" (Homeless Child) of 1994, with 12-year-old Yumi Adachi in the lead. The producer Atsushi Sato had once grumbled the same thing when people consoled him after his film studio went under, and the writer Shinji Nojima put it in the script. It was one of the grand prize winners in the 1994 New Words and Buzzwords Awards, and the last episode reached a 37.2 percent rating.
+  ja: 1994年の日本テレビのドラマ「家なき子」で、当時12歳の安達祐実が演じた少女のせりふ。プロデューサーの佐藤敦が、勤めていた映画会社の倒産時に慰められて漏らした愚痴が元で、それを聞いた野島伸司が脚本に取り入れた。1994年の新語・流行語大賞で年間大賞の一つに選ばれ、最終話の視聴率は37.2％に達した。
+usage:
+  en: People say it, half joking, when they get kind words but no real help.
+  ja: 口先だけで助けてくれない相手に、半分冗談で言い返すときに使う。
+sample: 同情するなら金をくれ！
+sources:
+  - { title: "新語・流行語大賞 第11回 1994年 授賞語", url: "https://www.jiyu.co.jp/singo/index.php?eid=00011" }
+  - { title: "Wikipedia: 家なき子 (1994年のテレビドラマ)", url: "https://ja.wikipedia.org/wiki/家なき子_(1994年のテレビドラマ)" }

@@ -1,0 +1,26 @@
+name: { en: "Uiri! (Kim Bo-sung)", ja: ウィリ！（義理、キム・ボソン） }
+original: 의리
+year: 2014
+month: 5
+countries: [KR]
+platform: YouTube
+kind: phrase
+labels: [advertising, celebrities, absurd]
+summary:
+  en: The Korean actor Kim Bo-sung shouts "uiri!", which means loyalty, in every situation. In 2014 people began forcing the sound into every word they could.
+  ja: 韓国の俳優キム・ボソンが、何かにつけて「ウィリ（義理）！」と叫ぶ持ちネタ。2014年、あらゆる単語に「ウリ」の音をねじ込む言葉遊びになって流行した。
+origin:
+  en: Kim had been shouting the word for about 20 years. An April 2014 advert for the cosmetics brand Innisfree used it, and on 7 May the drinks maker Paldo released an advert for its sweet rice drink in which nearly every word ends in "euri". It reached about 2.85 million YouTube views in a month, and sales of the drink at the GS25 chain rose 65% on the year before.
+  ja: キム・ボソンは20年ほど前からこの言葉を叫んでいた。2014年4月に化粧品ブランド、イニスフリーの広告が取り上げ、5月7日には飲料メーカーのパルドが、ほぼすべての単語を「ウリ」で終わらせる甘酒風飲料「シッケ」の広告を公開した。YouTubeで1か月に約285万回再生され、コンビニGS25での売り上げは前年より65%伸びた。
+usage:
+  en: Swap part of any word for "euri", as in "Ameurikano" for an Americano. The habit got its own name, "euri style".
+  ja: 「アメリカーノ」を「アメウリカノ」にするなど、単語の一部を「ウリ」に置き換える。この話し方には「ウリ体」という名前まで付いた。
+sample: 아메으리카노
+media:
+  - type: youtube
+    id: o5wBnUpV_xU
+    channel: 팔도 공식 채널
+    alt: { en: "Paldo's 2014 advert for its rice drink, with Kim Bo-sung", ja: "キム・ボソンが出演した2014年のシッケの広告（パルド公式）" }
+sources:
+  - { title: "김보성 '의리'컨셉…광고효과도 '으리으리' - SBS 뉴스 (2014)", url: "https://news.sbs.co.kr/news/endPage.do?newsId=N1002422783" }
+  - { title: "\"의리!\" 김보성, 왜 뜰까 - 이투데이 (2014)", url: "https://www.etoday.co.kr/news/view/928241" }

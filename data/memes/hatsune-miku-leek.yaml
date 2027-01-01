@@ -20,6 +20,11 @@ origin:
 usage:
   en: Artists give Miku a leek to hold, in fan art and in official goods. A 2023 Pokémon collaboration drew her with Farfetch'd, the duck that carries one.
   ja: ミクを描くときにネギを持たせるのが定番になった。2023年のポケモンとのコラボでは、ネギを持つカモネギと一緒に描かれた。
+media:
+  - type: youtube
+    id: z5Ub37hEQFo
+    channel: "Release - Topic"
+    alt: { en: "Official audio of \"Ievan Polkka\" sung by Hatsune Miku", ja: "初音ミクが歌う「Ievan Polkka」の公式音源" }
 sources:
   - title: なぜ「初音ミク」はネギを手にしたのか？ - J-CASTニュース
     url: https://www.j-cast.com/2023/09/04468207.html?p=all

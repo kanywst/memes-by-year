@@ -1,0 +1,25 @@
+name: { en: Old Spice Guy, ja: オールドスパイスの男 }
+year: 2010
+month: 2
+countries: [US]
+platform: YouTube
+kind: video
+labels: [advertising, absurd]
+summary:
+  en: A body wash advert in which a shirtless man talks fast, never looks away from the camera, and moves from a bathroom to a boat to a horse in one take.
+  ja: ボディソープのCM。上半身裸の男がカメラを見つめたまま早口でしゃべり続け、浴室から船の上、そして馬の上へとワンカットで移っていく。
+origin:
+  en: 'The agency Wieden+Kennedy made "The Man Your Man Could Smell Like" for Old Spice, with the former football player Isaiah Mustafa. It went online on 4 February 2010 and passed 11 million views by the end of June. In mid-July videos from the series held eight of the eleven top places on YouTube.'
+  ja: 広告会社ワイデン+ケネディがオールドスパイスのために作ったCM「The Man Your Man Could Smell Like」。主演は元アメフト選手のアイザイア・ムスタファ。2010年2月4日にネットで公開され、6月末までに1100万回以上再生された。7月中旬にはYouTubeの人気動画上位11本のうち8本をこのシリーズが占めた。
+usage:
+  en: 'People copied the monologue and its last line, "I''m on a horse". In October 2010 Sesame Street had Grover play the part, and he ended up on a cow.'
+  ja: 早口の語りと最後の決め台詞「I'm on a horse（私は馬に乗っている）」がまねされた。2010年10月には「セサミストリート」のグローバーが演じ、馬ではなく牛に乗ってしまった。
+sample: I'm on a horse.
+media:
+  - type: youtube
+    id: owGykVbfgUE
+    channel: Old Spice
+    alt: { en: "The original 2010 advert", ja: "2010年の最初のCM" }
+sources:
+  - { title: "AP via NBC News: Old Spice's new ad (June 30, 2010)", url: "https://www.nbcnews.com/id/wbna38016276" }
+  - { title: "The Man Your Man Could Smell Like - Wikipedia", url: "https://en.wikipedia.org/wiki/The_Man_Your_Man_Could_Smell_Like" }

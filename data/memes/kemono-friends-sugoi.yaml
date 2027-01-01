@@ -24,6 +24,11 @@ sample: すごーい！ 君は○○が得意なフレンズなんだね！
 note:
   en: According to Netlab, the full sentence is a fan creation and is not spoken in the show.
   ja: ねとらぼの記事によると、「あなたは○○なフレンズなんだね」という台詞は作中にはなく、ファンの間で生まれた。
+media:
+  - type: youtube
+    id: xkMdLcB_vNU
+    channel: "けものフレンズプロジェクト公式"
+    alt: { en: "Theme song of the TV anime Kemono Friends, on the project's official channel", ja: "TVアニメ『けものフレンズ』の主題歌「ようこそジャパリパークへ」（公式チャンネル）" }
 sources:
   - title: 「けものフレンズ」の怖さと心地よさ - ねとらぼ
     url: https://nlab.itmedia.co.jp/nl/articles/1702/10/news060.html

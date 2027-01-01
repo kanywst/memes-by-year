@@ -1,0 +1,23 @@
+name: { en: Gritty, ja: グリッティ }
+year: 2018
+month: 9
+countries: [US]
+platform: Twitter
+kind: character
+labels: [sports, politics, absurd]
+summary:
+  en: The mascot of the Philadelphia Flyers ice hockey team, a huge orange creature with wild eyes. People were horrified for about a day, and then they loved him.
+  ja: アイスホッケーチーム、フィラデルフィア・フライヤーズのマスコット。目玉の飛び出たオレンジ色の巨大な毛むくじゃらで、最初は怖がられたが、すぐに愛された。
+origin:
+  en: The Flyers introduced Gritty on 24 September 2018. Many people were bewildered or frightened, and The Guardian called him an "acid trip" of a mascot. Within days he had more Twitter followers than any other mascot in the league. About a week after his debut he was on a banner at a protest against Donald Trump in Philadelphia.
+  ja: 2018年9月24日にお披露目された。困惑や恐怖の声が多く、ガーディアン紙は「幻覚のような」マスコットと評した。それでも数日でリーグのどのマスコットよりも多くのTwitterフォロワーを集めた。約1週間後には、フィラデルフィアで開かれたトランプ大統領への抗議デモの横断幕に描かれた。
+usage:
+  en: Used as a picture of cheerful chaos. Left-wing memes also made him a comrade against fascism, and in the 2020 election he stood for Philadelphia beating Trump.
+  ja: 陽気でめちゃくちゃなものの象徴として使われる。左派のミームでは反ファシズムの同志として描かれ、2020年の大統領選ではトランプを倒すフィラデルフィアの化身になった。
+media:
+  - type: commons
+    file: "File:2019-01-24 Gritty Philadelphia Flyers at All Star Game (cropped).jpeg"
+    alt: { en: "Gritty lying on his side on the rink floor at the 2019 All-Star event", ja: "2019年のオールスターの会場で、床に寝そべるグリッティ" }
+sources:
+  - { title: "Gritty petition - Billy Penn (2020)", url: "https://billypenn.com/2020/12/23/gritty-petition-essential-covid-flyers-health-department-philadelphia/" }
+  - { title: "Gritty (mascot) - Wikipedia", url: "https://en.wikipedia.org/wiki/Gritty_(mascot)" }

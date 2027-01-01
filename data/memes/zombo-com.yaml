@@ -1,0 +1,24 @@
+name: { en: Zombo.com, ja: Zombo.com }
+year: 1999
+month: 10
+countries: [US]
+platform: Website
+kind: sound
+labels: [internet-culture, absurd, tech]
+summary:
+  en: A web page with spinning coloured dots and a deep voice that welcomes you to Zombo.com, where you can do anything. There is nothing to do.
+  ja: 色とりどりの丸が回り、低い声が「Zombo.comへようこそ、ここでは何でもできる」と語り続けるだけのサイト。実際にできることは何もない。
+origin:
+  en: Joshua Levine registered the name on October 10, 1999. The page made fun of the long animated intros that websites of the time put in front of their content. It stayed up for more than 26 years, until the domain was sold in February 2026.
+  ja: ジョシュア・レヴィンが1999年10月10日にドメインを登録した。当時のサイトが本題の前に見せていた、長いアニメーションのイントロを茶化したものである。2026年2月にドメインが売却されるまで、26年以上続いた。
+usage:
+  en: Send someone the link without a word, or quote the voice when something promises everything and does nothing.
+  ja: 何も言わずにリンクを送りつける。大げさにうたうだけで中身のないものを見て、この声を引用することもある。
+sample: |
+  The only limit is yourself.
+note:
+  en: The address now shows a different page by a new owner.
+  ja: 現在このアドレスには、新しい所有者による別のページが置かれている。
+sources:
+  - { title: "ABC News / PC World: the most useless websites", url: "https://abcnews.com/Technology/PCWorld/story?id=5934184" }
+  - { title: "Wikipedia: Zombo.com", url: "https://en.wikipedia.org/wiki/Zombo.com" }

@@ -1,0 +1,25 @@
+name: { en: "Got Milk?", ja: "Got Milk?（牛乳ある？）" }
+year: 1993
+month: 10
+countries: [US]
+platform: TV
+kind: phrase
+labels: [advertising, food]
+summary:
+  en: A two-word milk advert. Americans swapped "milk" for anything they could think of and put it on shirts, signs and bumper stickers.
+  ja: たった2語の牛乳の広告コピー。アメリカ人は「牛乳」の部分を好きな言葉に入れ替え、Tシャツや看板、車のステッカーにした。
+origin:
+  en: The agency Goodby, Silverstein & Partners made it for California's milk processors. The first TV ad, in October 1993, showed a history fan with a mouth full of peanut butter who cannot say "Aaron Burr" on a radio quiz because he is out of milk. It won best in show at the 1994 Clio Awards.
+  ja: 広告会社グッドビー・シルバースタインが、カリフォルニア州の牛乳加工業者の団体のために作った。1993年10月の最初のCMでは、口いっぱいにピーナッツバターを頬張った歴史好きの男が、牛乳を切らしていたせいでラジオのクイズに「アーロン・バー」と答えられない。1994年にはクリオ賞の最高賞を受けた。
+usage:
+  en: Write "Got ...?" with your own word, in the same plain white type, to sell something or make a joke.
+  ja: 同じ素朴な書体で「Got 〜?」と書き、自分の言葉を入れて宣伝や冗談にする。
+sample: |
+  got milk?
+media:
+  - type: commons
+    file: "File:Got Milk ^ Barn - panoramio.jpg"
+    alt: { en: "The slogan painted on a barn in Wisconsin", ja: ウィスコンシン州の納屋に描かれたコピー }
+sources:
+  - { title: "Advertising Educational Foundation: Got Milk? case history", url: "https://aef.com/classroom-resources/case-histories/got-milk/" }
+  - { title: "Wikipedia: Got Milk?", url: "https://en.wikipedia.org/wiki/Got_Milk%3F" }

@@ -1,0 +1,28 @@
+name: { en: Grunge Speak, ja: グランジ語（グランジ・スピーク） }
+year: 1992
+month: 11
+countries: [US]
+platform: Newspaper
+kind: phrase
+labels: [hoax-legend, music, slang]
+summary:
+  en: A list of slang supposedly used by Seattle rock fans, printed in The New York Times. A record company worker had made it all up on the phone.
+  ja: シアトルのロック好きが使う若者言葉として、ニューヨーク・タイムズが載せた用語集。実はレコード会社で働いていた女性が電話口で思いついた、でたらめだった。
+origin:
+  en: Reporter Rick Marin asked the label Sub Pop for grunge slang and was sent to Megan Jasper, who was 25. She invented words on the spot, and the paper printed them on November 15, 1992. A few months later the magazine The Baffler exposed the joke.
+  ja: 記者のリック・マリンがレーベル「サブ・ポップ」にグランジの俗語を尋ね、当時25歳のメーガン・ジャスパーを紹介された。彼女はその場で言葉をでっち上げ、同紙は1992年11月15日にそのまま掲載した。数か月後、雑誌「ザ・バッフラー」がいたずらだと暴いた。
+usage:
+  en: The band Mudhoney used the fake words in interviews with a straight face, and a Seattle label sold "Lexicon of Grunge" T-shirts. The words are still printed on clothes, and writers bring the story up when reporters fall for a made-up trend.
+  ja: バンドのマッドハニーはインタビューで真顔で偽の俗語を使い、地元レーベルは用語集のTシャツを売った。でたらめの言葉は今も服に刷られ、メディアが作り話の流行にだまされた例として語られる。
+sample: |
+  swingin' on the flippity-flop: hanging out
+  cob nobbler: loser
+  wack slacks: old ripped jeans
+media:
+  - type: commons
+    file: "File:Annieandmegan.jpg"
+    alt: { en: "Megan Jasper (right), who invented the words", ja: 言葉をでっち上げたメーガン・ジャスパー（右） }
+sources:
+  - { title: "Museum of Hoaxes: Grunge Speak", url: "https://hoaxes.org/archive/permalink/grunge_speak" }
+  - { title: "Ultimate Classic Rock: How a Record Store Clerk's Fake Grunge Slang Became Real", url: "https://ultimateclassicrock.com/grunge-slang-new-york-times/" }
+  - { title: "Mental Floss: 'Wack Slacks': When the Media Fell for a Grunge Slang Hoax", url: "https://www.mentalfloss.com/language/slang/great-grunge-slang-hoax-1990s" }

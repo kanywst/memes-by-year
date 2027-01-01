@@ -1,0 +1,22 @@
+name: { en: Potato Salad Kickstarter, ja: ポテトサラダのクラウドファンディング }
+year: 2014
+month: 7
+countries: [US]
+platform: Kickstarter
+kind: event
+labels: [food, absurd, internet-culture]
+summary:
+  en: A man asked the internet for 10 dollars so that he could make his first potato salad. He got 55,492 dollars.
+  ja: 「初めてポテトサラダを作りたいので10ドルください」とネットで募った男性のもとに、5万5492ドルが集まった。
+origin:
+  en: Zack "Danger" Brown of Columbus, Ohio opened the Kickstarter page on 3 July 2014 and expected 60 dollars at most. A Reddit post on 7 July sent crowds to it. When it closed on 2 August it had 6,911 backers in 74 countries and more than four million views, the fourth most of any project on the site at the time.
+  ja: 2014年7月3日、オハイオ州コロンバスのザック・“デンジャー”・ブラウンがKickstarterに載せた。本人はせいぜい60ドルと思っていたが、7月7日にRedditで紹介されて人が押し寄せた。8月2日の締め切りまでに74か国の6911人が出資し、ページの閲覧は400万回を超えた。当時のKickstarterで歴代4位の多さだった。
+usage:
+  en: Brought up whenever a silly idea raises real money, or as proof that the internet will pay for a good joke. Brown promised to say each backer's name aloud while he made the salad.
+  ja: くだらない企画に大金が集まったときに引き合いに出される。「ネットは面白い冗談に金を払う」という例でもある。ブラウンは、出資者全員の名前を読み上げながらサラダを作ると約束した。
+note:
+  en: Brown said he would give much of the money to a fund against hunger and homelessness in central Ohio.
+  ja: ブラウンは、集まった金の多くをオハイオ州中部の飢餓とホームレス問題に取り組む基金に寄付すると話した。
+sources:
+  - { title: "Kickstarter Serves Up Potato Salad By The Numbers - TechCrunch (2014)", url: "https://techcrunch.com/2014/08/05/kickstarter-serves-up-potato-salad-by-the-numbers/" }
+  - { title: "Potato salad Kickstarter project closes with over US$55,000 in funding - Silicon Republic (2014)", url: "https://www.siliconrepublic.com/start-ups/potato-salad-kickstarter-project-closes-with-over-us55000-in-funding" }

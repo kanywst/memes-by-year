@@ -21,6 +21,11 @@ usage:
   ja: しんどい状況を書き、「でも自分はただのチルガイなので」と締める。冗談でもあり、心構えでもある。
 sample: |
   I'm just a chill guy.
+media:
+  - type: youtube
+    id: AcBBq5N4tcs
+    channel: "CBC Kids News"
+    alt: { en: "CBC Kids News report on the artist's legal action over Chill Guy", ja: "チル・ガイの作者が法的措置に出たことを伝えるCBC Kids Newsの映像" }
 sources:
   - title: Chill guy (Wikipedia)
     url: https://en.wikipedia.org/wiki/Chill_guy

@@ -1,0 +1,24 @@
+name: { en: "No Soup for You!", ja: "ノー・スープ・フォー・ユー！（おまえに出すスープはない！）" }
+year: 1995
+month: 11
+countries: [US]
+platform: TV
+kind: phrase
+labels: [film-tv, food]
+summary:
+  en: A strict soup seller shouts this at any customer who breaks his ordering rules. People now say it to refuse someone anything.
+  ja: 注文の作法を守らない客を、気難しいスープ屋の店主が追い返すせりふ。今では何かを断るときの決まり文句になっている。
+origin:
+  en: It comes from an episode of the sitcom "Seinfeld" shown on November 2, 1995, with Larry Thomas as the seller. The character was based on Al Yeganeh, who ran a soup stand in Manhattan with long lines and posted rules. The episode made the stand famous.
+  ja: 1995年11月2日放送のコメディドラマ「となりのサインフェルド」の一話が元ネタで、店主はラリー・トーマスが演じた。モデルは、マンハッタンで行列と細かい決まりで知られるスープ屋を営んでいたアル・イェガネーで、放送後に店は一躍有名になった。
+usage:
+  en: Swap "soup" for whatever you are refusing, and say it in the same stern voice.
+  ja: 「スープ」を断りたいものに入れ替え、同じ厳しい口調で言う。
+sample: |
+  No soup for you!
+note:
+  en: Yeganeh has said the show was unfair to him, and he objects to the episode's nickname for him, "the Soup Nazi".
+  ja: イェガネー本人は番組の描き方を不当だと批判し、作中のあだ名「スープ・ナチ」にも抗議している。
+sources:
+  - { title: "CBS News: Original \"Soup Nazi\" Store Back in Business", url: "https://www.cbsnews.com/news/original-soup-nazi-store-back-in-business/" }
+  - { title: "Wikipedia: The Soup Nazi", url: "https://en.wikipedia.org/wiki/The_Soup_Nazi" }

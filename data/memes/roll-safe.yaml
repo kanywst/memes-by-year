@@ -16,6 +16,11 @@ usage:
   ja: 理屈は通っているが何の役にも立たない助言を書く。「Yしなければ、Xにはならない」という形が定番。
 sample: |
   You can't be broke if you don't check your bank account.
+media:
+  - type: youtube
+    id: "8vgLZRcVyHk"
+    channel: "BuzzFeed UK"
+    alt: { en: "BuzzFeed UK video about how Roll Safe became a meme", ja: "ロール・セーフがミームになったいきさつを扱うBuzzFeed UKの動画" }
 sources:
   - { title: "The Daily Dot: Roll Safe is the new Salt Bae (2017)", url: "https://www.dailydot.com/unclick/rollsafe-rs-petty-brains-black-twitter-meme/" }
   - { title: "Wikipedia: Roll Safe", url: "https://en.wikipedia.org/wiki/Roll_Safe" }

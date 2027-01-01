@@ -17,6 +17,11 @@ usage:
 note:
   en: Scanlon has spoken to the press about it with good humour.
   ja: スキャンロン本人は取材に応じ、面白がっている。
+media:
+  - type: youtube
+    id: "0J0A8dLdSZQ"
+    channel: "The Kelly Clarkson Show"
+    alt: { en: "Drew Scanlon, the man in the clip, on The Kelly Clarkson Show", ja: "まばたきの本人ドリュー・スキャンロンを取り上げた『ザ・ケリー・クラークソン・ショー』" }
 sources:
   - { title: "Kotaku: The Man Behind Blinking White Guy Is Just Happy To Be Here (2017)", url: "https://kotaku.com/the-man-behind-blinking-white-guy-is-just-happy-to-be-h-1792692206" }
   - { title: "Know Your Meme: Blinking White Guy", url: "https://knowyourmeme.com/memes/blinking-white-guy" }

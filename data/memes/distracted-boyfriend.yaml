@@ -17,6 +17,11 @@ usage:
 note:
   en: In 2018 Sweden's advertising watchdog called a job advert based on the picture sexist.
   ja: 2018年、この写真を使ったスウェーデンの求人広告が、同国の広告審査機関に性差別的だと判断された。
+media:
+  - type: youtube
+    id: evU2Hbs9JJM
+    channel: "Charlie Chaplin"
+    alt: { en: "Scene from Charlie Chaplin's 1922 film Pay Day, which his official channel calls \"the original distracted boyfriend\"", ja: "チャップリンの映画『給料日』（1922年）の一場面。公式チャンネルは「元祖よそ見する彼氏」と呼んでいる" }
 sources:
   - { title: "HuffPost: The Story Behind The Stock Photo That Launched A Thousand Jokes (2017)", url: "https://www.huffpost.com/entry/distracted-boyfriend-disloyal-man-wandering-eyes-meme_n_59a05626e4b05710aa5bf381" }
   - { title: "Wikipedia: Distracted boyfriend", url: "https://en.wikipedia.org/wiki/Distracted_boyfriend" }

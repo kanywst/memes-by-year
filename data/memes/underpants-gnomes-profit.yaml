@@ -1,0 +1,29 @@
+name: { en: "??? Profit! (Underpants Gnomes)", ja: "???→利益！（パンツを集める小人）" }
+year: 1998
+month: 12
+countries: [US]
+platform: TV
+kind: phrase
+labels: [film-tv, work-school, internet-culture]
+summary:
+  en: "A three-step plan with a hole in the middle: collect underpants, something, profit. It is used to mock plans that skip the hard part."
+  ja: 「パンツを集める→？→利益」という、真ん中が抜けた3段階の計画。肝心なところを考えていない計画をからかうのに使う。
+origin:
+  en: It comes from the South Park episode "Gnomes", shown on December 16, 1998. Gnomes who steal underpants explain their business plan on a chart, and none of them knows what step two is. It spread on forums as a list ending in "???" and "Profit!", and business writers used it about dot-com companies.
+  ja: 1998年12月16日放送の「サウスパーク」の一話「Gnomes」が元ネタ。パンツを盗む小人たちが図を使って事業計画を説明するが、第2段階が何なのか誰も知らない。最後を「???」「Profit!」で締める箇条書きが掲示板で広まり、経済記者もネットバブル期の企業を評するのに使った。
+usage:
+  en: Write a list of steps, put question marks before the end and finish with "Profit!"
+  ja: 手順を箇条書きにし、最後の手前を「???」にして「Profit!」で終える。
+sample: |
+  1. Collect underpants
+  2. ???
+  3. Profit!
+media:
+  - type: youtube
+    id: a5ih_TQWqCA
+    channel: South Park Studios
+    alt: { en: "The gnomes explain their plan, from the original episode", ja: 小人たちが計画を説明する本編の場面 }
+sources:
+  - { title: "Meme.com: ???? PROFIT!!!!", url: "https://meme.com/memes/profit" }
+  - { title: "explain xkcd: 490, Morning Routine", url: "https://www.explainxkcd.com/wiki/index.php/490:_Morning_Routine" }
+  - { title: "Wikipedia: Gnomes (South Park)", url: "https://en.wikipedia.org/wiki/Gnomes_(South_Park)" }

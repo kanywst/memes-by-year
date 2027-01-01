@@ -19,6 +19,11 @@ origin:
 usage:
   en: People enjoyed the misheard lines more than the real ones. The song topped the year's ringtone rankings, and the boy band SMAP danced to it on TV.
   ja: 本来の歌詞より空耳のほうを楽しんだ。着うたの年間ランキングで1位になり、SMAPもテレビ番組でパラパラを踊った。
+media:
+  - type: youtube
+    id: m-MW3k_BmRk
+    channel: "avex"
+    alt: { en: "avex's 2018 live-action short that acts out the misheard Japanese lyrics", ja: "空耳歌詞を実写で演じた、avexによる2018年のショート動画" }
 sources:
   - title: 「のまネコ」は「モナー」？ ネットで騒動に - ITmedia NEWS
     url: https://www.itmedia.co.jp/news/articles/0509/09/news088.html

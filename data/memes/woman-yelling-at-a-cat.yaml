@@ -17,6 +17,11 @@ usage:
 note:
   en: The TV scene was a painful quarrel about Armstrong's late husband. In October 2019 she wrote that it was OK to laugh at the pictures.
   ja: 元の場面は、亡くなった夫をめぐるつらい口論だった。アームストロングは2019年10月、この画像で笑っても構わないと自ら書いている。
+media:
+  - type: youtube
+    id: "4eJ8SpdW9BY"
+    channel: "E! Insider"
+    alt: { en: "Taylor Armstrong, the woman in the picture, talks about the cat meme with E!", ja: "画像の女性テイラー・アームストロングが、猫のミームについてE!に語る映像" }
 sources:
   - { title: "TIME: Smudge the Cat Is the Real Star of the Woman Yelling at a Cat Meme (2019)", url: "https://time.com/5762380/woman-yelling-at-cat-meme/" }
   - { title: "Wikipedia: Woman yelling at a cat", url: "https://en.wikipedia.org/wiki/Woman_yelling_at_a_cat" }

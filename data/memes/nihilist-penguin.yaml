@@ -23,6 +23,11 @@ usage:
 note:
   en: The White House posted an AI picture of Donald Trump with a penguin in Greenland. It was mocked, since no penguins live there.
   ja: ホワイトハウスは、トランプ大統領がグリーンランドでペンギンと歩くAI画像を投稿した。現地にペンギンはいないため、笑いものになった。
+media:
+  - type: youtube
+    id: Moq7vhP5jnc
+    channel: "The Bridge Chronicle"
+    alt: { en: "The Bridge Chronicle, an Indian news site, explains why the penguin clip spread", ja: "ペンギンの映像が広まった理由を解説するインドのニュースサイトThe Bridge Chronicleの動画" }
 sources:
   - title: "Viral 'nihilist penguin' meme: Trump joins trend with cryptic Greenland post (Gulf News)"
     url: https://gulfnews.com/world/americas/viral-nihilist-penguin-meme-trump-joins-trend-with-cryptic-greenland-post-1.500419353

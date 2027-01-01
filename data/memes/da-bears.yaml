@@ -1,0 +1,21 @@
+name: { en: Da Bears, ja: "ダ・ベアーズ（Da Bears）" }
+year: 1991
+month: 1
+countries: [US]
+platform: TV and radio
+kind: phrase
+labels: [sports, film-tv]
+summary:
+  en: The name of the Chicago Bears football team in a thick Chicago accent. It comes from a comedy sketch about fans who think their team cannot lose.
+  ja: アメリカンフットボールのシカゴ・ベアーズを、きついシカゴなまりで呼んだもの。自分のチームは絶対に負けないと信じるファンを描いたコントから広まった。
+origin:
+  en: Robert Smigel wrote the "Superfans" sketch for Saturday Night Live, which aired it on January 12, 1991. Chicago radio host Jonathon Brandmeier kept replaying the line, and soon the whole city was saying it. George Wendt joined the cast of fans in May, and the group later appeared at real games and in commercials.
+  ja: ロバート・スミゲルが書いたコント「スーパーファンズ」が、1991年1月12日の「サタデー・ナイト・ライブ」で放送された。シカゴのラジオ司会者ジョナサン・ブランドマイヤーがこのせりふを何度も流し、街中の口ぐせになった。5月からはジョージ・ウェントも加わり、一行は本物の試合会場やCMにも登場した。
+usage:
+  en: Fans shout it as a cheer. "Da" goes in front of other things from Chicago too. In 2025 "Da Pope" shirts appeared when Chicago-born Leo XIV was elected.
+  ja: 応援の掛け声として叫ぶ。シカゴのものなら何にでも「Da」を付けてよく、2025年にシカゴ出身のレオ14世が教皇に選ばれると「Da Pope」のTシャツが出回った。
+sample: |
+  Da Bears.
+sources:
+  - { title: "The Ringer: Da Story of Da Bears", url: "https://www.theringer.com/2018/09/27/tv/da-bears-saturday-night-live-george-wendt-robert-smigel" }
+  - { title: "Wikipedia: Bill Swerski's Superfans", url: "https://en.wikipedia.org/wiki/Bill_Swerski's_Superfans" }

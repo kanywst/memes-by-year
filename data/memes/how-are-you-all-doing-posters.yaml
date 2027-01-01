@@ -1,0 +1,29 @@
+name: { en: "How are you all doing? (Annyeongdeul hasimnikka)", ja: アンニョンドゥル ハシムニッカ（皆さん、お元気ですか） }
+original: 안녕들 하십니까
+year: 2013
+month: 12
+countries: [KR]
+platform: Facebook
+kind: format
+labels: [politics, work-school]
+summary:
+  en: 'A handwritten poster at a Korean university asked "How are you all doing?" and listed the country''s troubles. Thousands shared it, and people all over the country wrote replies that began "I am not doing well".'
+  ja: 韓国の大学に貼られた手書きの壁新聞。社会の問題を並べて「皆さん、お元気ですか」と問いかけた。写真がネットで広まり、「元気ではありません」と答える壁新聞が全国に貼られた。
+origin:
+  en: Ju Hyun-u, a business student, put it up at Korea University in Seoul on 10 December 2013. He wrote about rail workers removed from their jobs in a strike against privatisation and about a villager who killed himself over power line towers. Within days replies hung at dozens of universities, and the Facebook page passed 180,000 likes by 15 December. High school pupils, office workers and housewives wrote their own.
+  ja: 2013年12月10日、高麗大学で経営学を学ぶチュ・ヒョヌが貼り出した。民営化に反対してストをした鉄道労働者の大量の職位解除や、送電塔の建設に抗議した住民の自殺に触れていた。数日で全国の数十の大学に返事の壁新聞が貼られ、Facebookページの「いいね」は12月15日に18万を超えた。高校生や会社員、主婦も自分で書いて貼った。
+usage:
+  en: Write your own poster by hand, sign it, say why you are not fine, and share a photo of it. The everyday greeting became a way to ask whether people could really stay silent.
+  ja: 手書きで「元気でいられない理由」を書き、名前を添えて貼り、写真をネットに載せる。ふだんの挨拶が「黙っていて平気なのか」という問いかけになった。
+sample: 안녕들 하십니까?
+media:
+  - type: commons
+    file: "File:Cantbeokay seoul city hall plaza 2.jpg"
+    alt: { en: "Handwritten posters and yellow notes on a board at Seoul Plaza in December 2013", ja: "2013年12月、ソウル広場の掲示板に貼られた手書きの壁新聞と黄色いメモ" }
+  - type: commons
+    file: "File:Cantbeokay one-woman protest.jpg"
+    alt: { en: "A person holding a handwritten poster in a station in December 2013", ja: "2013年12月、駅で手書きの壁新聞を掲げる人" }
+sources:
+  - { title: "'안녕들 하십니까' 한국사회 일깨우다 - 한국일보 (2013)", url: "https://www.hankookilbo.com/news/article/201312151847822680" }
+  - { title: "Young-ha Kim's New York Times column, reprinted with a translation - 고발뉴스 (2014)", url: "http://www.gobalnews.com/news/articleView.html?idxno=5873" }
+  - { title: "안녕들 하십니까 - 위키백과", url: "https://ko.wikipedia.org/wiki/안녕들_하십니까" }

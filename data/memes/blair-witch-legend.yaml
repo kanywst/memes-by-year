@@ -1,0 +1,19 @@
+name: { en: The Blair Witch Legend, ja: ブレア・ウィッチの伝説 }
+year: 1999
+month: 7
+countries: [US, INT]
+platform: Website
+kind: event
+labels: [hoax-legend, film-tv, internet-culture]
+summary:
+  en: A website with police reports, old photos and the story of three missing students. Many people believed it. It was advertising for a horror film.
+  ja: 警察の報告書や古い写真を並べ、3人の学生が行方不明になったと伝えるサイト。多くの人が信じたが、ホラー映画の宣伝だった。
+origin:
+  en: The makers of "The Blair Witch Project" put the site up in 1998 with a witch legend they had invented, and people argued online about whether it was real. The film database IMDb listed the actors as missing, presumed dead. The film opened in the US in July 1999, the site had 160 million hits by August, and the film earned over 248 million dollars.
+  ja: 映画「ブレア・ウィッチ・プロジェクト」の製作陣が、自分たちで考えた魔女伝説を載せたサイトを1998年に公開し、本当かどうかネット上で議論になった。映画データベースのIMDbも、出演者を「行方不明、死亡と推定」と載せていた。映画は1999年7月にアメリカで公開され、サイトのアクセスは8月までに1億6000万回、興行収入は2億4800万ドルを超えた。
+usage:
+  en: Fans passed on the link and the missing-person details as a true story. Film studios then copied the trick with fake websites of their own.
+  ja: リンクや失踪の話が実話として人から人へ伝わった。映画会社はその後、同じ手口の偽サイトをこぞって作った。
+sources:
+  - { title: "Museum of Hoaxes: The Blair Witch Project", url: "https://hoaxes.org/archive/permalink/the_blair_witch_project" }
+  - { title: "Wikipedia: The Blair Witch Project", url: "https://en.wikipedia.org/wiki/The_Blair_Witch_Project" }

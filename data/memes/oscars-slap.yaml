@@ -23,6 +23,11 @@ usage:
 note:
   en: Pinkett Smith has alopecia, a condition that causes hair loss.
   ja: ピンケット・スミスは脱毛症であることを公表していた。
+media:
+  - type: youtube
+    id: myjEoDypUD8
+    channel: "Guardian News"
+    alt: { en: "Will Smith slaps Chris Rock on stage at the Oscars, 27 March 2022", ja: "2022年3月27日、アカデミー賞の壇上でクリス・ロックを平手打ちするウィル・スミス" }
 sources:
   - title: Will Smith–Chris Rock slapping incident (Wikipedia)
     url: https://en.wikipedia.org/wiki/Will_Smith%E2%80%93Chris_Rock_slapping_incident

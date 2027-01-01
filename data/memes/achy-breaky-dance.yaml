@@ -1,0 +1,23 @@
+name: { en: Achy Breaky Line Dance, ja: "「エイキー・ブレイキー・ハート」のラインダンス" }
+year: 1992
+countries: [US, AU, GB]
+platform: TV and dance halls
+kind: dance
+labels: [music, nostalgia]
+summary:
+  en: Rows of people in cowboy boots do the same steps to Billy Ray Cyrus's song "Achy Breaky Heart".
+  ja: ビリー・レイ・サイラスの曲「エイキー・ブレイキー・ハート」に合わせ、カウボーイブーツ姿の人々が列になって同じステップを踏むダンス。
+origin:
+  en: The steps are credited to the Nashville choreographer Melanie Greenwood in 1992. The music video helped push line dancing into the mainstream. The song reached number 4 in the US and number 3 in the UK, and was Australia's best-selling single of 1992.
+  ja: 振り付けは1992年、ナッシュビルの振付師メラニー・グリーンウッドによるものとされる。ミュージックビデオの後押しもあり、ラインダンスが一般に大流行した。曲はアメリカで4位、イギリスで3位に入り、オーストラリアでは1992年に最も売れたシングルになった。
+usage:
+  en: People learn the 32 steps and do them together at parties, weddings and dance classes. The song also turns up on lists of the worst hits ever.
+  ja: 32カウントの振りを覚え、パーティーや結婚式、ダンス教室で一斉に踊る。曲のほうは「史上最悪のヒット曲」の類いのリストにもよく載る。
+media:
+  - type: youtube
+    id: byQIPdHMpjc
+    channel: BillyRayCyrusVEVO
+    alt: { en: "The official video for \"Achy Breaky Heart\"", ja: 「エイキー・ブレイキー・ハート」の公式ミュージックビデオ }
+sources:
+  - { title: "Liberty Country Dance: Achy Breaky Heart step sheet (PDF)", url: "http://libertycountrydance.free.fr/_achy_breaky_heart.pdf" }
+  - { title: "Wikipedia: Achy Breaky Heart", url: "https://en.wikipedia.org/wiki/Achy_Breaky_Heart" }

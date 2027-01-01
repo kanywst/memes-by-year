@@ -22,6 +22,11 @@ usage:
 note:
   en: Iyami first did it in 1964. 1965 is used here because that is when it reached Godzilla.
   ja: イヤミの初出は1964年。ここでは、ゴジラがまねるほど広まっていた1965年を採った。
+media:
+  - type: youtube
+    id: kWoWXF-bocw
+    channel: "MANTAN TV"
+    alt: { en: "News clip of Iyami, the character who does the sheeh pose, throwing the first pitch before a Japan national baseball team game", ja: "野球の侍ジャパンの試合で始球式ならぬ「始シェー式」をするイヤミのニュース映像" }
 sources:
   - title: ゴジラが「シェー」！ ムービーモンスターシリーズ 躍動 ゴジラ - HOBBY Watch
     url: https://hobby.watch.impress.co.jp/docs/news/1652860.html

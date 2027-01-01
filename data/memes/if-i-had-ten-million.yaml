@@ -1,0 +1,22 @@
+name: { en: "If I Had Ten Million", ja: "もし一千万あったら（第一次的親密接觸）" }
+original: 如果我有一千萬
+year: 1998
+month: 3
+countries: [TW, CN]
+platform: BBS
+kind: copypasta
+labels: [relationships, internet-culture]
+summary:
+  en: "A love letter built like a logic puzzle: if I had ten million I could buy a house, I do not have it, so I have no house. It ends with a very roundabout confession."
+  ja: 「一千万あれば家が買える。一千万はない。だから家はない」と理屈を重ね、最後に遠回しの告白へたどり着く文章。
+origin:
+  en: It opens "The First Intimate Contact", a campus love story that Tsai Chih-heng posted on a Taiwanese university BBS from March 22, 1998 under the name Pizi Cai. Readers copied the 34 parts to other boards within weeks. It then became a craze on campuses in mainland China, where students wrote their own versions of its lines.
+  ja: 台湾の蔡智恆が「痞子蔡」の名で、1998年3月22日から大学のBBSに連載した恋愛小説「第一次的親密接觸」の冒頭の文章。全34回は数週間のうちに他の掲示板へ転載された。中国本土の大学でも大流行し、学生たちがせりふをまねた替え文句を次々に作った。
+usage:
+  en: Keep the pattern "if I had X, I could do Y" and change the words, to flirt or to talk nonsense with a straight face.
+  ja: 「もしXがあればYできる」の型を残して言葉を入れ替え、口説き文句や、真顔で言うばかげた冗談に使う。
+sample: 如果我有一千萬，我就能買一棟房子。
+sources:
+  - { title: "一半一半: 《第一次親密接觸》回顧", url: "https://halfhalf.tw/first-intimate-contact-review/" }
+  - { title: "Wikipedia: 第一次的親密接觸", url: "https://zh.wikipedia.org/wiki/第一次的親密接觸" }
+  - { title: "Wikipedia: The First Intimate Contact", url: "https://en.wikipedia.org/wiki/The_First_Intimate_Contact" }

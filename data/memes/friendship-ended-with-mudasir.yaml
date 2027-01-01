@@ -17,6 +17,11 @@ usage:
 sample: |
   Friendship ended with MUDASIR
   Now SALMAN is my best friend
+media:
+  - type: youtube
+    id: Sn8tMJMYp_Q
+    channel: "SAMAA TV"
+    alt: { en: "Report on the picture by the Pakistani broadcaster SAMAA TV", ja: "この画像を取り上げたパキスタンのテレビ局SAMAA TVの番組" }
 sources:
   - { title: "Viral meme 'Friendship ended with Mudasir' sold for $51,000 in online auction - Dawn", url: "https://www.dawn.com/news/1638372" }
   - { title: "Friendship Ended With Mudasir - Know Your Meme", url: "https://knowyourmeme.com/memes/friendship-ended-with-mudasir" }

@@ -1,0 +1,28 @@
+name: { en: "Osako hanpanai! (Osako is unreal)", ja: 大迫半端ないって }
+year: 2018
+month: 6
+countries: [JP]
+platform: Twitter
+kind: phrase
+labels: [sports, reaction]
+summary:
+  en: '"Osako is unreal!" A beaten high school captain''s tearful praise for the striker Yuya Osako. Japan shouted it nine years later, when Osako scored at the World Cup.'
+  ja: サッカーの大迫勇也に負けた高校の主将が、泣きながら相手をほめた言葉。9年後、ワールドカップで大迫がゴールを決めると日本中が叫んだ。
+origin:
+  en: TV cameras recorded it in the losing team's locker room at the national high school tournament in January 2009, and the clip became a favourite of football fans. A T-shirt came out in 2013. On 19 June 2018 Osako headed the winning goal against Colombia, fans held up a banner with the words, and the phrase trended on social media. It made the top ten of that year's Words of the Year.
+  ja: 2009年1月の全国高校サッカー選手権で、敗れたチームのロッカールームをテレビカメラが映した映像が元になっている。サッカーファンの間で語り継がれ、2013年にはTシャツも発売された。2018年6月19日、大迫がコロンビア戦で決勝のヘディングを決めると、スタンドに横断幕が掲げられ、SNSのトレンドに入った。同年の新語・流行語大賞ではトップテンに選ばれた。
+usage:
+  en: Swap in any name to praise someone who is far too good. It is usually said in the captain's own half-crying, half-laughing tone.
+  ja: 「〇〇半端ないって」と名前を入れ替えて、すごすぎる相手をほめる。元の映像の泣き笑いの口調をまねることが多い。
+sample: 大迫、半端ないって！
+note:
+  en: The former captain was bewildered by the attention in 2018 and asked the press to leave him alone. He did not accept the award.
+  ja: 発言した元主将は2018年の騒ぎに戸惑い、「今はそっとしておいてほしい」と取材を断った。流行語大賞の受賞も辞退している。
+media:
+  - type: commons
+    file: "File:YuyaOsako.jpg"
+    alt: { en: "Yuya Osako playing for Werder Bremen", ja: "ヴェルダー・ブレーメンでプレーする大迫勇也" }
+sources:
+  - { title: "ネットで沸騰「大迫 半端ない」 高校時代のプレー由来 - 中日新聞 (2018)", url: "https://static.chunichi.co.jp/chunichi/archives/article/worldcup/russia2018/news/CK2018062102000126.html" }
+  - { title: "今明かされる「大迫半端ないって」Tシャツ顛末記 - 宇都宮徹壱ウェブマガジン (2018)", url: "https://www4.targma.jp/tetsumaga/2018/09/13/post10416/" }
+  - { title: "大迫勇也 - Wikipedia", url: "https://ja.wikipedia.org/wiki/大迫勇也" }

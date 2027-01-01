@@ -1,0 +1,22 @@
+name: { en: Bill Gates Will Pay You to Forward This Email, ja: ビル・ゲイツがお金をくれる転送メール }
+year: 1997
+month: 11
+countries: [US, INT]
+platform: Email
+kind: copypasta
+labels: [hoax-legend, tech]
+summary:
+  en: An email that says Microsoft is testing a tracking program and Bill Gates will send you money for every person you forward it to. No one was ever paid.
+  ja: マイクロソフトがメール追跡プログラムを試験中で、転送した人数に応じてビル・ゲイツが謝礼を払う、というメール。もちろん誰も受け取っていない。
+origin:
+  en: Bryan Mack, a student in Iowa, wrote it on November 18, 1997 in a campus computer lab to make a friend laugh. It offered 1,000 dollars if the message reached 1,000 people. Within two weeks strangers were passing around new versions, and later ones added AOL, Disney and other sums. Jonathon Keats of Wired tracked Mack down in 2004.
+  ja: 1997年11月18日、アイオワ州の大学生ブライアン・マックが、友人を笑わせようと学内のコンピューター室で書いた。1000人に届けば1000ドル払うという内容だった。2週間後には見知らぬ人の手で改変版が回り、AOLやディズニーが出てくる版も生まれた。2004年、「ワイアード」のジョナソン・キーツがマックを突き止めた。
+usage:
+  en: People forwarded it to everyone they knew in the hope of a cheque. Copies were still going around in 2010.
+  ja: 小切手が届くことを期待して、知り合い全員に転送した。2010年になってもまだ回っていた。
+note:
+  en: One source says Mack studied at Iowa State, another at the University of Iowa.
+  ja: マックの大学は、アイオワ州立大学とする資料とアイオワ大学とする資料がある。
+sources:
+  - { title: "Museum of Hoaxes: Origin of the Bill Gates Email Hoax", url: "https://hoaxes.org/weblog/comments/bill_gates" }
+  - { title: "TruthOrFiction: Microsoft and AOL Beta Test", url: "https://www.truthorfiction.com/msoffer/" }

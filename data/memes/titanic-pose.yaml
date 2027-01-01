@@ -1,0 +1,24 @@
+name: { en: Titanic Pose, ja: タイタニックのポーズ }
+year: 1998
+countries: [INT]
+platform: Cinemas and ships
+kind: pose
+labels: [film-tv, relationships]
+summary:
+  en: Stand at the front of a boat with your arms spread wide, alone or with someone holding you from behind, as in the film "Titanic".
+  ja: 映画「タイタニック」のように、船の先端で両腕を大きく広げる。一人でも、後ろから支えてもらって二人でもよい。
+origin:
+  en: The film came out at the end of 1997. By May 1998 so many passengers were climbing onto the bow that an American association of 300 boat operators sent its members a "Titanic Alert". Captains warned that a slip could kill.
+  ja: 映画は1997年末に公開された。まねをして船首によじ登る乗客が増え、1998年5月にはアメリカの旅客船業界団体（加盟300社）が「タイタニック警報」を出した。船長たちは、足を滑らせれば命に関わると注意を呼びかけた。
+usage:
+  en: Couples and tourists do it for photos on ferries and cruise ships, often shouting "I'm the king of the world!"
+  ja: フェリーやクルーズ船で、カップルや観光客が記念写真を撮る。「世界は俺のものだ！」と叫ぶ人もいる。
+media:
+  - type: youtube
+    id: ItjXTieWKyI
+    channel: 20th Century Studios UK
+    alt: { en: "The \"I'm the king of the world\" scene from the film", ja: 「世界は俺のものだ」と叫ぶ場面の公式映像 }
+sources:
+  - { title: "The Spokesman-Review: Titanic Copycats (June 24, 1998)", url: "https://www.spokesman.com/stories/1998/jun/24/titanic-copycats/" }
+  - { title: "Touropia: The Most Cliched Tourist Photos Ever", url: "https://www.touropia.com/most-cliched-tourist-photos-ever/" }
+  - { title: "Wikipedia: Titanic (1997 film)", url: "https://en.wikipedia.org/wiki/Titanic_(1997_film)" }

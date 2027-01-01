@@ -14,6 +14,11 @@ origin:
 usage:
   en: Dress in black, stare into the camera without smiling and copy the jerky arm moves from the scene, with the sped-up "Bloody Mary" as the sound.
   ja: 黒い服を着てカメラをにらみ、笑わずに、場面の角ばった腕の動きをまねる。音源は早回しの「Bloody Mary」を使う。
+media:
+  - type: youtube
+    id: awxVZ9j_vs8
+    channel: "Still Watching Netflix"
+    alt: { en: "Jenna Ortega and the cast of Wednesday react to the dance scene, on a Netflix channel", ja: "ダンスシーンを見るジェナ・オルテガら『ウェンズデー』の出演者（Netflixのチャンネル）" }
 sources:
   - { title: "Capital FM: Lady Gaga's Bloody Mary and the Wednesday dance (29 November 2022)", url: "https://www.capitalfm.com/news/tv-film/wednesday-netflix-lady-gaga-bloody-mary/" }
   - { title: "Wikipedia: Bloody Mary (Lady Gaga song)", url: "https://en.wikipedia.org/wiki/Bloody_Mary_(Lady_Gaga_song)" }

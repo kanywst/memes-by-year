@@ -1,0 +1,25 @@
+name: { en: Six Degrees of Kevin Bacon, ja: ケヴィン・ベーコンとの六次の隔たり }
+year: 1994
+countries: [US]
+platform: College campus
+kind: challenge
+labels: [film-tv, celebrities, games]
+summary:
+  en: Name any actor. Then link that actor to Kevin Bacon through shared films in six steps or fewer.
+  ja: 好きな俳優を一人選び、共演作をたどって6段階以内でケヴィン・ベーコンにつなげる遊び。
+origin:
+  en: Three students at Albright College in Pennsylvania, Craig Fass, Mike Ginelli and Brian Turtle, made it up in 1994 while snowed in and watching "Footloose". They wrote to the talk show host Jon Stewart and explained the game on TV with Bacon himself. A book and a board game followed.
+  ja: 1994年、ペンシルベニア州オルブライト大学のクレイグ・ファス、マイク・ジネリ、ブライアン・タートルの3人が、雪で閉じ込められて「フットルース」を見ているうちに思いついた。司会者ジョン・スチュワートに手紙を送り、テレビでベーコン本人を前に遊び方を説明した。本やボードゲームにもなった。
+usage:
+  en: Play it with friends, or say someone is "two degrees from Kevin Bacon". In 2012 Google added a search that gives any actor's "Bacon number".
+  ja: 仲間内で問題を出し合うほか、人のつながりの近さを冗談で言うときにも使う。2012年にはGoogleが俳優の「ベーコン数」を表示する検索機能を加えた。
+note:
+  en: Bacon says he was horrified at first because he thought the game made fun of him. He later named his charity SixDegrees.org.
+  ja: ベーコンは当初、自分を笑いものにする遊びだと思ってぞっとしたという。のちに自分の慈善団体をSixDegrees.orgと名付けた。
+media:
+  - type: commons
+    file: "File:Kevin Bacon, James Purefoy (7606385516).jpg"
+    alt: { en: "Kevin Bacon (right) with James Purefoy at Comic-Con in 2012", ja: 2012年のコミコンに出たケヴィン・ベーコン（右）とジェームズ・ピュアフォイ }
+sources:
+  - { title: "NZ Herald: The exact history of Six Degrees of Kevin Bacon", url: "https://www.nzherald.co.nz/entertainment/the-exact-history-of-six-degrees-of-kevin-bacon/NCVVAU73UZ4TNCZAK726ENOBBQ/" }
+  - { title: "Wikipedia: Six Degrees of Kevin Bacon", url: "https://en.wikipedia.org/wiki/Six_Degrees_of_Kevin_Bacon" }

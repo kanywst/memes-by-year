@@ -21,6 +21,11 @@ usage:
   en: Post it with a photo of an obviously dangerous job, or about your own sloppy check at work. After the accident comes the cat on the phone, asking "Why...".
   ja: 明らかに危ない作業の写真や、自分の雑な確認に添える。事故のあとは、電話をする猫の「どうして…」が続く。
 sample: ヨシ！
+media:
+  - type: youtube
+    id: Dt7za8P8ikQ
+    channel: "国土交通省 関東地方整備局港湾空港部公式"
+    alt: { en: "A Japanese government office introduces its own version of Shigoto Neko", ja: "国土交通省関東地方整備局が作った「仕事猫」を紹介する動画" }
 sources:
   - title: 中災防が現場猫の安全ポスターを作ってしまう。 - プラント百景
     url: https://p100k.jp/research/genbaneko-poster/

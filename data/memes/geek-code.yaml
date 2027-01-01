@@ -1,0 +1,27 @@
+name: { en: Geek Code, ja: ギークコード }
+year: 1993
+countries: [US, INT]
+platform: Usenet
+kind: text-art
+labels: [internet-culture, tech]
+summary:
+  en: A block of letters and symbols at the end of a message. It tells other geeks your job, looks, hobbies and opinions in code.
+  ja: メッセージの末尾に貼る記号だらけのかたまり。職業、見た目、趣味、意見までを暗号のように詰め込み、オタク同士だけが読める自己紹介になっている。
+origin:
+  en: Robert Hayden invented it in 1993. He took the idea from codes that gay and lesbian newsgroups used to describe body type and taste. The last official version came out in 1996, and by then people had written imitations for goths and even for owners of Saturn cars.
+  ja: 1993年にロバート・ヘイデンが考案した。同性愛者のニュースグループで体型や好みを示すのに使われていたコードを手本にしている。最後の公式版は1996年で、そのころにはゴス向けや、自動車「サターン」のオーナー向けといった模倣版も生まれていた。
+usage:
+  en: You worked out your own code and put it in your email or Usenet signature. Plus signs mean you love something, minus signs mean you do not.
+  ja: 自分のコードを作り、メールやUsenetの署名欄に貼った。プラスが多いほど好き、マイナスが多いほど嫌いという意味になる。
+sample: |
+  -----BEGIN GEEK CODE BLOCK-----
+  Version: 3.1
+  GED/J d-- s:++>: a- C++(++++)$ ULUO++ P+>+++ L++ !E---- W+(---) N+++
+  ------END GEEK CODE BLOCK------
+media:
+  - type: commons
+    file: "File:Código geek, AA 2012.svg"
+    alt: { en: "A geek code block, version 3.12", ja: ギークコード（バージョン3.12）の例 }
+sources:
+  - { title: "The Jargon File: geek code", url: "http://www.catb.org/jargon/html/G/geek-code.html" }
+  - { title: "Wikipedia: Geek Code", url: "https://en.wikipedia.org/wiki/Geek_Code" }

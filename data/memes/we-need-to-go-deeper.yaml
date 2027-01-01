@@ -1,0 +1,29 @@
+name: { en: We need to go deeper (Inception), ja: もっと深く潜らないと（インセプション） }
+year: 2010
+month: 7
+countries: [US, INT]
+platform: Reddit
+kind: format
+labels: [film-tv, internet-culture]
+summary:
+  en: 'Leonardo DiCaprio squints in a still from the film "Inception", with the caption "We need to go deeper". It is a joke about things inside things inside things.'
+  ja: 映画「インセプション」で目を細めるレオナルド・ディカプリオの場面に「We need to go deeper（もっと深く潜らないと）」と字幕を付けた画像。何かの中に、また同じものが入っている状態をネタにする。
+origin:
+  en: 'The film, about dreams inside dreams, came out in July 2010. On July 20 a Reddit user posted a comic that joined the older "Yo Dawg" meme to a still of DiCaprio with the line, and BuzzFeed picked it up a week later. In 2014 Google researchers named a neural network "Inception" and cited the meme in their paper.'
+  ja: 夢の中の夢に潜る映画で、2010年7月に公開された。7月20日、先輩格のミーム「Yo Dawg」とディカプリオの場面をつなげた漫画がRedditに投稿され、1週間後にはBuzzFeedも取り上げた。2014年にはGoogleの研究者がニューラルネットワークを「Inception」と名付け、論文の参考文献にこのミームを挙げた。
+usage:
+  en: Posted under any picture that contains itself, such as a laptop showing a laptop. It is also a call to dig further into a subject.
+  ja: ノートPCの画面にノートPCが映る写真など、入れ子になったものに付ける。話題をさらに掘り下げようと促すときにも使う。
+sample: We need to go deeper
+note:
+  en: The film left a second joke behind, the loud brass blast known as BRAAAM. Action trailers copied it for years, and who made it first is disputed.
+  ja: この映画からは「BRAAAM」と呼ばれる重低音のネタも生まれた。アクション映画の予告編が何年もまねたが、最初に作ったのが誰かについては主張が分かれている。
+media:
+  - type: youtube
+    id: Jvurpf91omw
+    channel: Warner Bros.
+    alt: { en: "A trailer for Inception on the Warner Bros. channel", ja: "ワーナー・ブラザース公式チャンネルの「インセプション」予告編" }
+sources:
+  - { title: "Going deeper with convolutions - Szegedy et al., arXiv (2014)", url: "https://arxiv.org/pdf/1409.4842" }
+  - { title: "We Need To Go Deeper - Know Your Meme", url: "https://knowyourmeme.com/memes/we-need-to-go-deeper" }
+  - { title: "BRAAAM - Wikipedia", url: "https://en.wikipedia.org/wiki/BRAAAM" }

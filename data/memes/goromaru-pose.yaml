@@ -1,0 +1,24 @@
+name: { en: Goromaru pose, ja: 五郎丸ポーズ }
+year: 2015
+month: 9
+countries: [JP]
+platform: Television
+kind: pose
+labels: [sports, celebrities]
+summary:
+  en: Crouch a little and put your hands together in front of you, as if in prayer. It is what the Japanese rugby player Ayumu Goromaru did before every kick.
+  ja: 少し腰を落とし、祈るように両手を体の前で組むポーズ。ラグビー日本代表の五郎丸歩がキックの前にしていた動作。
+origin:
+  en: Japan beat South Africa at the 2015 Rugby World Cup, and Goromaru scored 24 of the points. The pose was part of a routine he had built over about four years with the team's mental coach Kaori Araki. She said the hand position has no particular meaning. The pose reached the top ten of Japan's Words of the Year for 2015.
+  ja: 2015年のラグビーワールドカップで日本が南アフリカを破り、五郎丸は24得点を挙げた。ポーズは、メンタルコーチの荒木香織と約4年かけて作ったキック前の「ルーティン」の一部。荒木は、手の形に特別な意味はないと話している。2015年の新語・流行語大賞でトップテンに選ばれた。
+usage:
+  en: Done for a laugh before throwing, kicking or starting anything that needs focus. Children copied it, which pleased Goromaru, though he felt uneasy that the pose was up for the award rather than the team's slogan.
+  ja: ボールを蹴る前や、集中したい場面の前にふざけてやる。子どもたちもまねをした。本人はそれを喜ぶ一方、流行語大賞の候補になったことには「違和感を覚える」と語り、チームのスローガン「ジャパン・ウェイ」を選んでほしかったと話した。
+media:
+  - type: commons
+    file: "File:A. Goromaru, 20141129.jpg"
+    alt: { en: "Ayumu Goromaru in his Yamaha Jubilo shirt in November 2014", ja: "2014年11月、ヤマハ発動機ジュビロのジャージーを着た五郎丸歩" }
+sources:
+  - { title: "“五郎丸ポーズ”流行語大賞ノミネートに「違和感」 - RBB TODAY (2015)", url: "https://www.rbbtoday.com/article/2015/11/19/137191.html" }
+  - { title: "五郎丸ポーズの意味は……「特にない」!? - GetNavi web (2015)", url: "https://getnavi.jp/lifestyle/10597/" }
+  - { title: "引退発表のラグビー・五郎丸歩選手が「なぜ葉山に?」 - 週刊女性PRIME (2020)", url: "https://www.jprime.jp/articles/-/19613" }

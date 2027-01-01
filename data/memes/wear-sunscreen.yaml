@@ -1,0 +1,21 @@
+name: { en: Wear Sunscreen, ja: "日焼け止めを塗ろう（Wear Sunscreen）" }
+year: 1997
+month: 8
+countries: [US, INT]
+platform: Email
+kind: copypasta
+labels: [hoax-legend, wholesome]
+summary:
+  en: A page of life advice that starts with sunscreen. It was emailed everywhere as a graduation speech by the novelist Kurt Vonnegut, who did not write it.
+  ja: 「日焼け止めを塗ろう」で始まる人生の助言集。作家カート・ヴォネガットの卒業式スピーチとしてメールで出回ったが、書いたのは別人だった。
+origin:
+  en: Mary Schmich wrote it as a column for the Chicago Tribune on June 1, 1997. By early August it was going around by email as Vonnegut's speech at MIT, and even his wife forwarded it. The film director Baz Luhrmann got the email too, found the real author and turned the text into a spoken song that went to number 1 in the UK.
+  ja: 1997年6月1日、メアリー・シュミックが「シカゴ・トリビューン」のコラムとして書いた。8月初めにはヴォネガットがMITで行ったスピーチとしてメールで回り、彼の妻まで転送していた。映画監督バズ・ラーマンも同じメールを受け取り、本当の筆者を突き止めて朗読曲に仕立て、イギリスで1位になった。
+usage:
+  en: People forward it to graduates and write their own versions of the list.
+  ja: 卒業する人に送ったり、同じ形で自分なりの助言集を書いたりする。
+sample: |
+  Ladies and gentlemen of the class of '97: Wear sunscreen.
+sources:
+  - { title: "Open Culture: Wear Sunscreen, the Commencement Speech That Kurt Vonnegut Never Wrote", url: "http://www.openculture.com/2013/11/wear-sunscreen-the-story-behind-the-commencement-speech-that-kurt-vonnegut-never-wrote.html" }
+  - { title: "Wikipedia: Wear Sunscreen", url: "https://en.wikipedia.org/wiki/Wear_Sunscreen" }

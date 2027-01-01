@@ -16,6 +16,11 @@ usage:
   ja: "「Xよ、おめでとう。最後まで言わせてやるけど、史上最高のZはYだ」という形で使う。話に割り込んで別のものを褒めるときの文句である。"
 sample: |
   Yo, Taylor, I'm really happy for you, I'mma let you finish, but Beyoncé had one of the best videos of all time!
+media:
+  - type: youtube
+    id: lMDj9VyZplw
+    channel: "E! News"
+    alt: { en: "E! News looks back at how the 2009 VMAs started the feud between Taylor Swift and Kanye West", ja: "2009年のVMAから始まったテイラー・スウィフトとカニエ・ウェストの確執を振り返るE! Newsの映像" }
 sources:
   - { title: "Yahoo Entertainment: Donald Trump once called for a boycott of Kanye West", url: "https://www.yahoo.com/entertainment/donald-trump-once-called-boycott-184259266.html" }
   - { title: "Know Your Meme: Kanye Interrupts / I'mma Let You Finish", url: "https://knowyourmeme.com/memes/events/kanye-interrupts-imma-let-you-finish" }

@@ -1,0 +1,23 @@
+name: { en: "Duct-taped banana (Comedian)", ja: 壁にテープで貼ったバナナ（コメディアン） }
+year: 2019
+month: 12
+countries: [US, INT]
+platform: Instagram
+kind: image
+labels: [art-design, food, absurd]
+summary:
+  en: A real banana stuck to a wall with duct tape, sold as art for 120,000 dollars. People and brands taped up whatever they had and named a price.
+  ja: 本物のバナナを粘着テープで壁に貼っただけの作品が、12万ドルで売れた。人々や企業が身近な物を壁に貼り、値段を付けてまねた。
+origin:
+  en: The Italian artist Maurizio Cattelan showed "Comedian" at Art Basel Miami Beach in December 2019. The performance artist David Datuna ate the banana, and it was replaced the same day. On 8 December the work was taken down because of the crowds. An edition sold for 6.24 million dollars at Sotheby's in November 2024.
+  ja: 2019年12月、イタリアの美術家マウリツィオ・カテランが「コメディアン」をアート・バーゼル・マイアミビーチに出品した。パフォーマンスアーティストのデビッド・ダトゥナが食べてしまい、その日のうちに新しいバナナに替えられた。12月8日、人が集まりすぎて撤去された。2024年11月にはサザビーズで624万ドルの値が付いた。
+usage:
+  en: Tape something cheap to a wall and call it art. Popeyes did it with a chicken sandwich for 120,003.99 dollars, and Brooke Shields taped a banana to her forehead.
+  ja: 安い物を壁に貼って「アートです」と言い張る。ポパイズはチキンサンドを貼って12万3.99ドルと値付けし、ブルック・シールズは自分のおでこにバナナを貼った。
+media:
+  - type: commons
+    file: "File:Banana duct taped to fridge as a reminder to eat less meat.jpg"
+    alt: { en: "A home-made copy, a banana duct-taped to a fridge", ja: "冷蔵庫にバナナをテープで貼った、家庭での再現" }
+sources:
+  - { title: "Viral duct-taped banana sells for more than $6 million at auction - NBC News (2024)", url: "https://www.nbcnews.com/news/us-news/viral-duct-taped-banana-sells-6-million-auction-rcna180564" }
+  - { title: "Comedian (artwork) - Wikipedia", url: "https://en.wikipedia.org/wiki/Comedian_(artwork)" }

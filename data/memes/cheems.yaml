@@ -22,6 +22,11 @@ usage:
 sample: |
   cheemsburger
   *bonk* go to horny jail
+media:
+  - type: youtube
+    id: oUfGyNN7zgM
+    channel: "Goldthread"
+    alt: { en: "Goldthread's report on meeting Balltze, the Hong Kong dog behind Cheems", ja: "チームスのモデルになった香港の犬ボールツィに会いに行ったGoldthreadの取材映像" }
 sources:
   - title: Cheems (Wikipedia)
     url: https://en.wikipedia.org/wiki/Cheems

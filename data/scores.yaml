@@ -16,6 +16,15 @@
   because:
     en: Anyone with a ten-year-old photo could restore the old internet, and many countries did, until the year resumed within weeks.
     ja: 10年前の写真さえあれば誰でも昔のネットを再開できたが、数週間で2026年に戻った。
+achy-breaky-dance:
+  spread: 3
+  lasting: 4
+  known: 4
+  offshoots: 1
+  joinable: 3
+  because:
+    en: Thirty-two steps moved three countries onto the dance floor and survived the song's place on lists of the worst ever recorded.
+    ja: 32歩のステップが米英豪の人々を列に並ばせ、曲が史上最悪の一つに数えられても踊られ続けた。
 advice-animals:
   spread: 3
   lasting: 4
@@ -205,6 +214,15 @@ badger-badger-badger:
   because:
     en: The loop has no end and the British Film Institute has archived it, but viewers could only watch or inflict it.
     ja: 終わりのない動画はBFIの保存作品になったが、見るか人に送りつけるかしか使い道がない。
+baigaeshi:
+  spread: 3
+  lasting: 3
+  known: 4
+  offshoots: 1
+  joinable: 2
+  because:
+    en: A banker's threat shared the year's word prize in Japan and was honoured again in Taiwan, holding its value for a few years.
+    ja: 銀行員の脅し文句が流行語大賞を取って台湾でも通用したが、盛んに使われたのは数年だった。
 balse:
   spread: 2
   lasting: 5
@@ -277,6 +295,15 @@ big-chungus:
   because:
     en: A 1941 drawing reached a Hollywood film by way of a game nobody could buy, then became a byword for stale humour.
     ja: 架空のゲームを経て映画にまで出たが、やがて古くさい冗談の代名詞になった。
+bill-gates-email:
+  spread: 3
+  lasting: 5
+  known: 2
+  offshoots: 2
+  joinable: 1
+  because:
+    en: Nobody was paid, yet people kept forwarding it for over a decade, with little to do beyond pressing send.
+    ja: 誰にも支払われないまま10年以上転送され続けたが、参加の中身は送信ボタンを押すことだった。
 binders-full-of-women:
   spread: 2
   lasting: 1
@@ -286,6 +313,15 @@ binders-full-of-women:
   because:
     en: It had a website before the debate was over, and had little left to do once the election was too.
     ja: 討論会の終了前に専用サイトができたが、選挙が終わると役目も終わった。
+blair-witch-legend:
+  spread: 3
+  lasting: 2
+  known: 4
+  offshoots: 3
+  joinable: 1
+  because:
+    en: An invented witch deceived film databases and taught studios to build false websites, until the film's success ended the doubt within months.
+    ja: 架空の魔女が映画データベースまで欺き、宣伝の手法として定着したが、信じられたのは数か月だった。
 blinding-lights-challenge:
   spread: 4
   lasting: 2
@@ -340,6 +376,15 @@ bobr-kurwa:
   because:
     en: Joy at seeing a beaver crossed borders with its swearing intact, then thinned out after searches peaked in 2024.
     ja: ビーバーを見た喜びが罵り言葉ごと国境を越えたが、検索は2024年を頂点に落ち着いた。
+boku-wa-shinimashen:
+  spread: 2
+  lasting: 3
+  known: 5
+  offshoots: 1
+  joinable: 2
+  because:
+    en: Everyone with a television in 1991 knew the man had survived the truck, and for a few years Japan repeated his accent.
+    ja: ダンプの前の叫びをなまりごと日本中が覚えたが、まねされたのは国内で数年だった。
 bongo-cat:
   spread: 3
   lasting: 4
@@ -358,6 +403,15 @@ bonsai-kitten:
   because:
     en: The FBI served a subpoena over cats that were never in jars, and the petitions to free them circulated for years.
     ja: 存在しない瓶詰めの猫のためにFBIが動き、救出を求める署名が何年も回った。
+bottle-cap-challenge:
+  spread: 4
+  lasting: 1
+  known: 4
+  offshoots: 1
+  joinable: 3
+  because:
+    en: Film stars on several continents opened bottles by foot and the press covered it, but the cap was off within weeks.
+    ja: 各国のアクションスターが足でふたを開け世界で報じられたが、蹴りの要る遊びは数週間で終わった。
 bottle-flip:
   spread: 4
   lasting: 2
@@ -484,6 +538,15 @@ chinese-people-can-fly:
   because:
     en: A defence newspaper confirmed the claim with jets within ten days, but it has had only months and one country to prove it.
     ja: 発表から10日で国防系の新聞が戦闘機で裏づけたが、まだ数か月、国内だけの話である。
+choberiba:
+  spread: 2
+  lasting: 3
+  known: 5
+  offshoots: 1
+  joinable: 2
+  because:
+    en: Schoolgirls compressed two languages into one complaint and adults adopted it, after which it was pronounced dead by 1998.
+    ja: 女子高生の略語をドラマが広め大人まで口にしたが、1998年にはもう死語と呼ばれていた。
 chocolate-rain:
   spread: 3
   lasting: 3
@@ -502,6 +565,15 @@ chuck-norris-facts:
   because:
     en: The format works in every language and needs one sentence, so his toughness has been a matter of record for two decades.
     ja: どの言語でも一文で書けるため、彼の強さは20年にわたり事実として記録され続けた。
+chupacabra:
+  spread: 4
+  lasting: 5
+  known: 5
+  offshoots: 2
+  joinable: 1
+  because:
+    en: Named on a comedian's radio show, it has been blamed for dead livestock across the Americas ever since and is known far beyond them.
+    ja: ラジオで名付けられてから30年、各国で家畜の死の責任を負わされ、ネットと無縁の人にも知られる。
 clanker:
   spread: 3
   lasting: 2
@@ -574,6 +646,15 @@ crying-jordan:
   because:
     en: For years no defeat in sport was official until his face had been placed on the loser, mostly in America.
     ja: 長らく、敗者にこの顔が貼られて初めて負けが確定した。主な舞台はアメリカのスポーツだった。
+da-bears:
+  spread: 2
+  lasting: 5
+  known: 3
+  offshoots: 1
+  joinable: 2
+  because:
+    en: Chicago has pronounced its team this way since 1991 and extended the courtesy to a pope, though other cities have less need of it.
+    ja: 1991年からシカゴの正式な発音のように使われ、教皇にまで及んだが、主にこの街の言葉だ。
 da-jiangyou:
   spread: 2
   lasting: 4
@@ -583,6 +664,15 @@ da-jiangyou:
   because:
     en: Chinese speakers gained a lasting way to decline an opinion, but the soy sauce was never exported.
     ja: 意見を求められたときの断り文句として長く使われたが、中国語圏の外には出なかった。
+dacchuno:
+  spread: 2
+  lasting: 2
+  known: 5
+  offshoots: 1
+  joinable: 5
+  because:
+    en: Children and the elderly alike could do it with two arms, which earned a national prize, and it was finished within months.
+    ja: 両腕だけで子どもから老人までまねでき、年間大賞まで取ったが、熱は数か月で冷めた。
 dalgona-challenge:
   spread: 4
   lasting: 2
@@ -601,6 +691,15 @@ dancing-baby:
   because:
     en: It taught people to forward videos by email and haunted Ally McBeal, but they were asked to do nothing more than forward.
     ja: 動画をメールで回す習慣の先駆けでドラマにも出たが、人々の役割は転送に限られた。
+dango-3-kyodai:
+  spread: 2
+  lasting: 2
+  known: 5
+  offshoots: 1
+  joinable: 2
+  because:
+    en: Some 2.5 million discs were shipped in three days and every trio in Japan was renamed, all within a few months.
+    ja: 3日で250万枚が出荷され、国会議員まで3人並べば兄弟にされたが、流行は数か月だった。
 dat-boi:
   spread: 3
   lasting: 2
@@ -637,6 +736,15 @@ densha-otoko:
   because:
     en: An anonymous forum's romantic advice sold a million books and reached cinemas, but other readers could only follow along.
     ja: 匿名掲示板の恋愛指南が100万部と映画になったが、他の人は読んで見守るだけだった。
+diamond-hands:
+  spread: 3
+  lasting: 4
+  known: 3
+  offshoots: 1
+  joinable: 2
+  because:
+    en: One share-buying campaign took a forum's private vocabulary into newspaper glossaries, and investors have used it for years since, mostly among themselves.
+    ja: 掲示板の隠語が株騒動で報道各社の用語集に載り、その後も何年も使われるが、主に投資家の間の話だ。
 dictator-mbappe:
   spread: 3
   lasting: 2
@@ -691,6 +799,15 @@ doge:
   because:
     en: One wary dog gave the world a grammar, a currency and the initials of a US government department.
     ja: 1匹の柴犬の横目から、独自の文法と仮想通貨、さらに米政府機関の略称まで生まれた。
+dojo-suru-nara-kane-o-kure:
+  spread: 2
+  lasting: 3
+  known: 5
+  offshoots: 1
+  joinable: 2
+  because:
+    en: A twelve-year-old stated the terms on which pity would be accepted, and all Japan quoted them for a few years.
+    ja: 12歳の俳優が同情の受け取り条件を示し、日本中が引用したが、盛んだったのは数年だった。
 dont-tase-me-bro:
   spread: 3
   lasting: 2
@@ -763,6 +880,15 @@ duang:
   because:
     en: A shampoo advert gave Chinese a sound and even a character to write it with, but the special effects soon wore off.
     ja: 広告の擬音に専用の漢字まで作られたが、特殊効果は中国の外に届かず、長くも続かなかった。
+duct-taped-banana:
+  spread: 4
+  lasting: 2
+  known: 4
+  offshoots: 1
+  joinable: 3
+  because:
+    en: Tape and fruit obtained 120,000 dollars and the world's attention, and anyone could repeat the work, though not the price, for some months.
+    ja: テープと果物で12万ドルが付き世界で報じられ、誰でも再現できたが、流行は数か月だった。
 ecce-homo-restoration:
   spread: 4
   lasting: 4
@@ -790,6 +916,15 @@ el-risitas-kekw:
   because:
     en: His laugh has exposed presidents and laptops alike, and Twitch still types his face by the thousand.
     ja: 同じ笑いで政権もノートパソコンも告発し、顔はTwitchの絵文字として今も打たれている。
+ellen-oscar-selfie:
+  spread: 4
+  lasting: 1
+  known: 4
+  offshoots: 1
+  joinable: 3
+  because:
+    en: It broke a president's record in under an hour and made news worldwide, and the imitations ended within weeks.
+    ja: 大統領の記録を1時間足らずで抜いて世界で報じられたが、まねの熱は数週間で引いた。
 epic-sax-guy:
   spread: 4
   lasting: 4
@@ -943,6 +1078,15 @@ ganbare-challenge:
   because:
     en: Idols encouraged each other in three equal strips across Japan and Korea, but the encouragement hardly left their fans.
     ja: 日韓のアイドルが画面を3等分して励ましたが、声が届いたのはほぼファンの間だけだった。
+ganesha-drinking-milk:
+  spread: 4
+  lasting: 0
+  known: 5
+  offshoots: 0
+  joinable: 3
+  because:
+    en: By telephone and television it crossed the world and emptied Delhi of milk in one day, and after a few more it was over.
+    ja: 電話とテレビだけで1日のうちに世界を巡りデリーの牛乳を売り切れにしたが、数日で終わった。
 gangnam-style:
   spread: 5
   lasting: 3
@@ -952,6 +1096,24 @@ gangnam-style:
   because:
     en: It was the first video to pass a billion views, and people who own no computer have ridden the horse.
     ja: 動画で初めて10億回を超え、ネットを使わない人まで見えない馬に乗った。
+geek-code:
+  spread: 3
+  lasting: 3
+  known: 0
+  offshoots: 2
+  joinable: 3
+  because:
+    en: Strangers could read one another's whole character in a signature for a few years, provided that both were geeks.
+    ja: 署名の数行で人柄のすべてを伝える仕組みが数年使われたが、読めるのはオタク同士だけだった。
+geili:
+  spread: 2
+  lasting: 3
+  known: 3
+  offshoots: 1
+  joinable: 3
+  because:
+    en: A cartoon monkey's complaint reached the front page of the People's Daily, and the word held its strength in China for a few years.
+    ja: アニメの孫悟空のぼやきが人民日報の1面見出しにまで届いたが、勢いは中国国内の数年だった。
 genba-neko:
   spread: 2
   lasting: 4
@@ -1051,6 +1213,24 @@ good-times-virus:
   because:
     en: The warning did what the virus could not, passing through government offices worldwide and setting the model for later false alarms.
     ja: ウイルスは存在しなかったが、警告が役所や企業を伝って世界に広まり、後のデマの手本になった。
+goromaru-pose:
+  spread: 2
+  lasting: 2
+  known: 5
+  offshoots: 1
+  joinable: 5
+  because:
+    en: Hands together and a slight crouch were enough, so the whole country prepared for kicks it would never take, for some months.
+    ja: 手を組んで腰を落とすだけなので、蹴る予定のない人まで日本中が構えたが、数か月で解いた。
+got-milk:
+  spread: 2
+  lasting: 5
+  known: 5
+  offshoots: 2
+  joinable: 3
+  because:
+    en: Two words sold milk to a nation, lent their grammar to every other product and are still recognised on shirts.
+    ja: 2語で国中に牛乳を思い出させ、あらゆる商品に文型を貸したが、活躍の場はほぼ米国だった。
 grass-mud-horse:
   spread: 2
   lasting: 4
@@ -1069,6 +1249,15 @@ grimace-shake:
   because:
     en: Customers competed to die on camera beside a milkshake, and McDonald's itself acknowledged them, but the deaths ceased within weeks.
     ja: 客が紫の液体に倒れる映像を競って作り、店の公式も反応したが、惨劇は数週間で幕を閉じた。
+gritty:
+  spread: 3
+  lasting: 4
+  known: 3
+  offshoots: 1
+  joinable: 2
+  because:
+    en: Fear turned to devotion within days, and he has since represented hockey, protest and a city, mainly to North Americans.
+    ja: 数日で恐怖から敬愛に変わり、抗議デモの横断幕にも載って何年も親しまれるが、主に北米の顔だ。
 grumpy-cat:
   spread: 4
   lasting: 4
@@ -1078,6 +1267,15 @@ grumpy-cat:
   because:
     en: Her refusal was understood in most of the world and drew queues in the rain, and it is still cited after her death.
     ja: への字の口は世界中で「いやだ」と読まれ、雨の中に行列を作り、死後も使われている。
+grunge-speak:
+  spread: 2
+  lasting: 2
+  known: 2
+  offshoots: 1
+  joinable: 1
+  because:
+    en: The New York Times printed a dictionary invented over the telephone, a distinction few jokes achieve, but hardly anyone spoke the language.
+    ja: 電話口の作り話が一流紙に用語集として載ったが、実際にその言葉を話す人はほとんどいなかった。
 gue-shinda-ngo:
   spread: 2
   lasting: 2
@@ -1204,6 +1402,15 @@ homestar-runner:
   because:
     en: Three hundred thousand people kept a weekly appointment with a masked bully, but the public beyond them was never introduced.
     ja: 毎週30万人が覆面の悪役の返信を待ち、長く愛されたが、ファンの外には知られなかった。
+how-are-you-all-doing-posters:
+  spread: 2
+  lasting: 1
+  known: 3
+  offshoots: 1
+  joinable: 3
+  because:
+    en: A polite greeting drew handwritten answers from dozens of universities, offices and homes, though within Korea and for a matter of weeks.
+    ja: 丁寧なあいさつに全国の大学や主婦までが手書きで答えたが、韓国の中の数週間の出来事だった。
 how-you-think-you-look:
   spread: 2
   lasting: 1
@@ -1240,6 +1447,15 @@ ice-bucket-challenge:
   because:
     en: Everyone could be named and nearly everyone was, and the cold water raised $115 million for ALS in one year.
     ja: 誰もが指名され、世界中が氷水をかぶり、1年でALS研究に1億1500万ドル以上を集めた。
+if-i-had-ten-million:
+  spread: 3
+  lasting: 3
+  known: 2
+  offshoots: 2
+  joinable: 3
+  because:
+    en: Its logic of love was copied from Taiwan to campuses across mainland China for a few years, and required only a missing fortune.
+    ja: 愛の三段論法が台湾から中国本土の大学へ渡って替え文句を生んだが、盛りは数年だった。
 ikari-mark-challenge:
   spread: 3
   lasting: 2
@@ -1294,6 +1510,15 @@ italian-brainrot:
   because:
     en: With no known author it stocked toy shops, card packs and a Roblox game, and children everywhere can recite the names.
     ja: 作者不明のままおもちゃやカードやゲームを生み、世界の子どもが名前を暗唱する。
+its-coming-home:
+  spread: 3
+  lasting: 5
+  known: 5
+  offshoots: 1
+  joinable: 2
+  because:
+    en: The trophy has not come home, so the song has been needed at every tournament since 1996, by England and its opponents.
+    ja: 優勝杯が帰らないため1996年から大会のたびに必要とされ、負ければ相手側にも歌われる。
 its-corn:
   spread: 3
   lasting: 2
@@ -1303,6 +1528,15 @@ its-corn:
   because:
     en: A seven-year-old's sincerity earned him a state appointment, but the season for corn is short.
     ja: 7歳の真心は州の大使任命にまで至ったが、流行はとうもろこしの旬ほど短かった。
+jato-rocket-car:
+  spread: 3
+  lasting: 4
+  known: 3
+  offshoots: 2
+  joinable: 1
+  because:
+    en: An official agency had to deny that the car existed, and people went on forwarding it for years with the speed added.
+    ja: 州の公安局が作り話だと発表しても何年も転送され、ダーウィン賞の名まで世に広めた。
 jerusalema-dance:
   spread: 4
   lasting: 2
@@ -1627,6 +1861,15 @@ lying-flat:
   because:
     en: Declining to compete gave Chinese youth a word the world's press had to explain, and removing posts has not retired it.
     ja: 競争から降りるという一語が世界で報じられ、投稿が削除されても残ったが、使うのは主に中国の若者だ。
+macarena:
+  spread: 5
+  lasting: 5
+  known: 5
+  offshoots: 1
+  joinable: 5
+  because:
+    en: Grandparents and children on every continent have known the order of the arms since 1996, and no wedding has needed instructions.
+    ja: 1996年から世界中の結婚式や学校で、世代を問わず説明なしに列ができる。
 macron-for-sure:
   spread: 3
   lasting: 1
@@ -1771,6 +2014,15 @@ morbin-time:
   because:
     en: False praise returned a failed film to about 1,000 cinemas, where it failed again, and the joke ended within months.
     ja: 嘘の絶賛で約1000館の再上映を実現させたが、客は少なく、冗談も数か月で終わった。
+mother-of-all:
+  spread: 3
+  lasting: 5
+  known: 4
+  offshoots: 2
+  joinable: 2
+  because:
+    en: A wartime threat became the ordinary English way to exaggerate, and has measured traffic jams and a real bomb for over thirty years.
+    ja: 開戦の脅し文句が英語の誇張表現として30年以上残り、渋滞にも本物の爆弾にも使われている。
 nafo-fellas:
   spread: 3
   lasting: 4
@@ -1861,6 +2113,24 @@ niu-lai:
   because:
     en: Audiences raised it from 7,352 yuan to two million tickets by reason of its badness, all within China and a matter of weeks.
     ja: ひどさを理由に7352元の映画が200万枚超を売ったが、中国国内の数週間の出来事だった。
+no-soup-for-you:
+  spread: 2
+  lasting: 5
+  known: 5
+  offshoots: 1
+  joinable: 2
+  because:
+    en: For thirty years Americans have been refused all manner of things in this form, including those who never saw the episode.
+    ja: 30年にわたり、番組を見ていない人までこの言い方で断られてきたが、ほぼアメリカの中の作法だ。
+nobody-knows-youre-a-dog:
+  spread: 3
+  lasting: 5
+  known: 3
+  offshoots: 1
+  joinable: 2
+  because:
+    en: One magazine cartoon stated the central problem of the internet in 1993, and no later wording has replaced it.
+    ja: 1993年の一コマがネットの匿名性を言い当て、30年たってもこれに代わる言い方が出ていない。
 nosacz-janusz:
   spread: 2
   lasting: 4
@@ -1870,6 +2140,15 @@ nosacz-janusz:
   because:
     en: Its portrait of the nation made an obscure monkey famous and produced a scientific paper, but the nation was only Poland.
     ja: 無名の猿を国民の肖像にして学術論文まで生んだが、その国民はポーランド人だけだった。
+not-joke:
+  spread: 3
+  lasting: 3
+  known: 5
+  offshoots: 1
+  joinable: 2
+  because:
+    en: A single word could cancel any compliment, and all ages used it, until the 1990s withdrew it from service.
+    ja: 一語であらゆる褒め言葉を取り消せて世代を問わず使われたが、盛りは1990年代の数年だった。
 nullpo-ga:
   spread: 1
   lasting: 5
@@ -1933,6 +2212,15 @@ ola-k-ase:
   because:
     en: A llama's spelling crossed from Spain to Mexico in a month and needed columnists to explain it, but was spent within months.
     ja: ラマの誤字がひと月でスペインからメキシコに渡り、新聞が解説したが、数か月で使い切られた。
+old-spice-guy:
+  spread: 3
+  lasting: 2
+  known: 3
+  offshoots: 2
+  joinable: 2
+  because:
+    en: One unbroken stare took eight of YouTube's eleven top places and a tribute on Sesame Street, then held for only some months.
+    ja: 目をそらさない男がYouTube上位11本中8本を占め人形劇にもまねされたが、熱は数か月だった。
 om-telolet-om:
   spread: 3
   lasting: 2
@@ -1960,6 +2248,15 @@ orz:
   because:
     en: Three letters put despair on its knees across East Asia, entered a Taiwanese entrance exam, and could be typed by anyone.
     ja: 3文字で東アジア中の絶望に膝をつかせ、台湾の入試にも出て、誰でも打てた。
+osako-hanpanaitte:
+  spread: 2
+  lasting: 2
+  known: 3
+  offshoots: 1
+  joinable: 2
+  because:
+    en: A loser's praise waited nine years for the goal that proved it, and then all Japan agreed, for some months.
+    ja: 敗者の賛辞が9年後のゴールで裏付けられ日本中が唱えたが、広く叫ばれたのは数か月だった。
 oscars-slap:
   spread: 4
   lasting: 1
@@ -2068,6 +2365,15 @@ pikki-pikki-dance:
   because:
     en: Two thumbs and no expression took a Korean strikeout to Dallas and 80 million views, for the length of a season.
     ja: 親指2本と無表情で韓国の三振をダラスまで届けたが、盛り上がったのはおよそ1シーズンだった。
+pizza-rat:
+  spread: 3
+  lasting: 2
+  known: 3
+  offshoots: 1
+  joinable: 1
+  because:
+    en: The rat's determination was watched five million times in two days, but it asked nothing of viewers and was remembered mostly for months.
+    ja: 2日で500万回見られ仮装にもなったが、人々は眺めるだけで、話題は数か月で落ち着いた。
 planking:
   spread: 4
   lasting: 2
@@ -2095,6 +2401,15 @@ pope-puffer-jacket:
   because:
     en: A coat that never existed deceived people worldwide and is still cited as a turning point, though the picture itself circulated for only weeks.
     ja: 存在しない上着が世界中の人をだまし、今も転機の例に引かれるが、画像が出回ったのは数週間だった。
+potato-salad-kickstarter:
+  spread: 3
+  lasting: 1
+  known: 4
+  offshoots: 1
+  joinable: 1
+  because:
+    en: Backers in 74 countries financed one salad to the amount of 55,492 dollars, and the matter closed with the campaign.
+    ja: 74か国の人々が一皿のサラダに5万5492ドルを出して各国で報じられたが、締め切りとともに終わった。
 ppap:
   spread: 4
   lasting: 2
@@ -2293,6 +2608,15 @@ shikanoko-intro-loop:
   because:
     en: Its makers supplied an hour of repetition, a streaming service extended it to 24, and audiences abroad accepted both for some months.
     ja: 公式の1時間が24時間配信にまで延び、国外でも踊られたが、耳に残ったのは数か月だった。
+show-me-the-money:
+  spread: 3
+  lasting: 5
+  known: 4
+  offshoots: 1
+  joinable: 2
+  because:
+    en: A president and a dog show both quoted it, and the demand has been repeated wherever English is spoken for over two decades.
+    ja: 大統領の演説から犬の品評会まで引用され、20年以上、金を求める場面の決まり文句であり続けた。
 sideways-smiley:
   spread: 5
   lasting: 5
@@ -2302,6 +2626,15 @@ sideways-smiley:
   because:
     en: Three keystrokes proposed on one campus in 1982 gave typed language a tone of voice, and the whole world still uses it.
     ja: 1982年に大学の掲示板で提案された3文字が、書き言葉に声の調子を与え、今も世界で打たれている。
+six-degrees-of-kevin-bacon:
+  spread: 3
+  lasting: 5
+  known: 4
+  offshoots: 2
+  joinable: 5
+  because:
+    en: It can be played anywhere with nothing but memory, and its subject, at first horrified, named a charity after it.
+    ja: 道具なしでどこでも遊べて30年続き、初めは嫌がった本人が慈善団体の名に採用した。
 six-seven:
   spread: 4
   lasting: 2
@@ -2392,6 +2725,15 @@ speaki:
   because:
     en: Fans built it from a game's voice clips and the game adopted it, but it is known mainly to players and Niconico users.
     ja: ファンの作った鳴き声が公式に迎えられ日韓で愛されたが、知るのは主にゲームとニコニコの利用者だ。
+spirit-of-christmas:
+  spread: 2
+  lasting: 2
+  known: 2
+  offshoots: 5
+  joinable: 1
+  because:
+    en: Eighty copies of a Christmas card led to South Park, a result out of all proportion to the few who saw it then.
+    ja: 80人に送ったビデオが「サウスパーク」を生んだが、当時これを見た人の数は限られていた。
 star-wars-kid:
   spread: 4
   lasting: 3
@@ -2518,6 +2860,15 @@ tide-pods:
   because:
     en: It obliged a manufacturer to ask the public not to eat its detergent, and was over within weeks of that request.
     ja: 洗剤を食べるなとメーカーに言わせて広く報じられたが、冗談としての寿命は数週間だった。
+titanic-pose:
+  spread: 4
+  lasting: 5
+  known: 5
+  offshoots: 1
+  joinable: 5
+  because:
+    en: Anyone with two arms and a boat can do it, and the industry's official warning in 1998 did not stop them.
+    ja: 両腕と船があれば誰でもでき、業界団体が警報を出しても、世界中の船首で今も続いている。
 toad-worship:
   spread: 2
   lasting: 4
@@ -2563,6 +2914,15 @@ tron-guy:
   because:
     en: Good workmanship took him to late-night television and South Park, but he alone had the suit, and interest lasted months.
     ja: 賞を受けた手製の衣装でテレビに呼ばれアニメにも描かれたが、着るのは本人だけで、関心は数か月だった。
+troops-fan-film:
+  spread: 2
+  lasting: 3
+  known: 1
+  offshoots: 3
+  joinable: 1
+  because:
+    en: Viewers waited a day to download ten minutes, then began making Star Wars films of their own; outsiders heard little of it.
+    ja: 10分のために丸1日待った人々が自ら撮り始めてファン映画の流行を生んだが、知るのは愛好家だけだった。
 tt-pose:
   spread: 3
   lasting: 2
@@ -2572,6 +2932,15 @@ tt-pose:
   because:
     en: Two hands make two letters and two tears, so every photo booth in Japan could manage it, for some months.
     ja: 両手だけで涙が流せるので日韓の誰にでもできたが、定番でいたのは数か月だった。
+tuhao:
+  spread: 2
+  lasting: 3
+  known: 4
+  offshoots: 1
+  joinable: 2
+  because:
+    en: An old word for cruel landlords was reissued for owners of gold telephones and discussed in the world's press, though spoken only in Chinese.
+    ja: 地主を指した古語が金色のiPhoneの名に転じて国外でも報じられたが、使うのは中国語圏だけだった。
 tunak-tunak-tun:
   spread: 4
   lasting: 4
@@ -2599,6 +2968,15 @@ twitch-plays-pokemon:
   because:
     en: Over a million people held one controller and founded a religion in the process; the game was finished in 17 days.
     ja: 100万人超が1本のゲームを操作し、途中で宗教まで興したが、17日ほどでクリアして終わった。
+uiri-kim-bo-sung:
+  spread: 2
+  lasting: 2
+  known: 3
+  offshoots: 1
+  joinable: 3
+  because:
+    en: Twenty years of shouting loyalty were rewarded when Korea put the word inside every other word, for a period of months.
+    ja: 20年叫び続けた「義理」が韓国中の単語にねじ込まれ飲料の売上も伸ばしたが、数か月で収まった。
 uma-uma:
   spread: 3
   lasting: 3
@@ -2608,6 +2986,15 @@ uma-uma:
   because:
     en: Two frames and a misheard chorus let fans animate every character they loved, from Niconico to conventions abroad, for a few years.
     ja: 2コマと空耳だけであらゆるキャラが踊れ、海外のイベントにまで届いたが、盛りは数年だった。
+underpants-gnomes-profit:
+  spread: 3
+  lasting: 5
+  known: 1
+  offshoots: 1
+  joinable: 2
+  because:
+    en: The missing second step has described business plans since 1998, chiefly to people who write in forums and about start-ups.
+    ja: 抜けた第2段階が1998年から甘い計画の説明に使われてきたが、主に掲示板と経済記事の中の話だ。
 vatnik:
   spread: 3
   lasting: 5
@@ -2635,6 +3022,24 @@ wait-first:
   because:
     en: One raised palm served doctors, noodle makers and the governor himself, but it has stopped only Nigeria, and only for months.
     ja: 医師も食品会社も知事本人も使った便利な手のひらだが、まだナイジェリアの数か月にとどまる。
+we-need-to-go-deeper:
+  spread: 3
+  lasting: 4
+  known: 1
+  offshoots: 1
+  joinable: 2
+  because:
+    en: Google's researchers cited it in a paper on neural networks, a rare duty for a film still, though few offline noticed.
+    ja: Googleの研究者が論文で引用するまでになり何年も使われたが、ネットの外ではほぼ知られていない。
+wear-sunscreen:
+  spread: 3
+  lasting: 4
+  known: 4
+  offshoots: 2
+  joinable: 2
+  because:
+    en: The advice reached number one in Britain once its true author was found, and graduates were sent it for years.
+    ja: 別人の演説として出回った助言が英国で1位の曲になり、何年も卒業生に送られ続けた。
 wednesday-dance:
   spread: 4
   lasting: 2
@@ -2815,3 +3220,12 @@ zhdun:
   because:
     en: A Dutch sculpture of a hospital patient became the official posture of waiting in Russian, and kept it for a few years.
     ja: オランダの彫刻がロシア語圏で待つ人の代表になり、数年その座にいたが、世界には広がらなかった。
+zombo-com:
+  spread: 3
+  lasting: 5
+  known: 1
+  offshoots: 1
+  joinable: 1
+  because:
+    en: For over 26 years it welcomed visitors to unlimited possibilities and offered none, which was known only to those sent the link.
+    ja: 26年以上、何でもできると歓迎しながら何もさせなかったが、知るのはリンクを送られた人だけだった。

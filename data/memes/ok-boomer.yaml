@@ -18,6 +18,11 @@ sample: |
 note:
   en: Older people and some columnists called it ageist.
   ja: 年齢差別だという批判も出た。
+media:
+  - type: youtube
+    id: OxJsPXrEqCI
+    channel: "Guardian News"
+    alt: { en: "Chlöe Swarbrick answers a heckler with \"OK boomer\" in New Zealand's parliament, November 2019", ja: "2019年11月、ニュージーランド議会でやじに「OK boomer」と返すクロエ・スウォーブリック議員" }
 sources:
   - { title: "NBC News: Teens use OK boomer to fire back at older generations' criticisms (2019)", url: "https://www.nbcnews.com/tech/social-media/teens-use-ok-boomer-fire-back-older-generations-criticisms-n1073331" }
   - { title: "Wikipedia: OK boomer", url: "https://en.wikipedia.org/wiki/OK_boomer" }

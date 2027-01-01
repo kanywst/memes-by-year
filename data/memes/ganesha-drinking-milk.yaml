@@ -1,0 +1,27 @@
+name: { en: Ganesha Drinking Milk, ja: ミルクを飲むガネーシャ像 }
+year: 1995
+month: 9
+countries: [IN, INT]
+platform: Word of mouth and phone
+kind: event
+labels: [news, science]
+summary:
+  en: Hindus around the world held spoons of milk to statues of the god Ganesha, and the milk seemed to disappear as if the statue drank it.
+  ja: 世界中のヒンドゥー教徒が、ガネーシャ神の像の口元にスプーンでミルクを差し出した。すると像が飲んだかのようにミルクが減っていった。
+origin:
+  en: It began before dawn on September 21, 1995, at a small temple in Delhi. Families phoned relatives, TV picked it up, and within a day people were trying it in Britain, North America, Malaysia, Kenya, Fiji and elsewhere. Delhi ran out of milk. The anthropologist Denis Vidal called it the first globalised miracle.
+  ja: 1995年9月21日の夜明け前、デリーの小さな寺院で始まった。家族や親戚への電話とテレビで伝わり、1日のうちにイギリス、北米、マレーシア、ケニア、フィジーなどでも人々が試した。デリーではミルクが売り切れた。人類学者ドゥニ・ヴィダルは、これを最初の「グローバル化した奇跡」と呼んだ。
+usage:
+  en: People saw it, went to the nearest temple or home shrine and tried it themselves. In India it is still brought up as the day a story went viral without the internet.
+  ja: 話を聞いた人が近くの寺院や家の祭壇で自分も試す、という形で広がった。インドでは、ネットなしで話が一気に広まった日として今も語られる。
+note:
+  en: Scientists explained it by surface tension and capillary action, which pull the milk out of the spoon and down the statue in a thin film. Many worshippers still regard it as a miracle.
+  ja: 科学者は、表面張力と毛細管現象でミルクが吸い出され、薄い膜になって像を伝い落ちたと説明した。今も奇跡と受け止めている信者は多い。
+media:
+  - type: commons
+    file: "File:Ganesh with flower.jpg"
+    alt: { en: "A stone statue of Ganesha in a garden", ja: 庭に置かれたガネーシャの石像 }
+sources:
+  - { title: "Hinduism Today: It's a Miracle! (November 1995)", url: "https://www.hinduismtoday.com/1995-11-it-s-a-miracle-rejoice-millions-as-lord-ganesha-receives-milk/" }
+  - { title: "FiftyTwo: the 1995 milk miracle", url: "https://fiftytwo.in/story/milk/" }
+  - { title: "Wikipedia: Ganesha drinking milk miracle", url: "https://en.wikipedia.org/wiki/Ganesha_drinking_milk_miracle" }

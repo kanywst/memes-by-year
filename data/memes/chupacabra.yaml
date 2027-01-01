@@ -1,0 +1,27 @@
+name: { en: Chupacabra, ja: チュパカブラ }
+original: El chupacabras
+year: 1995
+countries: [PR, MX]
+platform: Radio and newspapers
+kind: character
+labels: [hoax-legend, animals, news]
+summary:
+  en: A monster said to suck the blood of goats. In the best-known version it has big alien eyes and spikes down its back.
+  ja: ヤギの血を吸うといわれる怪物。大きな宇宙人のような目と、背中に並ぶトゲを持つ姿がよく知られる。
+origin:
+  en: Dead animals with puncture wounds were reported in Puerto Rico in 1995, and in August Madelyne Tolentino said she had seen the creature. The comedian Silverio Perez gave it the name, "goat-sucker", on his radio show. Reports then appeared in Mexico, Chile, the United States and many other countries.
+  ja: 1995年、プエルトリコで刺し傷のある家畜の死骸が相次いで報告され、8月にはマデリン・トレンティーノが怪物を見たと証言した。「ヤギの血を吸う者」という名は、コメディアンのシルベリオ・ペレスがラジオで付けた。その後、メキシコ、チリ、アメリカなど各国で目撃談が続いた。
+usage:
+  en: People blame it for any dead farm animal or strange hairless dog.
+  ja: 家畜が死んだり、毛のない奇妙な犬が見つかったりすると、この怪物の仕業にされる。
+note:
+  en: The researcher Benjamin Radford found that the first witness had just seen the film "Species", whose monster looks much the same. Animals examined later were mostly dogs or coyotes with mange.
+  ja: 調査したベンジャミン・ラドフォードによると、最初の目撃者は、よく似た怪物が出る映画「スピーシーズ」を直前に見ていた。後に調べられた死骸の多くは、皮膚病の犬やコヨーテだった。
+media:
+  - type: commons
+    file: "File:Chupacabras.JPG"
+    alt: { en: "A drawing of the creature with large eyes and spikes", ja: 大きな目とトゲを持つチュパカブラの想像図 }
+sources:
+  - { title: "Center for Inquiry: Was the Nightjar an Early Chupacabra?", url: "https://centerforinquiry.org/blog/was_the_nightjar_an_early_chupacabra/" }
+  - { title: "The Skeptic's Dictionary: chupacabra", url: "http://skepdic.com/chupa.html" }
+  - { title: "Wikipedia: Chupacabra", url: "https://en.wikipedia.org/wiki/Chupacabra" }

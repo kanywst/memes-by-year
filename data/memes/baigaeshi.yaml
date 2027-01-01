@@ -1,0 +1,26 @@
+name: { en: "Baigaeshi (double payback, Hanzawa Naoki)", ja: 倍返しだ！（半沢直樹） }
+year: 2013
+month: 7
+countries: [JP, TW]
+platform: Television
+kind: phrase
+labels: [film-tv, work-school]
+summary:
+  en: '"If they get you, get them back. Double!" The line of a banker in a Japanese TV drama who takes revenge on corrupt bosses.'
+  ja: 「やられたらやり返す、倍返しだ！」。ドラマ「半沢直樹」で、堺雅人が演じる銀行員が不正をする上司に立ち向かうときの決め台詞。
+origin:
+  en: 'The TBS drama "Hanzawa Naoki" ran from 7 July to 22 September 2013, with Masato Sakai as the banker. The last episode drew a 42.2% rating in the Tokyo area, and in December the word shared Japan''s Word of the Year prize. In October it aired in Taiwan, where the translation 加倍奉還 became a catchphrase too.'
+  ja: TBSの「日曜劇場」で2013年7月7日から9月22日まで放送され、最終回の視聴率は関東地区で42.2%に達した。同年12月に新語・流行語大賞の年間大賞の一つに選ばれた。10月に放送された台湾でも、中国語訳の「加倍奉還」が流行語になった。
+usage:
+  en: Shouted as a joke when you promise to pay someone back, for a prank, a lost game or a favour. The number can go up, to ten times or a hundred times.
+  ja: いたずらや勝負の仕返しを誓うときに冗談で叫ぶ。お礼の場面でも使う。「10倍返し」「100倍返し」と数を増やすこともある。
+sample: やられたらやり返す、倍返しだ！
+media:
+  - type: youtube
+    id: g9bv43VrD3g
+    channel: TBS公式 YouTuboo
+    alt: { en: "TBS trailer for the finale of the 2020 sequel, which promises payback a thousand times over", ja: "2020年の続編、最終回の予告。「1000倍返し」をうたう（TBS公式）" }
+sources:
+  - { title: "【2013新語・流行語】年間大賞は史上最多4つ - ORICON NEWS", url: "https://www.oricon.co.jp/news/2031516/full/" }
+  - { title: "台湾でも「倍返しだ」＝「半沢直樹」人気、社会現象に（時事通信の転載）", url: "http://taiwan.blog.jp/archives/34293647.html" }
+  - { title: "半沢直樹 - Wikipedia", url: "https://ja.wikipedia.org/wiki/半沢直樹" }

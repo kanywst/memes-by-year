@@ -1,0 +1,19 @@
+name: { en: "Choberiba (super very bad)", ja: チョベリバ／チョベリグ }
+year: 1996
+countries: [JP]
+platform: High schools
+kind: phrase
+labels: [slang, work-school]
+summary:
+  en: Tokyo schoolgirl slang for "the worst". It squeezes the Japanese "cho" (super) and the English "very bad" into one word. "Choberigu" is the opposite, "super very good".
+  ja: 「超ベリー・バッド」を縮めた女子高生言葉で、「最悪」の意味。反対語は「超ベリー・グッド」の「チョベリグ」。
+origin:
+  en: High school girls were using it by about 1995. The hit TV drama "Long Vacation" used it in 1996, adults started repeating it, and it made the top ten of that year's New Words and Buzzwords Awards.
+  ja: 1995年ごろから女子高生の間で使われていた。1996年にドラマ「ロングバケーション」に出てきて広く知られ、同年の新語・流行語大賞でトップテンに入った。
+usage:
+  en: You said it about a test, a date or a person, instead of "great" or "awful". By 1998 it was already called a dead word, and now people say it to make fun of the 1990s.
+  ja: テストでも人でも、「サイコー」「サイテー」の代わりに言う。1998年にはもう死語とされ、今は90年代をネタにするときに使われる。
+sample: チョベリバ！
+sources:
+  - { title: "新語・流行語大賞 第13回 1996年 授賞語", url: "https://www.jiyu.co.jp/singo/index.php?eid=00013" }
+  - { title: "Wikipedia: チョベリバ", url: "https://ja.wikipedia.org/wiki/チョベリバ" }

@@ -20,6 +20,11 @@ usage:
   ja: 駄作を「1モービリオンドル稼いだ」と褒めたり、「これからモーブする」と宣言したりする。出来が悪いほど大げさに褒める。
 sample: |
   It's Morbin' time!
+media:
+  - type: youtube
+    id: oZ6iiRrz1SY
+    channel: "Sony Pictures Entertainment"
+    alt: { en: "Official trailer for the film Morbius", ja: "映画『モービウス』の公式予告編" }
 sources:
   - title: Morbius (film) (Wikipedia)
     url: https://en.wikipedia.org/wiki/Morbius_(film)

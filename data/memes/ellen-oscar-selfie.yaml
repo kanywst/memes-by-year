@@ -1,0 +1,25 @@
+name: { en: Ellen's Oscar selfie, ja: アカデミー賞の自撮り（エレンのセルフィー） }
+year: 2014
+month: 3
+countries: [US, INT]
+platform: Twitter
+kind: image
+labels: [celebrities, film-tv]
+summary:
+  en: A crowded selfie of film stars taken in the middle of the Oscars. It became the most retweeted post in the world, and everyone made their own version.
+  ja: アカデミー賞の授賞式の最中に、映画スターたちがぎゅうぎゅうに写り込んだ自撮り。当時の世界最多リツイートを記録し、まねした写真や絵が次々に作られた。
+origin:
+  en: On 2 March 2014 the host Ellen DeGeneres stopped the show and gathered stars such as Meryl Streep, Jennifer Lawrence and Brad Pitt. Bradley Cooper held the phone. The post passed Barack Obama's 2012 record in under an hour and had 3.2 million retweets three days later. It held the record until 2017.
+  ja: 2014年3月2日、司会のエレン・デジェネレスが式の途中でメリル・ストリープ、ジェニファー・ローレンス、ブラッド・ピットらを集め、ブラッドリー・クーパーがスマホを構えて撮った。オバマ大統領の2012年の記録を1時間足らずで抜き、3日後には320万リツイートに達した。記録は2017年まで破られなかった。
+usage:
+  en: Groups squeezed into one frame and copied the pose. Lego rebuilt it with its figures, and The Simpsons drew Homer being kicked out of the shot.
+  ja: 大勢で1枚に収まり、同じ構図をまねる。レゴは人形で再現し、「ザ・シンプソンズ」はホーマーが画面の外へ蹴り出される絵を描いた。
+media:
+  - type: youtube
+    id: GsSWj51uGnI
+    channel: Oscars
+    alt: { en: "The moment the photo was taken, from the Academy's own channel", ja: "撮影の瞬間（アカデミー賞公式チャンネル）" }
+sources:
+  - { title: "Ellen's Oscar Selfie Rapidly Becomes the Most Retweeted Image of All Time - NBC News", url: "https://www.nbcnews.com/id/wbna54565584" }
+  - { title: "Grumpy Cat, Legos Parody Ellen's Oscars Selfie - ABC News", url: "https://abcnews.com/Entertainment/simpsons-parody-ellen-degeneres-oscars-selfie/story?id=22787996" }
+  - { title: "List of most-retweeted tweets - Wikipedia", url: "https://en.wikipedia.org/wiki/List_of_most-retweeted_tweets" }

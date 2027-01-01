@@ -1,0 +1,23 @@
+name: { en: "Show Me the Money!", ja: "ショー・ミー・ザ・マネー！（金を見せろ！）" }
+year: 1997
+countries: [US]
+platform: Film
+kind: phrase
+labels: [film-tv, sports]
+summary:
+  en: A football player makes his agent scream this down the phone. It became what Americans shouted whenever pay came up.
+  ja: アメフト選手が電話越しに代理人へ叫ばせる映画のせりふ。アメリカでは、金の話になると誰もが口にする言葉になった。
+origin:
+  en: It comes from "Jerry Maguire", which opened in December 1996 with Tom Cruise as the agent and Cuba Gooding Jr. as the player. The director Cameron Crowe based the line partly on Tim McDonald, a real player he had interviewed. It soon turned up in a Bill Clinton speech and at the Westminster dog show.
+  ja: 1996年12月公開の映画「ザ・エージェント」で、トム・クルーズが代理人、キューバ・グッディング・ジュニアが選手を演じた。監督のキャメロン・クロウは、取材した実在の選手ティム・マクドナルドの言葉をもとにしている。やがてビル・クリントンの演説やウェストミンスターのドッグショーにまで登場した。
+usage:
+  en: Shout it when you want to be paid, or when someone promises a lot and shows nothing. At an Olympic skating event a fan held up "Show me the Kwan" for Michelle Kwan.
+  ja: 報酬を求めるときや、口約束ばかりの相手に向かって叫ぶ。オリンピックのフィギュア会場では、ミシェル・クワンに「Show me the Kwan」と掲げたファンもいた。
+sample: |
+  Show me the money!
+note:
+  en: The film opened in late 1996. We list it under 1997, when the line spread. The American Film Institute ranked it 25th among film quotes in 2005.
+  ja: 公開は1996年末だが、せりふが広まった1997年に置いた。2005年にはアメリカ映画協会の名せりふ100選で25位に入った。
+sources:
+  - { title: "Richard Crouse: Best Lines Ever, \"Show me the money\"", url: "https://richardcrouse.ca/best-lines-ever-show-me-the-money-oh-ho-ho-show-me-the-money-rod-tidwell-cuba-gooding-jr-in-jerry-maguire-1996/" }
+  - { title: "Wikipedia: Jerry Maguire", url: "https://en.wikipedia.org/wiki/Jerry_Maguire" }

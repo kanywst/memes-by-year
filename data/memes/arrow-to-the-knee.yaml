@@ -16,6 +16,11 @@ usage:
   ja: "「昔は自分も…だったが、膝に矢を受けてしまってな」という形で、何かをやめた理由にする。使われすぎて、うんざりする声までネタになった。"
 sample: |
   I used to be an adventurer like you, then I took an arrow in the knee.
+media:
+  - type: youtube
+    id: JSRtYpNRoN0
+    channel: "Bethesda Softworks"
+    alt: { en: "Official trailer for Skyrim, the game the guards' line comes from", ja: "衛兵のせりふの元になったゲーム『The Elder Scrolls V: Skyrim』の公式予告編" }
 sources:
   - { title: "The Escapist: Skyrim fan takes an arrow in the knee (2011)", url: "http://www.escapistmagazine.com/news/view/114677-Skyrim-Fan-Takes-An-Arrow-in-the-Knee" }
   - { title: "Know Your Meme: I Took an Arrow in the Knee", url: "https://knowyourmeme.com/memes/i-took-an-arrow-in-the-knee" }

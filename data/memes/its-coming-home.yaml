@@ -1,0 +1,30 @@
+name: { en: "It's Coming Home", ja: "イッツ・カミング・ホーム（Football's coming home）" }
+year: 1996
+month: 5
+countries: [GB]
+platform: Radio and stadiums
+kind: phrase
+labels: [sports, music]
+summary:
+  en: The chorus of an England football song. Fans sing it at every tournament, and post it about a trophy that keeps not coming home.
+  ja: サッカーのイングランド代表応援歌のサビ。大会のたびにファンが歌い、なかなか「帰ってこない」優勝杯への自虐としてネットにも書き込む。
+origin:
+  en: The comedians David Baddiel and Frank Skinner wrote "Three Lions" with the band the Lightning Seeds for Euro 96, which England hosted. It came out on May 20, 1996 and went to number 1. England lost the semi-final to Germany on penalties, and the Germans sang it too. It returned to number 1 during the 2018 World Cup, when memes of the line filled social media.
+  ja: コメディアンのデヴィッド・バディールとフランク・スキナーが、バンドのライトニング・シーズと組んで、イングランド開催のユーロ96のために作った「スリー・ライオンズ」。1996年5月20日に発売されて1位になった。イングランドは準決勝でドイツにPK戦で敗れ、ドイツ側までこの歌を歌った。2018年のワールドカップではネタ画像がSNSにあふれ、曲も再び1位になった。
+usage:
+  en: Say it when England wins, with any amount of irony. When England goes out, everyone else says it back.
+  ja: イングランドが勝つと、本気半分、冗談半分で言う。負けると、今度は他国のファンが言い返す。
+sample: |
+  It's coming home.
+note:
+  en: The line first meant that the tournament had come to the country where the modern game began. It only later came to mean the trophy.
+  ja: もとは、近代サッカー発祥の国で大会が開かれることを指した。優勝杯が帰ってくるという意味は後から加わった。
+media:
+  - type: youtube
+    id: RJqimlFcJsM
+    channel: LightningSeedsVEVO
+    alt: { en: "The official video for \"Three Lions\"", ja: 「スリー・ライオンズ」の公式ミュージックビデオ }
+sources:
+  - { title: "Newsweek: It's Coming Home, the English soccer anthem explained", url: "http://www.newsweek.com/its-coming-home-english-soccer-anthem-explained-1013485" }
+  - { title: "Official Charts: Three Lions 25th anniversary", url: "https://www.officialcharts.com/chart-news/record-breaking-football-anthem-three-lions-to-get-limited-edition-vinyl-release-to-mark-25th-anniversary__33181/" }
+  - { title: "Wikipedia: Three Lions (song)", url: "https://en.wikipedia.org/wiki/Three_Lions_(song)" }
