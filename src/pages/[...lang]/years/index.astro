@@ -1,0 +1,14 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Wall from '../../../components/Wall.astro';
+import YearBar from '../../../components/YearBar.astro';
+import type { Lang } from '../../../lib/data';
+import { bothLangs, ui } from '../../../lib/i18n';
+export const getStaticPaths = bothLangs;
+const { lang } = Astro.props as { lang: Lang };
+---
+<Base lang={lang} path="years/" title={ui.winners[lang]} here="years">
+  <YearBar lang={lang} />
+  <h1 class="head">{ui.winners[lang]}</h1>
+  <Wall lang={lang} />
+</Base>

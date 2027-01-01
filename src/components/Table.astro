@@ -1,0 +1,20 @@
+---
+import { WEIGHTS, type Field, type Lang, type Meme } from '../lib/data';
+import { FIELD, FIELD_LONG, placeText, ui } from '../lib/i18n';
+import Row from './Row.astro';
+interface Props { rows: { meme: Meme; place: number }[]; all?: number[]; lang: Lang; showYear?: boolean; caption: string }
+const { rows, lang, showYear = false, caption } = Astro.props;
+const all = Astro.props.all ?? rows.map((r) => r.place);
+---
+<table class="ranking">
+  <caption class="vh">{caption}</caption>
+  <thead>
+    <tr>
+      <th scope="col">{ui.rank[lang]}</th><td></td><th scope="col">{ui.meme[lang]}</th>
+      {showYear && <th scope="col">{ui.year[lang]}</th>}
+      <th scope="col" class="where">{ui.country[lang]}</th><th scope="col" class="num">{ui.total[lang]}</th>
+      {(Object.keys(WEIGHTS) as Field[]).map((k) => <th scope="col" class="num part" title={FIELD_LONG[k][lang]}>{FIELD[k][lang]}</th>)}
+    </tr>
+  </thead>
+  <tbody>{rows.map((r) => <Row meme={r.meme} lang={lang} place={placeText(r.place, all)} showYear={showYear} />)}</tbody>
+</table>

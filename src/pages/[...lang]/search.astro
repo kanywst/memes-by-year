@@ -1,0 +1,69 @@
+---
+import Base from '../../layouts/Base.astro';
+import Picture from '../../components/Picture.astro';
+import { countries, memes, overall, years, type Lang } from '../../lib/data';
+import { KIND, LABEL, bothLangs, country, href, places, ui } from '../../lib/i18n';
+export const getStaticPaths = bothLangs;
+const { lang } = Astro.props as { lang: Lang };
+const ja = lang === 'ja';
+const count = (f: (m: (typeof memes)[number]) => boolean) => memes.filter(f).length;
+const sort = (a: [string, string, number], b: [string, string, number]) => b[2] - a[2];
+const forms = Object.keys(KIND).map((k) => [k, KIND[k][lang], count((m) => m.kind === k)] as [string, string, number]).filter((x) => x[2]).sort(sort);
+const labels = Object.keys(LABEL).map((k) => [k, LABEL[k][lang], count((m) => m.labels.includes(k))] as [string, string, number]).filter((x) => x[2]).sort(sort);
+const decades = [...new Set(years.map((y) => (y < 1990 ? 0 : Math.floor(y / 10) * 10)))];
+---
+<Base lang={lang} path="search/" title={ja ? 'ミームを探す' : 'Find a meme'} here="search">
+  <h1 class="head">{ja ? 'ミームを探す' : 'Find a meme'}</h1>
+  <form class="find" role="search">
+    <input type="search" name="q" aria-label={ja ? '名前や説明で検索' : 'Search names and descriptions'} placeholder={ja ? '名前や説明で検索' : 'Search names and descriptions'} autocomplete="off" />
+    <select name="decade" aria-label={ja ? '年代' : 'Decade'}><option value="">{ja ? 'すべての年代' : 'Any decade'}</option>{decades.map((d) => <option value={d}>{d ? (ja ? `${d}年代` : `${d}s`) : ja ? '1989年以前' : 'Before 1990'}</option>)}</select>
+    <select name="country" aria-label={ui.countries[lang]}><option value="">{ja ? 'すべての国' : 'Any country'}</option>{countries.map((c) => [c, country(c, lang)]).sort((a, b) => a[1].localeCompare(b[1], lang)).map(([c, n]) => <option value={c}>{n}</option>)}</select>
+    <fieldset><legend>{ui.form[lang]}</legend>{forms.map(([k, n, c]) => <label><input type="radio" name="form" value={k} />{n} <i>{c}</i></label>)}</fieldset>
+    <fieldset><legend>{ui.labels[lang]}</legend>{labels.map(([k, n, c]) => <label><input type="radio" name="label" value={k} />{n} <i>{c}</i></label>)}</fieldset>
+    <p class="count"><output data-one={ja ? '件' : ' meme'} data-many={ja ? '件' : ' memes'}>{memes.length}{ja ? '件' : ' memes'}</output> <button type="reset">{ja ? '条件を消す' : 'Clear'}</button></p>
+  </form>
+  <ul class="cards">
+    {overall.map(({ meme: m }) => (
+      <li data-form={m.kind} data-label={m.labels.join(' ')} data-country={m.countries.join(' ')} data-decade={m.year < 1990 ? 0 : Math.floor(m.year / 10) * 10}
+        data-text={[m.name.en, m.name.ja, m.original, m.summary[lang], m.platform, m.year].join(' ').toLowerCase()}>
+        <a href={href(lang, `memes/${m.id}/`)}><Picture meme={m} lang={lang} decorative /><b>{m.name[lang]}</b><span>{m.year}{ja ? '年、' : ', '}{places(m, lang)}</span></a>
+      </li>
+    ))}
+  </ul>
+</Base>
+<script>
+  const form = document.querySelector<HTMLFormElement>('.find')!;
+  const items = [...document.querySelectorAll<HTMLLIElement>('.cards > li')];
+  const out = form.querySelector('output')!;
+  const fields = ['q', 'decade', 'country', 'form', 'label'] as const;
+  const apply = (save = true) => {
+    const v = Object.fromEntries(fields.map((f) => [f, String(new FormData(form).get(f) ?? '').trim()]));
+    const words = v.q.toLowerCase().split(/\s+/).filter(Boolean);
+    let n = 0;
+    for (const li of items) {
+      const d = li.dataset;
+      const ok = (!v.decade || d.decade === v.decade) && (!v.country || d.country!.split(' ').includes(v.country)) && (!v.form || d.form === v.form) && (!v.label || d.label!.split(' ').includes(v.label)) && words.every((w) => d.text!.includes(w));
+      li.hidden = !ok;
+      if (ok) n++;
+    }
+    out.textContent = n + (n === 1 ? out.dataset.one! : out.dataset.many!);
+    if (!save) return;
+    const p = new URLSearchParams(fields.filter((f) => v[f]).map((f) => [f, v[f]]));
+    history.replaceState(null, '', p.size ? `?${p}` : location.pathname);
+  };
+  const q = new URLSearchParams(location.search);
+  for (const f of fields) {
+    const val = q.get(f);
+    if (!val) continue;
+    const el = form.elements.namedItem(f);
+    if (el instanceof RadioNodeList || el instanceof HTMLInputElement || el instanceof HTMLSelectElement) el.value = val;
+  }
+  apply(false);
+  form.addEventListener('input', () => apply());
+  form.addEventListener('submit', (e) => { e.preventDefault(); apply(); });
+  form.addEventListener('reset', () => setTimeout(apply));
+  // A second click on a chosen filter clears it.
+  let was: HTMLInputElement | null = null;
+  form.addEventListener('pointerdown', (e) => { const i = (e.target as Element).closest('label')?.querySelector('input'); was = i?.checked ? i : null; });
+  form.addEventListener('click', (e) => { if (was && e.target === was) { was.checked = false; was = null; apply(); } });
+</script>

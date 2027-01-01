@@ -1,0 +1,17 @@
+---
+// One line of a ranking table.
+import { WEIGHTS, type Field, type Lang, type Meme } from '../lib/data';
+import { href, places, points } from '../lib/i18n';
+import Picture from './Picture.astro';
+interface Props { meme: Meme; lang: Lang; place: string; showYear?: boolean }
+const { meme, lang, place, showYear = false } = Astro.props;
+---
+<tr>
+  <td class="place">{place}</td>
+  <td class="thumb"><Picture meme={meme} lang={lang} decorative /></td>
+  <th scope="row"><a href={href(lang, `memes/${meme.id}/`)}>{meme.name[lang]}</a></th>
+  {showYear && <td class="yr"><a href={href(lang, `years/${meme.year}/`)}>{meme.year}</a></td>}
+  <td class="where">{places(meme, lang)}</td>
+  <td class="total">{meme.total}</td>
+  {(Object.keys(WEIGHTS) as Field[]).map((k) => <td class="part">{meme.scores ? points(meme.scores, k, WEIGHTS[k]) : '–'}</td>)}
+</tr>

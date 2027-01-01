@@ -1,0 +1,60 @@
+---
+import '@fontsource-variable/jost';
+import '@fontsource/zen-kaku-gothic-new/400.css';
+import '@fontsource/zen-kaku-gothic-new/700.css';
+import '../styles/site.css';
+import type { Lang } from '../lib/data';
+import { base, href, ui } from '../lib/i18n';
+import { watch } from '../lib/data';
+interface Props { lang: Lang; path: string; title?: string; description?: string; here?: string; image?: string }
+const { lang, path, title, description = ui.tagline[lang], here, image } = Astro.props;
+const other: Lang = lang === 'en' ? 'ja' : 'en';
+const full = title ? `${title} | ${ui.site[lang]}` : `${ui.site[lang]}${lang === 'en' ? ': the yearly ranking' : ''}`;
+const abs = (p: string) => new URL(p, Astro.site).href;
+const nav = [
+  ['overall/', ui.overall[lang], 'overall'], ['years/', ui.years[lang], 'years'], ['countries/', ui.countries[lang], 'countries'],
+  ...(watch[0] ? [[`now/`, lang === 'ja' ? `${watch[0].year}年の途中経過` : `${watch[0].year} so far`, 'now']] : []),
+  ['search/', ui.all[lang], 'search'], ['method/', ui.method[lang], 'method'],
+];
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{full}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={abs(href(lang, path))} />
+    <link rel="alternate" hreflang="en" href={abs(href('en', path))} />
+    <link rel="alternate" hreflang="ja" href={abs(href('ja', path))} />
+    <link rel="alternate" hreflang="x-default" href={abs(href('en', path))} />
+    <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
+    <meta property="og:title" content={title ?? ui.site[lang]} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={abs(href(lang, path))} />
+    <meta property="og:type" content="website" />
+    {image && <meta property="og:image" content={abs(image)} />}
+    <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
+  </head>
+  <body>
+    <a class="skip" href="#main">{lang === 'ja' ? '本文へ' : 'Skip to content'}</a>
+    <header class="site">
+      <a class="name" href={href(lang)}>{ui.site[lang]}</a>
+      <nav aria-label={lang === 'ja' ? 'メニュー' : 'Main'}>
+        {nav.map(([to, label, key]) => <a href={href(lang, to)} aria-current={here === key ? 'page' : undefined}>{label}</a>)}
+      </nav>
+      <a class="lang" href={href(other, path)} hreflang={other} lang={other}>{other === 'ja' ? '日本語' : 'English'}</a>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="site">
+      <p>{ui.tagline[lang]}</p>
+      <p>
+        <a href="https://github.com/kanywst/memes-by-year">GitHub</a>
+        <a href={href(lang, 'method/')}>{ui.method[lang]}</a>
+      </p>
+      <p>{lang === 'ja'
+        ? '文章は CC BY-SA 4.0、コードは MIT。画像と動画の権利はそれぞれの作者にあります。'
+        : 'Text is CC BY-SA 4.0 and code is MIT. Pictures and videos belong to the people credited with them.'}</p>
+    </footer>
+  </body>
+</html>

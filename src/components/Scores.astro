@@ -1,0 +1,10 @@
+---
+import { WEIGHTS, type Field, type Lang, type Meme } from '../lib/data';
+import { FIELD, points, ui } from '../lib/i18n';
+interface Props { meme: Meme; lang: Lang }
+const { meme, lang } = Astro.props;
+---
+<dl class="scores">
+  <div class="sum"><dt>{ui.outOf[lang]}</dt><dd>{meme.total}</dd></div>
+  {meme.scores && (Object.keys(WEIGHTS) as Field[]).map((k) => <div><dt>{FIELD[k][lang]}</dt><dd>{points(meme.scores!, k, WEIGHTS[k])}<small>/{WEIGHTS[k]}</small></dd></div>)}
+</dl>

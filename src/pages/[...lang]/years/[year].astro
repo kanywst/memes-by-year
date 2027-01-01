@@ -1,0 +1,25 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Champion from '../../../components/Champion.astro';
+import Table from '../../../components/Table.astro';
+import YearBar from '../../../components/YearBar.astro';
+import { byYear, overridden, years, type Lang } from '../../../lib/data';
+import { bothLangs, href, ui } from '../../../lib/i18n';
+export const getStaticPaths = () => bothLangs().flatMap(({ params, props }) => years.map((year) => ({ params: { ...params, year: String(year) }, props: { ...props, year } })));
+const { lang, year } = Astro.props as { lang: Lang; year: number };
+const list = byYear.get(year)!;
+const rows = list.map((meme) => ({ meme, place: meme.rank }));
+const title = lang === 'ja' ? `${year}年のミームランキング` : `Top memes of ${year}`;
+const i = years.indexOf(year);
+---
+<Base lang={lang} path={`years/${year}/`} title={title} here="years" description={lang === 'ja' ? `${year}年に広まったミーム${list.length}件の順位。1位は「${list[0].name.ja}」。` : `The ${list.length === 1 ? 'meme' : `${list.length} memes`} that took off in ${year}, ranked. No. 1: ${list[0].name.en}.`}>
+  <YearBar lang={lang} year={year} />
+  <h1 class="vh">{title}</h1>
+  <Champion meme={list[0]} lang={lang} title={lang === 'ja' ? `${year}年の1位` : `No. 1 of ${year}`} />
+  {overridden(year) && <p class="aside">{ui.ownOrder[lang]}</p>}
+  {rows.length > 1 && <Table rows={rows.slice(1)} all={rows.map((r) => r.place)} lang={lang} caption={title} />}
+  <nav class="pager" aria-label={lang === 'ja' ? '前後の年' : 'Other years'}>
+    {years[i + 1] && <a href={href(lang, `years/${years[i + 1]}/`)} rel="prev">{years[i + 1]}</a>}
+    {years[i - 1] && <a class="next" href={href(lang, `years/${years[i - 1]}/`)} rel="next">{years[i - 1]}</a>}
+  </nav>
+</Base>

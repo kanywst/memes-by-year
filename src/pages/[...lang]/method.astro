@@ -1,0 +1,53 @@
+---
+import Base from '../../layouts/Base.astro';
+import { WEIGHTS, memes, countries, years, type Field, type Lang } from '../../lib/data';
+import { FIELD, FIELD_LONG, STEPS, bothLangs, ui } from '../../lib/i18n';
+export const getStaticPaths = bothLangs;
+const { lang } = Astro.props as { lang: Lang };
+const ja = lang === 'ja';
+const keys = Object.keys(WEIGHTS) as Field[];
+---
+<Base lang={lang} path="method/" title={ui.method[lang]} here="method">
+  <h1 class="head">{ui.method[lang]}</h1>
+  <div class="prose">
+    <p>{ja
+      ? `いま${memes.length}件を載せています。${years.at(-1)}年から${years[0]}年まで、${countries.length}か国・地域のミームです。年別・国別・総合の3つのランキングは、全部同じ点数から出しています。`
+      : `There are ${memes.length} memes here, from ${years.at(-1)} to ${years[0]} and from ${countries.length} countries and territories. The yearly, country and overall rankings all come from the same score.`}</p>
+    <h2>{ja ? '載せる条件' : 'What gets in'}</h2>
+    <p>{ja ? '次の3つのうち、2つ以上を出典で確かめられたものだけを載せます。' : 'A meme needs at least two of these, shown by a source.'}</p>
+    <ul>
+      <li>{ja ? '複数の国か、複数のサービスに広がった' : 'It spread across several countries or several platforms.'}</li>
+      <li>{ja ? '大手メディアか研究者が、流行として取り上げた' : 'Major news media or researchers covered it as a phenomenon.'}</li>
+      <li>{ja ? '今も使われているか、あとに残る派生を生んだ' : 'People still quote it, or it produced lasting offshoots.'}</li>
+    </ul>
+    <h2>{ja ? '5つの基準' : 'The five tests'}</h2>
+    <p>{ja ? '1つの基準につき0点から5点を付け、配点を掛けて100点満点にします。' : 'Each test gets 0 to 5 points. The weights turn them into a score out of 100.'}</p>
+  </div>
+  <div class="tests">
+    {keys.map((k) => (
+      <section>
+        <h3>{FIELD_LONG[k][lang]}</h3>
+        <p class="w"><b>{WEIGHTS[k]}</b>{ja ? '点' : ' points'} <span>{FIELD[k][lang]}</span></p>
+        <ol start="0">{STEPS[k][lang].map((s, i) => <li><b>{i}</b>{s}</li>)}</ol>
+      </section>
+    ))}
+  </div>
+  <div class="prose">
+    <h2>{ja ? '採点のやり方' : 'How scoring works'}</h2>
+    <ul>
+      <li>{ja ? 'おもしろさではなく、出典に書いてあることで採点します。' : 'We score from the sources, not from how funny it is.'}</li>
+      <li>{ja ? '2つの AI が別々に採点し、2点以上違った項目は出典に戻って決めました。' : 'Two AI agents scored every meme separately. Where they differed by 2 points or more, the sources decided.'}</li>
+      <li>{ja ? '寿命は、もう過ぎた時間だけを数えます。新しいミームは低く始まり、使われ続ければ上がります。点数は毎年見直します。' : 'Lasting counts only time that has already passed. A new meme starts low and climbs if people keep using it. We review the scores every year.'}</li>
+      <li>{ja ? '同じ点数のミームは同じ順位にして、「=2」のように書きます。' : 'Equal scores share a place, written as "=2".'}</li>
+      <li>{ja ? '管理人が自分で順位を決めた年は、その年のページに書きます。' : 'If the maintainer sets the order of a year by hand, that year says so.'}</li>
+    </ul>
+    <h2>{ja ? '弱いところ' : 'Where it is weak'}</h2>
+    <p>{ja
+      ? '点数は測った値ではなく、出典を読んだうえでの判断です。公開の記録が残りにくいアプリや、話す人の少ない言語のミームは、実際より低い順位になっている可能性が高いです。間違いを見つけたら GitHub の issue で教えてください。'
+      : 'A score is a judgement, not a measurement. Memes from closed apps and smaller languages leave fewer public records, so they are probably ranked too low. If you find a mistake, please open an issue on GitHub.'}</p>
+    <h2>{ja ? '画像' : 'Pictures'}</h2>
+    <p>{ja
+      ? '画像は Wikimedia Commons の自由に使えるものだけを置き、作者とライセンスを各ページに書いています。動画は投稿元か権利者の YouTube を埋め込みます。どちらもないミームは、その言葉を文字で見せるか、出典へのリンクだけにしています。'
+      : 'Pictures are freely licensed files from Wikimedia Commons, credited on each page. Videos are embedded from the original uploader or the rights holder on YouTube. When neither exists, we show the words themselves or only link to the sources.'}</p>
+  </div>
+</Base>

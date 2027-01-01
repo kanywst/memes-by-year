@@ -1,0 +1,18 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Champion from '../../../components/Champion.astro';
+import Table from '../../../components/Table.astro';
+import { byCountry, countries, type Lang } from '../../../lib/data';
+import { bothLangs, country, href, ui } from '../../../lib/i18n';
+export const getStaticPaths = () => bothLangs().flatMap(({ params, props }) => countries.map((c) => ({ params: { ...params, code: c.toLowerCase() }, props: { ...props, c } })));
+const { lang, c } = Astro.props as { lang: Lang; c: string };
+const rows = byCountry.get(c)!;
+const name = country(c, lang);
+const title = lang === 'ja' ? `${name}のミームランキング` : `Top memes from ${name}`;
+---
+<Base lang={lang} path={`countries/${c.toLowerCase()}/`} title={title} here="countries">
+  <h1 class="head">{title}</h1>
+  <Champion meme={rows[0].meme} lang={lang} title={lang === 'ja' ? `${name}の1位` : `No. 1 from ${name}`} />
+  {rows.length > 1 && <Table rows={rows.slice(1)} all={rows.map((r) => r.place)} lang={lang} showYear caption={title} />}
+  <p class="more"><a href={href(lang, 'countries/')}>{lang === 'ja' ? 'ほかの国を見る' : `All ${ui.countries.en.toLowerCase()}`}</a></p>
+</Base>

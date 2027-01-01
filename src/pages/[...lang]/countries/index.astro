@@ -1,0 +1,23 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Picture from '../../../components/Picture.astro';
+import { byCountry, countries, type Lang } from '../../../lib/data';
+import { bothLangs, country, href } from '../../../lib/i18n';
+export const getStaticPaths = bothLangs;
+const { lang } = Astro.props as { lang: Lang };
+const title = lang === 'ja' ? '国別ランキング' : 'Rankings by country';
+const list = countries.map((c) => ({ c, rows: byCountry.get(c)! })).sort((a, b) => b.rows.length - a.rows.length || country(a.c, lang).localeCompare(country(b.c, lang), lang));
+---
+<Base lang={lang} path="countries/" title={title} here="countries">
+  <h1 class="head">{title}</h1>
+  <p class="lead">{lang === 'ja' ? 'ミームは、最初に大きく広まった国に入れています。2つの国で同時に広まったものは両方に入ります。' : 'A meme belongs to the country where it first took off. One that took off in two countries is in both.'}</p>
+  <ul class="lands">
+    {list.map(({ c, rows }) => (
+      <li><a href={href(lang, `countries/${c.toLowerCase()}/`)}>
+        <Picture meme={rows[0].meme} lang={lang} decorative />
+        <span><b>{country(c, lang)}</b><i>{rows.length}</i></span>
+        <em>{lang === 'ja' ? '1位 ' : 'No. 1: '}{rows[0].meme.name[lang]}</em>
+      </a></li>
+    ))}
+  </ul>
+</Base>

@@ -1,0 +1,67 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Picture from '../../../components/Picture.astro';
+import { WEIGHTS, credits, memes, type Field, type Lang, type Meme } from '../../../lib/data';
+import { FIELD_LONG, KIND, LABEL, STEPS, base, bothLangs, country, href, points, ui, when } from '../../../lib/i18n';
+export const getStaticPaths = () => bothLangs().flatMap(({ params, props }) => memes.map((meme) => ({ params: { ...params, id: meme.id }, props: { ...props, meme } })));
+const { lang, meme: m } = Astro.props as { lang: Lang; meme: Meme };
+const ja = lang === 'ja';
+const keys = Object.keys(WEIGHTS) as Field[];
+const shown = m.media.filter((x) => x.type === 'youtube' || credits[x.file]);
+const first = m.media.find((x) => x.type === 'commons' && credits[x.file]);
+---
+<Base lang={lang} path={`memes/${m.id}/`} title={m.name[lang]} description={m.summary[lang]} image={first?.type === 'commons' ? `${base}/media/${credits[first.file].src}` : undefined}>
+  <article class="meme">
+    <header>
+      <h1>{m.name[lang]}</h1>
+      {m.original && m.original !== m.name[lang] && <p class="orig">{m.original}</p>}
+      <p class="what">{m.summary[lang]}</p>
+      <ul class="places">
+        <li><a href={href(lang, `years/${m.year}/`)}><b>{m.rank}</b>{ja ? `${m.year}年（${m.of}件中）` : `of ${m.of} in ${m.year}`}</a></li>
+        {m.countries.filter((c) => c !== 'INT').map((c) => <li><a href={href(lang, `countries/${c.toLowerCase()}/`)}><b>{m.inCountry[c][0]}</b>{ja ? `${country(c, lang)}（${m.inCountry[c][1]}件中）` : `of ${m.inCountry[c][1]} from ${country(c, lang)}`}</a></li>)}
+        <li><a href={href(lang, 'overall/')}><b>{m.overall}</b>{ja ? `総合（${memes.length}件中）` : `of ${memes.length} overall`}</a></li>
+      </ul>
+    </header>
+    <div class="media">
+      {shown.length === 0 && <Picture meme={m} lang={lang} />}
+      {shown.map((x) => x.type === 'commons'
+        ? <figure><img src={`${base}/media/${credits[x.file].src}`} width={credits[x.file].width} height={credits[x.file].height} alt={x.alt[lang]} />
+            <figcaption>{x.alt[lang]}{ja ? '。' : '. '}<a href={credits[x.file].page}>{credits[x.file].author}</a>{ja ? '、' : ', '}{credits[x.file].licenseUrl ? <a href={credits[x.file].licenseUrl}>{credits[x.file].license}</a> : credits[x.file].license}</figcaption></figure>
+        : <figure><button class="yt" type="button" data-id={x.id} aria-label={`${ui.play[lang]}: ${x.alt[lang]}`}><img src={`https://i.ytimg.com/vi/${x.id}/hqdefault.jpg`} width="480" height="360" alt="" /><svg viewBox="0 0 68 48" aria-hidden="true"><path d="M0 0h68v48H0z" /><path d="m27 13 20 11-20 11z" fill="#fff" /></svg></button>
+            <figcaption>{x.alt[lang]}{ja ? '。YouTube: ' : '. YouTube: '}<a href={`https://www.youtube.com/watch?v=${x.id}`}>{x.channel}</a></figcaption></figure>)}
+    </div>
+    {m.sample && shown.length > 0 && <pre class:list={['sample', { art: m.kind === 'text-art' }]}>{m.sample.replace(/\n+$/, '')}</pre>}
+    <div class="body">
+      <h2>{ui.origin[lang]}</h2><p>{m.origin[lang]}</p>
+      <h2>{ui.usage[lang]}</h2><p>{m.usage[lang]}</p>
+      {m.note && <><h2>{ui.note[lang]}</h2><p>{m.note[lang]}</p></>}
+      {m.scores && <>
+        <h2>{ui.score[lang]}</h2>
+        <blockquote>{m.scores.because[lang]}</blockquote>
+        <table class="detail"><tbody>
+          {keys.map((k) => <tr><th scope="row">{FIELD_LONG[k][lang]}</th><td class="bar"><span style={`--v:${m.scores![k] / 5}`}></span></td><td class="num">{points(m.scores!, k, WEIGHTS[k])}<small>/{WEIGHTS[k]}</small></td><td>{STEPS[k][lang][m.scores![k]]}</td></tr>)}
+          <tr class="sum"><th scope="row">{ui.total[lang]}</th><td></td><td class="num">{m.total}<small>/100</small></td><td></td></tr>
+        </tbody></table>
+      </>}
+      <h2>{ui.sources[lang]}</h2>
+      <ul class="src">{m.sources.map((s) => <li><a href={s.url}>{s.title}</a></li>)}</ul>
+    </div>
+    <dl class="facts">
+      <div><dt>{ui.year[lang]}</dt><dd>{when(m, lang)}</dd></div>
+      <div><dt>{ui.country[lang]}</dt><dd>{m.countries.map((c) => c === 'INT' ? (m.countries.length > 1 ? null : ui.notYear[lang]) : country(c, lang)).filter(Boolean).join(ja ? '、' : ', ')}</dd></div>
+      <div><dt>{ui.platform[lang]}</dt><dd>{m.platform}</dd></div>
+      <div><dt>{ui.form[lang]}</dt><dd><a href={`${href(lang, 'search/')}?form=${m.kind}`}>{KIND[m.kind][lang]}</a></dd></div>
+      <div><dt>{ui.labels[lang]}</dt><dd class="tags">{m.labels.map((l) => <a href={`${href(lang, 'search/')}?label=${l}`}>{LABEL[l][lang]}</a>)}</dd></div>
+    </dl>
+  </article>
+</Base>
+<script>
+  for (const b of document.querySelectorAll<HTMLButtonElement>('.yt')) b.addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.id}?autoplay=1`;
+    f.title = b.getAttribute('aria-label') ?? 'YouTube';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    b.replaceWith(f);
+  });
+</script>

@@ -1,0 +1,18 @@
+---
+// A meme's picture: a Commons file, else the thumbnail of the original video, else its own words set as type.
+import { credits, type Lang, type Meme } from '../lib/data';
+import { base } from '../lib/i18n';
+interface Props { meme: Meme; lang: Lang; eager?: boolean; decorative?: boolean }
+const { meme, lang, eager = false, decorative = false } = Astro.props;
+const commons = meme.media.find((m) => m.type === 'commons' && credits[m.file]);
+const video = meme.media.find((m) => m.type === 'youtube');
+const pic = commons ?? video;
+const c = commons?.type === 'commons' ? credits[commons.file] : undefined;
+const src = c ? `${base}/media/${c.src}` : video?.type === 'youtube' ? `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg` : undefined;
+const art = meme.kind === 'text-art' && meme.sample;
+const words = art ? meme.sample!.replace(/\n+$/, '') : (meme.sample?.trim().split('\n')[0] ?? meme.name[lang]);
+const long = [...words].length;
+---
+{src && pic
+  ? <img class:list={['pic', { video: !c }]} src={src} alt={decorative ? '' : pic.alt[lang]} width={c?.width ?? 480} height={c?.height ?? 360} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+  : <span class:list={['pic', 'words', { art, small: !art && long > 34 }]} aria-hidden={decorative ? 'true' : undefined}><span>{words}</span></span>}
