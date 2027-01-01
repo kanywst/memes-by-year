@@ -12,6 +12,7 @@ const only = args.filter((a) => !a.startsWith('--'));
 const dir = new URL('../data/memes/', import.meta.url);
 const errors = [];
 const all = [];
+const commons = [];
 
 const text = (v) => typeof v === 'string' && v.trim().length > 0;
 const both = (v) => v && text(v.en) && text(v.ja);
@@ -48,17 +49,34 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith('.yaml')).sort()) {
     if (!online) continue;
     try {
       if (i.type === 'commons') {
-        const r = await fetch('https://commons.wikimedia.org/w/api.php?format=json&action=query&prop=imageinfo&iiprop=extmetadata&titles=' + encodeURIComponent(i.file), { headers: { 'user-agent': 'memes-by-year/0.1 (static site build)' } });
-        const p = Object.values((await r.json()).query.pages)[0];
-        const lic = p.imageinfo?.[0]?.extmetadata?.LicenseShortName?.value;
-        if (!p.imageinfo) bad(`not on Commons: ${i.file}`);
-        else if (!LICENSE_OK.test(lic ?? '')) bad(`license "${lic}" not accepted: ${i.file}`);
+        commons.push([id, i.file]);
       } else {
         const r = await fetch(`https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=${i.id}`);
         if (!r.ok) bad(`YouTube ${i.id}: HTTP ${r.status}`);
         else { const j = await r.json(); if (j.author_name !== i.channel) bad(`YouTube ${i.id}: channel is "${j.author_name}", not "${i.channel}"`); }
       }
     } catch (e) { bad(`${i.file ?? i.id}: ${e.cause?.message ?? e.message}`); }
+  }
+}
+// Commons limits unregistered clients, so ask about 50 files per request.
+for (let n = 0; n < commons.length; n += 50) {
+  const batch = commons.slice(n, n + 50);
+  const files = [...new Set(batch.map(([, f]) => f))];
+  const u = 'https://commons.wikimedia.org/w/api.php?format=json&action=query&prop=imageinfo&iiprop=extmetadata&titles=' + encodeURIComponent(files.join('|'));
+  let r;
+  for (let t = 1; t <= 4; t++) {
+    r = await fetch(u, { headers: { 'user-agent': 'memes-by-year/0.1 (static site build)' } });
+    if (r.status !== 429) break;
+    await new Promise((s) => setTimeout(s, 5000 * t));
+  }
+  if (!r.ok) { errors.push(`Commons: HTTP ${r.status}, ${files.length} files not checked`); continue; }
+  const { query } = await r.json();
+  const title = new Map((query.normalized ?? []).map((x) => [x.from, x.to]));
+  for (const [id, f] of batch) {
+    const p = Object.values(query.pages).find((p) => p.title === (title.get(f) ?? f));
+    const lic = p?.imageinfo?.[0]?.extmetadata?.LicenseShortName?.value;
+    if (!p?.imageinfo) errors.push(`${id}: not on Commons: ${f}`);
+    else if (!LICENSE_OK.test(lic ?? '')) errors.push(`${id}: license "${lic}" not accepted: ${f}`);
   }
 }
 if (!only.length) {
