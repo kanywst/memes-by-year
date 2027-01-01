@@ -19,6 +19,10 @@ usage:
   en: '"The shop was closed today, pien." Real grief is "biee", not pien. When pien is not enough, you go "beyond pien to paon", the cry of an elephant.'
   ja: 「話題の店に来たら臨時休業だった、ぴえん」のように使う。本気で泣くときの言葉ではない。足りなければ「ぴえん超えてぱおん」。
 sample: ぴえん超えてぱおん
+media:
+  - type: commons
+    file: "File:Noto Emoji v2.034 1f97a.svg"
+    alt: { en: "The pleading face emoji, often typed together with \"pien\". This is Google's Noto version", ja: "「ぴえん」に添えてよく使われる、うるうる目の絵文字。グーグルのNoto版" }
 sources:
   - title: 今年は忘年会ができなくて「ぴえん」 - nippon.com
     url: https://www.nippon.com/ja/japan-topics/c03823/

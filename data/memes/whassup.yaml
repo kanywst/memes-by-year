@@ -20,6 +20,11 @@ usage:
   en: People shouted it as a greeting, the longer and sillier the better. Parodies kept the phone calls and swapped the callers.
   ja: 挨拶代わりに、できるだけ長くばかばかしく叫ぶ。電話の場面はそのままに、登場人物だけを入れ替えたパロディも多い。
 sample: Whassuuuuuuup!
+media:
+  - type: youtube
+    id: XxXHn7nNnac
+    channel: "TODAY"
+    alt: { en: "The hosts of NBC's TODAY act out the \"Whassup\" advert for a Halloween show", ja: "「Whassup」のCMをハロウィーンの企画で再現する、NBCの朝番組『TODAY』の司会者たち" }
 sources:
   - title: "'Wassup?': The Origins of the Famous Budweiser Ad - Mental Floss"
     url: https://www.mentalfloss.com/food/alcohol/wassup-budweiser-commercial-meaning

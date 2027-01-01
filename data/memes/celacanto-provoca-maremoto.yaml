@@ -18,6 +18,11 @@ sample: |
 note:
   en: Much of the story comes from Teixeira's own interviews. Other people have claimed the slogan too.
   ja: 経緯の多くは本人の証言による。自分が書いたと名乗った人はほかにもいる。
+media:
+  - type: youtube
+    id: "ujKL1pUHDfo"
+    channel: "TED-Ed"
+    alt: { en: "A TED-Ed lesson on the coelacanth, the fish in the slogan. It does not show the graffiti", ja: "落書きの文句に出てくる魚、シーラカンスを解説するTED-Edの動画。落書きそのものではない" }
 sources:
   - { title: "Museu de Memes: Celacanto provoca maremoto", url: "https://museudememes.com.br/collection/celacanto-provoca-maremoto" }
   - { title: "Carlos Alberto Teixeira: interview, 2001", url: "https://sites.google.com/view/catalisando/diversos/celacantoprovocamaremoto/entrevista" }

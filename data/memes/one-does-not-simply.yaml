@@ -19,6 +19,11 @@ sample: |
 note:
   en: Bean had been given the speech the night before. When he looks down in the scene, he is reading the script taped to his knee.
   ja: ビーンがこの長ぜりふを渡されたのは撮影前夜だった。場面の途中で下を向くのは、膝に貼った台本を読んでいるからだという。
+media:
+  - type: youtube
+    id: ofV18QJX5NY
+    channel: "TNT"
+    alt: { en: "The Fellowship of the Ring scene with the line, posted by the US broadcaster TNT", ja: "このせりふが出る『ロード・オブ・ザ・リング』の場面。アメリカの放送局TNTが公開した動画" }
 sources:
   - { title: "The A.V. Club: Sean Bean checking his script created a meme (2020)", url: "https://www.avclub.com/sean-bean-checking-his-script-in-lord-of-the-rings-crea-1843828754" }
   - { title: "Know Your Meme: One Does Not Simply Walk into Mordor", url: "https://knowyourmeme.com/memes/one-does-not-simply-walk-into-mordor" }

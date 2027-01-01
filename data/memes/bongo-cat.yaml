@@ -14,6 +14,11 @@ origin:
 usage:
   en: Shared as a small cheerful cover of a song. Streamers also put the cat on screen so that it taps along with their keyboard.
   ja: 好きな曲のかわいいカバーとして投稿する。配信者が画面の隅に置き、キーボード入力に合わせてたたかせることも多い。
+media:
+  - type: youtube
+    id: U191XLPQAXs
+    channel: "Irox Games"
+    alt: { en: "Trailer by Irox Games for its desktop game based on the meme, Bongo Cat", ja: "このミームを元にしたデスクトップゲーム『Bongo Cat』の、開発元Irox Gamesによる予告編" }
 sources:
   - { title: "The Daily Dot: Bongo Cat reflects the internet's age-old love of kitties (2018)", url: "https://www.dailydot.com/unclick/bongo-cat-meme-2018/" }
   - { title: "The A.V. Club: The hot new thing is a cat just playing the drums (2018)", url: "https://www.avclub.com/the-hot-new-thing-is-a-cat-just-playing-the-drums-whic-1829301206" }

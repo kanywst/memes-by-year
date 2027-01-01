@@ -18,6 +18,10 @@ sample: 关我什么事，我是出来打酱油的
 note:
   en: The exact wording of the original answer varies between accounts.
   ja: 元の答えの正確な言い回しは、資料によって違う。
+media:
+  - type: commons
+    file: "File:HK SKD 寶琳 Po Lam 新都城中心商場 Metro City Plaza MCP One mall shop Stay Hungry Food Store soy sauce bottles July 2022 Px3.jpg"
+    alt: { en: "Soy sauce on a shop shelf in Hong Kong, the thing the man said he was out buying. It is not the TV interview", ja: "香港の店の棚に並ぶ醤油。男性が「買いに来ただけ」と言った品で、インタビューの映像ではない" }
 sources:
   - { title: "Get soy sauce - China Digital Times", url: "https://chinadigitaltimes.net/space/Get_soy_sauce" }
   - { title: "I'm just here to buy soy sauce - Hidden Harmonies", url: "https://blog.hiddenharmonies.org/2008/05/29/im-just-here-to-buy-soy-sauce/" }

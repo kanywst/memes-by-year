@@ -20,6 +20,7 @@ const both = (v) => v && text(v.en) && text(v.ja) && Object.keys(v).length === 2
 const url = (v) => { try { return /^https?:$/.test(new URL(v).protocol); } catch { return false; } };
 
 async function checkMedia(id, media, bad) {
+  if (!media?.length) bad('needs at least one picture (media)');
   for (const i of media ?? []) {
     if (!both(i.alt)) bad('media.alt needs en and ja');
     if (i.type === 'commons') {

@@ -20,6 +20,11 @@ usage:
   en: Call the internet "the tubes", or blame a slow connection on clogged tubes.
   ja: ネットのことを「the tubes（管）」と呼んだり、回線が遅いのを「管が詰まった」せいにしたりする。
 sample: The Internet is not something that you just dump something on. It's not a big truck. It's a series of tubes.
+media:
+  - type: youtube
+    id: "_cq6EU6L1-c"
+    channel: "C-SPAN"
+    alt: { en: "Senator Ted Stevens, who said it, giving his farewell speech in the Senate. It is not the 2006 \"tubes\" speech", ja: "発言の主、テッド・スティーブンス上院議員。議会での退任演説で、2006年の「管」の演説ではない" }
 sources:
   - title: Senator Stevens Speaks on Net Neutrality - Public Knowledge
     url: https://publicknowledge.org/senator-stevens-speaks-on-net-neutrality/

@@ -21,6 +21,10 @@ usage:
   en: Put it at the end of a message about failure or bad luck, as in "missed the last train orz".
   ja: 失敗やがっかりした話の最後に付ける。「終電逃した orz」のように使う。
 sample: orz
+media:
+  - type: commons
+    file: "File:Dogeza (6042539500).jpg"
+    alt: { en: "A Japanese footballer on hands and knees, the pose orz draws with three letters. He is doing a dogeza bow, and the photo is not where orz comes from", ja: "両手と膝をついた日本のサッカー選手。orzの3文字が描いているのはこの姿勢。写真は土下座の場面で、orzの元ネタではない" }
 sources:
   - title: orzの意味とは？読み方や由来 - おたぽる
     url: https://otapol.jp/orz-meaning-reading-origin/

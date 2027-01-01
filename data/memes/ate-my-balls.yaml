@@ -18,6 +18,11 @@ sample: |
 note:
   en: It is one of the earliest web jokes that strangers copied as a template.
   ja: 知らない人どうしが型として真似たウェブのネタとしては、ごく早い例。
+media:
+  - type: youtube
+    id: "Z0HZqDaILOE"
+    channel: "WWE"
+    alt: { en: "Mr. T, the actor the joke pages were about, in a WWE Hall of Fame video. It is not one of the pages", ja: "ネタにされた俳優のミスター・T。WWE殿堂入りを紹介する動画で、当時のページの画像ではない" }
 sources:
   - { title: "Salon, August 10, 1997: Balls", url: "https://www.salon.com/1997/08/10/balls_2/" }
   - { title: "Wikipedia: Ate my balls", url: "https://en.wikipedia.org/wiki/Ate_my_balls" }

@@ -21,6 +21,10 @@ origin:
 usage:
   en: '"Niki" is net slang for a big brother, here a friendly stranger abroad. The name comes up whenever translation leads to a kind exchange between countries.'
   ja: 「ニキ」はネットで親しみを込めた「兄貴」。翻訳機能で生まれた海外との温かいやり取りを語るときに名前が挙がる。
+media:
+  - type: commons
+    file: "File:Barbecue plate at Black's Barbecue.jpg"
+    alt: { en: "Brisket and ribs at Black's Barbecue in Lockhart, Texas. This is the kind of meat people were posting, not a photo from the exchange itself", ja: "テキサス州ロックハートの店「Black's Barbecue」のブリスケットとリブ。投稿で盛り上がったのはこういう肉で、やりとりに出てきた写真ではない" }
 sources:
   - title: アメリカ式BBQの“ウマそうさ”、日米のXユーザーをつなぐ一大ムーブメントに - ITmedia NEWS
     url: https://www.itmedia.co.jp/news/articles/2603/30/news102.html

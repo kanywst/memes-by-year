@@ -25,10 +25,9 @@ note:
   en: The National Cancer Center received 1.176 billion yen in all that year. Not all of it can be credited to this post. His father has spoken to the press about what his son left behind.
   ja: 同年度の寄付総額は約11億7600万円だが、すべてがこの投稿によるものとは言えない。父親は報道の取材に応じている。
 media:
-  - type: youtube
-    id: "UUkLszrS9jY"
-    channel: "読売テレビニュース"
-    alt: { en: "A Yomiuri TV report on the support that followed Kanaru Nakayama's last post", ja: "中山奏琉さんの最後の投稿から広がった支援を伝える、読売テレビの番組" }
+  - type: commons
+    file: "File:National Cancer Center.jpg"
+    alt: { en: "The National Cancer Center in Tokyo, which received many of the donations. It is not the post itself", ja: "多くの寄付が寄せられた、東京の国立がん研究センター。投稿そのものの画像ではない" }
 sources:
   - title: 臨終の「グエー」、寄付呼び込む - 時事ドットコム
     url: https://www.jiji.com/jc/article?k=2026092200340&g=soc

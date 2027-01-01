@@ -22,6 +22,10 @@ usage:
 note:
   en: Whether the story is true has never been settled.
   ja: 実話かどうかは決着していない。
+media:
+  - type: commons
+    file: "File:Akihabara Night.jpg"
+    alt: { en: "Akihabara in Tokyo, the district known for geek culture, which the hero belonged to. It is not a scene from the story", ja: "オタクの街として知られる東京・秋葉原の夜景。主人公のようなオタクが集まる街で、物語の場面ではない" }
 sources:
   - title: メディアの話、その47。電車男を覚えてますか。 - 柳瀬博一
     url: https://note.com/yanabo/n/n9890d0c26709

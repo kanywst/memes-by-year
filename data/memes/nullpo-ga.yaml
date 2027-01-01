@@ -24,6 +24,11 @@ sample: |
   ぬるぽ
 
   ガッ
+media:
+  - type: youtube
+    id: "EIDOQS6x0OQ"
+    channel: "Alex Lee"
+    alt: { en: "A Java lesson with the NullPointerException error on screen, the error that \"nullpo\" is short for", ja: "「ぬるぽ」の元になったJavaのエラー、NullPointerExceptionの画面。プログラミング講座の動画から" }
 sources:
   - title: なぜ「ぬるぽ」と言ったら「ガッ」なのか - ねとらぼ
     url: https://nlab.itmedia.co.jp/cont/articles/3266554/

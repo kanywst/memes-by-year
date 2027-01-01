@@ -16,6 +16,11 @@ usage:
   en: 'Said about gold cars, gold buildings and other loud luxury. Under a friend''s post about an expensive purchase, "Tuhao, let''s be friends" is half a joke and half envy.'
   ja: 金ぴかの車や建物など、派手なぜいたくに対して言う。高い買い物を自慢する友人には、うらやましさ半分で「土豪、友達になろう」と返す。
 sample: 土豪，我们做朋友吧！
+media:
+  - type: youtube
+    id: "cCFf7D70lHA"
+    channel: "CNET"
+    alt: { en: "The gold iPhone 5s in September 2013, the phone that was nicknamed \"tuhao gold\" in China", ja: "2013年9月に発売された金色のiPhone 5s。中国で「土豪金」とあだ名された" }
 sources:
   - { title: "China has a word for its crass new rich - CNBC (2013)", url: "https://www.cnbc.com/2013/11/15/china-has-a-word-for-its-crass-new-rich.html" }
   - { title: "'Tuhao' may become part of English glossary - China.org.cn (2013)", url: "http://www.china.org.cn/arts/2013-11/15/content_30606933.htm" }

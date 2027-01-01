@@ -23,6 +23,10 @@ sample: 人多すぎて草
 note:
   en: There is no single starting point. 2017 is the year dictionary editors recognised it; the word is older.
   ja: はっきりした始まりはない。2017年は辞書の編者に新語として選ばれた年で、言葉自体はもっと古い。
+media:
+  - type: commons
+    file: "File:Lawn area in the Seitaikei Park.jpg"
+    alt: { en: "A lawn in a park in Ogata, Akita. A row of w's looks like grass, which is how the word came to mean laughing", ja: "秋田県大潟村の公園の芝生。「w」が並ぶと草が生えているように見えることから、笑いを「草」と言うようになった" }
 sources:
   - title: 三省堂「今年の新語2017」 - nippon.com
     url: https://www.nippon.com/ja/articles/-/2633?page=3

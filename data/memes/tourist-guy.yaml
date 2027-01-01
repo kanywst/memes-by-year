@@ -22,6 +22,10 @@ usage:
 note:
   en: He said he made the picture only for friends, and he first asked Wired not to print his surname, so it is left out here.
   ja: 本人は友人向けの冗談だったと話しており、当初は姓の公表も望まなかったため、ここでは姓を載せていない。
+media:
+  - type: commons
+    file: "File:New York Harbor, from Two World Trade Center (5678393896).jpg"
+    alt: { en: "New York Harbor at dusk from the rooftop deck of the World Trade Center's South Tower, August 1991. This is an ordinary view, not the faked photo", ja: "1991年8月、世界貿易センター南棟の屋上展望台から見た夕暮れのニューヨーク港。ふつうの風景写真で、合成された問題の写真ではない" }
 sources:
   - title: He's the Real Tourist Guy - Wired
     url: https://www.wired.com/2001/11/hes-the-real-tourist-guy/

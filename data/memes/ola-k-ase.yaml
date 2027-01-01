@@ -19,6 +19,10 @@ sample: Ola ke ase
 note:
   en: The joke rests on a class stereotype, as some articles pointed out at the time.
   ja: 階層への偏見を含む笑いだという指摘は、当時の記事にもある。
+media:
+  - type: commons
+    file: "File:2009-365-321 This IS My Good Side, Right? (4139780740).jpg"
+    alt: { en: "A llama on a ranch in the US. It is the same kind of animal as in the meme, not the original picture", ja: "アメリカの牧場のラマ。ミームに出てくるのと同じ動物で、元の画像ではない" }
 sources:
   - { title: "Guioteca: Ola ke ase, ¿cuál es el origen del meme? (2013)", url: "https://www.guioteca.com/redes-sociales/ola-ke-ase-%C2%BFcual-es-el-origen-del-meme/" }
   - { title: "SDP Noticias: El origen del \"ola k ase\" (2 December 2012)", url: "http://www.sdpnoticias.com/columnas/2012/12/02/el-origen-del-ola-k-ase" }

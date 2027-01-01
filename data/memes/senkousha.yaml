@@ -23,6 +23,10 @@ usage:
 note:
   en: The joke looked down on Chinese technology. The developers took it in good humour and sent their own film of the robot.
   ja: 中国の技術を下に見る笑いでもあった。ただし開発者側は友好的で、本物の動画も送っている。
+media:
+  - type: commons
+    file: "File:National University of Defense Technology1.jpg"
+    alt: { en: "The gate of the National University of Defense Technology in China, which built the robot. The robot itself is not shown", ja: "ロボットを開発した中国の国防科学技術大学の門。先行者そのものは写っていない" }
 sources:
   - title: 「ROBO-ONE」に「先行者」！！ - ITmedia (2002)
     url: https://www.itmedia.co.jp/news/bursts/0201/31/09.html

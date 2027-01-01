@@ -19,6 +19,10 @@ origin:
 usage:
   en: Viewers called a pot with more cats in it "large" or "extra large", like a restaurant order. Shops now sell pots made for cats to sleep in.
   ja: 入った猫の数で「大盛」「特盛」と呼んで楽しんだ。今では猫が寝るための「猫鍋」が商品として売られている。
+media:
+  - type: commons
+    file: "File:Neko-Nabe (Cat in the Clay-Pan) (2438441629).jpg"
+    alt: { en: "A cat curled up in a clay pot, photographed by a fan in January 2008. It is not the original video", ja: "土鍋の中で丸くなる猫。2008年1月に別の飼い主が撮った「ねこ鍋」で、元の動画の猫ではない" }
 sources:
   - title: 猫鍋とは？ - ペトコトメディア
     url: https://petokoto.com/articles/1442

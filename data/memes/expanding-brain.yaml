@@ -19,6 +19,11 @@ sample: |
   whom
   whom'st
   whomst'd
+media:
+  - type: youtube
+    id: qXXbA4cw3_o
+    channel: "The Daily Dot"
+    alt: { en: "A video by the news site The Daily Dot on the history of the meme", ja: "このミームの歴史を解説するニュースサイトThe Daily Dotの動画" }
 sources:
   - { title: "Dictionary.com: expanding brain meme", url: "https://www.dictionary.com/culture/memes/expanding-brain-meme" }
   - { title: "Know Your Meme: Galaxy Brain", url: "https://knowyourmeme.com/memes/galaxy-brain" }
