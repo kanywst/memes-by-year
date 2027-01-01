@@ -1,0 +1,31 @@
+name: { en: Harlem Shake, ja: ハーレムシェイク }
+year: 2013
+month: 2
+countries: [AU, US]
+platform: YouTube
+kind: dance
+labels: [music, absurd]
+summary:
+  en: One person in a mask dances while everyone around ignores it. The bass drops, the picture cuts, and the whole room has gone mad.
+  ja: 仮面をかぶった一人だけが踊り、周りは知らん顔をしている。曲が盛り上がった瞬間に場面が切り替わり、全員が暴れ踊っている。
+origin:
+  en: The music is a 2012 track by the producer Baauer. The comedian Filthy Frank danced to it in a video on 30 January 2013. On 2 February The Sunny Coast Skate, a group of teenagers in Queensland, Australia, set the pattern with the cut, and by 11 February YouTube had 12,000 versions with 44 million views.
+  ja: 曲は音楽家バウアーが2012年に出したもの。2013年1月30日、動画投稿者のFilthy Frankがこの曲で踊る動画を出した。2月2日にオーストラリアのクイーンズランド州の若者グループThe Sunny Coast Skateが、途中で切り替わる型を作った。2月11日には1万2000本、合計4400万回再生に達した。
+usage:
+  en: Offices, sports teams, armies and schools each made their own in about thirty seconds, with costumes and props.
+  ja: 職場、スポーツチーム、軍隊、学校などが、衣装や小道具を使って30秒ほどの自分たち版を撮った。
+note:
+  en: It has nothing to do with the real Harlem shake, a dance from Harlem in New York that goes back to 1981.
+  ja: ニューヨークのハーレムで1981年に生まれた本来のダンス「ハーレムシェイク」とは別物である。
+media:
+  - type: commons
+    file: "File:Harlem Shake meme B-Town ASU.jpg"
+    alt: { en: "Two frames of a Harlem Shake video, before and after the cut", ja: "ハーレムシェイク動画の2場面。切り替わる前と後" }
+  - type: commons
+    file: "File:HARLEM SHAKE (Rolling Stone Indonesia Edition).webm"
+    alt: { en: "The Harlem Shake by the staff of Rolling Stone Indonesia", ja: "「ローリング・ストーン」インドネシア版の編集部によるハーレムシェイク" }
+sources:
+  - { title: "ABC News: Harlem Shake shakes it across YouTube (2013)", url: "https://abcnews.com/blogs/technology/2013/02/harlem-shake-shakes-it-across-youtube-with-over-44-million-views/" }
+  - { title: "HuffPost: The Harlem Shake (2013)", url: "https://www.huffpost.com/entry/the-harlem-shake_b_2804799" }
+  - { title: "Know Your Meme: Harlem Shake", url: "https://knowyourmeme.com/memes/harlem-shake" }
+  - { title: "Wikipedia: Harlem Shake (meme)", url: "https://en.wikipedia.org/wiki/Harlem_Shake_(meme)" }

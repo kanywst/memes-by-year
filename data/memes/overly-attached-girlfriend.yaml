@@ -1,0 +1,31 @@
+name: { en: Overly Attached Girlfriend, ja: 重すぎる彼女（Overly Attached Girlfriend） }
+year: 2012
+month: 6
+countries: [US]
+platform: YouTube
+kind: image
+labels: [relationships, music]
+summary:
+  en: A young woman stares into the camera with huge eyes and a fixed smile. She has read your messages and she knows where you are.
+  ja: 大きく見開いた目と張りついた笑顔でカメラを見つめる女性。あなたのメッセージは全部読んだし、居場所も知っている。
+origin:
+  en: Justin Bieber ran a contest asking fans to answer his song "Boyfriend". On 6 June 2012 Laina Morris uploaded "JB Fanvideo", in which she promises to watch him all the time. The next day a still from it was on Reddit, with captions.
+  ja: ジャスティン・ビーバーが、曲「Boyfriend」への返歌をファンから募った。2012年6月6日、レイナ・モリスが「JB Fanvideo」を投稿し、四六時中見張っていると歌った。翌日には動画の一場面に文字を載せた画像がRedditに出ていた。
+usage:
+  en: "Top line: something sweet. Bottom line: something a stalker would say."
+  ja: 上の行に優しい言葉、下の行にストーカーのようなせりふを書く。
+note:
+  en: It was a parody from the start. Morris made YouTube videos for years, then left in 2019, speaking openly about depression and anxiety. The picture sold as an NFT in 2021 for about $411,000.
+  ja: 最初から冗談として作られた。モリスは長くYouTubeで活動し、2019年にうつと不安を打ち明けて引退した。画像は2021年にNFTとして約41万ドルで売れた。
+media:
+  - type: youtube
+    id: "Yh0AhrY9GjA"
+    channel: "Laina"
+    alt: { en: "Laina Morris's original \"JB Fanvideo\"", ja: "レイナ・モリスが投稿した元の動画「JB Fanvideo」" }
+  - type: commons
+    file: "File:Laina Morris by Gage Skidmore.jpg"
+    alt: { en: "Laina Morris making the stare next to Grumpy Cat at VidCon 2014", ja: "2014年のVidConで、グランピーキャットの隣であの目つきをするレイナ・モリス" }
+sources:
+  - { title: "Forbes: Rise of the Overly Attached Girlfriend (2012)", url: "https://www.forbes.com/sites/wenjiazhao/2012/06/14/rise-of-the-overly-attached-girlfriend/" }
+  - { title: "NBC News: Classic viral images are selling as NFTs for thousands (2021)", url: "https://www.nbcnews.com/pop-culture/pop-culture-news/meme-gold-rush-classic-viral-images-are-selling-nfts-thousands-n1265875" }
+  - { title: "Know Your Meme: Overly Attached Girlfriend", url: "https://knowyourmeme.com/memes/overly-attached-girlfriend" }

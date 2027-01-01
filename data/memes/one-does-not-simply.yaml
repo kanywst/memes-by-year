@@ -1,0 +1,24 @@
+name: { en: One Does Not Simply Walk into Mordor, ja: ボロミア「モルドールには歩いて入れない」 }
+year: 2004
+month: 1
+countries: [US]
+platform: Something Awful
+kind: phrase
+labels: [film-tv]
+summary:
+  en: Boromir in The Lord of the Rings, finger and thumb pressed together, explains that a thing is harder than you think.
+  ja: 映画「ロード・オブ・ザ・リング」のボロミアが、指で輪を作りながら「そう簡単にはいかない」と説く場面。
+origin:
+  en: Sean Bean says the line in The Fellowship of the Ring (2001). The first known joke picture, "One does not simply drive into Mordor", was posted on Something Awful on 16 January 2004. Meme templates later made the still a standard.
+  ja: 2001年の「ロード・オブ・ザ・リング」でショーン・ビーンが言うせりふである。確認できる最初のネタ画像は2004年1月16日にSomething Awfulに投稿された「車でモルドールには行けない」。のちに画像作成サイトのひな形になり、定番になった。
+usage:
+  en: "\"One does not simply...\" plus anything people wrongly expect to be easy, such as eating one crisp."
+  ja: "「One does not simply …」の後に、簡単そうで難しいことを続ける。「ポテトチップスを1枚だけでやめる」などである。"
+sample: |
+  One does not simply walk into Mordor.
+note:
+  en: Bean had been given the speech the night before. When he looks down in the scene, he is reading the script taped to his knee.
+  ja: ビーンがこの長ぜりふを渡されたのは撮影前夜だった。場面の途中で下を向くのは、膝に貼った台本を読んでいるからだという。
+sources:
+  - { title: "The A.V. Club: Sean Bean checking his script created a meme (2020)", url: "https://www.avclub.com/sean-bean-checking-his-script-in-lord-of-the-rings-crea-1843828754" }
+  - { title: "Know Your Meme: One Does Not Simply Walk into Mordor", url: "https://knowyourmeme.com/memes/one-does-not-simply-walk-into-mordor" }

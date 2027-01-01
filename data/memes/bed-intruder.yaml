@@ -1,0 +1,30 @@
+name: { en: Bed Intruder Song, ja: ベッド・イントルーダー・ソング }
+year: 2010
+month: 7
+countries: [US]
+platform: YouTube
+kind: sound
+labels: [music, news]
+summary:
+  en: A man's furious TV interview about a break-in at his home, turned into a song with Auto-Tune. It reached the Billboard Hot 100.
+  ja: 自宅に侵入された男性が怒りをぶつけるテレビのインタビューを、オートチューンで歌に変えたもの。ビルボードのHot 100にも入った。
+origin:
+  en: On 29 July 2010 Antoine Dodson told WAFF-48 in Huntsville, Alabama, about a man who had climbed in and attacked his sister. Two days later the Gregory Brothers set the interview to music and shared the income with him equally. It was the most watched YouTube video of 2010 apart from major-label ones.
+  ja: 2010年7月29日、アラバマ州ハンツビルの放送局WAFF-48で、アントワン・ドッドソンが、侵入してきた男に妹が襲われたことを語った。2日後にグレゴリー・ブラザーズが曲をつけ、収入は本人と半分ずつ分けた。大手レーベルの作品を除けば、2010年にYouTubeで最も見られた動画である。
+usage:
+  en: "\"Hide your kids, hide your wife\" became a stock warning for anything that is on the loose, from storms to sales."
+  ja: "「子どもを隠せ、妻を隠せ」の部分が、何かが迫っているときの大げさな警告として使われた。"
+sample: |
+  Hide your kids, hide your wife
+note:
+  en: It is about a real attack, and critics said the joke let people laugh at a poor Black family. Dodson was uneasy at first. He later called it a blessing in disguise, and the money helped the family move.
+  ja: 実際の事件が元であり、貧しい黒人の一家を笑いものにしているという批判もあった。ドッドソンは最初は戸惑ったが、のちに「災い転じて福となった」と語り、一家は収入で引っ越した。
+media:
+  - type: youtube
+    id: "hMtZfW2z9dw"
+    channel: "schmoyoho"
+    alt: { en: "The Gregory Brothers' Bed Intruder Song", ja: "グレゴリー・ブラザーズによる「Bed Intruder Song」" }
+sources:
+  - { title: "CBS News: Bed Intruder YouTube star Antoine Dodson (2010)", url: "https://www.cbsnews.com/news/bed-intruder-youtube-star-antoine-dodson-exclusive-i-was-rape-victim/" }
+  - { title: "Know Your Meme: Memes in 2010, Antoine Dodson", url: "https://knowyourmeme.com/editorials/meme-review/memes-in-2010-antoine-dodson" }
+  - { title: "Wikipedia: Bed Intruder Song", url: "https://en.wikipedia.org/wiki/Bed_Intruder_Song" }

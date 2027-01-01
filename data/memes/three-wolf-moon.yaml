@@ -1,0 +1,26 @@
+name: { en: Three Wolf Moon, ja: スリー・ウルフ・ムーン }
+year: 2009
+month: 5
+countries: [US]
+platform: Amazon
+kind: copypasta
+labels: [absurd, advertising, animals]
+summary:
+  en: A T-shirt of three wolves howling at the moon. Amazon users wrote thousands of solemn reviews about the powers it gave them.
+  ja: 3匹の狼が月に吠えるTシャツ。Amazonの利用者が「着たら不思議な力が宿った」と大まじめなレビューを何千件も書いた。
+origin:
+  en: The shirt was designed by Antonia Neshev for The Mountain, a company in Keene, New Hampshire. Brian Govern, a law student, left a joke review in November 2008. In May 2009 people found it and piled on, sales rose by 2,300 percent and it became the best-selling item in Amazon's clothing store.
+  ja: ニューハンプシャー州キーンの会社The Mountainの商品で、絵はアントニア・ネシェフが描いた。2008年11月、法学生のブライアン・ガバーンが冗談のレビューを書いた。2009年5月にこれが見つかって便乗する人が続出し、売り上げは2300%増え、Amazonの衣料品で1位になった。
+usage:
+  en: People reviewed the shirt as if it were magic, and later did the same to other dull products. Wearing one meant you were in on the joke.
+  ja: Tシャツを魔法の品のように褒める。のちに、ほかの平凡な商品でも同じ遊びが行われた。着ること自体が「ネタを知っている」印になった。
+sample: |
+  Pros: Fits my girthy frame, has wolves on it, attracts women.
+media:
+  - type: commons
+    file: "File:Antonia Neshev at ROFLCon II.jpg"
+    alt: { en: "Antonia Neshev, who designed the shirt, speaking at ROFLCon II", ja: "ROFLCon IIで話す、Tシャツの絵の作者アントニア・ネシェフ" }
+sources:
+  - { title: "WMUR: State Hopes To Harness Power Of Three Wolf Shirts", url: "https://www.wmur.com/article/state-hopes-to-harness-power-of-three-wolf-shirts/5161333" }
+  - { title: "Know Your Meme: Three Wolf Moon", url: "https://knowyourmeme.com/memes/three-wolf-moon" }
+  - { title: "Wikipedia: Three Wolf Moon", url: "https://en.wikipedia.org/wiki/Three_Wolf_Moon" }

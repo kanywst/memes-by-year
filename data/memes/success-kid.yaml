@@ -1,0 +1,29 @@
+name: { en: Success Kid, ja: サクセス・キッド }
+year: 2011
+month: 1
+countries: [US]
+platform: Reddit
+kind: image
+labels: [wholesome, reaction]
+summary:
+  en: A baby on a beach clenches a fistful of sand with a look of total determination. He stands for small, unexpected wins.
+  ja: 砂浜で砂を握りしめ、きりっとした顔をする赤ん坊。思いがけない小さな勝利を表す。
+origin:
+  en: Laney Griner photographed her 11-month-old son Sammy on a beach in Jacksonville, Florida, on 26 August 2007 and put it on Flickr. He was about to eat the sand. It first spread as "I Hate Sandcastles", and early in 2011 Reddit users turned it into a picture about success.
+  ja: 2007年8月26日、レイニー・グライナーがフロリダ州ジャクソンビルの浜辺で、生後11か月の息子サミーを撮ってFlickrに載せた。砂を食べようとしている場面である。最初は「砂の城が嫌い」という画像として広まり、2011年初めにRedditで「成功」の画像になった。
+usage:
+  en: "Top line: something that could go wrong. Bottom line: it goes right."
+  ja: 上の行に失敗しそうな状況、下の行にうまくいった結果を書く。
+note:
+  en: In 2015 the family raised the money for the father's kidney transplant, helped by people who knew the picture. In 2020 Griner told a US congressman to stop using it in a fundraising advert, and a jury later sided with her. Some sources put the success version in 2010.
+  ja: 2015年、この画像を知る人々の支援もあり、一家は父親の腎臓移植の費用を集めた。2020年には、資金集めの広告に無断で使った米下院議員にグライナーが抗議し、のちに陪審が訴えを認めた。「成功」版の登場を2010年とする資料もある。
+media:
+  - type: youtube
+    id: "_odcU7xzPQ8"
+    channel: "CBS News"
+    alt: { en: "CBS News report on what became of Success Kid", ja: "サクセス・キッドのその後を伝えるCBSニュースの映像" }
+sources:
+  - { title: "CNN: 'Success Kid' needs help for his dad (2015)", url: "https://www.cnn.com/2015/04/15/living/success-kid-dad-needs-help/" }
+  - { title: "ABC News: Success Kid's dad and his kidney transplant (2015)", url: "https://abcnews.com/Health/internet-success-kids-dad-kidney-transplant/story?id=30288035" }
+  - { title: "Flickr: the original photo by Laney Griner (2007)", url: "https://www.flickr.com/photos/sammyjammy/1285612321/" }
+  - { title: "Know Your Meme: Success Kid / I Hate Sandcastles", url: "https://knowyourmeme.com/memes/success-kid-i-hate-sandcastles" }

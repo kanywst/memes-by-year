@@ -1,0 +1,27 @@
+name: { en: Grumpy Cat, ja: グランピーキャット（不機嫌顔の猫） }
+year: 2012
+month: 9
+countries: [US]
+platform: Reddit
+kind: image
+labels: [animals, reaction]
+summary:
+  en: A small cat whose mouth turns down as if she hated everything. People gave her the words to match.
+  ja: 口がへの字に曲がり、何もかも気に入らないように見える小さな猫。その顔に合う文句がつけられた。
+origin:
+  en: Her name was Tardar Sauce, born in April 2012 in Morristown, Arizona. The face came from feline dwarfism. Her owner's brother posted a photo on Reddit on 23 September 2012, and in March 2013 hundreds of people waited in the rain to see her at South by Southwest.
+  ja: 本名はターダー・ソース（Tardar Sauce）。2012年4月にアリゾナ州モリスタウンで生まれた。あの顔は小人症のためである。2012年9月23日に飼い主の兄弟がRedditに写真を載せ、2013年3月のサウス・バイ・サウスウエストでは、何百人もが雨の中で対面を待った。
+usage:
+  en: "Post her to say no. Typical caption: \"I had fun once. It was awful.\""
+  ja: "「嫌だ」と言いたいときに貼る。「一度だけ楽しんだことがある。最悪だった」が代表的な文句である。"
+note:
+  en: She became a business, with products and adverts, and died in May 2019 aged seven.
+  ja: 商品や広告にも登場した。2019年5月に7歳で死んだ。
+media:
+  - type: commons
+    file: "File:Grumpy Cat meme example.jpg"
+    alt: { en: "Grumpy Cat with the caption \"I had fun once. It was awful.\"", ja: "「一度だけ楽しんだことがある。最悪だった」という英文を載せたグランピーキャットの画像" }
+sources:
+  - { title: "ABC News: Grumpy Cat draws crowds at SXSW (2013)", url: "https://abcnews.com/blogs/technology/2013/03/grumpy-cat-the-internets-favorite-sour-cat-draws-crowds-at-sxsw/" }
+  - { title: "Know Your Meme: Grumpy Cat", url: "https://knowyourmeme.com/memes/grumpy-cat" }
+  - { title: "Wikipedia: Grumpy Cat", url: "https://en.wikipedia.org/wiki/Grumpy_Cat" }

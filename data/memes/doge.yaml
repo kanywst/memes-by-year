@@ -1,0 +1,27 @@
+name: { en: Doge, ja: Doge（ドージ、柴犬のかぼす） }
+year: 2013
+countries: [US]
+platform: Tumblr
+kind: image
+labels: [animals, internet-culture, slang]
+summary:
+  en: "A shiba inu gives the camera a wary sideways look, surrounded by its thoughts in broken English and bright Comic Sans: \"wow\", \"such\", \"very\"."
+  ja: 横目でこちらを見る柴犬の写真に、心の声をカラフルなComic Sansの片言英語で散らした画像。「wow」「such」「very」が定番である。
+origin:
+  en: The dog is Kabosu, a rescued shiba whose owner, the kindergarten teacher Atsuko Sato, put the photo on her blog on 13 February 2010. The spelling "doge" comes from a 2005 Homestar Runner episode. The captions took shape on Tumblr in 2012, and by November 2013 they were everywhere.
+  ja: 犬の名はかぼす。飼い主で幼稚園教諭の佐藤敦子さんが引き取った保護犬で、写真は2010年2月13日にブログに載った。「doge」というつづりは2005年の「Homestar Runner」に出てくる。2012年にTumblrで文字の形が固まり、2013年11月にはネット中に広まっていた。
+usage:
+  en: Put "such", "much" or "very" before the wrong kind of word, and add "wow". It works as mock amazement at almost anything.
+  ja: "「such」「much」「very」を、わざと合わない単語の前につけ、「wow」を添える。大げさに感心してみせるときに使う。"
+note:
+  en: The cryptocurrency Dogecoin started as a joke in December 2013. Sato has said the spread frightened her at first. In 2021 the picture sold as an NFT for about $4 million, and Kabosu died on 24 May 2024. The US "Department of Government Efficiency" took its initials from the meme.
+  ja: 2013年12月、暗号資産ドージコインが冗談として始まった。佐藤さんは、最初は広まり方が怖かったと話している。2021年に画像がNFTとして約400万ドルで売れ、かぼすは2024年5月24日に死んだ。米国の「政府効率化省（DOGE）」の略称もこのミームから来ている。
+media:
+  - type: commons
+    file: "File:Doge homemade meme.jpg"
+    alt: { en: "A shiba inu with coloured Comic Sans captions, a homemade version of Doge", ja: "色とりどりの英文を載せた柴犬の写真。Dogeの形式をまねた自作画像" }
+sources:
+  - { title: "Slate: How do you pronounce Doge? (2013)", url: "https://slate.com/culture/2013/11/how-do-you-pronounce-doge.html" }
+  - { title: "NBC News: Iconic Doge meme NFT sells for roughly $4 million (2021)", url: "https://www.nbcnews.com/pop-culture/pop-culture-news/iconic-doge-meme-nft-breaks-records-selling-roughly-4-million-n1270161" }
+  - { title: "Know Your Meme: Doge", url: "https://knowyourmeme.com/memes/doge" }
+  - { title: "Wikipedia: Kabosu (dog)", url: "https://en.wikipedia.org/wiki/Kabosu_(dog)" }

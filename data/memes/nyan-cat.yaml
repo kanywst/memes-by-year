@@ -1,0 +1,28 @@
+name: { en: Nyan Cat, ja: Nyan Cat（ニャンキャット） }
+year: 2011
+month: 4
+countries: [US]
+platform: YouTube
+kind: video
+labels: [animals, music]
+summary:
+  en: A pixel cat with a Pop-Tart for a body flies through space, trailing a rainbow, while a voice sings "nyan" over and over.
+  ja: 体がポップタルト（菓子）のドット絵の猫が、虹を引きながら宇宙を飛ぶ。後ろでは「にゃん」と歌う声が延々と続く。
+origin:
+  en: Chris Torres of Dallas posted the animation on 2 April 2011. At a charity drawing stream one person had asked for a Pop-Tart and another for a cat, so he combined them. On 5 April a YouTube user added a cover of "Nyanyanyanyanyanyanya!", a song that daniwell had made with Hatsune Miku for Niconico in 2010.
+  ja: ダラスのクリス・トレスが2011年4月2日にアニメーションを公開した。募金のためのお絵描き配信で「ポップタルト」と「猫」という二つの注文が来て、合体させたものだ。4月5日、YouTubeの利用者が音楽をつけた。daniwellが2010年に初音ミクで作り、ニコニコ動画に投稿した「Nyanyanyanyanyanyanya!」のカバーである。
+usage:
+  en: Played on a loop for as long as you can stand it. People made covers and remixes, some of them several hours long.
+  ja: 我慢できるかぎり延々と流し続ける。カバーやリミックスも数多く作られ、何時間もあるものまである。
+note:
+  en: In February 2021 Torres sold the GIF as an NFT for 300 ether, then about $590,000.
+  ja: 2021年2月、トレスはこのGIFをNFTとして300イーサ（当時約59万ドル）で売った。
+media:
+  - type: youtube
+    id: "2yJgwwDcgV8"
+    channel: "NyanCat"
+    alt: { en: "The Nyan Cat video on its official channel", ja: "公式チャンネルにあるNyan Catの動画" }
+sources:
+  - { title: "Gizmodo: One-of-a-kind Nyan Cat GIF sold in crypto art auction (2021)", url: "https://gizmodo.com/one-of-a-kind-nyan-cat-gif-sold-in-crypto-art-auction-t-1846312536" }
+  - { title: "Know Your Meme: Nyan Cat", url: "https://knowyourmeme.com/memes/nyan-cat" }
+  - { title: "Wikipedia: Nyan Cat", url: "https://en.wikipedia.org/wiki/Nyan_Cat" }

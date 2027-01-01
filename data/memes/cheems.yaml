@@ -1,0 +1,29 @@
+name:
+  en: Cheems
+  ja: チームス（Cheems）
+year: 2019
+month: 6
+countries:
+  - INT
+platform: Reddit
+kind: character
+labels:
+  - animals
+  - absurd
+summary:
+  en: A Shiba Inu with a crooked smile who puts the letter M into words, as in "cheemsburger". He is usually the weak, anxious one.
+  ja: 口元のゆるい柴犬。「cheemsburger」のように単語にMを混ぜてしゃべる。弱くて不安げな役回りが多い。
+origin:
+  en: The dog was Balltze, who lived in Hong Kong. The picture went up on his Instagram in September 2017, and the character Cheems appeared on the subreddit r/dogelore in June 2019. In mid-2020 the "Swole Doge vs. Cheems" comparison went viral, followed by the "bonk" picture with a baseball bat. Balltze died on 18 August 2023.
+  ja: モデルは香港の柴犬ボールツェ（Balltze）。写真は2017年9月に本人のInstagramに上がり、2019年6月にRedditのr/dogeloreでキャラクターになった。2020年半ばに「マッチョなDogeとCheems」の比較画像が流行し、バットで叩く「bonk」の画像も続いた。ボールツェは2023年8月18日に亡くなった。
+usage:
+  en: Swole Doge stands for how something was in the good old days and Cheems for what it is now. The bonk picture is a reply to someone being too horny online.
+  ja: マッチョなDogeを「昔」、Cheemsを「今」に当てて、落ちぶれ具合を笑う。bonkの画像は、いやらしい発言をした人へのツッコミに使う。
+sample: |
+  cheemsburger
+  *bonk* go to horny jail
+sources:
+  - title: Cheems (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Cheems
+  - title: The Shiba Inu Behind The Cheems Meme (Bored Panda)
+    url: https://www.boredpanda.com/shiba-cheems-meme-dog-balltze/

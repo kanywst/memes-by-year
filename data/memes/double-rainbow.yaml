@@ -1,0 +1,31 @@
+name: { en: Double Rainbow, ja: ダブル・レインボー（二重の虹） }
+year: 2010
+month: 7
+countries: [US]
+platform: YouTube
+kind: video
+labels: [wholesome, reaction]
+summary:
+  en: A man films two rainbows outside his home near Yosemite. He shouts, laughs, cries and asks "What does it mean?"
+  ja: ヨセミテ近くの自宅から二重の虹を撮った動画。撮影者は叫び、笑い、泣き、「これはどういう意味なんだ」と問いかける。
+origin:
+  en: Paul "Bear" Vasquez filmed it on 8 January 2010, and almost nobody watched. On 3 July the talk show host Jimmy Kimmel tweeted it, and within days it had more than a million views. The Gregory Brothers turned it into a song on 6 July.
+  ja: ポール・“ベア”・バスケスが2010年1月8日に撮ったが、ほとんど見られていなかった。7月3日に司会者のジミー・キンメルがツイートで紹介し、数日で100万回を超えた。7月6日にはグレゴリー・ブラザーズが歌に仕立てた。
+usage:
+  en: "\"Double rainbow all the way!\" and \"What does it mean?\" are quoted at real rainbows, and whenever someone is overwhelmed by something ordinary."
+  ja: 本物の虹を見たときや、ささいなことに大げさに感動したときに「What does it mean?」とまねする。
+note:
+  en: Asked whether he was on drugs, Vasquez said he was sober. He died in May 2020.
+  ja: 薬物を疑われたが、本人はしらふだったと答えている。2020年5月に亡くなった。
+media:
+  - type: youtube
+    id: "OQSNhk5ICTI"
+    channel: "Yosemitebear62"
+    alt: { en: "Paul Vasquez's original double rainbow video", ja: "バスケス本人が投稿した、二重の虹の元動画" }
+  - type: commons
+    file: "File:Paul Bear Vasquez by Gage Skidmore.jpg"
+    alt: { en: "Paul Vasquez in a rainbow T-shirt at VidCon 2012", ja: "2012年のVidConに虹のTシャツで現れたバスケス" }
+sources:
+  - { title: "ABC News: Double Rainbow guy says he was sober (2010)", url: "https://abcnews.com/GMA/double-rainbow-guy-paul-yosemite-bear-vasquez-sober/story?id=11133337" }
+  - { title: "Mashable: Double Rainbow", url: "https://mashable.com/archive/double-rainbow" }
+  - { title: "Wikipedia: Double Rainbow (viral video)", url: "https://en.wikipedia.org/wiki/Double_Rainbow_(viral_video)" }

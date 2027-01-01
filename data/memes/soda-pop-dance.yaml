@@ -1,0 +1,27 @@
+name: { en: Soda Pop dance, ja: Soda Popダンス（Saja Boys） }
+original: 소다팝 챌린지
+year: 2025
+month: 6
+countries: [KR, INT]
+platform: TikTok
+kind: dance
+labels: [film-tv, music]
+summary:
+  en: The sugary dance of the Saja Boys, a demon boy band in the Netflix film "KPop Demon Hunters". Real K-pop idols ended up copying a made-up one.
+  ja: Netflix 映画『KPOPガールズ！デーモン・ハンターズ』に出てくる悪魔のボーイズグループ、Saja Boys の甘くさわやかな踊り。本物のアイドルが架空のアイドルをまねた。
+origin:
+  en: The film came out on 20 June 2025. The Filipino group SB19 posted their version by the end of June, J-Hope of BTS danced backstage in Berlin in July, and Novak Djokovic did it on court at the US Open in September. It was the most used song on TikTok in South Korea that summer, with over 970,000 posts.
+  ja: 映画は2025年6月20日に配信された。6月末までにフィリピンの SB19 が踊り、7月には BTS の J-HOPE がベルリンの舞台裏で、9月にはテニスのジョコビッチが全米オープンのコートで踊った。この夏に韓国の TikTok で最も使われた曲で、投稿は97万件を超えた。
+usage:
+  en: Dance the chorus with a light bounce, shimmying your shoulders, and a bright boy-band smile. It works alone or in a group.
+  ja: サビで軽く弾みながら肩を揺らし、さわやかな笑顔で踊る。1人でもグループでもできる。
+media:
+  - type: youtube
+    id: 983bBbJx0Mk
+    channel: Sony Pictures Animation
+    alt: { en: Official lyric video of "Soda Pop" with the Saja Boys, ja: Saja Boys「Soda Pop」の公式リリックビデオ }
+sources:
+  - { title: "The Korea Herald: TikTok Korea's songs of summer 2025", url: "https://www.koreaherald.com/article/10569621" }
+  - { title: "GMA News: J-Hope does his own take on the Soda Pop trend (15 July 2025)", url: "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/952587/j-hope-of-bts-does-own-take-on-soda-pop-trend/story/" }
+  - { title: "GMA News: SB19 dance to Soda Pop (30 June 2025)", url: "https://www.gmanetwork.com/news/lifestyle/content/950999/sb19-soda-pop-saja-boys-kpop-demon-hunters/story/" }
+  - { title: "Wikipedia: KPop Demon Hunters", url: "https://en.wikipedia.org/wiki/KPop_Demon_Hunters" }

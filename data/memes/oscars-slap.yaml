@@ -1,0 +1,30 @@
+name:
+  en: The Oscars Slap
+  ja: アカデミー賞のビンタ
+year: 2022
+month: 3
+countries:
+  - US
+platform: Twitter
+kind: image
+labels:
+  - celebrities
+  - film-tv
+  - news
+summary:
+  en: "The photo of Will Smith slapping Chris Rock on stage at the Academy Awards, used as a two-person template: one side hits, the other gets hit."
+  ja: アカデミー賞の舞台でウィル・スミスがクリス・ロックを平手打ちした瞬間の写真。叩く側と叩かれる側に文字を入れる、二人用のテンプレートになった。
+origin:
+  en: On 27 March 2022 Rock joked about Jada Pinkett Smith's shaved head. Smith walked up and slapped him. Brian Snyder of Reuters caught it from the projection booth. Within a day politicians in several countries were using the picture, including the premier of Alberta, and some deleted their posts after complaints.
+  ja: 2022年3月27日、ロックがジェイダ・ピンケット・スミスの髪型を冗談にし、夫のスミスが壇上に上がって叩いた。ロイターのブライアン・スナイダーが映写室から撮影した。翌日にはカナダ・アルバータ州の首相など各国の政治家まで使い、批判を受けて消した人もいた。
+usage:
+  en: Write one thing on Smith and another on Rock. "Reality" slaps "my plans for the weekend".
+  ja: スミスとロックにそれぞれ言葉を載せる。「現実」が「週末の予定」を叩く、という具合。
+note:
+  en: Pinkett Smith has alopecia, a condition that causes hair loss.
+  ja: ピンケット・スミスは脱毛症であることを公表していた。
+sources:
+  - title: Will Smith–Chris Rock slapping incident (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Will_Smith%E2%80%93Chris_Rock_slapping_incident
+  - title: Alberta Premier Jason Kenney under fire for using Oscar meme to denounce energy policies (Global News)
+    url: https://globalnews.ca/news/8716447/alberta-premier-jason-kenney-oscar-meme-tweet/

@@ -1,0 +1,24 @@
+name: { en: What Does the Fox Say?, ja: ザ・フォックス（キツネはなんて鳴く？） }
+year: 2013
+month: 9
+countries: [NO, INT]
+platform: YouTube
+kind: video
+labels: [music, animals]
+summary:
+  en: "A grand dance track about a real question: dogs go woof and cats go meow, but what does a fox say? The singers offer some guesses."
+  ja: 犬はワン、猫はニャー、ではキツネは何と鳴くのか。その疑問を壮大なダンス曲で歌い、いくつかの答えを叫ぶミュージックビデオ。
+origin:
+  en: The Norwegian comedy duo Ylvis, the brothers Vegard and Bård Ylvisåker, made it in September 2013 to promote their talk show. They meant it to fail. It passed 100 million views in 35 days and reached number six in the United States.
+  ja: ノルウェーのお笑いコンビ、イルヴィス（ヴェガールとボードのイルヴィソーケル兄弟）が2013年9月、自分たちのトーク番組の宣伝に作った。わざと失敗するつもりの曲だったが、35日で1億回再生を超え、アメリカのチャートで6位になった。
+usage:
+  en: Sung in costume and quoted whenever a fox turns up. Fox costume sales in the US jumped before Halloween 2013.
+  ja: 仮装して歌ったり、キツネが出てくるたびに引用したりする。2013年のハロウィーン前には、アメリカでキツネの衣装の売り上げが大きく伸びた。
+media:
+  - type: youtube
+    id: "jofNR_WkoCE"
+    channel: "TVNorge"
+    alt: { en: "The music video by Ylvis, uploaded by their TV channel", ja: "イルヴィスのミュージックビデオ。番組を放送したテレビ局が投稿した" }
+sources:
+  - { title: "Daily Dot: What does the fox say", url: "https://dailydot.com/what-does-the-fox-say" }
+  - { title: "Wikipedia: The Fox (What Does the Fox Say?)", url: "https://en.wikipedia.org/wiki/The_Fox_(What_Does_the_Fox_Say%3F)" }

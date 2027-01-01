@@ -1,0 +1,27 @@
+name: { en: Pepper Spray Cop, ja: 催涙スプレー警官 }
+year: 2011
+month: 11
+countries: [US]
+platform: Reddit
+kind: image
+labels: [politics, news, art-design]
+summary:
+  en: A campus policeman strolls along a row of seated students, spraying them as if he were watering plants. He was pasted into famous paintings.
+  ja: 座り込む学生の列に、水やりでもするように催涙スプレーをかけて歩く大学の警官。名画の中に次々と貼り込まれた。
+origin:
+  en: On 18 November 2011 Lieutenant John Pike sprayed Occupy protesters at the University of California, Davis. A photo by Louise Macabitas reached Reddit the next day. By 20 November he was spraying the signing of the Declaration of Independence and Seurat's Sunday crowd.
+  ja: 2011年11月18日、カリフォルニア大学デービス校で、ジョン・パイク警部補がオキュパイ運動の学生にスプレーをかけた。翌日、ルイーズ・マカビタスの撮った写真がRedditに載った。20日には、アメリカ独立宣言の場面やスーラの「グランド・ジャット島の日曜日の午後」にスプレーをかける絵が作られていた。
+usage:
+  en: Paste him into a calm or beloved scene. The joke is how casual he looks, and it was also a protest against the police.
+  ja: 穏やかな場面や有名な絵に彼を貼り込む。平然とした態度を笑うと同時に、警察への抗議でもあった。
+note:
+  en: Pike lost his job about eight months later. His personal details were published and he received threats.
+  ja: パイクは約8か月後に職を失った。個人情報をさらされ、脅迫も受けた。
+media:
+  - type: youtube
+    id: "6AdDLhPwpp4"
+    channel: "Aggie Studios"
+    alt: { en: "Student footage of police spraying seated protesters at UC Davis", ja: "座り込む学生にスプレーをかける警官。UCデービスの学生が撮った映像" }
+sources:
+  - { title: "Raw Story: Pepper spray cop demands pay for psychiatric injury (2013)", url: "https://www.rawstory.com/2013/07/pepper-spray-cop-demands-pay-for-psychiatric-injury/" }
+  - { title: "Know Your Meme: Casually Pepper Spray Everything Cop", url: "https://knowyourmeme.com/memes/casually-pepper-spray-everything-cop" }

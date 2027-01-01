@@ -1,0 +1,24 @@
+name: { en: Rage Comics, ja: レイジコミック }
+year: 2008
+countries: [US]
+platform: 4chan
+kind: format
+labels: [internet-culture, absurd]
+summary:
+  en: Short comics about small daily disasters, put together from a shared set of badly drawn faces. Anyone could make one without being able to draw.
+  ja: 日常の小さな災難を描く短い漫画。下手な線画の「顔」を共通の部品として使うので、絵が描けない人でも作れた。
+origin:
+  en: "The first known one appeared on 4chan in 2008: four panels about toilet water splashing up, ending with a red-faced man screaming \"FFFFUUUU\". A Reddit section for them opened in January 2009 and added faces such as Forever Alone, Me Gusta, Y U NO and Trollface. In China the same style grew into \"baozou manhua\"."
+  ja: 確認できる最初の作品は2008年に4chanに載った。トイレの水がはねる4コマで、最後に男が「FFFFUUUU」と絶叫する。2009年1月にRedditに専用の板ができ、Forever Alone、Me Gusta、Y U NO、トロールフェイスなどの顔が加わった。中国では「暴走漫画」として独自に育った。
+usage:
+  en: You told a story from your own day and let the faces do the acting. The faces were also posted alone as reactions.
+  ja: 自分に起きた出来事を語り、感情は顔に任せる。顔だけを返事として貼ることも多かった。
+media:
+  - type: commons
+    file: "File:Rage comics on t-shirts, 2013.jpg"
+    alt: { en: "T-shirts printed with rage comic faces, including Trollface and the screaming Rage Guy", ja: "トロールフェイスや絶叫するRage Guyなど、レイジコミックの顔をプリントしたTシャツ" }
+sources:
+  - { title: "What's on Weibo: China's Online Baoman Community Shut Down (2018)", url: "https://www.whatsonweibo.com/chinas-online-baoman-community-shut-down-behind-the-rage-comics-baozou-manhua-craze/" }
+  - { title: "TechCrunch: Y U NO billboard by HipChat (2011)", url: "https://techcrunch.com/2011/04/22/y-u-no-have-lame-billboard-hipchat/" }
+  - { title: "USC Scalar: Troll Meme", url: "https://scalar.usc.edu/works/memes-1/troll-meme" }
+  - { title: "Know Your Meme: Rage Comics", url: "https://knowyourmeme.com/memes/subcultures/rage-comics" }

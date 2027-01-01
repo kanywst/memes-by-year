@@ -1,0 +1,27 @@
+name: { en: Bad Luck Brian, ja: バッドラック・ブライアン }
+year: 2012
+month: 1
+countries: [US]
+platform: Reddit
+kind: image
+labels: [work-school, absurd]
+summary:
+  en: A school photo of a boy with a red face and a goofy smile. Everything he tries goes as badly as it can.
+  ja: 赤い顔で間の抜けた笑みを浮かべる少年の学校写真。何をやっても最悪の結果になる、運の悪いやつである。
+origin:
+  en: Kyle Craven rubbed his face red with a sweater and grinned on purpose for his yearbook photo, and the school made him retake it. His friend Ian Davies posted the picture on Reddit on 23 January 2012 with the line "Takes driving test... gets first DUI".
+  ja: カイル・クレイブンが学校の年鑑の撮影で、セーターで顔をこすって赤くし、わざと変な顔をしたもので、学校に撮り直しを命じられた。友人のイアン・デイビスが2012年1月23日、「運転免許の試験を受ける……飲酒運転で初の検挙」という文をつけてRedditに投稿した。
+usage:
+  en: "Top line: an ordinary thing he does. Bottom line: a disaster out of all proportion."
+  ja: 上の行にごく普通の行動、下の行にありえないほどひどい結果を書く。
+note:
+  en: Craven enjoys it. He has appeared in adverts as Brian and sold the picture as an NFT in 2021 for about $36,000.
+  ja: クレイブン本人は楽しんでいる。ブライアンとして広告に出て、2021年には画像をNFTとして約3万6000ドルで売った。
+media:
+  - type: commons
+    file: "File:Street Art in Barcelona in April 2023 04.jpg"
+    alt: { en: "Mural of Bad Luck Brian on a shop shutter in Barcelona, partly covered with tags", ja: "バルセロナの店のシャッターに描かれたバッドラック・ブライアン。上から落書きされている" }
+sources:
+  - { title: "Daily Dot: Bad Luck Brian", url: "https://www.dailydot.com/unclick/bad-luck-brian/" }
+  - { title: "NBC News: Classic viral images are selling as NFTs for thousands (2021)", url: "https://www.nbcnews.com/pop-culture/pop-culture-news/meme-gold-rush-classic-viral-images-are-selling-nfts-thousands-n1265875" }
+  - { title: "Know Your Meme: Bad Luck Brian", url: "https://knowyourmeme.com/memes/bad-luck-brian" }

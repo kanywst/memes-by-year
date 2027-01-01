@@ -1,0 +1,21 @@
+name: { en: First World Problems, ja: 先進国の悩み（First World Problems） }
+year: 2011
+countries: [INT]
+platform: Twitter
+kind: phrase
+labels: [slang, internet-culture]
+summary:
+  en: A tag for complaints that only a comfortable person could have, such as slow Wi-Fi or a phone charger that is too short.
+  ja: Wi-Fiが遅い、充電コードが短いなど、恵まれた人にしか起きない不満につける言葉。
+origin:
+  en: The phrase was in print by 1979 and in a Canadian rock song in 1995. It became a hashtag in 2009. In 2011 it got its own section on Reddit and a picture of a crying woman as its template, and in November 2012 Oxford added it to its online dictionary.
+  ja: 1979年には活字になっていて、1995年にはカナダのロックの歌詞にも出てくる。2009年にハッシュタグになった。2011年にはRedditに専用の板ができ、泣く女性の写真が定番の画像になった。2012年11月にオックスフォードのオンライン辞書に載った。
+usage:
+  en: Add it to your own small complaint to admit you know how it sounds, or to someone else's to tell them so.
+  ja: 自分の愚痴につければ「ぜいたくな悩みなのは分かっている」という断りになり、他人の愚痴につければ皮肉になる。
+sample: |
+  #firstworldproblems
+sources:
+  - { title: "NZ Herald: Kiwis complain about first world problems (2012)", url: "https://www.nzherald.co.nz/nz/kiwis-complain-about-first-world-problems/3FLMDWTMKZCOAPHZRGPQAQUBKI/" }
+  - { title: "Know Your Meme: First World Problems", url: "https://knowyourmeme.com/memes/first-world-problems" }
+  - { title: "Wikipedia: First World problem", url: "https://en.wikipedia.org/wiki/First_World_problem" }

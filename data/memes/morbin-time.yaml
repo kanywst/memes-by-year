@@ -1,0 +1,27 @@
+name:
+  en: It's Morbin' Time
+  ja: It's Morbin' Time（モービウス）
+year: 2022
+countries:
+  - US
+platform: Twitter
+kind: phrase
+labels:
+  - film-tv
+  - absurd
+summary:
+  en: Fake praise for the flop superhero film Morbius. The catchphrase "It's Morbin' time" is never said in the film.
+  ja: 大コケしたヒーロー映画『モービウス』を、わざと絶賛する遊び。決めぜりふの「It's Morbin' time」は劇中で一度も出てこない。
+origin:
+  en: "Morbius opened in the US on 1 April 2022 to bad reviews. People invented quotes, box office records and the hashtag #MorbiusSweep. On 3 June Sony put it back in about 1,000 cinemas, where it took around $300,000 over the weekend. The same day Jared Leto posted a video of himself reading a script titled \"Morbius 2: It's Morbin' Time\"."
+  ja: "『モービウス』は2022年4月1日に米国で公開され、酷評された。人々は存在しない名ぜりふや興行記録をでっち上げ、#MorbiusSweep のタグで称えた。ソニーは6月3日に約1000館で再上映したが、週末の売り上げは30万ドルほど。同じ日、主演のジャレッド・レトは『Morbius 2: It's Morbin' Time』という台本を読む動画を上げた。"
+usage:
+  en: Claim that a bad film made a "morbillion dollars", or announce that you are about to morb. The worse the thing, the bigger the praise.
+  ja: 駄作を「1モービリオンドル稼いだ」と褒めたり、「これからモーブする」と宣言したりする。出来が悪いほど大げさに褒める。
+sample: |
+  It's Morbin' time!
+sources:
+  - title: Morbius (film) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Morbius_(film)
+  - title: Is it 'Morbin Time?' 'Morbius' mocked again after its re-release (Euronews)
+    url: https://www.euronews.com/culture/2022/06/07/the-film-that-flopped-twice-what-happened-to-morbius

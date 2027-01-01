@@ -1,0 +1,29 @@
+name: { en: Rebecca Black's Friday, ja: レベッカ・ブラック「Friday」 }
+year: 2011
+month: 3
+countries: [US]
+platform: YouTube
+kind: video
+labels: [music, nostalgia]
+summary:
+  en: A 13-year-old sings about breakfast, choosing a seat in the car and the order of the days of the week. It was called the worst song ever, and everyone knew it by heart.
+  ja: 13歳の少女が、朝食、車の席選び、曜日の順番を歌うミュージックビデオ。「史上最悪の曲」と言われながら、誰もが覚えてしまった。
+origin:
+  en: Ark Music Factory, a company that made songs and videos for young performers, put it on YouTube on 10 February 2011. It had a few thousand views until blogs and the comedy show Tosh.0 picked it up on 11 March. Six days later it had 13 million.
+  ja: 若い歌手志望者に曲と動画を作る会社Ark Music Factoryが、2011年2月10日にYouTubeに載せた。再生は数千回ほどだったが、3月11日にブログやお笑い番組「Tosh.0」が取り上げ、6日後には1300万回に達した。
+usage:
+  en: Posted every Friday. People also argued over which seat to take, and made covers in every style.
+  ja: 毎週金曜日に貼られる。「どの席に座るか」というネタや、さまざまな曲調のカバーも作られた。
+note:
+  en: Black was a child and was bullied for it. In 2020 she wrote about the depression that followed. She still makes music, and released a remix for the tenth anniversary in 2021.
+  ja: 当時のブラックは子どもで、ひどい中傷を受けた。2020年には、その後うつに苦しんだことを明かした。今も音楽を続け、10周年の2021年にはリミックスを出した。
+media:
+  - type: youtube
+    id: "kfVsfOSbJY0"
+    channel: "rebecca"
+    alt: { en: "The \"Friday\" music video on Rebecca Black's channel", ja: "レベッカ・ブラック本人のチャンネルにある「Friday」" }
+sources:
+  - { title: "The Daily Beast: Rebecca Black talks Friday and cyberbullying (2011)", url: "https://www.thedailybeast.com/rebecca-black-talks-friday-and-cyberbullying-in-first-interview/" }
+  - { title: "Bustle: Rebecca Black reflected on Friday 9 years after (2020)", url: "https://www.bustle.com/p/rebecca-black-reflected-on-friday-9-years-after-the-song-went-viral-21793943" }
+  - { title: "The National Desk: Viral hit Friday turns 15", url: "https://thenationaldesk.com/news/entertainment/rebecca-black-surprise-viral-hit-friday-turns-15-katy-perry-nick-jonas-jay-leno-stephen-colbert-glee" }
+  - { title: "Know Your Meme: Rebecca Black's Friday", url: "https://knowyourmeme.com/memes/rebecca-blacks-friday" }

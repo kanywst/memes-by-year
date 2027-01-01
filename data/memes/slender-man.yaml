@@ -1,0 +1,27 @@
+name: { en: Slender Man, ja: スレンダーマン }
+year: 2009
+month: 6
+countries: [US]
+platform: Something Awful
+kind: character
+labels: [hoax-legend, games]
+summary:
+  en: A very tall, faceless man in a black suit who stands at the edge of old photographs, near children. He was invented on a forum, and then told as if he were a real legend.
+  ja: 黒いスーツを着た、異様に背が高く顔のない男。古い写真の隅で子どもたちのそばに立つ。掲示板で作られた怪談だが、本物の言い伝えのように語られた。
+origin:
+  en: On 8 June 2009 the Something Awful forum started a contest to fake paranormal photographs. Two days later Eric Knudsen, as Victor Surge, posted two pictures with captions about vanished children. Other users added stories, and the YouTube series Marble Hornets and video games carried him further.
+  ja: 2009年6月8日、掲示板Something Awfulで心霊写真を偽造する企画が始まった。2日後、エリック・クヌーセンがVictor Surgeの名で、子どもの失踪を語る説明文つきの写真を2枚投稿した。ほかの利用者が話を書き足し、YouTubeの連作「Marble Hornets」やゲームでさらに広まった。
+usage:
+  en: People wrote horror stories about him, hid him in the background of photos and dressed up as him.
+  ja: 彼が出てくる怖い話を書く、写真の背景にこっそり描き込む、仮装するなどして遊ぶ。
+note:
+  en: On 31 May 2014, in Waukesha, Wisconsin, two 12-year-old girls stabbed a friend 19 times. Prosecutors said they wanted to please Slender Man. Knudsen said he was deeply saddened.
+  ja: 2014年5月31日、ウィスコンシン州ウォキショーで、12歳の少女2人が友人を19回刺した。検察は、スレンダーマンに気に入られようとしたのだとしている。クヌーセンは深く悲しんでいると述べた。
+media:
+  - type: commons
+    file: "File:Cosplay of Slender Man at MCM London Comic Con May 2013 (8978171869).jpg"
+    alt: { en: "A cosplayer dressed as Slender Man at MCM London Comic Con in 2013", ja: "2013年のMCMロンドン・コミコンでスレンダーマンに扮した人" }
+sources:
+  - { title: "NBC News: Slender Man creator speaks on stabbing (2014)", url: "https://www.nbcnews.com/tech/tech-news/slender-man-creator-speaks-stabbing-i-am-deeply-saddened-n122781" }
+  - { title: "Time: Slender Man (2014)", url: "https://time.com/2817725/slender-man-killing/" }
+  - { title: "Know Your Meme: Slender Man", url: "https://knowyourmeme.com/memes/slender-man" }

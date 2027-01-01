@@ -1,0 +1,22 @@
+name: { en: I'mma Let You Finish, ja: カニエ・ウェストの乱入「最後まで言わせてやるけど」 }
+year: 2009
+month: 9
+countries: [US]
+platform: Twitter
+kind: phrase
+labels: [celebrities, music]
+summary:
+  en: Kanye West took the microphone from Taylor Swift in the middle of her award speech. His interruption became a template for interrupting anything.
+  ja: 受賞スピーチ中のテイラー・スウィフトから、カニエ・ウェストがマイクを奪った。その乱入のせりふが、何にでも割り込むための定型文になった。
+origin:
+  en: It happened on 13 September 2009 at the MTV Video Music Awards in New York, when Swift won Best Female Video. Almost 300,000 tweets followed in the next hour. Within days people had pasted West, microphone in hand, into all sorts of pictures, and MTV reported on the meme on 16 September.
+  ja: 2009年9月13日、ニューヨークで開かれたMTVビデオ・ミュージック・アワードで、スウィフトが最優秀女性ビデオ賞を受けたときに起きた。直後の1時間に約30万件のツイートがあった。数日のうちにマイクを持つウェストをいろいろな写真に貼る人が現れ、9月16日にはMTV自身がミームとして報じた。
+usage:
+  en: "\"X, I'm really happy for you, I'mma let you finish, but Y had one of the best Z of all time.\" Use it to barge in and praise something else."
+  ja: "「Xよ、おめでとう。最後まで言わせてやるけど、史上最高のZはYだ」という形で使う。話に割り込んで別のものを褒めるときの文句である。"
+sample: |
+  Yo, Taylor, I'm really happy for you, I'mma let you finish, but Beyoncé had one of the best videos of all time!
+sources:
+  - { title: "Yahoo Entertainment: Donald Trump once called for a boycott of Kanye West", url: "https://www.yahoo.com/entertainment/donald-trump-once-called-boycott-184259266.html" }
+  - { title: "Know Your Meme: Kanye Interrupts / I'mma Let You Finish", url: "https://knowyourmeme.com/memes/events/kanye-interrupts-imma-let-you-finish" }
+  - { title: "Wikipedia: 2009 MTV Video Music Awards", url: "https://en.wikipedia.org/wiki/2009_MTV_Video_Music_Awards" }

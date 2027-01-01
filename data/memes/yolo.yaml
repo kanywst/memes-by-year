@@ -1,0 +1,30 @@
+name: { en: YOLO, ja: YOLO（人生一度きり） }
+year: 2011
+month: 10
+countries: [US, CA]
+platform: Twitter
+kind: phrase
+labels: [slang, music]
+summary:
+  en: "\"You only live once.\" Said before doing something daring, and soon said as a joke before doing something stupid."
+  ja: "「You only live once（人生は一度きり）」の略。思い切ったことをする前に言う。やがて、ばかなことをする前の冗談にもなった。"
+origin:
+  en: The rapper Drake tweeted it on 23 October 2011 and used it in "The Motto", released that November. It passed 36 million tweets by the end of 2012, peaking in March. It was on the shortlist for the Oxford American word of the year in 2012.
+  ja: 2011年10月23日にラッパーのドレイクがツイートし、11月に出た曲「The Motto」でも使った。2012年末までに3600万回以上ツイートされ、ピークは同年3月だった。2012年のオックスフォード米語辞典「今年の言葉」の最終候補にも入った。
+usage:
+  en: "Tag it onto a rash choice. Most people now use it with irony: \"ate a second pudding, YOLO\"."
+  ja: 無謀な行動の言い訳として最後につける。今は「デザートを2個食べた。YOLO」のように皮肉で使うことが多い。
+sample: |
+  YOLO
+note:
+  en: The idea and the letters are older than Drake. In 2012 a rapper tweeted the word while driving drunk, just before he died in the crash, and it was criticised for encouraging recklessness.
+  ja: 言葉も略語もドレイク以前からある。2012年には、飲酒運転中にこの言葉をツイートしたラッパーが直後に事故で亡くなり、無謀な行動をあおるという批判も出た。
+media:
+  - type: youtube
+    id: "BYDKK95cpfM"
+    channel: "DrakeVEVO"
+    alt: { en: "The official video for \"The Motto\" by Drake", ja: "ドレイク「The Motto」の公式ビデオ" }
+sources:
+  - { title: "ABC News: Young adults tweet YOLO", url: "https://abcnews.com/Health/young-adults-tweet-yolo-live-engaged-reckless-behavior/story?id=18027279" }
+  - { title: "HuffPost: YOLO, the meaning and evolution (2012)", url: "https://www.huffpost.com/entry/yolo-the-meaning-and-evolution_b_1524721" }
+  - { title: "Know Your Meme: YOLO", url: "https://knowyourmeme.com/memes/yolo" }

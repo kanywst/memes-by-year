@@ -1,0 +1,28 @@
+name: { en: Advice Animals, ja: アドバイス・アニマルズ }
+year: 2006
+month: 9
+countries: [US]
+platform: The Mushroom Kingdom
+kind: format
+labels: [internet-culture, animals]
+summary:
+  en: One stock character, one line of text above it and one below. Each picture has a fixed personality, so you know the kind of joke before you read it.
+  ja: 決まったキャラクターの写真に、上と下の2行で文字を載せる画像。画像ごとに性格が決まっているので、読む前からどんな冗談か分かる。
+origin:
+  en: It began on 7 September 2006, when a member of the Mario fan forum The Mushroom Kingdom put his puppy's head on a colour wheel. People made this "Advice Dog" give terrible advice. Meme Generator added a template in March 2009, and a large cast followed, including the thinking dinosaur Philosoraptor and, in January 2011, Scumbag Steve.
+  ja: 始まりは2006年9月7日。マリオのファン掲示板The Mushroom Kingdomの利用者が、飼っている子犬の顔を虹色の背景に置いた。この「Advice Dog」にひどい助言を言わせる遊びが広まった。2009年3月にMeme Generatorにひな形が載り、考える恐竜Philosoraptorや、2011年1月のScumbag Steveなど仲間が増えた。
+usage:
+  en: "Pick the character that fits: Philosoraptor for odd questions, Scumbag Steve for people who borrow and never return. The top line sets it up and the bottom line lands it."
+  ja: 内容に合うキャラクターを選ぶ。へ理屈ならPhilosoraptor、借りた物を返さない人の話ならScumbag Steveである。上の行で前置きし、下の行で落とす。
+note:
+  en: Scumbag Steve is Blake Boston, whose photo was used without asking him. He has said it hurt and cost him friends. He later performed as the character and sold the picture as an NFT.
+  ja: Scumbag Steveの写真の人物はブレイク・ボストンで、無断で使われた。傷ついたし友人も失ったと本人が語っている。のちにこの役で舞台に立ち、写真をNFTとして売った。
+media:
+  - type: commons
+    file: "File:Scumbag Steve at South by Southwest 2013 (8598264480).jpg"
+    alt: { en: "Blake Boston, the man in the Scumbag Steve picture, at South by Southwest in 2013", ja: "2013年のサウス・バイ・サウスウエストに出た、Scumbag Steveことブレイク・ボストン" }
+sources:
+  - { title: "WBUR Endless Thread: Memes: Scumbag Steve (2021)", url: "https://www.wbur.org/endlessthread/2021/10/01/memes-scumbag-steve" }
+  - { title: "Slate: Scumbag Steve releases rap video (2012)", url: "https://slate.com/news-and-politics/2012/05/scumbag-steve-aka-blake-boston-releases-rap-video-capitalizing-on-his-viral-fame.html" }
+  - { title: "Know Your Meme: Advice Dog", url: "https://knowyourmeme.com/memes/advice-dog" }
+  - { title: "Know Your Meme: Philosoraptor", url: "https://knowyourmeme.com/memes/philosoraptor" }

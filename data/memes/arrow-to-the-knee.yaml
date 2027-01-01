@@ -1,0 +1,22 @@
+name: { en: Arrow in the Knee, ja: 膝に矢を受けてしまってな }
+year: 2011
+month: 11
+countries: [INT]
+platform: GameFAQs
+kind: phrase
+labels: [games]
+summary:
+  en: Every town guard in the game Skyrim tells you the same sad story about why he gave up adventuring.
+  ja: ゲーム「スカイリム」の衛兵が、冒険をやめた理由として誰もが口にするせりふ。
+origin:
+  en: "The Elder Scrolls V: Skyrim came out on 11 November 2011, and players were joking about the line on GameFAQs the same day. A week later it was at the top of the Skyrim section of Reddit. By December someone had it as a tattoo."
+  ja: "「The Elder Scrolls V: Skyrim」は2011年11月11日に発売され、その日のうちに掲示板GameFAQsでこのせりふがネタにされた。1週間後にはRedditのスカイリム板の上位に載り、12月には入れ墨にした人まで現れた。"
+usage:
+  en: "\"I used to X like you, then I took an arrow in the knee.\" It explains why you stopped doing something. It was used so much that complaining about it became a joke too."
+  ja: "「昔は自分も…だったが、膝に矢を受けてしまってな」という形で、何かをやめた理由にする。使われすぎて、うんざりする声までネタになった。"
+sample: |
+  I used to be an adventurer like you, then I took an arrow in the knee.
+sources:
+  - { title: "The Escapist: Skyrim fan takes an arrow in the knee (2011)", url: "http://www.escapistmagazine.com/news/view/114677-Skyrim-Fan-Takes-An-Arrow-in-the-Knee" }
+  - { title: "Know Your Meme: I Took an Arrow in the Knee", url: "https://knowyourmeme.com/memes/i-took-an-arrow-in-the-knee" }
+  - { title: "Wikipedia: The Elder Scrolls V: Skyrim", url: "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V:_Skyrim" }

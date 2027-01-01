@@ -1,0 +1,29 @@
+name: { en: Binders Full of Women, ja: 女性でいっぱいのバインダー }
+year: 2012
+month: 10
+countries: [US]
+platform: Twitter
+kind: phrase
+labels: [politics, news]
+summary:
+  en: A clumsy phrase from a US presidential debate. Before the debate was over it had its own website and Twitter account.
+  ja: アメリカ大統領選の討論会で出た、ぎこちない言い回し。討論が終わる前に、専用のサイトとツイッターのアカウントができていた。
+origin:
+  en: On 16 October 2012 Mitt Romney was asked about equal pay. He said that as governor he had asked women's groups for candidates and been given "whole binders full of women". A parody Twitter account had 30,000 followers by the end of the debate, and a Facebook page had 274,000 likes the next day.
+  ja: 2012年10月16日、男女の賃金格差を問われたミット・ロムニーが、知事時代に女性団体に人材の紹介を頼み、「女性でいっぱいのバインダー」を受け取ったと答えた。討論会が終わるまでにパロディのアカウントが3万人のフォロワーを集め、Facebookのページには翌日27万4000の「いいね」がついた。
+usage:
+  en: Used to mock treating women as items on file. People also left joke reviews on binders sold by Amazon.
+  ja: 女性を書類のように扱う考え方を皮肉るときに使う。Amazonで売られているバインダーに冗談のレビューを書く遊びもはやった。
+sample: |
+  whole binders full of women
+note:
+  en: A coalition of Massachusetts women's groups, MassGAP, said it had gone to both candidates' campaigns itself before the election and offered them the names.
+  ja: マサチューセッツ州の女性団体の連合MassGAPは、選挙前に自分たちから両候補の陣営に働きかけ、女性の名簿を渡したのだと説明した。
+media:
+  - type: youtube
+    id: "wfXgpem78kQ"
+    channel: "The New York Times"
+    alt: { en: "Romney's \"binders full of women\" answer in the 2012 debate", ja: "2012年の討論会で「女性でいっぱいのバインダー」と答えるロムニー" }
+sources:
+  - { title: "ABC News: Internet takes off with Romney's binders full of women (2012)", url: "https://abcnews.com/blogs/politics/2012/10/internet-takes-off-with-mitt-romneys-binders-full-of-women/" }
+  - { title: "Wikipedia: Binders full of women", url: "https://en.wikipedia.org/wiki/Binders_full_of_women" }

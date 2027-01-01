@@ -1,0 +1,27 @@
+name: { en: Trollface, ja: トロールフェイス }
+year: 2008
+month: 9
+countries: [US]
+platform: 4chan
+kind: character
+labels: [internet-culture, reaction]
+summary:
+  en: A crudely drawn face with a huge, smug grin. It is the face of someone who has just wound you up on purpose.
+  ja: 口を大きく曲げてニヤつく、雑な線画の顔。わざと人を怒らせて喜ぶ「荒らし」の顔である。
+origin:
+  en: Carlos Ramirez, an 18-year-old student in Oakland who went by Whynne, drew it in MS Paint for a comic about pointless trolling on 4chan's video game board. He put the comic on DeviantArt on 19 September 2008. 4chan users cut out the face, called it "coolface", and by 2009 it was all over Reddit too.
+  ja: カリフォルニア州オークランドの18歳の学生、カルロス・ラミレス（Whynne）が、4chanのゲーム板の荒らしをからかう漫画のためにMSペイントで描いた。2008年9月19日にDeviantArtへ投稿した。4chanの住民が顔だけを切り抜いて「coolface」と呼び、2009年にはRedditにも広まった。
+usage:
+  en: Posted after a prank or a deliberately annoying comment, to say "you fell for it".
+  ja: いたずらや挑発に相手が乗ったとき、「引っかかったな」という意味で貼る。
+note:
+  en: Ramirez registered the copyright in 2010. By 2015 he had earned more than $100,000 from licences and settlements.
+  ja: ラミレスは2010年に著作権を登録した。2015年までに使用料や和解金で10万ドル以上を得ている。
+media:
+  - type: commons
+    file: "File:SDCC 2011 - Trollface (5973604012).jpg"
+    alt: { en: "A person wearing a large Trollface mask at San Diego Comic-Con 2011", ja: "2011年のサンディエゴ・コミコンで、大きなトロールフェイスのお面をかぶった人" }
+sources:
+  - { title: "Kotaku: The Maker Of The Trollface Meme Is Counting His Money (2015)", url: "https://kotaku.com/the-maker-of-the-trollface-meme-is-counting-his-money-1696228810" }
+  - { title: "La Tercera: Trollface (2018)", url: "https://www.latercera.com/mouse/trollface-memes-aniversario/" }
+  - { title: "Know Your Meme: Trollface", url: "https://knowyourmeme.com/memes/trollface" }

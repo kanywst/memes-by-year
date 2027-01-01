@@ -1,0 +1,35 @@
+name:
+  en: Everything Is Cake
+  ja: これもケーキ（Everything Is Cake）
+year: 2020
+month: 7
+countries:
+  - INT
+platform: Twitter
+kind: video
+labels:
+  - food
+  - absurd
+summary:
+  en: A knife cuts into a shoe, a toilet roll or a plant, and the inside turns out to be cake. After enough of these videos people joked that anything could be cake, including themselves.
+  ja: 靴やトイレットペーパーに包丁を入れると、中身がケーキだったという動画。見すぎた人たちが「何もかもケーキかもしれない、自分も」と言い出した。
+origin:
+  en: In July 2020 BuzzFeed's food channel Tasty posted a compilation of hyperrealistic cakes by the Turkish baker Tuba Geçkil. It passed 149,000 retweets within a week, and by that Sunday the suspicion itself was the joke. Netflix turned the idea into the game show Is It Cake? in 2022.
+  ja: 2020年7月、BuzzFeedの料理チャンネルTastyが、トルコのケーキ職人トゥバ・ゲチキルの作品をまとめた動画を投稿した。1週間足らずで14万9千回以上リツイートされ、その週末には「疑うこと」自体がネタになっていた。2022年にはNetflixが同じ発想の番組『イズ・イット・ケーキ?』を始めた。
+usage:
+  en: Reply to a picture of any solid object with "that's cake", or post a clip of someone testing household things with a knife.
+  ja: 何かの写真に「それケーキだよ」と返す。家にあるものを包丁で確かめる動画を上げる。
+media:
+  - type: youtube
+    id: 4T4aEvItyZY
+    channel: Tuba Geçkil
+    alt:
+      en: Tuba Geçkil, the baker behind the original clips, cuts into her realistic cakes
+      ja: 元の動画のケーキを作ったトゥバ・ゲチキル本人が、本物そっくりのケーキを切る
+sources:
+  - title: "Everything is cake: Scientists explain why the viral trend tickles the brain (Inverse)"
+    url: https://www.inverse.com/mind-body/everything-is-cake-meme-science-explained
+  - title: "'Everything is cake' meme taking over the internet (Mothership)"
+    url: https://mothership.sg/2020/07/everything-is-cake-meme/
+  - title: Is It Cake? (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Is_It_Cake?

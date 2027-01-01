@@ -1,0 +1,33 @@
+name:
+  en: Ever Given, the Ship Stuck in the Suez Canal
+  ja: スエズ運河で動けなくなったエバーギブン号
+year: 2021
+month: 3
+countries:
+  - INT
+platform: Twitter
+kind: event
+labels:
+  - news
+  - work-school
+  - absurd
+summary:
+  en: A 400-metre container ship got wedged across the Suez Canal. Pictures of one small digger working at its bow became the picture of every hopeless task.
+  ja: 全長400メートルのコンテナ船がスエズ運河に斜めに挟まった。船首の脇で土を掘る小さなショベルカーの写真が、終わらない仕事の象徴になった。
+origin:
+  en: The Ever Given ran aground on 23 March 2021 and blocked the canal for six days. While world trade queued up, people labelled the ship, the banks and the digger with their own problems. A web app let you drop the ship anywhere on the map.
+  ja: エバーギブン号は2021年3月23日に座礁し、6日間にわたって運河をふさいだ。世界の物流が止まる中、人々は船と岸とショベルカーに自分の悩みを書き込んだ。地図の好きな場所に船を置けるサイトも出た。
+usage:
+  en: Label the ship "my problems" and the digger "going for a daily walk". Use it when the effort is tiny next to the thing you are up against.
+  ja: 船に「抱えている問題」、ショベルカーに「毎日の散歩」と書く。相手の大きさに対して努力がささやかすぎるときに使う。
+media:
+  - type: commons
+    file: File:Container Ship 'Ever Given' stuck in the Suez Canal, Egypt - March 24th, 2021 cropped.jpg
+    alt:
+      en: Satellite image of the Ever Given lying across the Suez Canal on 24 March 2021
+      ja: 2021年3月24日、スエズ運河をふさぐエバーギブン号の衛星写真
+sources:
+  - title: Stuck Suez vessel prompts amusement, memes (Al Jazeera)
+    url: https://www.aljazeera.com/news/2021/3/25/stuck-suez-vessel-prompts-amusement-memes
+  - title: 2021 Suez Canal obstruction (Wikipedia)
+    url: https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction

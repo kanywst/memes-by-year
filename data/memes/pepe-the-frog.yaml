@@ -1,0 +1,28 @@
+name: { en: Pepe the Frog, ja: カエルのペペ }
+year: 2008
+countries: [US]
+platform: 4chan
+kind: character
+labels: [internet-culture, reaction, politics]
+summary:
+  en: "A green frog with heavy eyelids and wide lips. There is a Pepe for every mood: content, sad, smug, furious."
+  ja: まぶたの重い、唇の厚い緑色のカエル。満足、悲しみ、得意顔、激怒と、あらゆる気分の絵がある。
+origin:
+  en: Matt Furie drew Pepe in 2005, and the comic Boy's Club followed in 2006. In one strip Pepe pulls his trousers all the way down to pee and explains, "Feels good man". 4chan users began to rework that panel in 2008, added a sad version in 2009, and by 2014 pop stars such as Katy Perry and Nicki Minaj were posting him.
+  ja: マット・フューリーが2005年に描き、2006年に漫画「Boy's Club」に登場させた。ズボンを下まで下ろして用を足す理由を聞かれ、「Feels good man（気持ちいいんだ）」と答える場面がある。2008年に4chanの住民がこのコマを加工し始め、2009年には悲しい顔が生まれた。2014年にはケイティ・ペリーやニッキー・ミナージュも投稿した。
+usage:
+  en: Posted as a reaction, matched to your mood. Unusual drawings were traded as "rare Pepes" in 2015.
+  ja: 気分に合う顔を選んで返事として貼る。2015年には、珍しい絵を「レアペペ」と呼んで交換する遊びがはやった。
+note:
+  en: Far-right users adopted him, and the Anti-Defamation League listed racist versions as hate symbols in September 2016, adding that most uses are not bigoted. Furie campaigned to win him back. In 2019 protesters in Hong Kong used Pepe with no link to the far right.
+  ja: 極右の利用者に使われ、2016年9月に名誉毀損防止同盟（ADL）が差別的な版をヘイトシンボルに載せた。ADLは、ほとんどの使い方は差別的ではないとも書いている。フューリーはペペを取り戻す運動をした。2019年の香港のデモでは、極右とは関係なく使われた。
+media:
+  - type: commons
+    file: "File:2019-09-15 Hong Kong anti-extradition bill protest 006.jpg"
+    alt: { en: "A paper lantern showing Pepe in a protester's helmet, Hong Kong, 2019", ja: "2019年の香港のデモで掲げられた、ヘルメット姿のペペの灯籠" }
+sources:
+  - { title: "ADL: Pepe the Frog", url: "https://www.adl.org/resources/hate-symbol/pepe-frog" }
+  - { title: "Time: Pepe the Frog creator on the hate symbol (2016)", url: "https://time.com/4530128/pepe-the-frog-creator-hate-symbol/" }
+  - { title: "Vice: Feels Good Man", url: "https://www.vice.com/en/article/feels-good-man-728/" }
+  - { title: "Know Your Meme: Pepe the Frog", url: "https://knowyourmeme.com/memes/pepe-the-frog" }
+  - { title: "Wikipedia: Pepe the Frog", url: "https://en.wikipedia.org/wiki/Pepe_the_Frog" }

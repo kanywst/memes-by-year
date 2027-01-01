@@ -1,0 +1,26 @@
+name: { en: Keyboard Cat, ja: キーボードキャット }
+year: 2009
+month: 2
+countries: [US]
+platform: YouTube
+kind: video
+labels: [animals, music, reaction]
+summary:
+  en: A cat in a blue shirt plays a cheerful tune on an electric keyboard. Cut to it right after somebody fails.
+  ja: 青いシャツを着た猫が電子キーボードで陽気な曲を弾く動画。誰かが失敗した直後につなげて使う。
+origin:
+  en: Charlie Schmidt of Spokane, Washington, filmed his cat Fatso in 1984 and uploaded the tape in June 2007. In February 2009 Brad O'Farrell, with his permission, added it to the end of a clip of a fall on an escalator and called it "Play Him Off, Keyboard Cat". By May there were hundreds of copies, and The Daily Show had used it.
+  ja: ワシントン州スポケーンのチャーリー・シュミットが1984年に飼い猫ファッツォを撮り、2007年6月に投稿した。2009年2月、ブラッド・オファレルが許可を得て、エスカレーターで転ぶ動画の最後につなげ、「Play Him Off, Keyboard Cat」と題した。5月には同じ形の動画が何百本もでき、テレビ番組「ザ・デイリー・ショー」も使った。
+usage:
+  en: "\"Play him off, Keyboard Cat\" is the hook that pulls a bad act off the stage. Add the cat after a fall, a gaffe or a lost argument."
+  ja: 出来の悪い芸人を音楽で舞台から下げる、あの演出である。転倒、失言、言い負かされた場面などの後に猫をつなぐ。
+media:
+  - type: youtube
+    id: "J---aiyznGQ"
+    channel: "Keyboard Cat!"
+    alt: { en: "Charlie Schmidt's original video of Fatso at the keyboard", ja: "キーボードを弾くファッツォ。チャーリー・シュミットによる元の動画" }
+sources:
+  - { title: "ABC News / AP: Keyboard Cat (2009)", url: "https://abcnews.com/Technology/story?id=7659033&page=1" }
+  - { title: "Vice: How Keyboard Cat Failed Its Way to Internet Fame", url: "https://www.vice.com/en/article/how-keyboard-cat-failed-its-way-to-internet-fame/" }
+  - { title: "The Spokesman-Review: Keyboard Cat, an internet sensation and local celebrity (2018)", url: "https://www.spokesman.com/stories/2018/mar/16/keyboard-cat-an-internet-sensation-and-local-celeb/" }
+  - { title: "Wikipedia: Keyboard Cat", url: "https://en.wikipedia.org/wiki/Keyboard_Cat" }

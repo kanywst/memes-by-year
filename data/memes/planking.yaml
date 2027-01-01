@@ -1,0 +1,28 @@
+name: { en: Planking, ja: プランキング（死体ごっこ） }
+year: 2011
+month: 5
+countries: [AU, GB]
+platform: Facebook
+kind: pose
+labels: [absurd, sports]
+summary:
+  en: Lie face down, arms at your sides, stiff as a board, somewhere you should not be. Have someone take a photo.
+  ja: 変な場所で、腕を体につけて板のようにうつぶせになり、写真を撮ってもらう遊び。
+origin:
+  en: Two English friends, Gary Clarkson and Christian Langdon, played it in the late 1990s as the Lying Down Game and opened a Facebook group in 2007. In March 2011 the Australian rugby league player David Williams planked after scoring a try, and by May it was national news there.
+  ja: イングランドのゲイリー・クラークソンとクリスチャン・ラングドンが1990年代末に「Lying Down Game」として始め、2007年にFacebookのグループを作った。2011年3月、オーストラリアのラグビーリーグ選手デビッド・ウィリアムズがトライの後にこの姿勢を取り、5月には全国的なニュースになった。
+usage:
+  en: The stranger or harder the place, the better the photo. Owling (crouching like an owl) and batmanning (hanging by the feet) followed.
+  ja: 場所が変であるほど、難しいほどよい。フクロウのようにしゃがむ「owling」や、足でぶら下がる「batmanning」も生まれた。
+note:
+  en: "In May 2011 a 20-year-old man in Brisbane fell to his death from a balcony while planking. Who invented it is disputed: others claim earlier versions."
+  ja: 2011年5月、ブリスベンで20歳の男性がバルコニーでプランキング中に転落して死亡した。考案者には諸説あり、もっと前にやっていたと言う人もいる。
+media:
+  - type: commons
+    file: "File:Planking at an art gallery opening 2.jpg"
+    alt: { en: "A man planking across two seats in an art gallery", ja: "画廊の二つの椅子の上でプランキングをする男性" }
+sources:
+  - { title: "ESPN: Should planking be considered a sport? (2011)", url: "https://www.espn.com.au/espn/page2/story/_/id/6777283/should-planking-considered-sport" }
+  - { title: "CBS News: Planking and other memes of the week (2011)", url: "https://www.cbsnews.com/news/planking-forever-alone-flashmob-and-bear-grylls-memes-of-the-week" }
+  - { title: "HuffPost: The Office planking season premiere (2011)", url: "https://www.huffpost.com/entry/the-office-planking-season-premiere_n_977709" }
+  - { title: "Know Your Meme: Planking", url: "https://knowyourmeme.com/memes/planking" }

@@ -1,0 +1,45 @@
+name:
+  en: It's Corn / Corn Kid
+  ja: It's Corn（コーンキッド）
+year: 2022
+month: 8
+countries:
+  - US
+platform: TikTok
+kind: sound
+labels:
+  - food
+  - music
+  - wholesome
+summary:
+  en: A boy explains why he loves corn with total sincerity, and the interview becomes a song. His best line is that corn is "a big lump with knobs".
+  ja: トウモロコシが好きな理由を大まじめに語る男の子のインタビューが、そのまま歌になった。一番の名言は「でこぼこのついた大きなかたまり」。
+origin:
+  en: The web series Recess Therapy interviewed seven-year-old Tariq and posted "The CEO of Corn" on 4 August 2022. The Gregory Brothers (schmoyoho), who had made songs out of news clips for years, released "It's Corn" on 28 August. South Dakota named Tariq its "Corn-bassador" on 3 September.
+  ja: 子どもに話を聞く動画シリーズRecess Therapyが7歳のタリクにインタビューし、2022年8月4日に「The CEO of Corn」として公開した。ニュース映像を歌にしてきたグレゴリー・ブラザーズ（schmoyoho）が8月28日に「It's Corn」を出す。サウスダコタ州は9月3日、タリクを「コーン大使」に任命した。
+usage:
+  en: Put the song over a clip of anything you love without irony. It was a rare meme where nobody was being laughed at.
+  ja: 自分が心から好きなものの動画にこの歌をつける。誰のことも笑わない、珍しいミームだった。
+sample: |
+  It's corn! A big lump with knobs. It has the juice.
+note:
+  en: Tariq is a child. He took part in the song and in later appearances, and only his first name is used in public.
+  ja: タリクは子どもだが、歌にもその後の出演にも本人が参加している。公の場で使われている名前だけを載せた。
+media:
+  - type: youtube
+    id: 1VbZE6YhjKk
+    channel: Recess Therapy
+    alt:
+      en: The original Recess Therapy interview about corn
+      ja: トウモロコシについて語る、元のインタビュー
+  - type: youtube
+    id: _caMQpiwiaU
+    channel: schmoyoho
+    alt:
+      en: The song It's Corn by the Gregory Brothers
+      ja: グレゴリー・ブラザーズによる「It's Corn」
+sources:
+  - title: It's Corn (Wikipedia)
+    url: https://en.wikipedia.org/wiki/It's_Corn
+  - title: "'It's Corn!': The Story Behind The Viral Corn Kid On TikTok (Trill)"
+    url: https://www.trillmag.com/life/its-corn-the-story-behind-the-viral-corn-kid-on-tiktok/

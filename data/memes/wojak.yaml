@@ -1,0 +1,26 @@
+name: { en: Wojak, ja: ウォジャック（Feels Guy） }
+year: 2010
+countries: [DE, US]
+platform: Krautchan
+kind: character
+labels: [internet-culture, reaction]
+summary:
+  en: A bald man in plain black outline with a quiet, sad look. He is redrawn endlessly to stand for a type of person or a state of mind.
+  ja: 黒い線だけで描かれた、悲しげな顔のはげた男。描き変えられ続け、いろいろな人間の型や気分を表すようになった。
+origin:
+  en: The drawing was on a Polish imageboard by the end of 2009. A user called Wojak posted it on the German board Krautchan in 2010, and his name stuck. On 4chan in 2011 two of them hugged over the line "I know that feel, bro", and versions such as the grey NPC (2018), the Doomer and the "Yes" Chad followed.
+  ja: 2009年末にはポーランドの画像掲示板にあった。2010年にWojakと名乗る利用者がドイツの掲示板Krautchanに貼り、その名が絵の名前になった。2011年には4chanで、抱き合う2人に「I know that feel, bro（分かるよ、その気持ち）」と添えた絵が広まった。その後、灰色のNPC（2018年）、Doomer、「Yes」と答えるChadなどが生まれた。
+usage:
+  en: The plain face goes with "that feel when..." and a small sadness. In newer comics a crying Wojak makes the argument you disagree with and a calm one makes yours.
+  ja: 素の顔は「that feel when…（…なときのあの気持ち）」という一言と一緒に使う。最近の漫画では、泣きわめくほうに反対意見を、落ち着いたほうに自分の意見を言わせる。
+note:
+  en: "Nobody knows who drew the first one. Some versions are political: in October 2018 Twitter suspended about 1,500 accounts posing as NPCs."
+  ja: 最初に描いた人は分かっていない。政治的に使われる派生もあり、2018年10月にはTwitterがNPCを装う約1500のアカウントを凍結した。
+media:
+  - type: commons
+    file: "File:NPC face close up.jpg"
+    alt: { en: "The grey NPC face, a 2018 version of Wojak", ja: "2018年に広まった派生、灰色のNPCの顔" }
+sources:
+  - { title: "MEL Magazine: Wojak meme history and meaning", url: "https://melmagazine.com/en-us/story/wojak-meme-history-meaning" }
+  - { title: "Daily Dot: Wojak meme", url: "https://www.dailydot.com/memes/wojak-meme/" }
+  - { title: "Know Your Meme: Wojak", url: "https://knowyourmeme.com/memes/wojak" }

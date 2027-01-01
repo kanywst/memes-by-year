@@ -1,0 +1,31 @@
+name: { en: Call Me Maybe, ja: コール・ミー・メイビー }
+year: 2012
+month: 2
+countries: [CA, US]
+platform: YouTube
+kind: dance
+labels: [music, sports]
+summary:
+  en: Groups of friends, sports teams and soldiers filmed themselves miming to Carly Rae Jepsen's song, the sillier the better.
+  ja: カーリー・レイ・ジェプセンの曲に合わせ、友人同士やスポーツチーム、兵士たちが口パクで踊る動画。ふざけているほど喜ばれた。
+origin:
+  en: The song came out in Canada in September 2011. Justin Bieber praised it on Twitter in December, and on 18 February 2012 he posted a lip-sync video with Selena Gomez and friends. Harvard's baseball team danced to it that May and got two million views in four days, and US troops in Afghanistan followed in July.
+  ja: 曲は2011年9月にカナダで出た。12月にジャスティン・ビーバーがツイッターで褒め、2012年2月18日にはセレーナ・ゴメスらとの口パク動画を投稿した。5月にハーバード大学野球部が踊った動画は4日で200万回再生され、7月にはアフガニスタンの米兵も続いた。
+usage:
+  en: Film your group doing it with straight faces. The chorus was also rewritten as "Hey, I just met you, and this is crazy, but..." followed by any request.
+  ja: 集団で、まじめな顔で踊って撮る。サビの「会ったばかりで変だけど」の後に、好きな頼みごとを続ける替え歌もはやった。
+sample: |
+  Hey, I just met you, and this is crazy
+media:
+  - type: youtube
+    id: "eEWVwgDnuzE"
+    channel: "connerhulse"
+    alt: { en: "Harvard's baseball team dancing to Call Me Maybe, 2012", ja: "2012年、「Call Me Maybe」に合わせて踊るハーバード大学野球部" }
+  - type: youtube
+    id: "fWNaR-rxAic"
+    channel: "CarlyRaeJepsenVEVO"
+    alt: { en: "The official \"Call Me Maybe\" video", ja: "「Call Me Maybe」の公式ビデオ" }
+sources:
+  - { title: "The Harvard Crimson: Harvard baseball's Call Me Maybe goes viral (2012)", url: "https://www.thecrimson.com/article/2012/5/11/harvard-baseball-call-me-maybe-viral/" }
+  - { title: "ABC News: Making the hit Call Me Maybe video in Afghanistan (2012)", url: "https://abcnews.com/Entertainment/making-hit-marine-call-video-afghanistan/story?id=16809981" }
+  - { title: "Know Your Meme: Call Me Maybe", url: "https://knowyourmeme.com/memes/call-me-maybe" }

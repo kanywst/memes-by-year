@@ -1,0 +1,37 @@
+name:
+  en: Sea Shanty TikTok (Wellerman)
+  ja: シーシャンティTikTok（ウェラーマン）
+year: 2021
+month: 1
+countries:
+  - GB
+platform: TikTok
+kind: sound
+labels:
+  - music
+  - nostalgia
+  - wholesome
+summary:
+  en: One person sings an old sea song, and strangers add bass, harmony and fiddle on top, one video at a time. For a few weeks the internet sang about whaling.
+  ja: 一人が古い船乗りの歌を歌い、知らない人たちが低音やハモリや楽器を1本ずつ重ねていく動画。数週間だけ、ネット中が捕鯨の歌を歌っていた。
+origin:
+  en: Nathan Evans, a postal worker in Scotland, sang "Soon May the Wellerman Come", a 19th-century whaling song from New Zealand. Others layered their voices over his recording, and the trend, called ShantyTok, peaked in January 2021. A remix by 220 Kid and Billen Ted followed.
+  ja: スコットランドの郵便配達員ネイサン・エヴァンスが、19世紀ニュージーランドの捕鯨の歌「Soon May the Wellerman Come」を歌った。それに声を重ねる人が次々に現れ、「ShantyTok」と呼ばれて2021年1月に最高潮を迎えた。のちに220 KidとBillen Tedによるリミックスも出た。
+usage:
+  en: Use TikTok's duet feature to add one more part to the choir. It was a way to sing in a group while lockdowns made that impossible.
+  ja: TikTokのデュエット機能で自分のパートを足して合唱に加わる。集まって歌えない時期に、みんなで歌う方法だった。
+note:
+  en: Strictly speaking Wellerman is a ballad, not a shanty. Shanties were work songs.
+  ja: 厳密にはWellermanはシャンティではなくバラッドに近い。シャンティは作業をしながら歌う歌を指す。
+media:
+  - type: youtube
+    id: qP-7GNoDJ5c
+    channel: NathanEvansVEVO
+    alt:
+      en: Nathan Evans sings Wellerman
+      ja: 「Wellerman」を歌うネイサン・エヴァンス
+sources:
+  - title: Wellerman (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wellerman
+  - title: The viral 'Wellerman' sea shanty is also a window into the cross-cultural whaling history of Aotearoa New Zealand (The Conversation)
+    url: https://theconversation.com/the-viral-wellerman-sea-shanty-is-also-a-window-into-the-remarkable-cross-cultural-whaling-history-of-aotearoa-new-zealand-153634

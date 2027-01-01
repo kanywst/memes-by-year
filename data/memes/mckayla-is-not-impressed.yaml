@@ -1,0 +1,24 @@
+name: { en: McKayla Is Not Impressed, ja: マッケイラは感心しない }
+year: 2012
+month: 8
+countries: [US]
+platform: Tumblr
+kind: image
+labels: [sports, reaction]
+summary:
+  en: An Olympic gymnast on the podium twists her mouth to one side for a second. Nothing in the world was good enough for that face.
+  ja: 五輪の表彰台で体操選手が一瞬だけ見せた、口をゆがめた表情。この顔の前では、世界の何もかもが物足りない。
+origin:
+  en: McKayla Maroney had just won silver in the vault at the London Games on 5 August 2012 when Bryan Snyder of Reuters took the photo. On 7 August a Tumblr blog began placing her in front of landmarks and great events. That November she and President Obama made the face together in the White House.
+  ja: 2012年8月5日、ロンドン五輪の跳馬で銀メダルを取ったマッケイラ・マロニーを、ロイターのブライアン・スナイダーが撮った。8月7日、彼女を名所や歴史的な場面の前に立たせるTumblrのブログができた。11月にはホワイトハウスで、オバマ大統領と並んで同じ顔をした。
+usage:
+  en: Put her in front of something magnificent, or make the face when someone expects applause.
+  ja: すばらしいものの前に彼女を立たせる。褒めてほしそうな相手にこの顔をして見せることもある。
+media:
+  - type: commons
+    file: "File:Barack Obama with artistic gymnastic McKayla Maroney 2.jpg"
+    alt: { en: "McKayla Maroney and Barack Obama making the \"not impressed\" face in the White House", ja: "ホワイトハウスで「感心しない」顔をするマロニーとオバマ大統領" }
+sources:
+  - { title: "HuffPost: McKayla Maroney Tumblr is not impressed (2012)", url: "https://www.huffpost.com/entry/mckayla-maroney-tumblr-is-not-impressed-fab-five-photos_n_1760225" }
+  - { title: "HuffPost: Obama and McKayla Maroney (2012)", url: "https://www.huffpost.com/entry/obama-mckayla-maroney_n_2150140" }
+  - { title: "Know Your Meme: McKayla is Not Impressed", url: "https://knowyourmeme.com/memes/mckayla-is-not-impressed" }
