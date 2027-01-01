@@ -1,0 +1,23 @@
+name: { en: Boaty McBoatface, ja: ボーティ・マクボートフェイス }
+year: 2016
+month: 3
+countries: [GB]
+platform: Online poll
+kind: phrase
+labels: [news, science, absurd]
+summary:
+  en: The silly name that won a public vote to name a serious British polar research ship.
+  ja: イギリスの極地調査船の名前を一般投票で決めようとしたら、1位になってしまったふざけた名前。「ボートの顔をしたボートちゃん」くらいの響き。
+origin:
+  en: The Natural Environment Research Council opened the poll in March 2016. Radio presenter James Hand suggested Boaty McBoatface and it took 33 percent of the vote. In May the government named the 200 million pound ship after Sir David Attenborough instead, and gave the joke name to its yellow robot submarines. One left on its first Antarctic mission in March 2017.
+  ja: 2016年3月、自然環境研究会議が船名をネットで募集した。ラジオ司会者のジェームズ・ハンドが出した案が得票率33％で1位になった。しかし政府は5月、2億ポンドの船をサー・デイヴィッド・アッテンボローと名付け、この名前は搭載する黄色い無人潜水艇に回した。潜水艇は2017年3月、初の南極調査に出発した。
+usage:
+  en: Cited whenever an online vote goes wrong. Any "X-y McX-face" name is a copy, such as Trainy McTrainface.
+  ja: ネット投票が変な方向に転んだときに必ず引き合いに出される。列車の「トレイニー・マクトレインフェイス」など、「○○y Mc○○face」の形の名前が各地で真似された。
+media:
+  - type: commons
+    file: "File:Drawing of BoatyMcBoatface.png"
+    alt: { en: Drawing of the yellow torpedo-shaped submersible with its name on the side, ja: 横に名前が書かれた黄色い魚雷形の潜水艇のイラスト }
+sources:
+  - { title: "BBC News: Boaty McBoatface submarine set for first voyage (2017)", url: "https://www.bbc.co.uk/news/science-environment-39232973" }
+  - { title: "Wikipedia: Boaty McBoatface", url: "https://en.wikipedia.org/wiki/Boaty_McBoatface" }

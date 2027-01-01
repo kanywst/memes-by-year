@@ -1,0 +1,24 @@
+name: { en: Blinding Lights challenge, ja: ブラインディング・ライツ・チャレンジ }
+year: 2020
+month: 3
+countries: [US, INT]
+platform: TikTok
+kind: dance
+labels: [music, wholesome]
+summary:
+  en: An 80s-style routine to the synth intro of The Weeknd's "Blinding Lights". Families stuck at home in the first lockdowns danced it in formation.
+  ja: ザ・ウィークエンド「Blinding Lights」のシンセのイントロに合わせた80年代風の踊り。最初のロックダウン中、家にこもった家族が隊列を組んで踊った。
+origin:
+  en: The song came out in November 2019. The dance took off on TikTok under #BlindingLightsChallenge as social distancing began in spring 2020, and hospital staff filmed it too. Slate credited the clips with helping the song to number one in the US in April.
+  ja: 曲は2019年11月に出た。踊りが #BlindingLightsChallenge として TikTok で広まったのは、外出制限が始まった2020年春である。病院の職員も踊って投稿した。4月に曲が全米1位になった理由の一つとして、Slate はこの動画の流行を挙げている。
+usage:
+  en: Start with one person and have the others jump in behind. Pump your arms and swing your legs in small kicks in time with the synth line. Parents who cannot keep up are part of the fun.
+  ja: シンセの旋律に合わせて腕を上下に振り、脚を左右に小さく蹴り出す。1人でもできるが、家族や同僚と並んで踊るのが定番だった。ついていけない親の姿も見どころになる。
+media:
+  - type: youtube
+    id: 4NRXx6U8ABQ
+    channel: TheWeekndVEVO
+    alt: { en: "The song people danced to: The Weeknd, \"Blinding Lights\"", ja: ダンスに使われた曲、ザ・ウィークエンド「Blinding Lights」の MV }
+sources:
+  - { title: "Slate: why Blinding Lights is the first chart topper of the coronavirus era (9 April 2020)", url: "https://slate.com/culture/2020/04/weeknd-blinding-lights-billboard-number-1-coronavirus-tiktoks.html" }
+  - { title: "Wikipedia: Blinding Lights", url: "https://en.wikipedia.org/wiki/Blinding_Lights" }

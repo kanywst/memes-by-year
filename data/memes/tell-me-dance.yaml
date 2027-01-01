@@ -1,0 +1,25 @@
+name: { en: Tell Me dance, ja: テルミーダンス（Wonder Girls「Tell Me」） }
+original: 텔미춤
+year: 2007
+month: 10
+countries: [KR]
+platform: YouTube and Daum
+kind: dance
+labels: [music, celebrities, nostalgia]
+summary:
+  en: The easy disco moves of the Wonder Girls song "Tell Me", which soldiers, traffic police, teachers and newsreaders all over South Korea filmed themselves doing.
+  ja: Wonder Girls の「Tell Me」のディスコ調の簡単な振り付け。韓国中の兵士、交通警察官、教師、アナウンサーまでが踊って動画にした。
+origin:
+  en: The song came out on 13 September 2007. J.Y. Park wrote it, made the dance and sent it from the US as a video. By October copies were all over YouTube and the Korean portal Daum, and the press called it the "Tell Me syndrome". It is an ancestor of today's K-pop dance challenges.
+  ja: 2007年9月13日発売。作詞作曲も振り付けも J.Y. Park（パク・ジニョン）で、振り付けは米国から動画で送られてきた。10月には YouTube や韓国のポータル Daum にまねした動画があふれ、「テルミー・シンドローム」と呼ばれた。今の K-POP ダンスチャレンジの先祖といえる。
+usage:
+  en: In the chorus, jab your arms downwards in turn, then bend one knee and put a hand to your mouth on "Omona!" (Oh my!). Make the arms big and the face cute. Groups did it in uniform for TV shows, school events and video sites.
+  ja: サビで両腕を交互に下へ突き、「オモナ（あらまあ）」の所で片ひざを曲げて口に手を当てる。腕は大きく、表情はかわいく。制服や仕事着の集団が、テレビや学校行事、動画サイトで踊った。
+media:
+  - type: youtube
+    id: BlHv3BbBv6A
+    channel: JYP Entertainment
+    alt: { en: Wonder Girls "Tell Me" music video, ja: Wonder Girls「Tell Me」のミュージックビデオ }
+sources:
+  - { title: "Sports Kyunghyang: the Tell Me dance and how to do it (26 November 2007)", url: "https://sports.khan.co.kr/article/200711262148053" }
+  - { title: "Wikipedia: Tell Me (Wonder Girls song)", url: "https://en.wikipedia.org/wiki/Tell_Me_(Wonder_Girls_song)" }

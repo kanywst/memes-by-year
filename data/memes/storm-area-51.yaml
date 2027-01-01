@@ -1,0 +1,28 @@
+name: { en: Storm Area 51, ja: エリア51襲撃計画 }
+year: 2019
+month: 6
+countries: [US]
+platform: Facebook
+kind: event
+labels: [hoax-legend, internet-culture, absurd]
+summary:
+  en: A joke Facebook event that invited everyone to rush a secret US air base and "see them aliens". Two million people said they would go.
+  ja: 「みんなで米軍の秘密基地に突っ込み、宇宙人を見よう」という冗談の Facebook イベント。200万人が参加を表明した。
+origin:
+  en: Matty Roberts posted it on 27 June 2019 with the title "Storm Area 51, They Can't Stop All of Us". By 12 July nearly half a million had signed up, and the US Air Force warned people to stay away. On the day, 20 September, about 150 people came to the gates in Nevada, nobody broke in, and small festivals drew around 1,500.
+  ja: 2019年6月27日、マティ・ロバーツが「エリア51を襲撃しよう、全員は止められない」という題で投稿した。7月12日には50万人近くが参加を押し、米空軍が近づかないよう警告した。当日の9月20日、ネバダ州の基地の門に来たのは150人ほどで、中に入った者はいない。近くの小さな祭りには約1500人が集まった。
+usage:
+  en: People posted battle plans, jokes about the alien they would bring home, and runners with their arms stretched back, as in the anime Naruto.
+  ja: 突入作戦の図、連れて帰った宇宙人との暮らし、腕を後ろに伸ばして走る「ナルト走り」で銃弾をよける話などが投稿された。
+sample: |
+  Storm Area 51, They Can't Stop All of Us
+media:
+  - type: commons
+    file: "File:Crowd gathered at the back gate of Area 51.jpg"
+    alt: { en: A few dozen people under floodlights at the back gate of Area 51 at night, ja: 夜、照明に照らされたエリア51の裏門に集まった数十人 }
+  - type: commons
+    file: "File:I skipped Raiding area 51 to save earth. -Melbourneclimatestrike IMG 5159 (48764956072).jpg"
+    alt: { en: A climate march sign in Melbourne on the same day that reads "I skipped raiding Area 51 to save Earth", ja: メルボルンの気候デモで掲げられた「地球を救うためエリア51襲撃は休んだ」という看板 }
+sources:
+  - { title: "ABC News: Half a million people pledge to storm Area 51 (2019)", url: "https://abcnews.com/US/half-million-people-pledge-storm-area-51-aliens/story?id=64291285" }
+  - { title: "Wikipedia: Storm Area 51", url: "https://en.wikipedia.org/wiki/Storm_Area_51" }

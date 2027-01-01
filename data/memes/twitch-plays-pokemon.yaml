@@ -1,0 +1,21 @@
+name: { en: Twitch Plays Pokémon (Praise Helix), ja: Twitch Plays Pokémon（ヘリックス教） }
+year: 2014
+month: 2
+countries: [INT]
+platform: Twitch
+kind: event
+labels: [games, internet-culture, absurd]
+summary:
+  en: A live stream in which everyone in the chat controlled one game of Pokémon Red at the same time. A useless fossil in the bag became the crowd's god.
+  ja: チャットに書き込んだ全員が、一本の『ポケットモンスター 赤』を同時に操作する配信。カバンに入ったままの化石が、なぜか神として崇められた。
+origin:
+  en: An anonymous Australian programmer started the stream on 12 February 2014. The character kept opening the bag and selecting the Helix Fossil, so viewers joked that it was consulting its god, and wrote scripture about it. The fossil was revived as Omanyte after 11 days, and the game was finished on 1 March. Twitch estimated that over 1.16 million people took part.
+  ja: 2014年2月12日、オーストラリアの匿名プログラマーが配信を始めた。操作がめちゃくちゃで主人公が何度も「かいのカセキ」（英語版では Helix Fossil）を選ぶため、「神にお伺いを立てている」という冗談が生まれ、聖典まで書かれた。化石は11日目にオムナイトとして復活し、ゲームは3月1日にクリアされた。Twitch の推計で116万人以上が参加した。
+usage:
+  en: People write "Praise Helix" when a crowd somehow gets something done, or when luck is the only plan left.
+  ja: 大勢がばらばらに動いてなぜかうまくいったとき、あとは運に任せるしかないときに「Praise Helix（ヘリックスを讃えよ）」と書く。
+sample: |
+  Praise Helix!
+sources:
+  - { title: "Kotaku: Rejoice, For Twitch Plays Pokémon Has Revived The Helix Fossil (2014)", url: "https://kotaku.com/rejoice-for-twitch-plays-pokemon-has-revived-the-hel-1529832673" }
+  - { title: "Wikipedia: Twitch Plays Pokémon", url: "https://en.wikipedia.org/wiki/Twitch_Plays_Pok%C3%A9mon" }

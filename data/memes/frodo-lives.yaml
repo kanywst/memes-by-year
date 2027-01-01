@@ -1,0 +1,28 @@
+name: { en: Frodo Lives!, ja: フロドは生きている（Frodo Lives!） }
+year: 1965
+countries: [US, INT]
+platform: Graffiti and buttons
+kind: phrase
+labels: [slang, nostalgia]
+summary:
+  en: A slogan about Frodo, the hobbit hero of The Lord of the Rings. Fans wrote it on subway walls and wore it on buttons in the 1960s and 70s.
+  ja: 『指輪物語』の主人公フロドを掲げた合言葉。1960〜70年代、ファンが地下鉄の壁に書き、缶バッジにして身に着けた。
+origin:
+  en: Tolkien Library dates the first scrawl to the New York subway in 1965, by an unknown hand. That was the year a cheap Ballantine paperback edition came out, and American students took up the book. The slogan then spread to buttons, stickers and shirts, and to subway walls in other countries.
+  ja: 専門サイトのTolkien Libraryは、1965年にニューヨークの地下鉄に書かれたものを最初とする。書いた人は分からない。同じ年にバランタイン社から安いペーパーバックが出て、アメリカの学生が夢中になっていた。やがてバッジやステッカー、シャツになり、ほかの国の地下鉄の壁にも書かれた。
+usage:
+  en: It told strangers that you had read the book and sided with the counterculture. Fans still use it to greet each other, and headlines borrow it.
+  ja: 本を読んでいること、体制の側ではないことを、知らない相手に伝える目印だった。いまもファン同士の挨拶や記事の見出しに使われる。
+sample: |
+  FRODO LIVES!
+note:
+  en: The first sighting rests on later accounts, not on a dated photograph.
+  ja: 最初の落書きについては後年の記述しかなく、日付のある写真は見つかっていない。
+media:
+  - type: commons
+    file: "File:Frodo lives.jpg"
+    alt: { en: "Frodo Lives! written on the wall of a public bathroom", ja: "公衆トイレの壁に書かれた「Frodo Lives!」" }
+sources:
+  - { title: "Tolkien Library: Frodo Lives", url: "https://tolkienlibrary.com/press/1157-frodo-lives.php" }
+  - { title: "BBC Culture: Hobbits and hippies: Tolkien and the counterculture", url: "https://www.bbc.com/culture/article/20141120-the-hobbits-and-the-hippies" }
+  - { title: "Wikipedia: Frodo Lives!", url: "https://en.wikipedia.org/wiki/Frodo_Lives!" }

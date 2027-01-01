@@ -1,0 +1,23 @@
+name: { en: Dat Boi, ja: Dat Boi（一輪車のカエル） }
+year: 2016
+month: 4
+countries: [US, INT]
+platform: Facebook
+kind: character
+labels: [absurd, animals]
+summary:
+  en: A green 3D frog on a unicycle, greeted with "here come dat boi!!" and the reply "o shit waddup!". There is no hidden meaning.
+  ja: 一輪車に乗った緑色の3Dのカエル。「here come dat boi!!（あいつが来たぞ）」「o shit waddup!（おう、元気か）」という掛け合いが付く。深い意味はない。
+origin:
+  en: The frog is stock animation from a clip art site called Animation Factory. The catchphrase was first used on Tumblr in 2015 with a picture of Pac-Man. On 3 April 2016 a Facebook page put the two together, and by late April it was all over Tumblr and Twitter.
+  ja: カエルは Animation Factory というサイトの素材アニメ。掛け声のほうは2015年に Tumblr でパックマンの画像に付いていた。2016年4月3日、Facebook のページがこの二つを合わせ、4月末には Tumblr と Twitter に広まった。
+usage:
+  en: Posted for its own sake, or slipped into other pictures so that the frog rolls by. Fans liked that it was nonsense nobody was selling.
+  ja: ただ貼るだけ。別の画像の中をカエルが通り過ぎるように合成することも多い。何の意味もないところが好まれた。
+sample: |
+  here come dat boi!!!!!!
+  o shit waddup!
+sources:
+  - { title: "Vox: Dat boi, explained (2016)", url: "https://www.vox.com/2016/5/27/11789968/dat-boi-o-shit-waddup" }
+  - { title: "Know Your Meme: Dat Boi", url: "https://knowyourmeme.com/memes/dat-boi" }
+  - { title: "Wikipedia: Dat Boi", url: "https://en.wikipedia.org/wiki/Dat_Boi" }

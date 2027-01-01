@@ -1,0 +1,26 @@
+name: { en: Eating Tide Pods, ja: 洗剤ボールを食べるネタ（タイド・ポッド） }
+year: 2017
+month: 12
+countries: [US]
+platform: Twitter
+kind: event
+labels: [food, news, absurd]
+summary:
+  en: A running joke that squishy, colourful laundry detergent capsules look delicious. They are poisonous.
+  ja: 色鮮やかでぷにぷにしたジェルボール洗剤がおいしそうに見える、という冗談。もちろん毒である。
+origin:
+  en: People had joked about it since the capsules went on sale, and The Onion ran a piece in 2015 in the voice of a toddler. Viral tweets made it a craze in the last week of December 2017. In January 2018 some teenagers filmed themselves biting the capsules, and the maker, Procter & Gamble, and the big video sites stepped in.
+  ja: 発売当初からあった冗談で、2015年には風刺サイト The Onion が幼児の独白という形で記事にした。2017年12月末にツイートが当たって大流行した。2018年1月には実際にかじる動画を撮る若者が現れ、メーカーの P&G と動画サイトが対応に追われた。
+usage:
+  en: Posted as fake recipes, pizza toppings and reviews, always about wanting the one thing you must not eat.
+  ja: 偽のレシピ、ピザの具、食レポなどの形で「食べてはいけないものほど食べたい」と言い合う。
+note:
+  en: The capsules cause serious poisoning. Small children had been harmed by them for years before the joke.
+  ja: 口に入れると重い中毒を起こす。ミームになる何年も前から、幼い子どもの誤飲事故が続いていた。
+media:
+  - type: commons
+    file: "File:Tide Pod (29694766644).jpg"
+    alt: { en: A single detergent capsule with blue and white swirls, ja: 青と白の渦模様の入ったジェルボール洗剤1個 }
+sources:
+  - { title: "Mashable: Everything you need to know about the internet's new obsession with eating Tide pods", url: "https://mashable.com/article/tide-pod-twitter-explained" }
+  - { title: "Wikipedia: Consumption of Tide Pods", url: "https://en.wikipedia.org/wiki/Consumption_of_Tide_Pods" }

@@ -1,0 +1,21 @@
+name: { en: Stonks, ja: Stonks（ストンクス） }
+year: 2017
+month: 6
+countries: [INT]
+platform: Facebook
+kind: image
+labels: [news, absurd, internet-culture]
+summary:
+  en: A smooth 3D head on a business suit stands before a rising arrow, with the word "stonks", a wrong spelling of "stocks".
+  ja: つるつるの3D の頭をしたスーツ姿の男が、右肩上がりの矢印の前に立つ画像。「stocks（株）」をわざと間違えた「stonks」の文字が付く。
+origin:
+  en: The head is Meme Man, a character from the Facebook page Special meme fresh. The page posted the stonks picture on 5 June 2017. Elon Musk used the word in a tweet in June 2019, and searches jumped in the market crash of March 2020 and again in January 2021, when Reddit users pushed up GameStop shares.
+  ja: 頭は Facebook ページ「Special meme fresh」のキャラクター、ミームマン。このページが2017年6月5日に投稿した。2019年6月にイーロン・マスクが「stonk」とツイートし、2020年3月の株価急落と、Reddit 民がゲームストップ株をつり上げた2021年1月に検索が跳ね上がった。
+usage:
+  en: Posted for a money decision that is clearly bad, or sincerely when a share price shoots up for no good reason.
+  ja: どう見ても損な買い物や投資を自慢するときに貼る。理由もなく株価が急騰したときにも使う。
+sample: |
+  stonks
+sources:
+  - { title: "Slate: What We Talk About When We Talk About Stonks (2021)", url: "https://slate.com/business/2021/01/stonks-not-stocks-got-it.html" }
+  - { title: "Wikipedia: Meme Man", url: "https://en.wikipedia.org/wiki/Meme_Man" }

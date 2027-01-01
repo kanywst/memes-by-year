@@ -1,0 +1,25 @@
+name: { en: Next Level ㄷ dance, ja: ディグッダンス（aespa「Next Level」） }
+original: 디귿춤
+year: 2021
+month: 5
+countries: [KR]
+platform: TikTok
+kind: dance
+labels: [music, celebrities]
+summary:
+  en: The arm move from aespa's "Next Level" in which the bent arm makes the shape of the Korean letter ㄷ (digeut).
+  ja: aespa「Next Level」の振り付け。曲げた腕の形がハングルの「ㄷ（ディグッ）」に見えるので、この名で呼ばれる。
+origin:
+  en: aespa released the song on 17 May 2021. Taeyeon, Key of SHINee and Seulgi copied the move, and ordinary users followed on TikTok and the new YouTube Shorts. On 21 June it became the first girl group song to top Melon's 24Hits chart.
+  ja: aespa が2021年5月17日に発表した。テヨン、SHINee のキー、スルギらがまねをし、一般の人も TikTok や始まったばかりの YouTube ショートに続々と投稿した。6月21日には、ガールズグループの曲として初めて Melon の 24Hits で1位になった。
+usage:
+  en: On the words "next level", raise one arm and bend the elbow and wrist at right angles so it reads as ㄷ, then snap it from side to side with a blank face. That one move is enough to join in.
+  ja: 「Next Level」と歌う所で腕を上げ、ひじと手首を直角に曲げて「ㄷ」の形を作り、真顔できびきび動かす。この動きだけで参加できる。
+media:
+  - type: youtube
+    id: 4TWR90KJl84
+    channel: SMTOWN
+    alt: { en: aespa "Next Level" music video, ja: aespa「Next Level」のミュージックビデオ }
+sources:
+  - { title: "OhmyNews: what is the digeut dance? (2 July 2021)", url: "https://v.daum.net/v/kqqjtMwIxe?f=p" }
+  - { title: "Melon: the point choreography that stood for 2021", url: "http://m.melon.com/musicstory/detail.htm?mstorySeq=12056" }

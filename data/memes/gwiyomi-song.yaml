@@ -1,0 +1,25 @@
+name: { en: Gwiyomi song, ja: キヨミソング }
+original: 귀요미송
+year: 2013
+month: 2
+countries: [KR, TH, PH, INT]
+platform: YouTube
+kind: challenge
+labels: [music, celebrities, wholesome]
+summary:
+  en: A counting game in which each sum gets its own cute finger gesture. "1 plus 1 is gwiyomi (cutie)", "2 plus 2 is gwiyomi", and so on up to 6.
+  ja: 「1+1はキヨミ（かわい子ちゃん）」「2+2はキヨミ」と数えながら、数字ごとにかわいい指のポーズをしていく遊び。
+origin:
+  en: Jung Ilhoon of BTOB showed the "Gwiyomi Player" gestures on TV in October 2012. He says a fellow trainee, later named as Choi Yujin of CLC, taught them to him. The singer Hari released a song based on them on 18 February 2013, and videos spread through Thailand, the Philippines, China, Taiwan and Malaysia that spring.
+  ja: 2012年10月、BTOB のチョン・イルフンがテレビで「キヨミプレーヤー」という手の動きを見せた。本人は練習生仲間に教わったと話しており、後に CLC のチェ・ユジンだと分かった。歌手ハリが2013年2月18日にこれをもとにした歌を出すと、春にはタイ、フィリピン、中国、台湾、マレーシアへ動画が広まった。
+usage:
+  en: Look into the camera, show the number with the fingers of both hands and touch them to your cheeks or face in time with the song. Idols were asked to do it on variety shows, and fans uploaded their own.
+  ja: カメラを見ながら両手の指で数字を出し、歌に合わせてほおや顔に当てていく。アイドルがバラエティ番組でやらされる定番の愛嬌で、ファンも自分の動画を上げた。
+media:
+  - type: youtube
+    id: vmByrwq0kDk
+    channel: United CUBE (CUBE Entertainment Official YouTube Channel)
+    alt: { en: Jung Ilhoon of BTOB doing his own version of the Gwiyomi song, ja: 自分版のキヨミソングを披露する BTOB のチョン・イルフン }
+sources:
+  - { title: "Philstar: Pinoys jump into the 'Gwiyomi' craze (12 April 2013)", url: "https://www.philstar.com/news-commentary/2013/04/12/929876/pinoys-jump-gwiyomi-craze" }
+  - { title: "Wikipedia: Gwiyomi Song", url: "https://en.wikipedia.org/wiki/Gwiyomi_Song" }

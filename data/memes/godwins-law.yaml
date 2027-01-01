@@ -1,0 +1,28 @@
+name: { en: Godwin's Law, ja: ゴドウィンの法則 }
+year: 1990
+countries: [US, INT]
+platform: Usenet
+kind: phrase
+labels: [internet-culture, politics]
+summary:
+  en: A mock scientific law about online arguments. The longer one goes on, the more certain it is that someone will be compared to Hitler or the Nazis.
+  ja: ネットの議論についての、科学の法則をまねた皮肉。議論が長引くほど、誰かをヒトラーやナチスに例える人が出る確率は1に近づく、という。
+origin:
+  en: American lawyer Mike Godwin made it up in 1990 after seeing too many Nazi comparisons on Usenet and bulletin boards. He has said he wanted to make people who reached for Hitler look as if they were not thinking. The law spread across newsgroups and then the web, and entered the Oxford English Dictionary in 2012.
+  ja: アメリカの弁護士マイク・ゴドウィンが1990年に考えた。Usenetや電子掲示板で、安易なナチスの例えが目に余ったためである。安易にヒトラーを持ち出す人は考えが足りないと気づかせたかった、と本人は説明している。ニュースグループからウェブ全体へ広まり、2012年にはオックスフォード英語辞典に載った。
+usage:
+  en: Cite it when somebody brings up Hitler in an unrelated fight. Many people add that whoever did so has lost the argument, which is not part of the law.
+  ja: 関係のない口論でヒトラーの名が出たときに「はい、ゴドウィンの法則」と指摘する。「持ち出したほうの負け」という解釈も広いが、元の法則にその部分はない。
+sample: |
+  As an online discussion continues, the probability of a comparison to Hitler or to Nazis approaches one.
+note:
+  en: Godwin himself has said that some comparisons to the Nazis are fair, and that the law should not be used to shut them down. In the same article he gives 1991 as the year it was released; most sources say 1990.
+  ja: ゴドウィン本人は、まっとうなナチスとの比較もあり、それを封じるために法則を使うべきではないと述べている。同じ記事で本人は広めた年を1991年と書いているが、多くの資料は1990年とする。
+media:
+  - type: commons
+    file: "File:Godwin's law t-shirt at Rally to restore sanity, 2010.jpg"
+    alt: { en: "T-shirt reading I disagree with you but I'm pretty sure you're not Hitler, 2010", ja: "「意見は違うが、あなたがヒトラーでないのは確かだ」と書かれたTシャツ。2010年" }
+sources:
+  - { title: "Mike Godwin in the Los Angeles Times: Do we need to update Godwin's Law?", url: "https://www.latimes.com/opinion/op-ed/la-oe-godwin-godwins-law-20180624-story.html" }
+  - { title: "Slate: Godwin's law research and history", url: "https://slate.com/technology/2022/01/godwins-law-research-disproven-history.html" }
+  - { title: "Wikipedia: Godwin's law", url: "https://en.wikipedia.org/wiki/Godwin%27s_law" }

@@ -1,0 +1,24 @@
+name: { en: Netflix and Chill, ja: Netflix and chill（ネトフリでまったり） }
+year: 2015
+countries: [US, INT]
+platform: Twitter
+kind: phrase
+labels: [slang, relationships]
+summary:
+  en: An invitation to watch a film at home that really means sex. The film is an excuse.
+  ja: 直訳は「ネトフリ見てまったりしよう」。実際はセックスの誘いで、映画は口実にすぎない。
+origin:
+  en: It was used literally from about 2009. In 2014 the second meaning spread among Black users of Twitter, and Urban Dictionary recorded it in April 2015. By autumn 2015 newspapers were explaining it, and someone had added "and chill" to the sign at Netflix's own headquarters.
+  ja: 2009年ごろは文字どおりの意味だった。2014年に黒人ユーザーの多い Twitter で裏の意味が広まり、2015年4月にはネット俗語辞典の Urban Dictionary に載った。2015年秋には新聞が解説し、Netflix 本社の看板に「and chill」と落書きされるまでになった。
+usage:
+  en: Used as a wink between friends, in jokes about dates who never see the end of a film, and in the pattern "X and chill".
+  ja: 友だち同士でにやっとするために言う。「結局映画は最後まで見なかった」という冗談や、「○○ and chill」という言い換えも多い。
+sample: |
+  Netflix and chill?
+media:
+  - type: commons
+    file: "File:Netflix and Chill Graffiti.jpg"
+    alt: { en: The sign at Netflix headquarters in Los Gatos with "and chill" written under the logo in 2015, ja: 2015年、ロスガトスの Netflix 本社の看板に「and chill」と書き足された落書き }
+sources:
+  - { title: "Vice: How to Do Netflix and Chill Properly (2015)", url: "https://www.vice.com/en/article/the-vice-guide-to-netflix-and-chill-304/" }
+  - { title: "Wikipedia: Netflix and chill", url: "https://en.wikipedia.org/wiki/Netflix_and_chill" }

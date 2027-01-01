@@ -1,0 +1,26 @@
+name: { en: Harambe, ja: ハランベ（射殺されたゴリラ） }
+year: 2016
+month: 5
+countries: [US]
+platform: Twitter
+kind: event
+labels: [animals, news, absurd]
+summary:
+  en: A gorilla shot dead at a zoo became the subject of endless mock tributes that treated him as a fallen hero.
+  ja: 動物園で射殺されたゴリラを、英雄の死のように大げさに悼んでみせる冗談。延々と続いた。
+origin:
+  en: On 28 May 2016 staff at Cincinnati Zoo shot Harambe, a western lowland gorilla, after a three-year-old boy got into his enclosure. Real anger came first, and fake songs, poems and tributes followed at once. They were still growing in July, and the zoo took down its Twitter account in late August after constant replies about him.
+  ja: 2016年5月28日、シンシナティ動物園で3歳の男の子がゴリラの柵の中に入り、園はニシローランドゴリラのハランベを射殺した。怒りの声の直後から、ふざけた追悼の歌や詩が出回った。7月になっても増え続け、8月下旬にはハランベの返信攻めにあった園が Twitter のアカウントを消した。
+usage:
+  en: His name was dropped into lists of dead celebrities, songs and petitions. It mocked the way the internet takes turns being outraged and then moves on.
+  ja: 亡くなった有名人の一覧、替え歌、署名活動などに名前を紛れ込ませる。次々に怒っては忘れるネットの習性をからかう意味もあった。
+note:
+  en: The zoo's director asked people to stop, saying the staff were still grieving and were not amused.
+  ja: 園長は「ミームも署名も笑えない」と述べ、やめてほしいと訴えた。
+media:
+  - type: commons
+    file: "File:Memorial to Harambe.jpg"
+    alt: { en: A board at the zoo covered with cards and drawings that honour Harambe, ja: ハランベに寄せたカードや絵で埋まった掲示板 }
+sources:
+  - { title: "New York Magazine: The Dark Internet Humor of Harambe Jokes (2016)", url: "https://nymag.com/intelligencer/2016/07/harambe-forever.html" }
+  - { title: "Wikipedia: Killing of Harambe", url: "https://en.wikipedia.org/wiki/Killing_of_Harambe" }

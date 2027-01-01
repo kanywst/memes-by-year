@@ -1,0 +1,23 @@
+name: { en: Is This a Pigeon?, ja: これは鳩ですか？（太陽の勇者ファイバード） }
+year: 2011
+countries: [INT]
+platform: Tumblr
+kind: format
+labels: [anime-manga, reaction]
+summary:
+  en: An anime character holds out his hand to a butterfly and asks "Is this a pigeon?" It stands for getting something obvious completely wrong.
+  ja: アニメの青年が蝶に手を差し出し、「これは鳩ですか？」と聞く場面。分かりきったことを盛大に取り違える様子を表す。
+origin:
+  en: The scene is from episode 3 of the Japanese TV anime The Brave Fighter of Sun Fighbird, shown on 16 February 1991, with subtitles by fans. The hero is an alien who is learning about Earth, so the line is not a mistranslation. A still was posted on Tumblr in 2011, and in May 2018 it returned on Twitter with labels for the man, the butterfly and the question.
+  ja: 1991年2月16日放送の『太陽の勇者ファイバード』第3話の一場面に、海外のファンが英語字幕を付けたもの。主人公は地球を学んでいる最中の宇宙人なので、誤訳ではなく本当にそう言っている。2011年に Tumblr に画像が載り、2018年5月、男と蝶と台詞に文字を付ける形で Twitter に復活した。
+usage:
+  en: Label the man as whoever is confused, the butterfly as the thing in front of them, and change "a pigeon" to what they wrongly take it for.
+  ja: 男に勘違いしている人、蝶に目の前のもの、「鳩」の部分に取り違えた答えを入れる。
+sample: |
+  Is this a pigeon?
+note:
+  en: It started as a reaction picture in 2011, which is the year given here, but it was far bigger in 2018.
+  ja: 反応画像として出回り始めた2011年を年とした。規模がずっと大きかったのは2018年。
+sources:
+  - { title: "BBC News: Is this a pigeon? A 2011 meme reincarnated in 2018", url: "https://www.bbc.com/news/blogs-trending-44108850" }
+  - { title: "Wikipedia: The Brave Fighter of Sun Fighbird", url: "https://en.wikipedia.org/wiki/The_Brave_Fighter_of_Sun_Fighbird" }

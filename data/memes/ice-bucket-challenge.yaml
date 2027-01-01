@@ -1,0 +1,23 @@
+name: { en: Ice Bucket Challenge, ja: アイス・バケツ・チャレンジ }
+year: 2014
+month: 7
+countries: [US, INT]
+platform: Facebook
+kind: challenge
+labels: [celebrities, wholesome]
+summary:
+  en: You film yourself being soaked with a bucket of ice water, then name people who must do the same or donate to research on ALS, a disease of the nerves that control muscles.
+  ja: 氷水を頭からかぶる動画を撮り、次にやる人を指名する。指名された人は同じように氷水をかぶるか、難病 ALS（筋萎縮性側索硬化症）の研究に寄付する。
+origin:
+  en: Pouring cold water for charity was already going around when golfer Chris Kennedy linked it to ALS on 15 July 2014 and nominated a relative whose husband had the disease. It reached two men living with ALS, Pat Quinn and then Pete Frates, who posted his video on 31 July. It spread worldwide in August and raised more than 115 million dollars that year.
+  ja: 冷水をかぶる募金遊びは前からあった。2014年7月15日、ゴルファーのクリス・ケネディがこれを ALS と結びつけ、夫が患者である親戚を指名した。そこから患者のパット・クインとピート・フレイツに届き、フレイツが7月31日に動画を出すと一気に広がった。8月には世界中の有名人が参加し、その年だけで1億1500万ドル以上が集まった。
+usage:
+  en: Done on camera after someone names you, usually within 24 hours. It became the model for later viral challenges that tag the next person.
+  ja: 指名されたら24時間以内にカメラの前で氷水をかぶるのがお決まり。「次の人を指名する」形は、その後のチャレンジ動画の手本になった。
+media:
+  - type: commons
+    file: "File:Doing the ALS Ice Bucket Challenge (14927191426).jpg"
+    alt: { en: A person tips a red bucket of ice water over their own head in a garden, ja: 庭で赤いバケツの氷水を自分の頭にかける人 }
+sources:
+  - { title: "TIME: Here's How the ALS Ice Bucket Challenge Actually Started (2014)", url: "https://time.com/3136507/als-ice-bucket-challenge-started/" }
+  - { title: "Wikipedia: Ice Bucket Challenge", url: "https://en.wikipedia.org/wiki/Ice_Bucket_Challenge" }

@@ -1,0 +1,21 @@
+name: { en: Roll Safe (Think About It), ja: ロール・セーフ（こめかみを指す男） }
+year: 2017
+month: 2
+countries: [GB, US]
+platform: Twitter
+kind: image
+labels: [film-tv, reaction]
+summary:
+  en: A man taps his temple and grins as if he has found a clever trick. The caption is always terrible advice.
+  ja: 男がこめかみを指でつつき、名案を思いついたように笑う画像。添えられる文は決まってひどい理屈。
+origin:
+  en: He is Reece Simpson, known as Roll Safe, a character played by British actor Kayode Ewumi in the web series Hood Documentary. The character began in 2015 and the series was released by the BBC in 2016. The still took off in late January and early February 2017, first among Black users of Twitter.
+  ja: イギリスの俳優カヨデ・エウミがウェブ番組『Hood Documentary』で演じた、ロール・セーフことリース・シンプソン。キャラクターは2015年に生まれ、2016年に BBC のネット番組になった。この場面の画像は2017年1月末から2月初めに、まず黒人ユーザーの間で Twitter に広まった。
+usage:
+  en: Write a rule that is technically true and completely useless, usually in the form "you can't X if you don't Y".
+  ja: 理屈は通っているが何の役にも立たない助言を書く。「Yしなければ、Xにはならない」という形が定番。
+sample: |
+  You can't be broke if you don't check your bank account.
+sources:
+  - { title: "The Daily Dot: Roll Safe is the new Salt Bae (2017)", url: "https://www.dailydot.com/unclick/rollsafe-rs-petty-brains-black-twitter-meme/" }
+  - { title: "Wikipedia: Roll Safe", url: "https://en.wikipedia.org/wiki/Roll_Safe" }

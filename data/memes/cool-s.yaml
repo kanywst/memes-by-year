@@ -1,0 +1,33 @@
+name: { en: Cool S, ja: クールS }
+year: 1973
+countries: [US, INT]
+platform: School notebooks and graffiti
+kind: image
+labels: [art-design, nostalgia, hoax-legend]
+summary:
+  en: A pointed, linked-up letter S that schoolchildren draw from six short lines. Kids in many countries know it, and nobody knows who drew it first.
+  ja: 短い縦線6本から描く、先のとがったSの字。多くの国の子どもがノートに描いてきたが、最初に描いたのが誰かは分かっていない。
+origin:
+  en: Jon Naar's photographs of New York graffiti from 1973, published in The Faith of Graffiti in 1974, show it many times. YouTuber LEMMiNO spent five years on the question and found a similar S in an 1890 drawing textbook by Frederick Newton Willson. The brand Stussy, often named as the source, says the S is older than the company.
+  ja: ジョン・ナーが1973年に撮り、翌年の写真集『The Faith of Graffiti』に収めたニューヨークの落書きに、何度も写っている。YouTuberのLEMMiNOは5年かけて由来を調べ、フレデリック・ニュートン・ウィルソンの1890年の製図教科書によく似たSを見つけた。よく元ネタとされるブランドのステューシーは、自社より古いものだと否定している。
+usage:
+  en: It is passed on by hand, from one bored pupil to the next. Online it is shorthand for school days.
+  ja: 授業に飽きた子どもが、隣の子に描き方を教えて広まる。ネットでは「学校で描いたあれ」という懐かしネタになっている。
+note:
+  en: The year is that of the first well-dated photographs. Some people remember drawing it in the 1960s.
+  ja: 年は、撮影時期のはっきりした写真に合わせた。1960年代に描いていたと話す人もいる。
+media:
+  - type: commons
+    file: "File:'Cool S' construction, pen on paper.jpg"
+    alt: { en: "The steps for drawing the Cool S, from six lines to the finished letter", ja: "6本の線からクールSを描く手順" }
+  - type: commons
+    file: "File:Mechanical graphics (1890) (page 30 crop).jpg"
+    alt: { en: "A similar S in the 1890 textbook Mechanical Graphics", ja: "1890年の教科書『Mechanical Graphics』に載ったよく似たS" }
+  - type: youtube
+    id: RQdxHi4_Pvc
+    channel: LEMMiNO
+    alt: { en: "LEMMiNO's documentary on the origin of the S", ja: "Sの由来を追ったLEMMiNOの動画" }
+sources:
+  - { title: "VICE: That S thing everyone drew in school, what is it?", url: "https://www.vice.com/en/article/that-s-thing-everyone-drew-in-school-what-is-it/" }
+  - { title: "LADbible: Man spent five years finding out where the universal S came from", url: "https://www.ladbible.com/community/weird/universal-s-symbol-origin-lemmino-youtube-909536-20230830" }
+  - { title: "Wikipedia: Cool S", url: "https://en.wikipedia.org/wiki/Cool_S" }

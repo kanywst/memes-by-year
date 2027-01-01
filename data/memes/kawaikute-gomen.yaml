@@ -1,0 +1,25 @@
+name: { en: Kawaikute Gomen (Sorry for being cute), ja: 可愛くてごめん }
+year: 2022
+month: 10
+countries: [JP, KR]
+platform: TikTok
+kind: dance
+labels: [music, celebrities]
+summary:
+  en: A cute Japanese song whose chorus opens with a blown kiss and an unapologetic "sorry for being cute". K-pop idols danced it one after another.
+  ja: サビの頭で投げキッスをし、悪びれずに「可愛くてごめん」と歌う曲。K-POP アイドルが次々に踊った。
+origin:
+  en: HoneyWorks' song entered Billboard Japan's TikTok chart on 12 October 2022 through dance videos. In December Jeonghan of SEVENTEEN, Shotaro of NCT, Rei and Yujin of IVE and members of TREASURE posted it, which carried it abroad. It was the chart's number one song of 2023.
+  ja: HoneyWorks の曲。踊る動画から火がつき、2022年10月12日公開のビルボードジャパン TikTok チャートに初登場した。12月には SEVENTEEN のジョンハン、NCT のショウタロウ、IVE のレイとユジン、TREASURE のメンバーらが踊り、海外にも知られた。2023年の年間 TikTok チャートで1位になった。
+usage:
+  en: Blow a kiss to the camera on "chu!" at the start of the chorus, then make a small apologetic face on "gomen". It was later used under make-up videos and clips of people's favourite idols.
+  ja: サビの「Chu!」でカメラに投げキッスをし、「ごめん」で目を閉じるなどして、あざとく謝る。その後はメイク動画や推し活動画の BGM にもなった。
+sample: 可愛くてごめん
+media:
+  - type: youtube
+    id: K4xLi8IF1FM
+    channel: HoneyWorks OFFICIAL
+    alt: { en: Music video of the character version sung by Saori Hayami, ja: 早見沙織が歌うキャラクター版のミュージックビデオ }
+sources:
+  - { title: "Billboard JAPAN: 2023年 年間TikTok Songs Chart", url: "https://www.billboard-japan.com/d_news/detail/132539/2" }
+  - { title: "モデルプレス: K-POP界で「可愛くてごめん」ダンス流行中 (19 December 2022)", url: "https://mdpr.jp/k-enta/detail/3513518" }

@@ -1,0 +1,22 @@
+name: { en: Friendship ended with Mudasir, ja: ムダシルとの友情は終わった }
+year: 2015
+month: 9
+countries: [PK, INT]
+platform: Facebook
+kind: format
+labels: [relationships, absurd]
+summary:
+  en: A home-made picture announcing, in large letters, that one best friend has been replaced by another. The old friend's photos are crossed out in the corners.
+  ja: 親友が交代したことを大きな文字で発表する手作り画像。元の親友の写真は隅に置かれ、バツ印が付いている。
+origin:
+  en: Asif Raza Rana of Gujranwala, Pakistan, posted it on Facebook in September 2015 after falling out with Mudasir. Salman was the new best friend. Reddit and news sites picked it up within days. He and Mudasir later made up. In August 2021 the picture was sold as an NFT for about 51,000 dollars.
+  ja: パキスタンのグジュランワーラに住むアシフ・ラザ・ラナが、ムダシルとけんかした2015年9月にFacebookへ投稿した。新しい親友はサルマン。数日でRedditやニュースサイトに広がった。2人は後に仲直りしている。2021年8月、画像はNFTとして約5万1千ドルで売れた。
+usage:
+  en: Replace the names to announce any switch, such as a new phone brand, a new programming language or a new favourite snack.
+  ja: 名前を入れ替えて、乗り換えの報告に使う。スマホの機種、プログラミング言語、お気に入りの菓子など何でもよい。
+sample: |
+  Friendship ended with MUDASIR
+  Now SALMAN is my best friend
+sources:
+  - { title: "Viral meme 'Friendship ended with Mudasir' sold for $51,000 in online auction - Dawn", url: "https://www.dawn.com/news/1638372" }
+  - { title: "Friendship Ended With Mudasir - Know Your Meme", url: "https://knowyourmeme.com/memes/friendship-ended-with-mudasir" }

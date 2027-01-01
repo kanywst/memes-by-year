@@ -1,0 +1,25 @@
+name: { en: See Tình (Ting Ting Tang Tang), ja: See Tình（ティンティンタンタン） }
+original: See Tình
+year: 2022
+countries: [VN, PH, KR, CN]
+platform: TikTok
+kind: dance
+labels: [music]
+summary:
+  en: A sped-up Vietnamese love song with a "ting ting tang tang" hook, danced with quick swinging hips and arms.
+  ja: 早回しにしたベトナムのラブソング。「ティンティンタンタン」と聞こえる部分に合わせ、腰と腕を素早く振って踊る。
+origin:
+  en: Hoàng Thùy Linh released the song in February 2022, and the producer Cukak's faster remix followed in May. TikTok users in the Philippines made it a dance late that year. Early in 2023 a Korean volleyball player's dance carried it through Korea and China.
+  ja: ホアン・トゥイ・リンが2022年2月に曲を出し、5月にプロデューサーCukakの早回し版が出た。同年末にフィリピンのTikTokで踊りとして流行する。2023年初めには韓国のバレーボール選手が踊った動画をきっかけに、韓国や中国にも広がった。
+usage:
+  en: Filmed alone or in a row of friends, and often by athletes, soldiers or other people who aren't dancers.
+  ja: 一人で、または友人と並んで撮る。スポーツ選手など、踊りが本業でない人が披露することも多い。
+media:
+  - type: youtube
+    id: gJHSDZfJrRY
+    channel: Hoàng Thùy Linh
+    alt: { en: "The official See Tình music video", ja: "「See Tình」の公式ミュージックビデオ" }
+sources:
+  - { title: "Vietnamese music crosses the border to go viral - VietnamPlus", url: "https://en.vietnamplus.vn/vietnamese-music-crosses-the-border-to-go-viral-post249473.vnp" }
+  - { title: "\"See Tình\" Sparks Potential Path for Vietnam to Charm the World - USC Center on Public Diplomacy", url: "https://uscpublicdiplomacy.org/blog/%E2%80%9Csee-t%C3%ACnh%E2%80%9D-sparks-potential-path-vietnam-charm-world" }
+  - { title: "See Tình - Wikipedia", url: "https://en.wikipedia.org/wiki/See_Tình" }

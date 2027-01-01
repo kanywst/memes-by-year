@@ -1,0 +1,26 @@
+name: { en: Why This Kolaveri Di, ja: ホワイ・ディス・コラヴェリ・ディ }
+original: ஒய் திஸ் கொலவெறி டி
+year: 2011
+month: 11
+countries: [IN]
+platform: YouTube
+kind: video
+labels: [music, film-tv]
+summary:
+  en: A deliberately silly heartbreak song in broken Tamil-English. The title means roughly "why this murderous rage, girl?"
+  ja: タミル語混じりの片言英語で失恋を歌う、わざと間の抜けた歌。題名は「なんでそんなに殺気立ってるの、お嬢さん」といった意味。
+origin:
+  en: The actor Dhanush sang it, with music by Anirudh Ravichander, for the film "3". The studio video came out on 16 November 2011 after a rough version had leaked. It passed 10 million YouTube views within two weeks and was hummed all over India, far beyond Tamil speakers.
+  ja: 映画『3』のために俳優ダヌシュが歌い、アニルドが作曲した。未完成版が流出した後、2011年11月16日に録音風景の動画が公開される。2週間で1000万回以上再生され、タミル語を話さない地域も含めインド全土で口ずさまれた。
+usage:
+  en: '"Why this kolaveri?" is asked when someone is furious for no good reason. Chennai police and Pakistani satirists made their own versions.'
+  ja: 理由もなく怒っている人に「Why this kolaveri?」と言う。チェンナイ警察やパキスタンの風刺家も替え歌を作った。
+sample: Why this kolaveri kolaveri kolaveri di?
+media:
+  - type: youtube
+    id: YR12Z8f1Dh8
+    channel: Sony Music South
+    alt: { en: "The official studio video with Dhanush singing", ja: "ダヌシュがスタジオで歌う公式動画" }
+sources:
+  - { title: "India's Kolaveri Di song goes viral - BBC", url: "https://www.bbc.com/news/world-asia-india-15867340" }
+  - { title: "Why This Kolaveri Di - Wikipedia", url: "https://en.wikipedia.org/wiki/Why_This_Kolaveri_Di" }

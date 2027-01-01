@@ -1,0 +1,25 @@
+name: { en: This Is Fine, ja: This is fine（燃える部屋の犬） }
+year: 2014
+month: 9
+countries: [US]
+platform: Reddit
+kind: image
+labels: [art-design, reaction, news]
+summary:
+  en: A dog in a hat sits with a coffee in a burning room and says "This is fine."
+  ja: 燃えさかる部屋で、帽子をかぶった犬がコーヒーを前に「This is fine（大丈夫だよ）」と言う漫画。
+origin:
+  en: It is the first two panels of On Fire, a 2013 strip in KC Green's webcomic Gunshow. In September 2014 it spread on Reddit and Imgur without his name. In July 2016 the US Republican Party tweeted it about the Democrats, Green objected, and he drew a follow-up, This Is Not Fine, the same year.
+  ja: KC グリーンのウェブ漫画『Gunshow』に2013年に載った「On Fire」の最初の2コマ。2014年9月、作者名のないまま Reddit と Imgur で広まった。2016年7月にはアメリカの共和党が民主党を皮肉るために投稿し、グリーンは抗議した。同じ年、本人が続編「This Is Not Fine（大丈夫じゃない）」を描いた。
+usage:
+  en: Posted when things are clearly going wrong and everyone carries on as normal. Used about politics, deadlines, the climate and broken servers.
+  ja: 明らかにまずい状況なのに、誰もが平気なふりをしているときに貼る。政治、締め切り、気候変動、サーバー障害など、何にでも使われる。
+sample: |
+  This is fine.
+media:
+  - type: commons
+    file: "File:2025-07-01 This-is-fine by-David-Revoy.jpg"
+    alt: { en: A homage drawn by David Revoy in 2025, in which a witch in a hat sips from a cup while the room burns, ja: 2025年にダヴィッド・ルヴォワが描いたオマージュ。燃える部屋で帽子の魔女がカップを傾けている }
+sources:
+  - { title: "Slate: How the GOP Ruined a Great Meme (2016)", url: "https://slate.com/technology/2016/07/how-the-gop-ruined-this-is-fine-dog.html" }
+  - { title: "Wikipedia: Gunshow (webcomic)", url: "https://en.wikipedia.org/wiki/Gunshow_(webcomic)" }

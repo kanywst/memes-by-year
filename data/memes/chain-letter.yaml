@@ -1,0 +1,32 @@
+name: { en: Chain Letter, ja: チェーンレター（幸福の手紙） }
+year: 1888
+countries: [US, INT]
+platform: Postal mail
+kind: copypasta
+labels: [hoax-legend, relationships, nostalgia]
+summary:
+  en: A letter that tells you to copy it and send it to several people. It promises luck or money if you do, and often bad luck if you break the chain.
+  ja: 「同じ文面を何人かに送れ」と求める手紙。送れば幸運や金が手に入り、止めると不幸になると書いてあることが多い。
+origin:
+  en: The oldest paper chain letters that researchers have collected are American charity appeals from 1888, which asked for a dime and more copies. Luck letters with a deadline and a threat circulated in the United States from 1906. In April 1935 the "Send-a-Dime" letter from Denver listed six names and promised $1,562.50, and the city's post office hired more than 100 extra workers to cope.
+  ja: 現物が残る最も古い例は、1888年にアメリカで出回った慈善の募金の手紙で、10セントの寄付と手紙の複製を頼んでいた。期限と脅し文句の付いた「幸運の手紙」は、1906年からアメリカで出回る。1935年4月にはデンバーで、6人の名前を並べて1562ドル50セントが手に入るとうたう「10セントを送れ」の手紙が大流行し、郵便局は100人以上を臨時に雇った。
+usage:
+  en: The same text moved on to photocopiers, faxes, email and social media. People now quote its threats as a joke.
+  ja: 文面はコピー機、ファクス、メール、SNSへと乗り移った。いまは「止めると不幸になる」という脅しをパロディにすることも多い。
+sample: |
+  Please do not break the chain.
+  He who will not say it will be afflicted with some great misfortune.
+note:
+  en: The sample is from an English luck letter of 1906. Letters with a divine promise to whoever copies them are older, such as one printed in London in 1795. Chains that ask for money were ruled illegal in the United States in 1935.
+  ja: 例文は1906年の英語の「幸運の手紙」から。写した者に神の祝福を約束する手紙はもっと古く、1795年にロンドンで刷られたものがある。金を送らせる手紙は、1935年にアメリカの郵政当局が違法と判断した。
+media:
+  - type: commons
+    file: "File:Chain letter Письмо счастья. Москва, 1992 год.png"
+    alt: { en: "A luck chain letter received in Moscow in 1992", ja: "1992年にモスクワで届いた「幸福の手紙」" }
+  - type: commons
+    file: "File:Exemple de chaîne de lettres circulant en France en 1990.jpg"
+    alt: { en: "A chain letter received in France in 1990", ja: "1990年にフランスで届いたチェーンレター" }
+sources:
+  - { title: "Daniel W. VanArsdale: Chain Letter Evolution", url: "https://carryiton.net/chain-letter/evolution.html" }
+  - { title: "TIME, May 13, 1935: Chain Fever", url: "https://time.com/archive/6754012/business-finance-chain-fever/" }
+  - { title: "The Saturday Evening Post: The Perpetual Annoyance of Chain Letters", url: "https://www.saturdayeveningpost.com/2022/11/the-perpetual-annoyance-of-chain-letters/" }

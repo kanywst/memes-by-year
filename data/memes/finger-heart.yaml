@@ -1,0 +1,29 @@
+name: { en: Finger heart, ja: 指ハート }
+original: 손가락 하트
+year: 2011
+countries: [KR]
+platform: TV and fan events
+kind: pose
+labels: [celebrities, relationships, wholesome]
+summary:
+  en: A tiny heart made by crossing the tips of the thumb and index finger. It is the standard way for Korean idols to greet fans and cameras.
+  ja: 親指と人さし指の先を交差させて作る小さなハート。韓国のアイドルがファンやカメラに向ける定番の仕草である。
+origin:
+  en: Nobody is confirmed as the inventor. The actress Kim Hye-soo is often credited with making it around 2010, and Nam Woohyun of Infinite with spreading it among idols in 2011. It was a trend across South Korea by 2016, visiting film stars and athletes at the 2018 PyeongChang Olympics copied it, and it became an emoji in 2021.
+  ja: 考案者は決着していない。2010年ごろの俳優キム・ヘスが最初だという説があり、アイドルの間に広めたのは INFINITE のナム・ウヒョンで、2011年とされる。2016年には韓国全体で流行し、2018年の平昌五輪では選手や来韓スターもまねをした。2021年には絵文字になった。
+usage:
+  en: Hold one hand beside your face, palm side in, and cross the thumb and index fingertips so the top forms a heart. It means "love you" or "thanks" in selfies, at fan signings and at the end of a dance clip.
+  ja: 顔の横で手の甲を相手に向け、親指と人さし指の先を交差させると、上の部分がハートになる。自撮り、サイン会、ダンス動画の最後などで「大好き」「ありがとう」の意味で使う。
+note:
+  en: The year is when it spread among K-pop fans. G-Dragon has shown a childhood photo with the same hand shape, and Wikipedia says it was known as the "timid V" in the 1990s.
+  ja: 年は K-POP ファンの間に広まった時期とした。G-DRAGON は同じ手の形をした幼少期の写真を公開している。1990年代には「小心なV」と呼ばれていたという記述も Wikipedia にある。
+media:
+  - type: commons
+    file: "File:Playback (South Korea) member with finger heart in 2015.jpg"
+    alt: { en: A member of the K-pop group Playback making a finger heart at a fan event in 2015, ja: 2015年のイベントで指ハートを作る K-POP グループ Playback のメンバー }
+  - type: commons
+    file: "File:President Joe Biden and BTS in the Oval Office of the White House, May 31, 2022.jpg"
+    alt: { en: Joe Biden and BTS making finger hearts in the White House in 2022, ja: 2022年、ホワイトハウスで指ハートをするバイデン大統領と BTS }
+sources:
+  - { title: "HuffPost: the finger heart at the PyeongChang Olympics (9 February 2018)", url: "https://www.huffpost.com/entry/finger-heart-south-korea-pyeongchang-olympics_n_5a7dc3a7e4b08dfc93037b3b" }
+  - { title: "Wikipedia: Finger heart", url: "https://en.wikipedia.org/wiki/Finger_heart" }

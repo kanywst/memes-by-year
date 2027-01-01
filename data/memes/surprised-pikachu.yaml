@@ -1,0 +1,23 @@
+name: { en: Surprised Pikachu, ja: びっくりピカチュウ（驚くピカチュウ） }
+year: 2018
+month: 9
+countries: [INT]
+platform: Tumblr
+kind: image
+labels: [anime-manga, reaction]
+summary:
+  en: A blurry still of Pikachu with its mouth wide open. It mocks people who are shocked by a result they should have expected.
+  ja: 口をぽかんと開けたピカチュウの粗い画像。どう考えてもそうなると分かっていた結果に、なぜか驚く人をからかう。
+origin:
+  en: The frame is from the original Pokémon TV anime. A Tumblr user posted it on 26 September 2018 under a short story about ignoring advice and then being amazed at the outcome. It spread to other sites that autumn, and by 2019 people simply wrote "surprised Pikachu face".
+  ja: 初代のテレビアニメ『ポケットモンスター』の一コマ。2018年9月26日、予想できたはずの結果に驚く様子を書いた短文と一緒に Tumblr に投稿された。その秋に他のサイトへ広まり、2019年には画像なしで「surprised Pikachu face（驚くピカチュウの顔）」と書くだけで通じるようになった。
+usage:
+  en: Three lines set up a choice, its obvious result, and then the picture.
+  ja: まず自分のしたこと、次に当然の結果を書き、最後にこの画像を置く。
+sample: |
+  me: doesn't study
+  me: fails the test
+  me: *surprised Pikachu face*
+sources:
+  - { title: "The Daily Dot: Surprised Pikachu meme", url: "https://www.dailydot.com/unclick/surprised-pikachu-meme/" }
+  - { title: "Wikipedia: Pikachu", url: "https://en.wikipedia.org/wiki/Pikachu" }

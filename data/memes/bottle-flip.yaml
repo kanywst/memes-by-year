@@ -1,0 +1,23 @@
+name: { en: Water Bottle Flip, ja: ボトルフリップ }
+year: 2016
+month: 5
+countries: [US, INT]
+platform: YouTube
+kind: challenge
+labels: [work-school, science]
+summary:
+  en: You toss a partly filled plastic bottle so that it turns over once and lands upright.
+  ja: 水を少し残したペットボトルを放り投げ、1回転させて立たせる遊び。
+origin:
+  en: In May 2016 a video spread of high school student Mike Senatore walking on stage at a talent show in Charlotte, North Carolina, and landing one flip to wild cheers. By autumn children were doing it everywhere, parents and teachers complained about the thudding, and schools in several countries banned it.
+  ja: 2016年5月、ノースカロライナ州シャーロットの高校の演芸会で、生徒のマイク・セナトーレが舞台に出てボトルを1回投げて立て、大歓声を浴びる動画が広まった。秋には世界中の子どもが真似し、ドンドンという音に親と教師が音を上げ、禁止する学校も出た。
+usage:
+  en: Filmed from odd places, in long streaks, or as a one-try dare. Physicists later published a paper on why the sloshing water makes it land.
+  ja: 変な場所から投げる、何回も連続で決める、一発勝負に挑む、といった動画が撮られた。揺れる水がなぜ着地を助けるのかを調べた物理の論文も出た。
+media:
+  - type: commons
+    file: "File:Water bottle flipping.gif"
+    alt: { en: A person flips a water bottle and it lands upright, ja: 投げたペットボトルが1回転して立つ様子 }
+sources:
+  - { title: "TODAY: Why water bottle flipping craze is getting on parents' last nerves (2016)", url: "http://www.today.com/parents/water-bottle-flipping-craze-sweeps-nation-gets-parents-last-nerves-t103602" }
+  - { title: "Wikipedia: Bottle flipping", url: "https://en.wikipedia.org/wiki/Bottle_flipping" }

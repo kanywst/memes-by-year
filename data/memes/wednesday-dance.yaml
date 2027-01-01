@@ -1,0 +1,20 @@
+name: { en: Wednesday dance, ja: ウェンズデーダンス }
+year: 2022
+month: 11
+countries: [US, INT]
+platform: TikTok
+kind: dance
+labels: [film-tv, music]
+summary:
+  en: The stiff, unsmiling school-ball dance from the Netflix series "Wednesday", copied on TikTok to a sped-up Lady Gaga song that is not in the scene.
+  ja: Netflix『ウェンズデー』の舞踏会で主人公が見せる、無表情でぎこちない踊り。TikTok では、場面では流れないレディー・ガガの曲の早回しに合わせてまねされた。
+origin:
+  en: The series came out on 23 November 2022. Jenna Ortega made up the dance herself, drawing on Siouxsie Sioux and 1980s goth clubs, to "Goo Goo Muck" by The Cramps. Within days fans had swapped in Gaga's 2011 song "Bloody Mary". Gaga posted her own version in December, and the old song entered charts around the world.
+  ja: 2022年11月23日に配信開始。踊りはジェナ・オルテガがスージー・スーや80年代のゴスのクラブ映像を参考に自分で考え、劇中ではザ・クランプスの「Goo Goo Muck」が流れる。数日後にはファンが曲をガガの2011年の「Bloody Mary」に差し替えていた。12月にはガガ本人も踊り、昔の曲が各国のチャートに入った。
+usage:
+  en: Dress in black, stare into the camera without smiling and copy the jerky arm moves from the scene, with the sped-up "Bloody Mary" as the sound.
+  ja: 黒い服を着てカメラをにらみ、笑わずに、場面の角ばった腕の動きをまねる。音源は早回しの「Bloody Mary」を使う。
+sources:
+  - { title: "Capital FM: Lady Gaga's Bloody Mary and the Wednesday dance (29 November 2022)", url: "https://www.capitalfm.com/news/tv-film/wednesday-netflix-lady-gaga-bloody-mary/" }
+  - { title: "Wikipedia: Bloody Mary (Lady Gaga song)", url: "https://en.wikipedia.org/wiki/Bloody_Mary_(Lady_Gaga_song)" }
+  - { title: "Wikipedia: Wednesday (TV series)", url: "https://en.wikipedia.org/wiki/Wednesday_(TV_series)" }

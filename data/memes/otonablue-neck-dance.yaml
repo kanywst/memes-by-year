@@ -1,0 +1,23 @@
+name: { en: Otonablue neck dance, ja: 首振りダンス（オトナブルー） }
+year: 2023
+countries: [JP]
+platform: TikTok
+kind: dance
+labels: [music, nostalgia]
+summary:
+  en: The chorus move from Atarashii Gakko!'s retro-sounding "Otonablue". The head slides left and right while the shoulders stay still.
+  ja: 新しい学校のリーダーズ「オトナブルー」のサビの振り付け。肩を動かさず、首だけを左右にスライドさせる。
+origin:
+  en: The song dates from May 2020 and the group made the moves themselves. A live clip set it off in early 2023, and by 24 February related videos had over 400 million plays. Singers such as Kohmi Hirose and Morning Musume '23 joined in. It won TikTok Japan's first-half trend award that June.
+  ja: 曲は2020年5月のもので、振り付けはメンバーが自分たちで考えた。ライブ映像をきっかけに2023年の初めに火がつき、2月24日には関連動画の再生が4億回を超えた。広瀬香美やモーニング娘。'23 も踊っている。6月に TikTok 上半期トレンド大賞を受賞した。
+usage:
+  en: Face the camera with a serious look and slide your head sideways on the beat of the chorus without tilting it. Most people fail at first, and that gets filmed too. Tag it #首振りダンス.
+  ja: 真剣な顔で正面を向き、サビのリズムで首を傾けずに横へずらす。初めはうまく動かないが、それも動画になる。#首振りダンス を付けて投稿する。
+media:
+  - type: youtube
+    id: l446hUqQ7GY
+    channel: ATARASHII GAKKO! - 新しい学校のリーダーズ
+    alt: { en: Atarashii Gakko! "Otonablue" music video, ja: 新しい学校のリーダーズ「オトナブルー」のミュージックビデオ }
+sources:
+  - { title: "ORICON NEWS: TikTok上半期トレンド大賞は「オトナブルー」 (29 June 2023)", url: "https://www.oricon.co.jp/news/2284883/full/" }
+  - { title: "THE FIRST TIMES: #首振りダンスがTikTokで大バズり (24 February 2023)", url: "https://www.thefirsttimes.jp/news/0000250560/" }

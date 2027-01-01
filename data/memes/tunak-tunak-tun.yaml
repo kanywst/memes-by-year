@@ -1,0 +1,27 @@
+name: { en: Tunak Tunak Tun, ja: トゥナク・トゥナク・トゥン }
+original: ਤੁਣਕ ਤੁਣਕ ਤੁਨ
+year: 2000
+countries: [IN, US]
+platform: Personal websites and forums
+kind: dance
+labels: [music, games]
+summary:
+  en: Four copies of the Punjabi singer Daler Mehndi, each in a different coloured robe and turban, dance together in front of computer-made landscapes.
+  ja: 色違いの衣装とターバンをまとったパンジャーブの歌手ダレル・メヘンディが4人に増え、CGの風景の前で踊るミュージックビデオ。
+origin:
+  en: Critics said Mehndi was popular only because of the pretty dancers in his videos, so in 1998 he made one with nobody in it but himself. In 2000 the American comedian Dannel Gomiller put a parody on his own website, and it went around forums for years. World of Warcraft later gave the dance to its Draenei characters.
+  ja: 「人気なのは美人ダンサーのおかげ」と批評されたメヘンディは、1998年、自分しか出てこないビデオを作った。2000年にアメリカのコメディアン、ダネル・ゴミラーが自分のサイトにパロディを載せ、掲示板で何年も回覧される。後に『World of Warcraft』のドレナイ族の踊りにも採用された。
+usage:
+  en: People copy the arm moves in costume, in games or in a group of four, and use the song as pure, unexplained joy.
+  ja: 仮装、ゲーム、4人組などで腕の動きをまねる。理由のない陽気さを出したいときに曲を流す。
+note:
+  en: Sources date the first parody to 2000 or 2001. The song itself is from 1998.
+  ja: 最初のパロディは2000年とする資料と2001年とする資料がある。曲は1998年のもの。
+media:
+  - type: youtube
+    id: eZ2PtEx9-ls
+    channel: Daler Mehndi
+    alt: { en: "The Tunak Tunak Tun music video with four Daler Mehndis", ja: "ダレル・メヘンディが4人に増えて踊るミュージックビデオ" }
+sources:
+  - { title: "How Daler Mehndi's Tunak Tunak Tun Became A Global Viral Phenomenon - BuzzFeed", url: "https://www.buzzfeed.com/sahilrizwan/tunak-tunak-tun" }
+  - { title: "Tunak Tunak Tun - Wikipedia", url: "https://en.wikipedia.org/wiki/Tunak_Tunak_Tun" }

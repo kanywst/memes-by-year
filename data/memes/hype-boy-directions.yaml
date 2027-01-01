@@ -1,0 +1,25 @@
+name: { en: "\"NewJeans' Hype Boy\" (asking the way)", ja: NewJeansのハイプボーイです（道案内ミーム） }
+original: 뉴진스의 하입보이요
+year: 2022
+countries: [KR]
+platform: YouTube Shorts
+kind: format
+labels: [music, absurd, celebrities]
+summary:
+  en: Someone wearing earphones is asked the way, assumes the question is "what are you listening to?", answers "NewJeans' Hype Boy" and dances off.
+  ja: イヤホンをした人に道を尋ねると、「何を聴いていますか」と聞かれたと思い込み、「NewJeans の Hype Boy です」と答えて踊りながら去っていくコント。
+origin:
+  en: NewJeans released "Hype Boy" in summer 2022. That year street interviews asking passers-by for their current song were popular abroad, and Korean clips twisted the idea. It went further when Lil Boi gave the line as an answer on the TV show "Show Me the Money 11". Seoul's mayor Oh Se-hoon filmed his own version on 16 February 2023.
+  ja: NewJeans の「Hype Boy」は2022年夏の曲。同じ年、通行人に今聴いている曲を尋ねる街頭動画が海外で流行し、それをひねったのがこの韓国版だ。『SHOW ME THE MONEY 11』でラッパーの lIlBOI がこの答えを使って広まり、2023年2月16日にはソウル市長の呉世勲（オ・セフン）も自分の版を公開した。
+usage:
+  en: Film a friend asking "How do I get to Hongdae?" Take out one earphone, say "NewJeans' Hype Boy" and do the chorus dance as you walk away. As a comment, it is an answer to any question at all.
+  ja: 友達に「弘大へはどう行きますか」と聞いてもらい、イヤホンを片方外して「ニュージーンズのハイプボーイよ」と答え、サビを踊りながら立ち去る。コメント欄では、どんな質問にもこれで返す。
+sample: 뉴진스의 하입보이요
+media:
+  - type: youtube
+    id: 11cta61wi0g
+    channel: HYBE LABELS
+    alt: { en: NewJeans dancing "Hype Boy", ja: NewJeans「Hype Boy」のパフォーマンスビデオ }
+sources:
+  - { title: "Monthly JoongAng: why we are crazy about NewJeans (March 2023)", url: "https://www.m-joongang.com/news/articleView.html?idxno=337613" }
+  - { title: "Herald Business: Mayor Oh and the Hype Boy meme (17 February 2023)", url: "https://biz.heraldcorp.com/article/3063297" }

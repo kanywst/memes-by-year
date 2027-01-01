@@ -1,0 +1,25 @@
+name: { en: Drakeposting (Drake Yes / No), ja: ドレイクのNO／YES画像 }
+year: 2015
+month: 10
+countries: [INT]
+platform: 4chan
+kind: format
+labels: [music, reaction]
+summary:
+  en: Two stills of the rapper Drake in an orange jacket. In the top one he turns away from something, in the bottom one he points at something better with a smile.
+  ja: オレンジの上着を着たラッパー、ドレイクの画像が上下に2枚。上では嫌そうに手で遮り、下では満足げに指をさす。
+origin:
+  en: The stills come from the video for Hotline Bling, released on 19 October 2015, which was parodied at once. The refusing pose was used as a reaction picture on 4chan by 31 October 2015 and filled its boards in January 2016. The like and dislike pair then became a standard template.
+  ja: 2015年10月19日に公開された「Hotline Bling」のミュージックビデオが元。公開直後からパロディが相次いだ。嫌がるポーズは同年10月31日には 4chan で反応画像として使われ、2016年1月に各板にあふれた。その後、嫌いなものと好きなものを並べる定番の型になった。
+usage:
+  en: Put the thing you reject beside the top picture and the thing you prefer beside the bottom one, often the worse choice. Cats and other characters have taken Drake's place.
+  ja: 上に嫌なもの、下に好きなものを書く。あえて駄目なほうを選ぶのが笑いどころ。猫や別のキャラクターに置き換えた版も多い。
+media:
+  - type: youtube
+    id: uxpDa-c-4Mc
+    channel: DrakeVEVO
+    alt: { en: The official Hotline Bling video that both stills come from, ja: 2枚の画像の元になった「Hotline Bling」の公式ミュージックビデオ }
+sources:
+  - { title: "Tech Insider: Director X on Drake's Hotline Bling dance moves (2015)", url: "https://www.businessinsider.com/director-x-on-drakes-hotline-bling-dance-moves-2015-10" }
+  - { title: "Know Your Meme: Drakeposting", url: "https://knowyourmeme.com/memes/drakeposting" }
+  - { title: "Wikipedia: Hotline Bling", url: "https://en.wikipedia.org/wiki/Hotline_Bling" }

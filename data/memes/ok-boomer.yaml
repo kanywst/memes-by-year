@@ -1,0 +1,23 @@
+name: { en: OK Boomer, ja: OKブーマー }
+year: 2019
+countries: [US, INT]
+platform: TikTok
+kind: phrase
+labels: [slang, politics]
+summary:
+  en: A two-word brush-off from young people to older ones who lecture them. "Boomer" comes from the baby boom generation born after the Second World War.
+  ja: 説教してくる年長者を、若者が一言であしらう言葉。「はいはい、おじいちゃん」くらいの感じ。ブーマーは戦後生まれのベビーブーム世代のこと。
+origin:
+  en: The phrase was around on forums for years. A song posted in July 2019 and replies on TikTok to an older man's rant about the young made it popular, and US newspapers wrote about it at the end of October. In early November Chlöe Swarbrick, a 25-year-old member of New Zealand's parliament, used it on a heckler during a speech on climate change.
+  ja: 掲示板では何年も前からあった言い方。2019年7月に投稿された曲や、若者を批判する年配男性の動画への TikTok での返しで広まり、10月末にアメリカの大手メディアが記事にした。11月初めには、ニュージーランドの25歳の国会議員クロエ・スワーブリックが、気候変動の演説中にヤジを飛ばした議員へこの一言を返した。
+usage:
+  en: Said when arguing would be a waste of time. Teenagers say it is about an attitude, not a birth year, so it can be aimed at anyone out of touch.
+  ja: 言い返すだけ時間の無駄だと思ったときに使う。生まれた年ではなく考え方の問題なので、若くても頭の固い人に向けることがある。
+sample: |
+  OK boomer
+note:
+  en: Older people and some columnists called it ageist.
+  ja: 年齢差別だという批判も出た。
+sources:
+  - { title: "NBC News: Teens use OK boomer to fire back at older generations' criticisms (2019)", url: "https://www.nbcnews.com/tech/social-media/teens-use-ok-boomer-fire-back-older-generations-criticisms-n1073331" }
+  - { title: "Wikipedia: OK boomer", url: "https://en.wikipedia.org/wiki/OK_boomer" }

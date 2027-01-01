@@ -1,0 +1,23 @@
+name: { en: Left Shark, ja: レフト・シャーク（左のサメ） }
+year: 2015
+month: 2
+countries: [US]
+platform: Twitter
+kind: character
+labels: [music, sports, absurd]
+summary:
+  en: One of two dancers in shark suits behind Katy Perry at the Super Bowl. The one on the left seemed to forget the steps and flap about.
+  ja: スーパーボウルでケイティ・ペリーの後ろで踊ったサメの着ぐるみ2匹のうち、左の1匹。振り付けを忘れたように一人だけばたばた動いていた。
+origin:
+  en: It happened in the halftime show in Arizona on 1 February 2015, and posts about the shark spread the same night. Days later the dancer, Bryan Gaw, said it was him, and the choreographer said the silliness was planned. Perry's lawyers then went after an artist who sold 3D-printed Left Sharks, and the US trademark office turned down her claim to the design.
+  ja: 2015年2月1日、アリゾナ州でのハーフタイムショーでの出来事。その夜のうちに話題になった。数日後、ダンサーのブライアン・ゴーが自分だと名乗り、振付師は「おどけるのも演出だった」と話した。その後ペリー側の弁護士が3Dプリントのサメを売る作家に抗議したが、デザインの商標登録は認められなかった。
+usage:
+  en: A mascot for doing your own thing while everyone else follows the routine, or for getting it wrong with confidence.
+  ja: 周りに合わせず我が道を行く人、堂々と間違える人の象徴として使われる。
+media:
+  - type: commons
+    file: "File:Katy Perry - Super Bowl XLIX Halftime 02.jpg"
+    alt: { en: Katy Perry on stage between two dancers in blue shark suits, ja: 青いサメの着ぐるみ2匹に挟まれて歌うケイティ・ペリー }
+sources:
+  - { title: "Business Insider: We finally know the identity of the left dancing shark (2015)", url: "https://www.businessinsider.com/super-bowl-who-is-the-left-shark-2015-2" }
+  - { title: "Wikipedia: Left Shark", url: "https://en.wikipedia.org/wiki/Left_Shark" }

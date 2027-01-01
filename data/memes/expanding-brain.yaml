@@ -1,0 +1,24 @@
+name: { en: Expanding Brain (Galaxy Brain), ja: 脳がだんだん光る画像（ギャラクシー・ブレイン） }
+year: 2017
+month: 1
+countries: [US, INT]
+platform: Reddit
+kind: format
+labels: [internet-culture, absurd]
+summary:
+  en: A column of pictures of a brain that glows brighter at each step, set beside ideas that get sillier at each step.
+  ja: 段が進むごとに脳が明るく輝いていく画像を縦に並べ、その横に段ごとにばかばかしくなる案を書く。
+origin:
+  en: It began on the Reddit board r/dankmemes in January 2017. The first popular version ranked "who", "whom" and the invented words "whomst" and "whomst'd". Within weeks people used it for games, politics and everything else.
+  ja: 2017年1月、Reddit の r/dankmemes で始まった。最初に受けたのは「who」「whom」と進み、「whomst」「whomst'd」という存在しない単語が最高位に来るもの。数週間のうちに、ゲームや政治など何にでも使われるようになった。
+usage:
+  en: The last panel holds the worst idea, presented as the highest wisdom. "Galaxy brain" is now also a name for reasoning so clever that it comes out stupid.
+  ja: 最後の段にいちばんひどい案を置き、最高の知恵のように見せる。「galaxy brain」は、考えすぎて逆におかしくなった理屈を指す言葉としても残った。
+sample: |
+  who
+  whom
+  whom'st
+  whomst'd
+sources:
+  - { title: "Dictionary.com: expanding brain meme", url: "https://www.dictionary.com/culture/memes/expanding-brain-meme" }
+  - { title: "Know Your Meme: Galaxy Brain", url: "https://knowyourmeme.com/memes/galaxy-brain" }

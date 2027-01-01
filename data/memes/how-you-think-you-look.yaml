@@ -1,0 +1,30 @@
+name: { en: How You Think You Look / How You Really Look, ja: 自分が思う自分と現実の自分 }
+year: 1921
+month: 5
+countries: [US]
+platform: College humor magazine
+kind: format
+labels: [reaction, art-design, nostalgia]
+summary:
+  en: Two drawings of the same man side by side. In the first he is handsome, in the second he is goofy, and the captions say how he thinks he looks and how he really looks.
+  ja: 同じ男を描いた2枚の絵を並べた漫画。左はきりっとした美男子、右は間の抜けた顔で、「自分ではこう写っているつもり」「実際はこう」という説明が付く。
+origin:
+  en: The cartoon ran in the May 1921 issue of the Wisconsin Octopus, a student humor magazine at the University of Wisconsin. The national magazine Judge printed it in July 1921. In April 2018 Twitter users found the Judge version and noticed that it worked just like the expectation and reality memes of their own day.
+  ja: 1921年5月、ウィスコンシン大学の学生ユーモア誌『Wisconsin Octopus』に載った。同年7月には全国誌『Judge』にも載っている。2018年4月、Twitterのユーザーが『Judge』版を見つけ、いまの「理想と現実」ネタと同じ作りだと話題になった。
+usage:
+  en: The pattern is still in use. You put a flattering picture next to an honest one to laugh at your own self-image.
+  ja: 型はいまも現役。かっこいい画像と残念な画像を並べて、自分の思い込みを笑う。
+sample: |
+  How you think you look when a flashlight is taken.
+  How you really look.
+note:
+  en: The "flashlight" is the chemical flash used for photographs at the time. Press reports in 2018 called this the first meme, but no one has shown that later memes were copied from it. Sources give both July 2 and July 9 as the date of the Judge issue.
+  ja: 「flashlight」は懐中電灯ではなく、当時の写真撮影に使われた閃光のこと。2018年の報道では「最古のミーム」とも呼ばれたが、後のミームがこれを真似たという証拠はない。『Judge』の掲載号は7月2日とする資料と9日とする資料がある。
+media:
+  - type: commons
+    file: "File:How you think you look when a flashlight is taken.webp"
+    alt: { en: "Two-panel cartoon of a man in a dinner jacket, handsome on the left and goofy on the right", ja: "タキシードの男を描いた2コマ漫画。左は美男子、右は間の抜けた顔" }
+sources:
+  - { title: "University of Wisconsin-Madison News: UW-Madison throwback meme discovery made", url: "https://news.wisc.edu/uw-madison-throwback-meme-discovery-made/" }
+  - { title: "TIME: How You Really Look meme was in Judge magazine", url: "https://time.com/5241498/how-you-think-you-look-meme/" }
+  - { title: "Wikimedia Commons: scan from Judge, 1921", url: "https://commons.wikimedia.org/wiki/File:How_you_think_you_look_when_a_flashlight_is_taken.webp" }

@@ -1,0 +1,19 @@
+name: { en: AlDub, ja: アルダブ（AlDub） }
+year: 2015
+month: 7
+countries: [PH]
+platform: Twitter
+kind: event
+labels: [film-tv, relationships, celebrities]
+summary:
+  en: An accidental TV couple who could see each other only on a split screen and talked by lip-syncing and holding up signs. The whole country begged them to meet.
+  ja: テレビの分割画面越しにしか会えず、口パクと手書きの紙で会話する、偶然生まれたカップル。国中が二人の対面を待ち望んだ。
+origin:
+  en: On 16 July 2015, on the Philippine lunchtime show Eat Bulaga!, Maine Mendoza was playing the stern "Yaya Dub" when she saw Alden Richards on screen and blushed. The writers built a love story from it. When the two properly met on 24 October, fans sent about 41 million tweets with one hashtag in a day, a record at the time.
+  ja: 2015年7月16日、フィリピンの昼番組『Eat Bulaga!』で、無愛想な「ヤヤ・ダブ」役のメイン・メンドーサが、画面のアルデン・リチャーズを見て思わず照れた。番組はこれを恋物語に育てる。二人がきちんと対面した10月24日、一つのハッシュタグに1日で約4100万件のツイートが集まり、当時の世界記録になった。
+usage:
+  en: Fans tweeted each day's hashtag together and copied the couple's hand-written signs and small wave.
+  ja: ファンは毎日決まるハッシュタグを一斉に投稿し、手書きの紙や小さく手を振るしぐさをまねた。
+sources:
+  - { title: "AlDub - BBC", url: "https://www.bbc.com/news/world-asia-34645078" }
+  - { title: "AlDub - Wikipedia", url: "https://en.wikipedia.org/wiki/AlDub" }

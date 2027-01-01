@@ -1,0 +1,27 @@
+name: { en: Hampster Dance, ja: ハムスターダンス }
+year: 1999
+month: 1
+countries: [CA, INT]
+platform: GeoCities
+kind: dance
+labels: [animals, music, internet-culture]
+summary:
+  en: A web page filled with 392 animated GIFs of dancing rodents and a short, sped-up tune that never stops.
+  ja: 踊るハムスターなどのGIFアニメを392個敷き詰め、早回しの短い曲を延々と流すだけのウェブページ。
+origin:
+  en: Deidre LaCarte, an art student in Nanaimo, Canada, built it in 1998 in a contest with her sister and a friend over who could get the most visitors. It had about 800 hits by December 31. The next day the counter took off, and she says it passed a million by the end of January 1999. The tune is Roger Miller's song from Disney's Robin Hood, sped up.
+  ja: カナダのナナイモに住む美術学生ディードラ・ラカートが1998年に作った。妹と友人の3人で、誰が一番多く訪問者を集めるかを競うためだった。12月31日の時点では約800アクセスだったが、翌日から急に伸び、本人によれば1999年1月末には100万に達した。曲は、ディズニー映画『ロビン・フッド』でロジャー・ミラーが歌う曲を早回ししたもの。
+usage:
+  en: You sent the link to a friend, or opened it loudly on someone else's computer. Copies with other animals and people soon followed.
+  ja: 友達にリンクを送りつけたり、他人のパソコンで大音量で開いたりした。別の動物や有名人を並べた模倣ページもすぐに増えた。
+note:
+  en: The misspelling is deliberate. Wikipedia dates the page to August 1997; this entry follows the makers, who told CBC they started it in 1998. An official pop single came out in 2000.
+  ja: 「Hampster」という綴りはわざと。Wikipediaは1997年8月開設とするが、ここでは1998年に作ったというCBCの取材に従った。2000年には公式の曲も発売された。
+media:
+  - type: youtube
+    id: M1uDWMz1v3M
+    channel: Hampton the Hampster
+    alt: { en: "The Hampsterdance Song, the official single from 2000", ja: "2000年に出た公式曲「The Hampsterdance Song」" }
+sources:
+  - { title: "CBC Arts: The oral history of the Hampsterdance", url: "https://www.cbc.ca/arts/the-oral-history-of-the-hampsterdance-the-twisted-true-story-of-one-of-the-world-s-first-memes-1.4958325" }
+  - { title: "Wikipedia: Hampster Dance", url: "https://en.wikipedia.org/wiki/Hampster_Dance" }

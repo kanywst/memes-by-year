@@ -1,0 +1,22 @@
+name: { en: Disappointed cricket fan, ja: がっかりするクリケットファン }
+year: 2019
+month: 6
+countries: [PK, INT]
+platform: Twitter
+kind: image
+labels: [reaction, sports]
+summary:
+  en: A man in the stands with his hands on his hips, staring at the pitch with the silent disappointment of a parent.
+  ja: 観客席で腰に両手を当て、親のように無言でがっかりしている男性の画像。
+origin:
+  en: On 12 June 2019 Pakistan's Asif Ali dropped an easy catch against Australia at the Cricket World Cup. The camera cut to Muhammad Sarim Akhtar, a London auditor, and the tournament's own account tweeted him. In 2021 a museum of memes in Hong Kong put him on display.
+  ja: 2019年6月12日、クリケットW杯のオーストラリア戦で、パキスタンのアシフ・アリが捕球に失敗した。カメラが捉えたのがロンドンの監査人ムハンマド・サリム・アクタルで、国際クリケット評議会もその姿を投稿した。2021年には香港のミーム博物館に展示された。
+usage:
+  en: The reply when someone lets you down in a way you half expected. It needs no caption and no knowledge of cricket.
+  ja: うすうす予想していた失敗を見せられたときの返事に貼る。説明も、クリケットの知識もいらない。
+note:
+  en: Akhtar has said he enjoys the meme and that people thank him for making them smile.
+  ja: アクタル本人はミームを楽しんでいて、「笑顔にしてくれてありがとう」とよく言われると話している。
+sources:
+  - { title: "Pakistan's 'disappointed fan' says fame still growing as viral meme enters museum - Arab News", url: "https://www.arabnews.pk/pakistan/pakistans-disappointed-fan-says-fame-still-growing-as-viral-meme-enters-museum-1911481" }
+  - { title: "Disappointed Muhammad Sarim Akhtar - Know Your Meme", url: "https://knowyourmeme.com/memes/disappointed-muhammad-sarim-akhtar" }

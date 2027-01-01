@@ -1,0 +1,22 @@
+name: { en: Change My Mind, ja: Change My Mind（俺の考えを変えてみろ） }
+year: 2018
+month: 2
+countries: [US]
+platform: Twitter
+kind: format
+labels: [politics, internet-culture]
+summary:
+  en: A man sits at a table on a university campus behind a sign with an opinion and the words "change my mind". People replace the opinion.
+  ja: 大学の前で机に座る男と、主張の下に「change my mind（俺の考えを変えてみろ）」と書いた看板の写真。主張の部分を好きに書き換える。
+origin:
+  en: The man is US conservative commentator Steven Crowder, outside Texas Christian University in February 2018 for a video series in which he debates passers-by. His sign said male privilege is a myth. Within days people had edited the sign, and then swapped him for other characters.
+  ja: 男はアメリカの保守系コメンテーター、スティーヴン・クラウダー。2018年2月、通行人と討論する動画の企画でテキサス・クリスチャン大学の前に座った。元の看板は「男性特権は作り話だ」。数日で看板の文が書き換えられ、本人も別のキャラクターに置き換えられた。
+usage:
+  en: Used for a trivial opinion stated with great confidence, often about food. Most users have no interest in the original sign.
+  ja: 「パイナップルはピザに合う」のような、どうでもいい持論を堂々と掲げるときに使う。元の主張に賛成して使う人はほとんどいない。
+sample: |
+  Pineapple goes on pizza
+  CHANGE MY MIND
+sources:
+  - { title: "The Daily Dot: Steven Crowder's sign got parodied (2018)", url: "https://www.dailydot.com/unclick/steven-crowder-sign-meme/" }
+  - { title: "Wikipedia: Steven Crowder", url: "https://en.wikipedia.org/wiki/Steven_Crowder" }

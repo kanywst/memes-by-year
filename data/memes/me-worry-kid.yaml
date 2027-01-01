@@ -1,0 +1,38 @@
+name: { en: "\"Me Worry?\" Kid (Alfred E. Neuman)", ja: アルフレッド・E・ニューマン }
+year: 1894
+month: 9
+countries: [US]
+platform: Posters and postcards
+kind: character
+labels: [art-design, advertising, nostalgia]
+summary:
+  en: A grinning boy with big ears and a missing tooth. His face was copied on posters, dentist ads and postcards for sixty years before Mad magazine made him its mascot.
+  ja: 大きな耳に抜けた前歯、にやりと笑う少年の顔。雑誌『MAD』のマスコットになる前に、60年にわたってポスターや歯医者の広告、絵はがきで写され続けた。
+origin:
+  en: Researcher Peter Jensen Brown traced the face to ads for The New Boy, a stage farce that opened on Broadway in September 1894. Within days a newspaper used the same layout for a political cartoon. Pie ads, "painless" dentists and, from about 1910, "Me worry?" postcards followed, and in December 1956 Mad put the boy on its cover as Alfred E. Neuman.
+  ja: 研究者のピーター・ジェンセン・ブラウンによると、元は1894年9月にブロードウェイで開幕した喜劇『The New Boy』の広告である。開幕の数日後には、同じ構図の政治漫画が新聞に載った。その後パイの広告や「無痛」をうたう歯医者の広告に使われ、1910年ごろから「Me worry?」の絵はがきが出回る。1956年12月、『MAD』がアルフレッド・E・ニューマンとして表紙に載せた。
+usage:
+  en: Local businesses printed their own text under the face, and cartoonists drew politicians as the boy. The line means "why should I care?"
+  ja: 店が顔の下に自分の宣伝文句を刷ったり、漫画家が政治家をこの顔に描き替えたりした。決まり文句は「オレが心配？　するわけないだろ」というくらいの意味。
+sample: |
+  What, me worry?
+note:
+  en: The origin was argued over for decades. Mad's publisher believed the face came from a dentist's ad. The 1894 poster is the earliest match found so far.
+  ja: 起源は長く議論されてきた。『MAD』の発行人は歯医者の広告が元だと考えていた。1894年の広告は、いまのところ見つかっている中で最も古い例。
+media:
+  - type: commons
+    file: "File:The New Boy - Los Angeles Herald.jpg"
+    alt: { en: "1894 newspaper ad with a grinning boy and the line What's the good of anything? Nothing!", ja: "にやりと笑う少年を描いた1894年の新聞広告" }
+  - type: commons
+    file: "File:Antikamnia neuman.jpg"
+    alt: { en: "1908 calendar for a painkiller with the same red-haired boy", ja: "同じ赤毛の少年を使った1908年の鎮痛剤のカレンダー" }
+  - type: commons
+    file: "File:Me worry? No, I buy auto parts from James Evans Parts Co., 337 West Tyler St., Longview, Texas.jpg"
+    alt: { en: "Me Worry? postcard from an auto parts shop in Texas", ja: "テキサスの自動車部品店が配った「Me Worry?」の絵はがき" }
+  - type: youtube
+    id: KkAiFuB6shg
+    channel: CBC
+    alt: { en: "1977 CBC interview in which Mad publisher Bill Gaines talks about the history of the face", ja: "『MAD』の発行人ビル・ゲインズが顔の由来を語る1977年のCBCの映像" }
+sources:
+  - { title: "Peter Jensen Brown: The Real Alfred E.", url: "https://therealalfrede.blogspot.com/2013/03/the-real-alfred-e.html" }
+  - { title: "CBC Archives: The real history of Mad Magazine's Alfred E. Neuman", url: "https://www.youtube.com/watch?v=KkAiFuB6shg" }

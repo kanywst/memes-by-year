@@ -1,0 +1,26 @@
+name: { en: The Dress, ja: 青黒・白金ドレス（ザ・ドレス） }
+year: 2015
+month: 2
+countries: [GB, INT]
+platform: Tumblr
+kind: image
+labels: [science, internet-culture]
+summary:
+  en: A badly lit photo of a striped dress. Some people see blue and black, others see white and gold, and neither side can believe the other.
+  ja: 写りの悪いドレスの写真。青と黒に見える人と白と金に見える人に分かれ、お互いに相手が信じられない。
+origin:
+  en: A bride's mother photographed the dress at a shop near Chester, England, in February 2015, and the family could not agree on its colour. Caitlin McNeill, who played in the band at the wedding, posted it on Tumblr on 26 February, and BuzzFeed turned it into a poll that night. More than ten million tweets followed within a week. The real dress is blue and black.
+  ja: 2015年2月、イングランドのチェスター近郊の店で花嫁の母が撮った写真で、家族の間で色の意見が割れた。結婚式で演奏したケイトリン・マクニールが2月26日に Tumblr に載せ、BuzzFeed が取り上げると、1週間で1000万件以上のツイートが飛び交った。実物は青と黒。
+usage:
+  en: People showed it to whoever was nearby and asked what colour it was. It now stands for any argument where both sides see different facts, and vision scientists still study it.
+  ja: 隣の人に見せて「何色に見える？」と聞く。今では、同じものを見ても話がかみ合わないことのたとえにも使われる。色の見え方の研究材料にもなった。
+media:
+  - type: commons
+    file: "File:Dressgate sample.PNG"
+    alt: { en: Stripes in colours taken from the photo beside darker and lighter readings of them, ja: 写真の縞の色と、その見え方の違いを並べた色見本 }
+  - type: commons
+    file: "File:What color is the dress? (16650679546).jpg"
+    alt: { en: A handwritten sign that asks Governor Walker what colour the dress is, ja: 「ウォーカー知事、ドレスは何色？」と手書きされた紙 }
+sources:
+  - { title: "Slate: What color is this dress? (Pascal Wallisch, 2015)", url: "https://slate.com/technology/2015/02/what-color-is-this-dress-a-scientist-explains-visual-ambiguity-and-color-constancy.html" }
+  - { title: "Wikipedia: The dress", url: "https://en.wikipedia.org/wiki/The_dress" }

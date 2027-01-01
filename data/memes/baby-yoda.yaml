@@ -1,0 +1,24 @@
+name: { en: Baby Yoda, ja: ベビーヨーダ }
+year: 2019
+month: 11
+countries: [US, INT]
+platform: Twitter
+kind: character
+labels: [film-tv, wholesome, reaction]
+summary:
+  en: A tiny green alien with huge ears from the Star Wars series The Mandalorian. His real name, Grogu, was not known for a year, so everyone called him Baby Yoda.
+  ja: 『スター・ウォーズ』のドラマ『マンダロリアン』に出てくる、耳の大きな緑色の赤ん坊。本名がグローグーだと明かされる前に、みんなが「ベビーヨーダ」と呼んだ。
+origin:
+  en: He was the surprise at the end of the first episode, released on 12 November 2019. About two million tweets used the name by 5 December. The GIF site Giphy took his clips down in late November, then put them back and apologised.
+  ja: 2019年11月12日配信の第1話の最後に、予告なしで登場した。12月5日までに約200万件のツイートがこの名前を使った。11月下旬には GIF サイトの Giphy が動画を一時削除し、その後元に戻して謝罪した。
+usage:
+  en: The picture of him sipping soup is used to watch an argument from the side. Others used his face for being small, hungry or in need of care.
+  ja: スープをすする場面は、もめごとを横から眺めるときに貼る。ほかの表情も、甘えたいとき、お腹がすいたとき、疲れたときに使われた。
+media:
+  - type: commons
+    file: "File:Grogu watching the Earth from Crew Dragon (ISS064-E-6954).jpg"
+    alt: { en: A Baby Yoda plush toy at a window of the Crew Dragon spacecraft in 2020, with Earth outside, ja: 2020年、宇宙船クルードラゴンの窓辺に置かれたベビーヨーダのぬいぐるみ。外に地球が見える }
+sources:
+  - { title: "Gizmodo: Baby Yoda GIFs Are Back Online and Giphy Has Apologized (2019)", url: "https://gizmodo.com/baby-yoda-gifs-are-back-online-and-giphy-has-apologized-1840028385" }
+  - { title: "ESPN: Athletes join in on the Baby Yoda meme frenzy (2019)", url: "https://www.espn.com/nba/story/_/id/28233739/athletes-join-baby-yoda-meme-frenzy" }
+  - { title: "Wikipedia: Grogu", url: "https://en.wikipedia.org/wiki/Grogu" }

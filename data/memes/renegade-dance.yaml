@@ -1,0 +1,28 @@
+name: { en: Renegade, ja: レネゲードダンス（Renegade） }
+year: 2019
+countries: [US, INT]
+platform: TikTok
+kind: dance
+labels: [music, internet-culture]
+summary:
+  en: A fast 15-second dance to K Camp's "Lottery", packed with arm moves. In the winter of 2019-20 it was the dance every TikTok user tried.
+  ja: K Camp の「Lottery」に合わせ、腕の動きを詰め込んだ15秒の速いダンス。2019年から20年にかけての冬、TikTok で誰もが挑戦した。
+origin:
+  en: Jalaiah Harmon, a 14-year-old dancer from the Atlanta area, made it in September 2019 and posted it on the app Dubsmash. It reached TikTok without her name, and Charli D'Amelio's version made it famous. After the New York Times identified Harmon in February 2020, K Camp credited her and she danced at the NBA All-Star Game.
+  ja: 2019年9月、アトランタ近郊に住む14歳のジャライア・ハーモンが考え、アプリ Dubsmash に投稿した。作者の名前がないまま TikTok に渡り、チャーリー・ダミリオの動画で有名になる。2020年2月にニューヨーク・タイムズが作者を伝えると、K Camp も彼女の名を挙げ、NBA オールスターで本人が踊った。
+usage:
+  en: Stand facing the phone and hit every beat with arm swirls, punches, body twists and a big breath out. Getting through it without a mistake was the point, often next to a friend or a parent.
+  ja: スマホの前に立ち、腕を回す、パンチする、体をひねる、大きく息を吐く動きを拍ごとに決めていく。間違えずに踊りきるのが目標で、友達や親と並んで撮る人も多かった。
+note:
+  en: It became the main example in the debate about Black creators losing credit for dances on TikTok.
+  ja: 黒人クリエイターの踊りが名前を出されずに広まる問題の、代表的な例として語られる。
+media:
+  - type: youtube
+    id: dVfzYoriPgc
+    channel: KCampVEVO
+    alt: { en: "The song people danced to: K Camp, \"Lottery (Renegade)\"", ja: ダンスに使われた曲、K Camp「Lottery (Renegade)」の MV }
+sources:
+  - { title: "Complex: Jalaiah Harmon performs the Renegade on Ellen (20 February 2020)", url: "https://www.complex.com/music/2020/02/jalaiah-harmon-renegade-dance-ellen-degeneres" }
+  - { title: "PAPER: the girl who made the Renegade dance (15 February 2020)", url: "https://www.papermag.com/renegade-dance-tiktok-2645160824.html" }
+  - { title: "Highsnobiety: the moves of the Renegade (March 2020)", url: "https://www.highsnobiety.com/p/tik-tok-renegade-no-melody-rap/" }
+  - { title: "Wikipedia: Lottery (Renegade)", url: "https://en.wikipedia.org/wiki/Renegade_(dance)" }

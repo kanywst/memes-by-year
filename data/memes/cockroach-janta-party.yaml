@@ -1,0 +1,24 @@
+name: { en: Cockroach Janta Party, ja: ゴキブリ人民党（コックローチ・ジャンタ・パーティー） }
+original: कॉकरोच जनता पार्टी
+year: 2026
+month: 5
+countries: [IN]
+platform: X and Instagram
+kind: event
+labels: [politics, ai-generated]
+summary:
+  en: A joke political party for people who are unemployed, lazy and always online. Within days it had more Instagram followers than India's ruling party.
+  ja: 「無職で、怠け者で、いつもネットにいる人」のための冗談政党。数日でインドの与党よりInstagramのフォロワーが多くなった。
+origin:
+  en: On 15 May 2026 India's chief justice was reported as comparing jobless young people to cockroaches. He later said he had been misquoted. The next day Abhijeet Dipke asked on X what would happen if all the cockroaches came together, and he built a party website with AI tools. The name plays on the ruling Bharatiya Janata Party. It later joined real protests over leaked exams.
+  ja: 2026年5月15日、インドの最高裁長官が職のない若者をゴキブリにたとえたと報じられた。本人は後に、発言が正しく伝わっていないと説明した。翌日、アビジート・ディプケがXで「ゴキブリが全員集まったらどうなる」と問いかけ、AIで党のサイトを作る。名前は与党インド人民党のもじり。後に試験問題の流出に抗議する本物の運動にもなった。
+usage:
+  en: Followers call themselves cockroaches and post AI pictures of insects at rallies, to say that people treated as pests are hard to get rid of.
+  ja: 支持者は自分をゴキブリと名乗り、集会を開く虫のAI画像を投稿する。害虫扱いされた者はしぶとい、という意味を込めている。
+media:
+  - type: commons
+    file: "File:Cockroach Janta Party logo.svg"
+    alt: { en: "The party's logo, a cockroach inside a ring in India's national colours", ja: "インド国旗の色の輪の中にゴキブリを描いた党のロゴ" }
+sources:
+  - { title: "Cockroach Janata Party: top Indian judge's comment sparks satire, protest - Al Jazeera", url: "https://www.aljazeera.com/features/2026/5/20/cockroach-janata-party-top-indian-judges-comment-sparks-satire-protest" }
+  - { title: "Cockroach Janta Party - Wikipedia", url: "https://en.wikipedia.org/wiki/Cockroach_Janta_Party" }

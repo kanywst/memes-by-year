@@ -1,0 +1,24 @@
+name: { en: Dalgona candy challenge, ja: ダルゴナの型抜きチャレンジ（イカゲーム） }
+original: 달고나 챌린지
+year: 2021
+month: 9
+countries: [KR, INT]
+platform: TikTok
+kind: challenge
+labels: [food, film-tv, games]
+summary:
+  en: Take a thin, brittle disc of burnt-sugar candy stamped with a shape, and cut the shape out without cracking it. In the series Squid Game, losers are shot.
+  ja: 薄くて割れやすいカルメ焼き風の菓子から、刻まれた形を割らずに切り抜く遊び。ドラマ『イカゲーム』では、失敗すると撃たれる。
+origin:
+  en: Dalgona is sugar melted with baking soda, sold to Korean children on the street since the 1960s. Squid Game made it the second deadly game when it came out in September 2021. Viewers abroad began making the candy at home and filming their attempts.
+  ja: ダルゴナは砂糖を溶かして重曹を加えた菓子で、韓国では1960年代から路上で子どもに売られてきた。2021年9月配信の『イカゲーム』が、命がけの第2ゲームに採用する。世界中の視聴者が家で作り、挑戦する様子を撮り始めた。
+usage:
+  en: Film yourself scratching at the candy with a needle, usually with the show's music, and finish with either triumph or a pretend execution.
+  ja: ドラマの音楽を流し、針で菓子を削る様子を撮る。最後は成功を喜ぶか、撃たれたふりをする。
+media:
+  - type: commons
+    file: "File:Squid Game dalgona cookies.jpg"
+    alt: { en: "Dalgona candies stamped with the shapes from Squid Game", ja: "『イカゲーム』の形が刻まれたダルゴナ" }
+sources:
+  - { title: "What is the Squid Game cookie craze? - TODAY", url: "https://www.today.com/food/what-squid-game-cookie-craze-viral-food-challenge-explained-t232578" }
+  - { title: "Dalgona - Wikipedia", url: "https://en.wikipedia.org/wiki/Dalgona" }

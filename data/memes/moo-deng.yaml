@@ -1,0 +1,27 @@
+name: { en: Moo Deng, ja: ムーデン }
+original: หมูเด้ง
+year: 2024
+month: 9
+countries: [TH, INT]
+platform: TikTok
+kind: character
+labels: [animals, wholesome, reaction]
+summary:
+  en: A wet, shiny baby pygmy hippo who screams, bites and runs. People found her moods very easy to relate to.
+  ja: ぬれて光るコビトカバの赤ちゃん。叫び、かみつき、走り回る。その機嫌の悪さに世界中が共感した。
+origin:
+  en: She was born on 10 July 2024 at Khao Kheow Open Zoo in Thailand, and the public voted for her name, which means "bouncy pork". Her keeper's videos made her a star in September. Weekend crowds doubled, and the American show Saturday Night Live did a sketch about her.
+  ja: 2024年7月10日、タイのカオキアオ動物園で生まれた。名前は投票で決まり、「弾む豚肉」という意味。飼育員の動画で9月に人気が爆発し、週末の来園者は2倍になった。米国の『サタデー・ナイト・ライブ』もコントにした。
+usage:
+  en: Her open-mouthed screaming face is posted for rage, panic or refusing to get up. Artists and brands drew her constantly.
+  ja: 口を大きく開けて叫ぶ顔を、怒りや焦り、起きたくない気持ちの代わりに貼る。イラストや広告にもさかんに描かれた。
+note:
+  en: Some visitors threw things at her to make her move, and the zoo had to warn them and limit viewing time.
+  ja: 動かそうと物を投げる客が現れ、動物園は警告を出して観覧時間を制限した。
+media:
+  - type: commons
+    file: "File:Moo deng หมูเด้ง (2024-09-11) - img 02.jpg"
+    alt: { en: "Moo Deng, a baby pygmy hippo, in September 2024", ja: "2024年9月のコビトカバの赤ちゃんムーデン" }
+sources:
+  - { title: "Moo Deng, Thailand's viral baby pygmy hippo - TIME", url: "https://time.com/7021047/moo-deng-baby-pygmy-hippo-thailand-viral-cute-safety-concerns/" }
+  - { title: "Moo Deng - Wikipedia", url: "https://en.wikipedia.org/wiki/Moo_Deng" }

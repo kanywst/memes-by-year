@@ -1,0 +1,22 @@
+name: { en: Distracted Boyfriend, ja: よそ見する彼氏 }
+year: 2017
+month: 8
+countries: [ES, INT]
+platform: Twitter
+kind: format
+labels: [relationships, internet-culture]
+summary:
+  en: A stock photo of a man who turns to look at a passing woman while his girlfriend stares at him in disgust. Each person gets a label.
+  ja: 男が通りすがりの女性に見とれ、隣の彼女があきれた顔でにらむ素材写真。3人それぞれに文字を付けて使う。
+origin:
+  en: Antonio Guillem took the photo in Girona, Spain, in 2015 and sold it as stock. A Turkish Facebook group about progressive rock used it as a joke in January 2017, with Phil Collins led astray by pop. It exploded on Twitter from 19 August 2017 once people labelled all three figures.
+  ja: 2015年、写真家アントニオ・ギエムがスペインのジローナで撮り、素材写真として売っていた。2017年1月、トルコのプログレ好きの Facebook グループが、ポップスに目移りするフィル・コリンズの冗談に使った。同年8月19日からは3人に名前を付ける形が Twitter で一気に広まった。
+usage:
+  en: The man is you, the girlfriend is what you should be doing, and the other woman is what tempts you.
+  ja: 男が自分、彼女が本来やるべきこと、通りすがりの女性が誘惑してくるもの。
+note:
+  en: In 2018 Sweden's advertising watchdog called a job advert based on the picture sexist.
+  ja: 2018年、この写真を使ったスウェーデンの求人広告が、同国の広告審査機関に性差別的だと判断された。
+sources:
+  - { title: "HuffPost: The Story Behind The Stock Photo That Launched A Thousand Jokes (2017)", url: "https://www.huffpost.com/entry/distracted-boyfriend-disloyal-man-wandering-eyes-meme_n_59a05626e4b05710aa5bf381" }
+  - { title: "Wikipedia: Distracted boyfriend", url: "https://en.wikipedia.org/wiki/Distracted_boyfriend" }

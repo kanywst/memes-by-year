@@ -1,0 +1,25 @@
+name: { en: Om Telolet Om, ja: オム・テロレット・オム }
+year: 2016
+month: 12
+countries: [ID]
+platform: Twitter
+kind: phrase
+labels: [music, wholesome]
+summary:
+  en: '"Mister, honk your horn, mister!" Indonesian children shout it at passing buses, whose horns play little tunes.'
+  ja: 「おじさん、ラッパ鳴らして、おじさん！」。インドネシアの子どもが、メロディーの鳴るクラクションを付けたバスに向かって叫ぶ言葉。
+origin:
+  en: "\"Om\" means uncle and \"telolet\" is the sound of the horn, which a Javanese bus company had fitted to its coaches. Children stood by the road with signs and filmed the drivers' answers. On 20 and 21 December 2016 Indonesians flooded the accounts of famous DJs with the phrase, and producers such as Marshmello joined in."
+  ja: 「om」はおじさん、「telolet」はクラクションの音。ジャワのバス会社が音の鳴るホーンを付けたのが始まりで、子どもたちは道端で紙を掲げ、運転手の返事を撮っていた。2016年12月20日から21日にかけて、インドネシアの人々が世界の有名DJのアカウントにこの言葉を大量に書き込み、Marshmelloらも乗った。
+usage:
+  en: Shouted or held up on paper at buses. Online it was spammed under the posts of foreign stars who had no idea what it meant.
+  ja: バスに向かって叫ぶか、紙に書いて掲げる。ネットでは、意味を知らない外国の有名人の投稿に書き込んで困らせた。
+sample: Om telolet om!
+media:
+  - type: commons
+    file: "File:Efisiensi SatelQu 2022.jpg"
+    alt: { en: "A coach of Efisiensi, the Javanese bus company known for the musical horn", ja: "音の鳴るホーンで知られるジャワのバス会社エフィシエンシの車両" }
+sources:
+  - { title: "Om Telolet Om - BBC", url: "https://www.bbc.com/news/world-asia-38391207" }
+  - { title: "Kisah Bus Efisiensi, si Pengguna Telolet Pertama - Liputan6", url: "https://www.liputan6.com/regional/read/2685107/kisah-bus-efisiensi-si-pengguna-telolet-pertama-bertahan-di-jawa" }
+  - { title: "Om Telolet Om - Wikipedia", url: "https://en.wikipedia.org/wiki/Om_Telolet_Om" }

@@ -1,0 +1,24 @@
+name: { en: Baby Shark, ja: ベイビーシャーク（サメのかぞく） }
+original: 상어 가족
+year: 2017
+countries: [KR, ID]
+platform: YouTube
+kind: dance
+labels: [music, nostalgia]
+summary:
+  en: A children's song about a shark family with hand movements for each member. Adults learned it too, whether they wanted to or not.
+  ja: サメの家族を手の動きで表す子ども向けの歌と踊り。大人まで覚えてしまい、頭から離れないと言われた。
+origin:
+  en: It began as a campfire song. The Korean children's brand Pinkfong posted its version in November 2015 and the "Baby Shark Dance" video in June 2016. The dance took off in Indonesia in 2017 and then around the world. It became YouTube's most viewed video in November 2020, and in January 2022 the first to reach 10 billion views.
+  ja: もとはキャンプで歌われていた歌。韓国の子ども向けブランド「ピンキッツ（Pinkfong）」が2015年11月に自社版を、2016年6月に「Baby Shark Dance」を公開した。2017年にインドネシアで踊る動画が流行し、世界に広がる。2020年11月にYouTubeの再生回数で首位に立ち、2022年1月に史上初の100億回に達した。
+usage:
+  en: Filmed as a group dance, or quoted as "doo doo doo doo doo doo" to plant the tune in someone's head.
+  ja: 集団で踊って投稿する。「ドゥドゥッドゥドゥドゥドゥ」と書いて、相手の頭の中で曲を鳴らすいたずらにも使う。
+media:
+  - type: youtube
+    id: XqZsoesa55w
+    channel: Baby Shark - Pinkfong Kids’ Songs & Stories
+    alt: { en: "The original Baby Shark Dance video", ja: "「Baby Shark Dance」の元動画" }
+sources:
+  - { title: "Baby Shark becomes first YouTube video to reach 10 billion views - Guinness World Records", url: "https://www.guinnessworldrecords.com/news/2022/1/baby-shark-becomes-first-youtube-video-to-reach-10-billion-views-689527" }
+  - { title: "Baby Shark - Wikipedia", url: "https://en.wikipedia.org/wiki/Baby_Shark" }

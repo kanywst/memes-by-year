@@ -1,0 +1,25 @@
+name: { en: Gangnam Style, ja: 江南スタイル（カンナムスタイル） }
+original: 강남스타일
+year: 2012
+month: 7
+countries: [KR, US]
+platform: YouTube
+kind: dance
+labels: [music, celebrities]
+summary:
+  en: PSY pretends to ride an invisible horse through a deliberately unglamorous Seoul. Everyone from NASA staff to Ai Weiwei made a version.
+  ja: PSYが見えない馬にまたがって踊る「乗馬ダンス」のミュージックビデオ。NASAの職員から艾未未まで、世界中の人がまねた。
+origin:
+  en: The video went up on 15 July 2012. The song laughs at people who act as if they belonged to Gangnam, Seoul's rich district, when they don't. American celebrities shared it from late July. In December 2012 it became the first YouTube video to pass one billion views.
+  ja: 2012年7月15日に公開された。ソウルの高級街、江南の住人を気取る人たちを笑う歌である。7月末からアメリカの有名人が紹介し始め、同年12月にYouTubeで初めて10億回再生を超えた。
+usage:
+  en: Groups such as schools, armies and offices filmed themselves doing the horse dance and swapped their own place into the title, as in "NASA Johnson Style".
+  ja: 学校、軍隊、職場などの集団が乗馬ダンスを撮り、「NASA Johnson Style」のように曲名を自分たちの場所に置き換えて投稿した。
+media:
+  - type: youtube
+    id: 9bZkp7q19f0
+    channel: officialpsy
+    alt: { en: "The official Gangnam Style video", ja: "「江南スタイル」の公式ミュージックビデオ" }
+sources:
+  - { title: "PSY's Gangnam Style becomes first video to be viewed 1 billion times on YouTube - Guinness World Records", url: "https://www.guinnessworldrecords.com/news/2012/12/psys-gangnam-style-becomes-first-video-to-be-viewed-1-billion-times-on-youtube-46462" }
+  - { title: "Gangnam Style - Wikipedia", url: "https://en.wikipedia.org/wiki/Gangnam_Style" }

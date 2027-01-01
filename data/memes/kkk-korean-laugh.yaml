@@ -1,0 +1,23 @@
+name: { en: "ㅋㅋㅋ (Korean kkk laugh)", ja: "ㅋㅋㅋ（クククという韓国語の笑い）" }
+original: ㅋㅋㅋ
+year: 2001
+countries: [KR]
+platform: Korean PC chat
+kind: phrase
+labels: [slang, internet-culture]
+summary:
+  en: The Korean way to type laughter. ㅋ is just the letter for a K sound, so a row of them reads "k-k-k", a snicker.
+  ja: 韓国語で笑いを表す書き方。ㅋは「ク」の子音だけの文字で、並べると「ククク」という含み笑いになる。日本の「www」にあたる。
+origin:
+  en: It shortens laughing words such as 크크 by dropping the vowels, a habit from the days of PC chat. Research on online Korean was already recording it in 2001. By a 2007 survey it was the favourite laugh of teenagers.
+  ja: 「크크（クク）」のような笑い声から母音を落とした形で、パソコン通信やチャットの時代に生まれた。2001年にはすでに研究で記録されている。2007年の調査では、10代がもっともよく使う笑いの表記だった。
+usage:
+  en: The number matters. A single ㅋ can look cold or sarcastic, two are polite filler, and a long row means it was really funny.
+  ja: 数で意味が変わる。一つだけだと冷たい、あるいは皮肉に見える。二つは社交辞令、長く並べるほど本当に面白いという意味になる。
+sample: ㅋㅋㅋㅋㅋㅋㅋ
+note:
+  en: Nobody knows exactly when it started. The year is the earliest study that recorded it, and use probably goes back to the late 1990s.
+  ja: 正確な始まりは不明。年は記録した研究の時期に合わせた。実際の使用は1990年代末にさかのぼるとみられる。
+sources:
+  - { title: "ㅋㅋㅋ - 한국일보", url: "https://www.hankookilbo.com/News/Read/201507211545312014?t=20201224082358" }
+  - { title: "ㅋㅋ - 위키백과", url: "https://ko.wikipedia.org/wiki/ㅋㅋ" }

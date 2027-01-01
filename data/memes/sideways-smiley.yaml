@@ -1,0 +1,29 @@
+name: { en: "The :-) Emoticon", ja: "顔文字 :-)" }
+year: 1982
+month: 9
+countries: [US, INT]
+platform: Carnegie Mellon bulletin boards
+kind: text-art
+labels: [tech, internet-culture, reaction]
+summary:
+  en: A smiling face made of a colon, a hyphen and a bracket, read sideways. It marks a message as a joke.
+  ja: コロン、ハイフン、かっこを並べ、横倒しにして読む笑顔。「いまのは冗談」と示す印として使う。
+origin:
+  en: Scott Fahlman proposed it on a Carnegie Mellon University bulletin board on September 19, 1982, after people there kept missing each other's jokes. Within months it had reached other universities and labs, and people were posting lists of dozens of variations. The original post was lost until 2002, when it was recovered from old backup tapes.
+  ja: 1982年9月19日、カーネギーメロン大学の電子掲示板で、スコット・ファールマンが提案した。冗談が通じずにもめることが続いていたためである。数か月で他の大学や研究所に広まり、数十種類の変種を集めた一覧も出回った。元の投稿は長く失われていたが、2002年に古いバックアップテープから見つかった。
+usage:
+  en: Put it after a sentence that could be taken the wrong way. The sad version, :-(, was proposed in the same post.
+  ja: 誤解されそうな文の後ろに付ける。悲しい顔の「:-(」も同じ投稿で提案された。
+sample: |
+  :-)
+  :-(
+note:
+  en: In his post Fahlman meant :-( for messages that were not jokes. It soon came to mean unhappiness.
+  ja: ファールマンは「:-(」を「冗談ではない」の印として提案した。すぐに不満や悲しみの意味に変わった。
+media:
+  - type: commons
+    file: "File:Scott Fahlman May 2004.jpg"
+    alt: { en: "Scott Fahlman, who proposed :-), at Carnegie Mellon in 2004", ja: "「:-)」を提案したスコット・ファールマン。2004年、カーネギーメロン大学で" }
+sources:
+  - { title: "Scott E. Fahlman: Smiley Lore", url: "https://www.cs.cmu.edu/~sef/sefSmiley.htm" }
+  - { title: "Carnegie Mellon: the original thread of September 1982", url: "http://www.cs.cmu.edu/~sef/Orig-Smiley.htm" }

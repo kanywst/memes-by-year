@@ -1,0 +1,23 @@
+name: { en: Dancing Baby, ja: ダンシング・ベイビー }
+year: 1996
+countries: [US, INT]
+platform: Email
+kind: video
+labels: [tech, film-tv, absurd]
+summary:
+  en: A 3D computer animation of a baby in a diaper dancing the cha-cha. It was one of the first videos that people passed around by email.
+  ja: おむつ姿の赤ん坊がチャチャを踊る3DCGの動画。メールで人から人へ回された動画としては、ごく初期のもの。
+origin:
+  en: Michael Girard, Robert Lurye and John Chadwick made it in 1996 with Character Studio, animation software sold by Autodesk. Ron Lussier, an artist at LucasArts, adjusted it and emailed it to a friend, and it spread through attachments, forums and GIF copies. In January 1998 the baby appeared as a hallucination in the TV series Ally McBeal.
+  ja: 1996年、マイケル・ジラード、ロバート・ルーリー、ジョン・チャドウィックが、オートデスクの3DCGソフト「Character Studio」で作った。ルーカスアーツのアーティスト、ロン・ルシエが手を加えて友人にメールで送り、添付ファイルや掲示板、GIFで広まった。1998年1月には、ドラマ『アリー my Love』に主人公の幻覚として登場した。
+usage:
+  en: People forwarded it just because it was odd. Later versions put the baby in costumes or set it to other songs, most often "Hooked on a Feeling".
+  ja: 妙だから、というだけで転送された。衣装を着せたり別の曲に合わせたりした変種も多い。定番の曲は「ウガ・チャカ」のかけ声で知られる「Hooked on a Feeling」。
+media:
+  - type: youtube
+    id: SIBmOnwmeXY
+    channel: Dancing Baby
+    alt: { en: "The dancing baby, in a version restored by its creators in 2022", ja: "制作者が2022年に修復して公開したダンシング・ベイビー" }
+sources:
+  - { title: "Mental Floss: Ally McBeal's Dancing Baby history", url: "https://www.mentalfloss.com/entertainment/tv/ally-mcbeal-dancing-baby-cha-history" }
+  - { title: "The creators' channel: The Original Dancing Baby", url: "https://www.youtube.com/watch?v=SIBmOnwmeXY" }

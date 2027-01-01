@@ -1,0 +1,27 @@
+name: { en: Crying Jordan, ja: 泣き顔のジョーダン }
+year: 2015
+countries: [US]
+platform: Twitter
+kind: image
+labels: [sports, celebrities, reaction]
+summary:
+  en: The tearful face of basketball star Michael Jordan, cut out and pasted onto anyone who has just lost.
+  ja: バスケットボールのスター、マイケル・ジョーダンの泣き顔を切り抜き、負けた人の顔に貼りつける。
+origin:
+  en: Stephan Savoia of the Associated Press took the photo when Jordan entered the Basketball Hall of Fame on 11 September 2009. It was posted as Sad Michael Jordan on a meme site in April 2012, and the cut-out head appeared around 2014. Use climbed in 2015 and peaked in the sports season of early 2016.
+  ja: 2009年9月11日、バスケットボール殿堂入りの式典で AP 通信のステファン・サボイアが撮った写真。2012年4月に「悲しむジョーダン」としてミームサイトに載り、2014年ごろに顔だけの切り抜きが現れた。2015年に急に増え、2016年前半のスポーツシーズンに頂点を迎えた。
+usage:
+  en: Fans put it on losing players, teams and politicians within seconds of a defeat. Half the fun was guessing where it would turn up.
+  ja: 試合に負けた選手やチーム、落選した政治家の顔に、決着がついた瞬間に貼られた。次は誰に貼られるのかを待つのも楽しみだった。
+note:
+  en: Sources place the breakthrough anywhere from 2014 to early 2016. Jordan himself joked about it at Kobe Bryant's memorial in February 2020.
+  ja: 広まった時期は資料によって2014年から2016年初めまで幅がある。2020年2月のコービー・ブライアント追悼式では、ジョーダン本人がこのミームを冗談の種にした。
+media:
+  - type: youtube
+    id: XLzBMGXfK4c
+    channel: OfficialHoophall
+    alt: { en: Jordan's 2009 Hall of Fame speech, where the photo was taken, ja: 写真が撮られた2009年の殿堂入りスピーチ }
+sources:
+  - { title: "ESPN: 10 years of Crying Jordan (2022)", url: "https://www.espn.com/nba/story/_/id/33699072/10-years-crying-jordan" }
+  - { title: "Deadspin: How Crying Jordan Became A Thing (2016)", url: "https://deadspin.com/how-crying-jordan-became-a-thing-1757298714" }
+  - { title: "Wikipedia: Crying Jordan", url: "https://en.wikipedia.org/wiki/Crying_Jordan" }

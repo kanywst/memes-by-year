@@ -1,0 +1,20 @@
+name: { en: Bongo Cat, ja: ボンゴキャット }
+year: 2018
+month: 5
+countries: [INT]
+platform: Twitter
+kind: video
+labels: [animals, music, wholesome]
+summary:
+  en: A simple drawing of a white cat that slaps a pair of bongos, set to any song you like.
+  ja: 簡単な線で描かれた白い猫が、ボンゴをぺちぺちたたくアニメ。どんな曲にも合わせられる。
+origin:
+  en: The artist StrayRogue posted a two-frame loop of a cat hitting a table in early May 2018. On 7 May the user DitzyFlama replied with an edit that added bongos and music from Super Mario World. In September 2018 a longer version took off, and fans made versions with many instruments and a website to play it yourself.
+  ja: 2018年5月初め、絵描きの StrayRogue が猫が机をたたく2コマのアニメを投稿した。5月7日、DitzyFlama がボンゴと『スーパーマリオワールド』の曲を足して返信した。9月に長い版が当たり、いろいろな楽器の版や、自分で演奏できるサイトまで作られた。
+usage:
+  en: Shared as a small cheerful cover of a song. Streamers also put the cat on screen so that it taps along with their keyboard.
+  ja: 好きな曲のかわいいカバーとして投稿する。配信者が画面の隅に置き、キーボード入力に合わせてたたかせることも多い。
+sources:
+  - { title: "The Daily Dot: Bongo Cat reflects the internet's age-old love of kitties (2018)", url: "https://www.dailydot.com/unclick/bongo-cat-meme-2018/" }
+  - { title: "The A.V. Club: The hot new thing is a cat just playing the drums (2018)", url: "https://www.avclub.com/the-hot-new-thing-is-a-cat-just-playing-the-drums-whic-1829301206" }
+  - { title: "Wikipedia: Bongo Cat", url: "https://en.wikipedia.org/wiki/Bongo_Cat" }

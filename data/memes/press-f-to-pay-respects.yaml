@@ -1,0 +1,22 @@
+name: { en: Press F to Pay Respects, ja: Press F to Pay Respects（敬意を払うにはFを押せ） }
+year: 2014
+month: 11
+countries: [US, INT]
+platform: Twitch
+kind: phrase
+labels: [games, slang, reaction]
+summary:
+  en: A single letter F, typed in a chat to show sympathy for a loss, real or silly.
+  ja: チャットに「F」と一文字だけ打つ。誰かの死や失敗を悼むしるしで、本気でも冗談でも使う。
+origin:
+  en: Call of Duty Advanced Warfare came out on 4 November 2014. At a soldier's funeral the PC version told the player to press F to pay respects, and people mocked how trivial the button was for such a moment. Over the next years viewers on Twitch and elsewhere began to type only the letter.
+  ja: 2014年11月4日発売のゲーム『コール オブ デューティ アドバンスド・ウォーフェア』に、戦友の葬儀の場面がある。PC 版ではここで「F を押して敬意を払う」という操作指示が出て、場違いだと笑われた。その後 Twitch などのチャットで、F の一文字だけを打つ習慣になった。
+usage:
+  en: Chats fill with F when a streamer dies in a game or a file is lost. It is also used in earnest, as in the tribute stream after the 2018 shooting at a games event in Jacksonville.
+  ja: 配信者がゲームでやられたり、データが消えたりすると、チャットが F で埋まる。2018年にジャクソンビルのゲーム大会で起きた銃撃事件の追悼配信では、本気の弔意として打たれた。
+sample: |
+  F
+sources:
+  - { title: "Kotaku: Five Years of F to Pay Respects (2019)", url: "https://kotaku.com/five-years-of-f-to-pay-respects-1839604767" }
+  - { title: "Wikipedia: Press F to pay respects", url: "https://en.wikipedia.org/wiki/Press_F_to_pay_respects" }
+  - { title: "Know Your Meme: Press F to Pay Respects", url: "https://knowyourmeme.com/memes/press-f-to-pay-respects" }

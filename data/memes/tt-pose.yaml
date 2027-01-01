@@ -1,0 +1,30 @@
+name: { en: TT pose, ja: TTポーズ }
+year: 2016
+month: 11
+countries: [JP, KR]
+platform: Twitter and Instagram
+kind: pose
+labels: [music, celebrities]
+summary:
+  en: A pose that turns both hands into the letters TT, like the tears in the crying face (T_T). It comes from the chorus of TWICE's song "TT".
+  ja: 両手で「TT」の形を作り、顔文字（T_T）の涙に見立てるポーズ。TWICE の「TT」のサビの振り付けから来ている。
+origin:
+  en: TWICE released "TT" in South Korea on 24 October 2016. Within weeks AKB48 members and other Japanese celebrities were posting the pose, and by February 2017 it was standard among schoolgirls in photo booths. TWICE made their Japanese debut that June with the pose already famous.
+  ja: TWICE が韓国で「TT」を出したのは2016年10月24日。数週間後には AKB48 グループのメンバーなど日本の芸能人がまねをして SNS に載せた。2017年2月には女子中高生のプリクラの定番になっており、TWICE が6月に日本デビューした時には、ポーズの方が先に知られていた。
+usage:
+  en: Make a pistol shape with each hand, thumbs towards each other, and turn the index fingers down in front of your face so they look like falling tears. It was used in photo booths, in group photos and while dancing the chorus.
+  ja: 両手をピストルの形にして人さし指を下に向け、顔の前に持ってくる。流れる涙に見えれば正解。プリクラや集合写真で使い、文化祭ではサビごと踊った。
+media:
+  - type: youtube
+    id: ePpPVE-GGJw
+    channel: JYP Entertainment
+    alt: { en: TWICE "TT" music video, ja: TWICE「TT」のミュージックビデオ }
+  - type: youtube
+    id: 9uypQGzzhns
+    channel: TWICE
+    alt: { en: TWICE practising the "TT" choreography, ja: TWICE が「TT」を踊る練習動画 }
+sources:
+  - { title: "ORICON NEWS: TTポーズを生んだ韓国グループ (9 February 2017)", url: "https://www.oricon.co.jp/news/2085555/full/" }
+  - { title: "BuzzFeed Japan: TTポーズが話題の「TWICE」日本デビューへ (23 February 2017)", url: "https://www.buzzfeed.com/jp/hikaruyoza/twice-irude" }
+  - { title: "emmary: TTポーズのやり方 (5 March 2017)", url: "https://emmary.jp/entertainment/20170305-2/" }
+  - { title: "Wikipedia: TT (song)", url: "https://en.wikipedia.org/wiki/TT_(song)" }

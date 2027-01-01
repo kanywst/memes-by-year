@@ -1,0 +1,23 @@
+name: { en: Budots, ja: ブドッツ }
+year: 2009
+month: 2
+countries: [PH]
+platform: YouTube
+kind: dance
+labels: [music]
+summary:
+  en: A squatting, arm-waving street dance from Davao with its own fast, squeaky electronic music.
+  ja: フィリピンのダバオで生まれた、腰を落として腕をくねらせるストリートダンス。甲高い音の速い電子音楽とセットになっている。
+origin:
+  en: Sherwin Tuna, known as DJ Love, made the tracks in his internet cafe in Davao and began uploading dance videos in February 2009. The word is local slang for a slacker. Politicians used it in campaigns, with Rodrigo Duterte filmed dancing it. In 2024 a budots remix of "Emergency" became a TikTok trend abroad.
+  ja: ダバオのDJ Loveことシャーウィン・トゥナが曲を作り、2009年2月からダンス動画を上げ始めた。名前は「怠け者」を指す地元の俗語。選挙運動にも使われ、ロドリゴ・ドゥテルテが踊る映像も出回った。2024年には「Emergency」のブドッツ版が海外のTikTokで流行した。
+usage:
+  en: Danced at parties and in the street with a serious face, or dropped into a video as the moment everything turns silly.
+  ja: 宴会や路上で真顔で踊る。動画では、急にふざけた空気に変わる場面で曲を流す。
+media:
+  - type: commons
+    file: "File:BUDOTS RUGBY BOYS.gif"
+    alt: { en: "DJ Love's demonstration of the arm movements in budots", ja: "DJ Loveによるブドッツの腕の動きの実演" }
+sources:
+  - { title: "The Origins of Budots, the Philippines' Catchiest Viral Dance Craze - VICE", url: "https://www.vice.com/en/article/the-origins-of-budots-the-philippines-catchiest-viral-dance-craze/" }
+  - { title: "Budots - Wikipedia", url: "https://en.wikipedia.org/wiki/Budots" }

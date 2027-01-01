@@ -1,0 +1,32 @@
+name: { en: Kilroy Was Here, ja: キルロイ参上 }
+year: 1945
+countries: [US, GB, AU]
+platform: Graffiti
+kind: image
+labels: [art-design, nostalgia, absurd]
+summary:
+  en: A bald man with a long nose peeks over a wall, next to the words "Kilroy was here". Soldiers drew it on walls, ships and vehicles all over the world during the Second World War.
+  ja: 塀の向こうから長い鼻を垂らしてのぞく男の絵に、「Kilroy was here（キルロイはここに来た）」と書き添える落書き。第二次世界大戦中、兵士が世界中の壁や船や車両に描いた。
+origin:
+  en: The words are American. In December 1946 the New York Times credited James J. Kilroy, an inspector at the Quincy shipyard in Massachusetts who marked his work with the phrase, though others claimed it too. The face is British. It is Mr Chad, who complained about shortages with lines like "Wot, no bread?", and the two were joined at some point during the war.
+  ja: 文句はアメリカ生まれ。1946年12月のニューヨーク・タイムズは、マサチューセッツ州クインシーの造船所で点検済みの印にこの言葉を書いていた検査係、ジェームズ・J・キルロイが元だと伝えた。ただし名乗り出た人はほかにもいる。顔のほうはイギリスの「ミスター・チャド」で、「Wot, no bread?（え、パンないの？）」と物不足をぼやく落書きだった。戦争中に両者が合わさった。
+usage:
+  en: You leave it where nobody expects it, to say that someone got here first. Australians wrote "Foo was here" in the same way.
+  ja: 思いもよらない場所に描き残して、「先に来たぞ」と知らせる。オーストラリアでは「Foo was here」という同じ型の落書きが知られている。
+sample: |
+  KILROY WAS HERE
+  WOT, NO BREAD?
+note:
+  en: Nobody knows who started it. The earliest known printed mention of Kilroy is from June 1945, but the graffiti is older. Mr Chad is usually credited to the British cartoonist George Chatterton, around 1938, without firm proof.
+  ja: 誰が始めたのかは分かっていない。印刷物で確認できる最も古い例は1945年6月だが、落書き自体はもっと前からあった。ミスター・チャドは1938年ごろに英国の漫画家ジョージ・チャタートンが考えたとされるが、確かな証拠はない。
+media:
+  - type: commons
+    file: "File:Kilroy Was Here - Washington DC WWII Memorial - Jason Coyne.jpg"
+    alt: { en: "Kilroy engraved on the World War II Memorial in Washington, D.C.", ja: "ワシントンの第二次世界大戦記念碑に彫られたキルロイ" }
+  - type: commons
+    file: "File:Chad London.png"
+    alt: { en: "Street art of Mr Chad looking over a wall in London", ja: "ロンドンの塀からのぞくミスター・チャドのストリートアート" }
+sources:
+  - { title: "World Wide Words: Kilroy was here", url: "http://www.worldwidewords.org/qa/qa-kil1.htm" }
+  - { title: "U.S. National Park Service: Kilroy Was Here!", url: "https://www.nps.gov/rori/learn/historyculture/kilroy-was-here.htm" }
+  - { title: "Wikipedia: Kilroy was here", url: "https://en.wikipedia.org/wiki/Kilroy_was_here" }

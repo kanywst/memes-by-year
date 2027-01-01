@@ -1,0 +1,29 @@
+name: { en: Loss (Is This Loss?), ja: Loss（4コマの棒線） }
+year: 2008
+month: 6
+countries: [US]
+platform: 4chan
+kind: format
+labels: [games, art-design, absurd]
+summary:
+  en: A four-panel comic reduced to a pattern of lines. People hide the pattern in other pictures so that someone has to ask "Is this loss?"
+  ja: ある4コマ漫画の人物の配置を、線だけにした模様。別の画像にこっそり隠し、気づいた人に「これ、loss では？」と言わせる。
+origin:
+  en: Tim Buckley published the strip on 2 June 2008 in his gaming comic Ctrl+Alt+Del. It shows, without words, a man who runs to hospital and finds his partner after a miscarriage. Readers found the sudden change of tone absurd and 4chan and Tumblr made parodies, which grew more abstract each year and came back strongly in 2017.
+  ja: 2008年6月2日、ティム・バックリーがゲーム漫画『Ctrl+Alt+Del』に載せた台詞のない回。男が病院に駆け込み、流産した恋人を見つける。いつもはギャグ漫画なのに急に重くなったことが笑いの的になり、4chan や Tumblr でパロディが作られた。年々抽象的になり、2017年に再び流行した。
+usage:
+  en: Any four boxes with one, two, two and then an upright and a flat line can be loss. The joke is being the one who sees it.
+  ja: 四つのマスに「縦1本」「縦2本」「縦2本」「縦と横」が並んでいれば成立する。気づいてしまうこと自体が笑いどころ。
+sample: |
+  |   ||
+  ||  |_
+note:
+  en: Some find the joke cruel because the subject is miscarriage. Buckley has said that he drew on his own life.
+  ja: 流産を扱った漫画なので、笑うのは残酷だという意見もある。作者は自身の経験をもとに描いたと話している。
+media:
+  - type: commons
+    file: "File:Minimalist loss.svg"
+    alt: { en: The four panels reduced to a few black lines, ja: 4コマを数本の黒い線だけで表した図 }
+sources:
+  - { title: "Gizmodo: One of the Net's Longest-Running Webcomics Has Done Something Weird to Its Most Memed Strip (2018)", url: "https://gizmodo.com/one-of-the-nets-longest-running-webcomics-has-done-some-1826508119" }
+  - { title: "Wikipedia: Loss (comic)", url: "https://en.wikipedia.org/wiki/Loss_(comic)" }

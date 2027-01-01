@@ -1,0 +1,22 @@
+name: { en: But That's None of My Business, ja: カエルのカーミットがお茶をすする画像 }
+year: 2014
+month: 6
+countries: [US]
+platform: Instagram
+kind: format
+labels: [film-tv, reaction]
+summary:
+  en: Kermit the Frog calmly drinks tea under a caption that points out something embarrassing about someone, ending with "but that's none of my business".
+  ja: マペットのカーミットが涼しい顔でお茶を飲む画像。誰かの痛いところを突く一文のあとに「まあ、私には関係ないけど」と付ける。
+origin:
+  en: The photo comes from a 2014 Lipton tea advert with Kermit. Around 20 June 2014 captioned versions spread on Instagram, Twitter and Facebook, and the Tumblr blog Kermit the Snitch collected them. Much of the humour came from Black American users. In June 2016 LeBron James came home from the NBA finals in a hat with the picture on it.
+  ja: 元はカーミットが出た2014年のリプトンの広告。2014年6月20日ごろから文字を付けた画像が Instagram や Twitter、Facebook に広まり、Tumblr の「Kermit the Snitch（告げ口カーミット）」がまとめた。流行を作ったのは主にアメリカの黒人ユーザーだった。2016年6月には、NBA で優勝したレブロン・ジェームズがこの絵の帽子をかぶって地元に帰った。
+usage:
+  en: Posted after a sly remark, to pretend you are only an onlooker. The frog and a cup alone are enough to mean it.
+  ja: 嫌味を言ったあと、自分はただ見ているだけだという顔をするために貼る。最後はカエルとコップの絵だけで通じるようになった。
+sample: |
+  But that's none of my business.
+sources:
+  - { title: "Bustle: Kermit the Frog #ButThatsNoneofMyBusinessTho Memes (2014)", url: "http://www.bustle.com/articles/29201-kermit-the-frog-butthatsnoneofmybusinesstho-memes-are-annoyingly-taking-over-the-internet" }
+  - { title: "Know Your Meme: But That's None of My Business", url: "https://knowyourmeme.com/memes/but-thats-none-of-my-business" }
+  - { title: "Wikipedia: Kermit the Frog", url: "https://en.wikipedia.org/wiki/Kermit_the_Frog" }

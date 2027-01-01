@@ -1,0 +1,22 @@
+name: { en: Mocking SpongeBob, ja: 煽りスポンジ・ボブ }
+year: 2017
+month: 5
+countries: [US, INT]
+platform: Twitter
+kind: format
+labels: [film-tv, reaction]
+summary:
+  en: SpongeBob bent over like a chicken, next to someone's words repeated in MiXeD cApItAlS. It is a written way to repeat a sentence in a silly voice.
+  ja: ニワトリのように体を曲げたスポンジ・ボブの画像に、相手の言葉を「LiKe ThIs」と大文字小文字まぜこぜで添える。相手の口まねをしてからかうのを文字でやったもの。
+origin:
+  en: The frame is from the episode Little Yellow Book, first shown in November 2012, in which SpongeBob acts like a chicken whenever he sees plaid. It was posted on Twitter on 4 May 2017, and the next day another user added the mixed capitals. Within days news sites covered it.
+  ja: 2012年11月に初放送された回「Little Yellow Book」で、チェック柄を見るとニワトリになってしまうスポンジ・ボブの一コマ。2017年5月4日に Twitter に載り、翌日に別のユーザーが大文字小文字の混ぜ書きを加えた。数日でニュースサイトが取り上げた。
+usage:
+  en: Quote what the other person said, then quote it again in mixed capitals. The spelling alone now carries the tone, with no picture needed.
+  ja: 相手の発言を引用し、もう一度混ぜ書きで繰り返す。今では画像がなくても、混ぜ書きだけで馬鹿にしていると伝わる。
+sample: |
+  you can't just repeat what I say
+  yOu cAn'T jUsT rEpEaT wHaT i SaY
+sources:
+  - { title: "The Daily Dot: Mocking Spongebob is the most insulting meme of 2017", url: "https://www.dailydot.com/unclick/mocking-spongebob-meme/" }
+  - { title: "Know Your Meme: Mocking SpongeBob", url: "https://knowyourmeme.com/memes/mocking-spongebob" }

@@ -1,0 +1,29 @@
+name: { en: Any Song challenge, ja: アムノレチャレンジ（ZICO「Any song」） }
+original: 아무노래 챌린지
+year: 2020
+month: 1
+countries: [KR, INT]
+platform: TikTok
+kind: challenge
+labels: [music, celebrities]
+summary:
+  en: A loose, easy dance to the chorus of Zico's "Any Song", filmed side by side with a friend. It taught the K-pop business to launch songs with a short-video challenge.
+  ja: ZICO の「Any song（アムノレ）」のサビを、誰かと並んでゆるく踊るチャレンジ。新曲をショート動画のチャレンジで売る K-POP のやり方は、ここから定着した。
+origin:
+  en: Just before the song came out on 13 January 2020, Zico posted a clip with Hwasa of MAMAMOO, then one with Chungha. Lee Hyori, Crush and Mino followed. TikTok ran it in eight countries, and the hashtag had 700 million views within a month.
+  ja: 2020年1月13日の発売直前、ZICO が MAMAMOO のファサと踊る動画を出し、続いてチョンハとも撮った。イ・ヒョリ、Crush、MINO らも参加した。TikTok は8か国で同時に展開し、ハッシュタグの再生は1か月で7億回に達した。
+usage:
+  en: Stand next to one other person, play the chorus and do the simple steps without trying too hard. Singers now film one of these with other idols backstage whenever they release a song.
+  ja: 2人で並び、サビに合わせて簡単な振り付けを力まずに踊る。今では新曲が出るたびに、歌手が音楽番組の楽屋裏などで別のアイドルと1本撮るのが習慣になっている。
+note:
+  en: In 2024 Zico apologised, half joking, for the extra work that challenges have created for idols.
+  ja: ZICO は2024年、チャレンジがアイドルの仕事を増やしてしまったと謝っている。
+media:
+  - type: youtube
+    id: UuV2BmJ1p_I
+    channel: 1theK (원더케이)
+    alt: { en: ZICO "Any Song" music video, ja: ZICO「Any song」のミュージックビデオ }
+sources:
+  - { title: "Korea JoongAng Daily: K-pop in the first half of 2020", url: "https://www.koreajoongangdaily.com/entertainment/covid19-may-have-taken-a-toll-but-kpop-still-reigns-supreme/11063650" }
+  - { title: "JoySauce: 'Any Song' Gate", url: "https://joysauce.com/any-song-gate-how-one-song-disrupted-the-fabric-of-k-pop-forever/" }
+  - { title: "Xports News: Any Song challenge in eight countries (17 January 2020)", url: "https://www.xportsnews.com/article/1224494" }
