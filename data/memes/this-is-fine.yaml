@@ -19,7 +19,7 @@ sample: |
 media:
   - type: commons
     file: "File:2025-07-01 This-is-fine by-David-Revoy.jpg"
-    alt: { en: A homage drawn by David Revoy in 2025, in which a witch in a hat sips from a cup while the room burns, ja: 2025年にダヴィッド・ルヴォワが描いたオマージュ。燃える部屋で帽子の魔女がカップを傾けている }
+    alt: { en: "A homage drawn by David Revoy in 2025, in which a witch in a hat sips from a cup while the room burns", ja: "2025年にダヴィッド・ルヴォワが描いたオマージュ。燃える部屋で帽子の魔女がカップを傾けている" }
 sources:
   - { title: "Slate: How the GOP Ruined a Great Meme (2016)", url: "https://slate.com/technology/2016/07/how-the-gop-ruined-this-is-fine-dog.html" }
   - { title: "Wikipedia: Gunshow (webcomic)", url: "https://en.wikipedia.org/wiki/Gunshow_(webcomic)" }

@@ -1,0 +1,36 @@
+name:
+  en: Chicken Jockey!
+  ja: チキンジョッキー！
+year: 2025
+month: 4
+countries:
+  - INT
+platform: TikTok
+kind: phrase
+labels:
+  - film-tv
+  - games
+  - absurd
+summary:
+  en: "Jack Black shouts the name of a Minecraft monster in the film, and the audience goes wild: screaming, standing up, throwing popcorn."
+  ja: 映画版マインクラフトでジャック・ブラックが敵の名前を叫ぶ。その瞬間、客席が総立ちで絶叫し、ポップコーンが飛び交う。
+origin:
+  en: A chicken jockey is a baby zombie riding a chicken, a rare sight in the game. A Minecraft Movie opened in the US on 4 April 2025, and videos of the chaos spread at once. Some cinemas stopped screenings or called the police, and one audience brought a live chicken. Warner Bros. then held official "Block Party" screenings where noise was welcome.
+  ja: チキンジョッキーは、ニワトリに乗った子どもゾンビ。ゲームでもめったに出ない。『マインクラフト/ザ・ムービー』は2025年4月4日に米国で公開され、客席の騒ぎを撮った動画がすぐに広まった。上映を止めたり警察を呼んだりする映画館も出て、本物のニワトリを持ち込む客までいた。その後ワーナーは、騒いでよい公式上映会を開いた。
+usage:
+  en: Shout it when something small sits on something else, or at the exact moment in the film.
+  ja: 何かの上に小さいものが乗っているのを見たら叫ぶ。映画館ではその瞬間に合わせて叫ぶ。
+sample: |
+  CHICKEN JOCKEY!
+media:
+  - type: youtube
+    id: EY4h38NaXwU
+    channel: Warner Bros. Entertainment
+    alt:
+      en: Official Warner Bros. clip for the chicken jockey scene
+      ja: ワーナー公式による、チキンジョッキーの場面の映像
+sources:
+  - title: A Minecraft Movie and the chicken jockey chaos in cinemas (ABC News Australia)
+    url: https://www.abc.net.au/news/2025-04-17/a-minecraft-movie-chicken-jockey-cinema-/105177846
+  - title: A Minecraft Movie (Wikipedia)
+    url: https://en.wikipedia.org/wiki/A_Minecraft_Movie

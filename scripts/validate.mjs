@@ -15,7 +15,8 @@ const all = [];
 const commons = [];
 
 const text = (v) => typeof v === 'string' && v.trim().length > 0;
-const both = (v) => v && text(v.en) && text(v.ja);
+// Exactly en and ja: an unquoted comma inside { } would split the text into extra keys.
+const both = (v) => v && text(v.en) && text(v.ja) && Object.keys(v).length === 2;
 const url = (v) => { try { return /^https?:$/.test(new URL(v).protocol); } catch { return false; } };
 
 for (const f of readdirSync(dir).filter((f) => f.endsWith('.yaml')).sort()) {
@@ -24,6 +25,12 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith('.yaml')).sort()) {
   const bad = (m) => errors.push(`${id}: ${m}`);
   let m;
   try { m = parse(readFileSync(new URL(f, dir), 'utf8')); } catch (e) { bad(`YAML: ${e.message}`); continue; }
+  // An unquoted " #" starts a YAML comment and silently cuts the text off.
+  let inBlock = false;
+  for (const line of readFileSync(new URL(f, dir), 'utf8').split('\n')) {
+    if (/^\S/.test(line)) inBlock = /[|>][-+\d]*$/.test(line);
+    if (!inBlock && /^\s+(en|ja): [^"'|>].*\s#/.test(line)) bad(`quote this text, it is cut off at "#": ${line.trim().slice(0, 50)}`);
+  }
   all.push([id, m]);
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id)) bad('file name must be kebab-case ascii');
   if (!both(m.name)) bad('name.en and name.ja are required');
@@ -83,7 +90,8 @@ if (!only.length) {
   const ids = new Set(all.map(([id]) => id));
   const load = (p) => { const u = new URL(`../data/${p}`, import.meta.url); return existsSync(u) ? parse(readFileSync(u, 'utf8')) ?? {} : {}; };
   const scores = load('scores.yaml');
-  for (const id of ids) if (!scores[id]) errors.push(`scores.yaml: no scores for ${id}`);
+  const unscored = [...ids].filter((id) => !scores[id]);
+  if (unscored.length) errors.push(`scores.yaml: ${unscored.length} without scores: ${unscored.slice(0, 40).join(' ')}`);
   for (const [id, s] of Object.entries(scores)) {
     if (!ids.has(id)) errors.push(`scores.yaml: no meme called ${id}`);
     if (!both(s.because)) errors.push(`scores.yaml: ${id}.because needs en and ja`);

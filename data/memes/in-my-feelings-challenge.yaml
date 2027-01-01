@@ -12,8 +12,8 @@ origin:
   en: The comedian Shiggy improvised it in the street with friends and put it on Instagram when Drake's album came out at the end of June 2018. Odell Beckham Jr. and Will Smith joined, and the hashtag passed 678,000 Instagram posts. The US transport safety board and the Philippine government warned against the car version, and Shiggy appeared in Drake's video in August.
   ja: 2018年6月末、ドレイクのアルバムが出た直後に、コメディアンのシギーが路上で即興で踊り Instagram に載せた。オデル・ベッカム・ジュニアやウィル・スミスも参加し、ハッシュタグの投稿は67万8000件を超えた。車の版には米国の運輸安全当局やフィリピン政府が警告を出した。8月のドレイクの MV にはシギー本人が出ている。
 usage:
-  en: Start when Drake asks Kiki if she loves him. Make a heart with your hands, then let the legs and arms follow the beat. Tag it #InMyFeelingsChallenge or #DoTheShiggy.
-  ja: ドレイクが「キキ」と呼びかける所から始める。まず手でハートを作り、あとは脚と腕をビートに乗せる。#InMyFeelingsChallenge や #DoTheShiggy を付けて投稿した。
+  en: "Start when Drake asks Kiki if she loves him. Make a heart with your hands, then let the legs and arms follow the beat. Tag it #InMyFeelingsChallenge or #DoTheShiggy."
+  ja: "ドレイクが「キキ」と呼びかける所から始める。まず手でハートを作り、あとは脚と腕をビートに乗せる。#InMyFeelingsChallenge や #DoTheShiggy を付けて投稿した。"
 note:
   en: Dancing beside a moving car led to fines and official safety warnings in several countries.
   ja: 走る車の横で踊る行為は、複数の国で罰金や公式な注意喚起の対象になった。
@@ -21,7 +21,7 @@ media:
   - type: youtube
     id: DRS_PpOrUZ4
     channel: DrakeVEVO
-    alt: { en: Drake's "In My Feelings" video, which features Shiggy and clips of people doing the dance, ja: シギー本人と一般の人の踊る映像が入った、ドレイク「In My Feelings」の MV }
+    alt: { en: "Drake's \"In My Feelings\" video, which features Shiggy and clips of people doing the dance", ja: "シギー本人と一般の人の踊る映像が入った、ドレイク「In My Feelings」の MV" }
 sources:
   - { title: "ABC News: Shiggy on how the challenge changed his life (21 December 2018)", url: "https://abcnews.com/Entertainment/shiggy-feelings-challenge-changed-life/story?id=59782945" }
   - { title: "Highsnobiety: Drake's In My Feelings dance challenge (July 2018)", url: "https://www.highsnobiety.com/p/drake-in-my-feelings-dance-challenge/" }

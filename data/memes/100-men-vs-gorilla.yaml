@@ -1,0 +1,26 @@
+name:
+  en: 100 Men vs. One Gorilla
+  ja: 男100人対ゴリラ1頭
+year: 2025
+month: 4
+countries:
+  - INT
+platform: X
+kind: phrase
+labels:
+  - animals
+  - absurd
+summary:
+  en: Could 100 unarmed men beat one gorilla? For a week the whole internet argued about it as if it were a policy question.
+  ja: 素手の男100人は、ゴリラ1頭に勝てるのか。1週間ほど、ネット中が政策論争のような真剣さで議論した。
+origin:
+  en: The question was asked on Reddit in 2020 and on TikTok in 2022. It broke out after a post on X on 24 April 2025 that said 100 men could do it if everybody was dedicated. MrBeast and Elon Musk joined in, and news outlets asked primate experts.
+  ja: 2020年にRedditで、2022年にTikTokで出ていた問いだが、2025年4月24日の「全員が本気なら勝てる」というXの投稿で火がついた。MrBeastやイーロン・マスクも加わり、報道各社は霊長類の専門家に見解を聞いた。
+usage:
+  en: Draw up battle formations, or swap in new sides. It is a safe thing to argue about with anyone.
+  ja: 陣形を考える。別の組み合わせに置き換える。誰とでも平和に言い争える話題だ。
+sources:
+  - title: "100 men fight 1 gorilla: the viral question, explained (NBC News)"
+    url: https://www.nbcnews.com/pop-culture/pop-culture-news/100-men-fight-gorrilla-viral-question-rcna203764
+  - title: 100 men versus a gorilla (Wikipedia)
+    url: https://en.wikipedia.org/wiki/100_men_versus_a_gorilla

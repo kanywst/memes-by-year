@@ -22,7 +22,7 @@ media:
   - type: youtube
     id: 733l4TJ9WP4
     channel: Krowi
-    alt: { en: A calm 2012 Polish beaver video, the earliest known example, ja: 最も古い例とされる2012年のポーランドのビーバー動画。まだ叫んでいない }
+    alt: { en: "A calm 2012 Polish beaver video, the earliest known example", ja: "最も古い例とされる2012年のポーランドのビーバー動画。まだ叫んでいない" }
   - type: commons
     file: "File:Polandball and Bóbval.png"
     alt: { en: A Polandball drawing of the beaver meme, ja: このビーバーのミームをポーランドボールで描いた絵 }

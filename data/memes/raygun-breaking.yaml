@@ -1,0 +1,38 @@
+name:
+  en: Raygun's Olympic Breaking
+  ja: レイガンのオリンピック・ブレイキン
+year: 2024
+month: 8
+countries:
+  - INT
+platform: X
+kind: dance
+labels:
+  - sports
+  - absurd
+summary:
+  en: The Australian breaker Raygun hopped like a kangaroo and writhed on the floor at the Paris Olympics. She got no votes from the judges and became one of the most talked-about people of the Games.
+  ja: パリ五輪のブレイキンで、オーストラリア代表レイガンがカンガルーのように跳ね、床をのたうった。審査員の票はゼロ。それでも、大会で指折りの話題の人になった。
+origin:
+  en: Rachael Gunn, a university lecturer, competed on 9 August 2024 and lost all three battles. Clips spread within hours, and Adele talked about it on stage. The head judge defended her and said originality is part of breaking.
+  ja: 大学講師でもあるレイチェル・ガンは2024年8月9日に出場し、3戦すべてに敗れた。映像は数時間で広がり、アデルもコンサートで話題にした。審判長は、独創性もブレイキンの一部だと擁護した。
+usage:
+  en: Do the kangaroo hop, or post the clip with "me at the wedding after two drinks". It stands for total confidence without matching results.
+  ja: カンガルー跳びを真似する。「結婚式で2杯飲んだあとの私」と添えて映像を貼る。自信だけは満点、という場面に合う。
+note:
+  en: Gunn said the hate she received was devastating and that she needed mental health support. False stories about how she qualified also circulated.
+  ja: ガンは、受けた憎悪に打ちのめされ、心の健康の支援を受けたと語っている。
+media:
+  - type: youtube
+    id: BJcmDWXPFRE
+    channel: Wide World of Sports
+    alt:
+      en: Raygun's performance in Paris, from the Australian Olympic broadcaster
+      ja: パリでのレイガンの演技。豪州の五輪放送局による映像
+sources:
+  - title: "'Nothing shocking': Top breakdancing judge praises Raygun's kangaroo move (SBS News)"
+    url: https://www.sbs.com.au/news/article/nothing-shocking-top-breakdancing-judge-praises-rayguns-kangaroo-move-for-originality/vsikcbjyz
+  - title: Raygun, viral Australian Olympic breakdancer, ranked No. 1 in the world (NBC News)
+    url: https://www.nbcnews.com/news/sports/raygun-viral-australian-olympic-breakdancer-ranked-no-1-world-sports-g-rcna170377
+  - title: Rachael Gunn (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Rachael_Gunn

@@ -1,0 +1,29 @@
+name:
+  en: How Often Do You Think About the Roman Empire?
+  ja: ローマ帝国のこと、どのくらい考える？
+year: 2023
+month: 9
+countries:
+  - INT
+platform: TikTok
+kind: phrase
+labels:
+  - relationships
+  - internet-culture
+summary:
+  en: Women asked the men in their lives how often they think about the Roman Empire. To their surprise, the answer was often "every day".
+  ja: 夫や彼氏に「ローマ帝国のこと、どのくらい考える？」と聞く動画。返ってきた答えは、驚くほど「毎日」が多かった。
+origin:
+  en: The Swedish influencer Saskia Cort asked her followers to try the question in September 2022. A Roman reenactor known as Gaius Flavius repeated it in an Instagram Reel in August 2023, and in mid-September it exploded on TikTok. The hashtag passed a billion views.
+  ja: スウェーデンのインフルエンサー、サスキア・コートが2022年9月、フォロワーにこの質問を試すよう呼びかけた。2023年8月に古代ローマの再現をしている「ガイウス・フラウィウス」がInstagramで同じ問いを投げ、9月半ばにTikTokで爆発した。ハッシュタグの再生数は10億回を超えた。
+usage:
+  en: '"My Roman Empire" now means the thing you cannot stop thinking about, usually something small and oddly specific.'
+  ja: そこから「my Roman Empire」は「なぜかずっと考えてしまうもの」を指すようになった。たいてい、ささいで妙に具体的なことだ。
+sample: |
+  How often do you think about the Roman Empire?
+  This is my Roman Empire.
+sources:
+  - title: "The Roman Empire TikTok trend: why are people asking men how often they think about it? (CBS News)"
+    url: https://www.cbsnews.com/news/the-roman-empire-tiktok-trend-why-are-people-asking-men-how-often-think/
+  - title: How Often Do You Think About the Roman Empire? (Know Your Meme)
+    url: https://knowyourmeme.com/memes/how-often-do-you-think-about-the-roman-empire

@@ -1,0 +1,36 @@
+name:
+  en: Brat Summer
+  ja: ブラット・サマー（brat summer）
+year: 2024
+month: 6
+countries:
+  - GB
+  - US
+platform: TikTok
+kind: format
+labels:
+  - music
+  - art-design
+  - politics
+summary:
+  en: "A lime-green square with plain, slightly blurry lower-case text. It came from an album cover and became the look and the mood of summer 2024: messy, loud and not sorry."
+  ja: 黄緑色の四角に、少しぼやけた小文字。アルバムのジャケットから生まれ、2024年の夏の色と気分になった。だらしなくて騒がしく、悪びれない。
+origin:
+  en: Charli XCX released Brat on 7 June 2024. A website let anyone make the cover with their own words. In July, just after Joe Biden left the presidential race, she posted "kamala IS brat", and the Harris campaign recoloured its account to match. Collins chose brat as its Word of the Year.
+  ja: チャーリーXCXが2024年6月7日に『Brat』を発売し、好きな言葉でジャケットを作れるサイトも出た。7月、バイデンが大統領選から撤退した直後に彼女が「kamala IS brat」と投稿すると、ハリス陣営は公式アカウントを同じ黄緑に変えた。コリンズ英語辞典は「今年の言葉」にbratを選んだ。
+usage:
+  en: Write any word in lower case on the green square, or call a person or an evening "brat". Charli described it as a girl who is a little messy and likes to party.
+  ja: 黄緑の四角に小文字で好きな言葉を書く。人や夜の過ごし方を「brat」と評する。本人いわく「ちょっとだらしなくてパーティー好きな子」のこと。
+media:
+  - type: commons
+    file: File:Charli XCX - Brat (album cover).png
+    alt:
+      en: "The Brat album cover: the word brat in blurry black on lime green"
+      ja: 『Brat』のジャケット。黄緑の地にぼやけた黒い「brat」の文字
+sources:
+  - title: "'Kamala is brat': The viral pop meme driving the Harris election campaign (Al Jazeera)"
+    url: https://www.aljazeera.com/news/2024/7/23/kamala-is-brat-the-viral-pop-meme-driving-the-harris-election-campaign
+  - title: Collins Dictionary's 2024 word of the year is brat (CBS News)
+    url: https://www.cbsnews.com/news/collins-dictionarys-2024-word-of-year-brat/
+  - title: Brat (album) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Brat_(album)

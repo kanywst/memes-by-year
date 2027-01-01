@@ -20,7 +20,7 @@ media:
   - type: youtube
     id: XLzBMGXfK4c
     channel: OfficialHoophall
-    alt: { en: Jordan's 2009 Hall of Fame speech, where the photo was taken, ja: 写真が撮られた2009年の殿堂入りスピーチ }
+    alt: { en: "Jordan's 2009 Hall of Fame speech, where the photo was taken", ja: "写真が撮られた2009年の殿堂入りスピーチ" }
 sources:
   - { title: "ESPN: 10 years of Crying Jordan (2022)", url: "https://www.espn.com/nba/story/_/id/33699072/10-years-crying-jordan" }
   - { title: "Deadspin: How Crying Jordan Became A Thing (2016)", url: "https://deadspin.com/how-crying-jordan-became-a-thing-1757298714" }

@@ -1,0 +1,36 @@
+name:
+  en: 6-7
+  ja: 6-7（シックスセブン）
+year: 2025
+month: 3
+countries:
+  - US
+platform: TikTok
+kind: phrase
+labels:
+  - slang
+  - absurd
+  - music
+summary:
+  en: Children shout "six seven" whenever the two numbers turn up, with a hand movement to match. It means nothing, which is the point.
+  ja: 6と7が並ぶと、子どもたちが手の動きをつけて「シックスセブン！」と叫ぶ。意味はない。ないからこそ面白い。
+origin:
+  en: The words come from the song "Doot Doot (6 7)" by the rapper Skrilla, which spread in edits of the basketball player LaMelo Ball, who is 6 feet 7 inches tall. In 2025 it moved from basketball clips into classrooms, and some schools banned it. Dictionary.com made it Word of the Year that October. Prime Minister Keir Starmer apologised after leading a class in it.
+  ja: ラッパー、スクリラの曲「Doot Doot (6 7)」の一節。身長6フィート7インチのバスケ選手ラメロ・ボールの編集動画で広まった。2025年のうちにバスケ動画から教室へ移り、禁止する学校も出た。10月にはDictionary.comの「今年の言葉」になった。英国のスターマー首相は、学校で子どもたちと一緒にやってしまい謝罪した。
+usage:
+  en: 'Hold both palms up in front of you and move them up and down in turn, as if weighing two things, while you say "six, seveeen". Any 6 followed by 7 will do: a page number, a price, the time.'
+  ja: 両方の手のひらを上に向けて体の前に出し、二つの物の重さを比べるように左右交互に上下させながら「シックス、セブーン」と言う。ページ番号でも値段でも時刻でも、6と7が並べば合図になる。
+sample: |
+  6-7!
+media:
+  - type: youtube
+    id: XnygT6ANLzQ
+    channel: Skrilla
+    alt:
+      en: Doot Doot (6 7) by Skrilla, the song the phrase comes from
+      ja: 元になったスクリラの曲「Doot Doot (6 7)」
+sources:
+  - title: Dictionary.com's 2025 word of the year is 67. Here's what it means (CBS News)
+    url: https://www.cbsnews.com/news/dictionary-67-2025-word-of-the-year-meaning/
+  - title: 6-7 (meme) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/6-7_(meme)

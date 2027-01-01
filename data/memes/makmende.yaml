@@ -20,7 +20,7 @@ media:
   - type: youtube
     id: _mG1vIeETHc
     channel: Just a Band
-    alt: { en: The Ha-He video, in which Makmende returns, ja: マクメンデが帰ってくる「Ha-He」のミュージックビデオ }
+    alt: { en: "The Ha-He video, in which Makmende returns", ja: "マクメンデが帰ってくる「Ha-He」のミュージックビデオ" }
 sources:
   - { title: "Ethan Zuckerman: From Weird to Wide (Spreadable Media)", url: "http://spreadablemedia.org/essays/zuckerman/index.html" }
   - { title: "Bibliolore (RILM): Makmende, a Kenyan global pop icon superhero (2024)", url: "https://bibliolore.org/2024/04/12/makmende-a-kenyan-global-pop-icon-superhero/" }

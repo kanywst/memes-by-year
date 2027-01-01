@@ -17,7 +17,7 @@ usage:
 media:
   - type: commons
     file: "File:Grogu watching the Earth from Crew Dragon (ISS064-E-6954).jpg"
-    alt: { en: A Baby Yoda plush toy at a window of the Crew Dragon spacecraft in 2020, with Earth outside, ja: 2020年、宇宙船クルードラゴンの窓辺に置かれたベビーヨーダのぬいぐるみ。外に地球が見える }
+    alt: { en: "A Baby Yoda plush toy at a window of the Crew Dragon spacecraft in 2020, with Earth outside", ja: "2020年、宇宙船クルードラゴンの窓辺に置かれたベビーヨーダのぬいぐるみ。外に地球が見える" }
 sources:
   - { title: "Gizmodo: Baby Yoda GIFs Are Back Online and Giphy Has Apologized (2019)", url: "https://gizmodo.com/baby-yoda-gifs-are-back-online-and-giphy-has-apologized-1840028385" }
   - { title: "ESPN: Athletes join in on the Baby Yoda meme frenzy (2019)", url: "https://www.espn.com/nba/story/_/id/28233739/athletes-join-baby-yoda-meme-frenzy" }

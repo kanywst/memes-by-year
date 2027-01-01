@@ -22,7 +22,7 @@ media:
   - type: youtube
     id: EroOICwfD3g
     channel: BBC News Africa
-    alt: { en: BBC report on the dancing pallbearers, the footage used in the meme, ja: 踊る棺担ぎを取材したBBCの映像。ミームの素材になった }
+    alt: { en: "BBC report on the dancing pallbearers, the footage used in the meme", ja: "踊る棺担ぎを取材したBBCの映像。ミームの素材になった" }
   - type: youtube
     id: j9V78UbdzWI
     channel: DigiNeko

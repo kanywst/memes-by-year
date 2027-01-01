@@ -1,0 +1,33 @@
+name:
+  en: AI Slop
+  ja: AIスロップ（AI Slop）
+year: 2024
+month: 5
+countries:
+  - INT
+platform: Facebook
+kind: phrase
+labels:
+  - ai-generated
+  - slang
+  - tech
+summary:
+  en: A word for the cheap AI pictures, videos and text that fill feeds because nobody cared whether they were any good. Jesus made of shrimps is the classic example.
+  ja: 質を気にせず大量に流される、AI製の画像や動画や文章を指す言葉。エビでできたイエス・キリストの画像が代表例だ。
+origin:
+  en: People on forums used "slop" this way from about 2022. In May 2024 the programmer Simon Willison argued on his blog that it should be the standard word, as spam is for email. The same year strange AI pictures such as "Shrimp Jesus" flooded Facebook. Merriam-Webster and the American Dialect Society both chose slop as their word of 2025.
+  ja: 掲示板では2022年ごろからこの意味で使われていた。2024年5月、プログラマーのサイモン・ウィリソンが、迷惑メールを「スパム」と呼ぶように、これを「スロップ」と呼ぼうとブログで書いた。同じ年、「エビのイエス」のような奇妙なAI画像がFacebookにあふれた。2025年の「今年の言葉」には、メリアム・ウェブスターとアメリカ方言学会がそろってslopを選んだ。
+usage:
+  en: Comment "slop" under something that looks generated and careless. It is also attached to other words for mass-made filler.
+  ja: 手抜きの生成物に「slop」と書き込む。AIに限らず、量産された中身のないものにも付ける。
+media:
+  - type: commons
+    file: File:Shrimp Jesus example.jpg
+    alt:
+      en: An AI-generated picture in the style of Shrimp Jesus
+      ja: 「エビのイエス」風のAI生成画像
+sources:
+  - title: 2025 Word of the Year Is "Slop" (American Dialect Society)
+    url: https://americandialect.org/2025-word-of-the-year-is-slop/
+  - title: AI slop (Wikipedia)
+    url: https://en.wikipedia.org/wiki/AI_slop

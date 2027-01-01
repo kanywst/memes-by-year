@@ -1,0 +1,30 @@
+name:
+  en: Ghibli-Style AI Pictures
+  ja: ジブリ風AI画像
+year: 2025
+month: 3
+countries:
+  - INT
+platform: X
+kind: image
+labels:
+  - ai-generated
+  - anime-manga
+  - art-design
+summary:
+  en: People ran family photos, pets and old memes through ChatGPT to make them look like stills from a Studio Ghibli film.
+  ja: 家族写真やペット、昔のミーム画像をChatGPTに読み込ませ、スタジオジブリの映画の一場面のように変える遊び。
+origin:
+  en: OpenAI released a new image generator in ChatGPT on 25 March 2025, and within a day feeds were full of it. Sam Altman made his profile picture in the style. Others pointed to old footage of Hayao Miyazaki calling an AI animation demo "an insult to life itself".
+  ja: OpenAIが2025年3月25日、ChatGPTの新しい画像生成機能を公開すると、翌日にはSNSがこの絵柄で埋まった。サム・アルトマンも自分のアイコンを同じ絵柄に変えた。一方で、宮崎駿が過去にAIによる映像の試作を見て「生命に対する侮辱」と評した場面も、あらためて広まった。
+usage:
+  en: Turn a photo you like into a soft, painted scene. Posting one also tends to start an argument about consent and copyright.
+  ja: 好きな写真を柔らかい手描き風にする。投稿すると、許可や著作権をめぐる議論もついてくる。
+note:
+  en: Artists objected to the imitation. The White House drew criticism for a picture in this style of a woman being arrested for deportation.
+  ja: 無断の模倣だとして画家やファンから反発があった。強制送還のため拘束された女性をこの絵柄で描いたホワイトハウスの投稿も批判された。
+sources:
+  - title: OpenAI, GKIDS Respond After Studio Ghibli-Style AI Kerfuffle (Anime News Network)
+    url: https://www.animenewsnetwork.com/interest/2025-03-31/openai-gkids-respond-after-studio-ghibli-style-ai-kerfuffle/.223014
+  - title: GPT Image (Wikipedia)
+    url: https://en.wikipedia.org/wiki/GPT_Image
