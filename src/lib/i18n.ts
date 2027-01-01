@@ -1,4 +1,4 @@
-import type { Field, Lang, Meme, Scores, Text } from './data';
+import { EARLY, FIRST_YEAR, bucket, type Field, type Lang, type Meme, type Scores, type Text } from './data';
 
 export const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 export const href = (lang: Lang, path = '') => `${base}/${lang === 'ja' ? 'ja/' : ''}${path}`;
@@ -92,6 +92,12 @@ export const LABEL: Record<string, Text> = {
 export const STATUS: Record<string, Text> = {
   rising: { en: 'Rising', ja: '上昇中' }, peaking: { en: 'Peaking', ja: 'ピーク' }, fading: { en: 'Fading', ja: '下降中' },
 };
+
+export const yearSlug = (year: number) => (bucket(year) === EARLY ? `before-${FIRST_YEAR}` : String(year));
+/** A year as a tab or tile label: "2016", or "Before 1990". */
+export const yearName = (year: number, lang: Lang) => (bucket(year) === EARLY ? (lang === 'ja' ? `${FIRST_YEAR - 1}年以前` : `Before ${FIRST_YEAR}`) : String(year));
+/** A year inside a sentence: "2016年", "2016", or "before 1990". */
+export const yearIn = (year: number, lang: Lang) => (bucket(year) === EARLY ? (lang === 'ja' ? `${FIRST_YEAR - 1}年以前` : `before ${FIRST_YEAR}`) : lang === 'ja' ? `${year}年` : String(year));
 
 const regions = { en: new Intl.DisplayNames('en', { type: 'region' }), ja: new Intl.DisplayNames('ja', { type: 'region' }) };
 export const country = (code: string, lang: Lang) => regions[lang].of(code) ?? code;

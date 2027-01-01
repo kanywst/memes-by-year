@@ -1,8 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Picture from '../../components/Picture.astro';
-import { countries, memes, overall, years, type Lang } from '../../lib/data';
-import { KIND, LABEL, bothLangs, country, href, places, ui } from '../../lib/i18n';
+import { bucket, countries, memes, overall, years, type Lang } from '../../lib/data';
+import { KIND, LABEL, bothLangs, country, href, places, ui, yearName } from '../../lib/i18n';
 export const getStaticPaths = bothLangs;
 const { lang } = Astro.props as { lang: Lang };
 const ja = lang === 'ja';
@@ -10,13 +10,12 @@ const count = (f: (m: (typeof memes)[number]) => boolean) => memes.filter(f).len
 const sort = (a: [string, string, number], b: [string, string, number]) => b[2] - a[2];
 const forms = Object.keys(KIND).map((k) => [k, KIND[k][lang], count((m) => m.kind === k)] as [string, string, number]).filter((x) => x[2]).sort(sort);
 const labels = Object.keys(LABEL).map((k) => [k, LABEL[k][lang], count((m) => m.labels.includes(k))] as [string, string, number]).filter((x) => x[2]).sort(sort);
-const decades = [...new Set(years.map((y) => (y < 1990 ? 0 : Math.floor(y / 10) * 10)))];
 ---
 <Base lang={lang} path="search/" title={ja ? 'ミームを探す' : 'Find a meme'} here="search">
   <h1 class="head">{ja ? 'ミームを探す' : 'Find a meme'}</h1>
   <form class="find" role="search">
     <input type="search" name="q" aria-label={ja ? '名前や説明で検索' : 'Search names and descriptions'} placeholder={ja ? '名前や説明で検索' : 'Search names and descriptions'} autocomplete="off" />
-    <select name="decade" aria-label={ja ? '年代' : 'Decade'}><option value="">{ja ? 'すべての年代' : 'Any decade'}</option>{decades.map((d) => <option value={d}>{d ? (ja ? `${d}年代` : `${d}s`) : ja ? '1989年以前' : 'Before 1990'}</option>)}</select>
+    <select name="year" aria-label={ui.year[lang]}><option value="">{ja ? 'すべての年' : 'Any year'}</option>{years.map((y) => <option value={y}>{yearName(y, lang)}</option>)}</select>
     <select name="country" aria-label={ui.countries[lang]}><option value="">{ja ? 'すべての国' : 'Any country'}</option>{countries.map((c) => [c, country(c, lang)]).sort((a, b) => a[1].localeCompare(b[1], lang)).map(([c, n]) => <option value={c}>{n}</option>)}</select>
     <fieldset><legend>{ui.form[lang]}</legend>{forms.map(([k, n, c]) => <label><input type="radio" name="form" value={k} />{n} <i>{c}</i></label>)}</fieldset>
     <fieldset><legend>{ui.labels[lang]}</legend>{labels.map(([k, n, c]) => <label><input type="radio" name="label" value={k} />{n} <i>{c}</i></label>)}</fieldset>
@@ -24,7 +23,7 @@ const decades = [...new Set(years.map((y) => (y < 1990 ? 0 : Math.floor(y / 10) 
   </form>
   <ul class="cards">
     {overall.map(({ meme: m }) => (
-      <li data-form={m.kind} data-label={m.labels.join(' ')} data-country={m.countries.join(' ')} data-decade={m.year < 1990 ? 0 : Math.floor(m.year / 10) * 10}
+      <li data-form={m.kind} data-label={m.labels.join(' ')} data-country={m.countries.join(' ')} data-year={bucket(m.year)}
         data-text={[m.name.en, m.name.ja, m.original, m.summary[lang], m.platform, m.year].join(' ').toLowerCase()}>
         <a href={href(lang, `memes/${m.id}/`)}><Picture meme={m} lang={lang} decorative /><b>{m.name[lang]}</b><span>{m.year}{ja ? '年、' : ', '}{places(m, lang)}</span></a>
       </li>
@@ -35,14 +34,14 @@ const decades = [...new Set(years.map((y) => (y < 1990 ? 0 : Math.floor(y / 10) 
   const form = document.querySelector<HTMLFormElement>('.find')!;
   const items = [...document.querySelectorAll<HTMLLIElement>('.cards > li')];
   const out = form.querySelector('output')!;
-  const fields = ['q', 'decade', 'country', 'form', 'label'] as const;
+  const fields = ['q', 'year', 'country', 'form', 'label'] as const;
   const apply = (save = true) => {
     const v = Object.fromEntries(fields.map((f) => [f, String(new FormData(form).get(f) ?? '').trim()]));
     const words = v.q.toLowerCase().split(/\s+/).filter(Boolean);
     let n = 0;
     for (const li of items) {
       const d = li.dataset;
-      const ok = (!v.decade || d.decade === v.decade) && (!v.country || d.country!.split(' ').includes(v.country)) && (!v.form || d.form === v.form) && (!v.label || d.label!.split(' ').includes(v.label)) && words.every((w) => d.text!.includes(w));
+      const ok = (!v.year || d.year === v.year) && (!v.country || d.country!.split(' ').includes(v.country)) && (!v.form || d.form === v.form) && (!v.label || d.label!.split(' ').includes(v.label)) && words.every((w) => d.text!.includes(w));
       li.hidden = !ok;
       if (ok) n++;
     }

@@ -1,11 +1,11 @@
 ---
 import { years, type Lang } from '../lib/data';
-import { href, ui } from '../lib/i18n';
+import { href, ui, yearName, yearSlug } from '../lib/i18n';
 interface Props { lang: Lang; year?: number }
 const { lang, year } = Astro.props;
 ---
 <nav class="yearbar" aria-label={ui.years[lang]}>
-  {years.map((y) => <a href={href(lang, `years/${y}/`)} aria-current={y === year ? 'page' : undefined}>{y}</a>)}
+  {years.map((y) => <a href={href(lang, `years/${yearSlug(y)}/`)} aria-current={y === year ? 'page' : undefined}>{yearName(y, lang)}</a>)}
 </nav>
 <script is:inline>
   { const bar = document.querySelector('.yearbar'), on = bar.querySelector('[aria-current]'); if (on) bar.scrollLeft = on.offsetLeft - bar.clientWidth / 2 + on.offsetWidth / 2; }

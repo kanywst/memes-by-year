@@ -49,11 +49,15 @@ export const countries = [...new Set(memes.flatMap((m) => m.countries))].filter(
 export const byCountry = new Map(countries.map((c) => [c, ranked(memes.filter((m) => m.countries.includes(c)))]));
 for (const [c, rows] of byCountry) for (const { meme, place } of rows) meme.inCountry[c] = [place, rows.length];
 
-export const years = [...new Set(memes.map((m) => m.year))].sort((a, b) => b - a);
+/** Before this year there is at most a meme or two per year, so they share one ranking, kept under year 0. */
+export const FIRST_YEAR = 1990;
+export const EARLY = 0;
+export const bucket = (year: number) => (year < FIRST_YEAR ? EARLY : year);
+export const years = [...new Set(memes.map((m) => bucket(m.year)))].sort((a, b) => b - a);
 export const byYear = new Map<number, Meme[]>();
 for (const y of years) {
   const own = order[y] ?? [];
-  const auto = ranked(memes.filter((m) => m.year === y));
+  const auto = ranked(memes.filter((m) => bucket(m.year) === y));
   const first = own.map((id) => auto.find((r) => r.meme.id === id)!);
   const rest = auto.filter((r) => !own.includes(r.meme.id));
   first.forEach((r, i) => { r.meme.rank = i + 1; });

@@ -4,22 +4,22 @@ import Champion from '../../../components/Champion.astro';
 import Table from '../../../components/Table.astro';
 import YearBar from '../../../components/YearBar.astro';
 import { byYear, overridden, years, type Lang } from '../../../lib/data';
-import { bothLangs, href, ui } from '../../../lib/i18n';
-export const getStaticPaths = () => bothLangs().flatMap(({ params, props }) => years.map((year) => ({ params: { ...params, year: String(year) }, props: { ...props, year } })));
+import { bothLangs, href, ui, yearIn, yearName, yearSlug } from '../../../lib/i18n';
+export const getStaticPaths = () => bothLangs().flatMap(({ params, props }) => years.map((year) => ({ params: { ...params, year: yearSlug(year) }, props: { ...props, year } })));
 const { lang, year } = Astro.props as { lang: Lang; year: number };
 const list = byYear.get(year)!;
 const rows = list.map((meme) => ({ meme, place: meme.rank }));
-const title = lang === 'ja' ? `${year}年のミームランキング` : `Top memes of ${year}`;
+const title = lang === 'ja' ? `${yearIn(year, lang)}のミームランキング` : year ? `Top memes of ${year}` : `Top memes from ${yearIn(year, lang)}`;
 const i = years.indexOf(year);
 ---
-<Base lang={lang} path={`years/${year}/`} title={title} here="years" description={lang === 'ja' ? `${year}年に広まったミーム${list.length}件の順位。1位は「${list[0].name.ja}」。` : `The ${list.length === 1 ? 'meme' : `${list.length} memes`} that took off in ${year}, ranked. No. 1: ${list[0].name.en}.`}>
+<Base lang={lang} path={`years/${yearSlug(year)}/`} title={title} here="years" description={lang === 'ja' ? `${yearIn(year, lang)}に広まったミーム${list.length}件の順位。1位は「${list[0].name.ja}」。` : `The ${list.length === 1 ? 'meme' : `${list.length} memes`} that took off ${year ? 'in ' : ''}${yearIn(year, lang)}, ranked. No. 1: ${list[0].name.en}.`}>
   <YearBar lang={lang} year={year} />
   <h1 class="vh">{title}</h1>
-  <Champion meme={list[0]} lang={lang} title={lang === 'ja' ? `${year}年の1位` : `No. 1 of ${year}`} />
+  <Champion meme={list[0]} lang={lang} title={lang === 'ja' ? `${yearIn(year, lang)}の1位` : `No. 1 ${year ? 'of ' : 'from '}${yearIn(year, lang)}`} />
   {overridden(year) && <p class="aside">{ui.ownOrder[lang]}</p>}
-  {rows.length > 1 && <Table rows={rows.slice(1)} all={rows.map((r) => r.place)} lang={lang} caption={title} />}
+  {rows.length > 1 && <Table rows={rows.slice(1)} all={rows.map((r) => r.place)} lang={lang} showYear={!year} caption={title} />}
   <nav class="pager" aria-label={lang === 'ja' ? '前後の年' : 'Other years'}>
-    {years[i + 1] && <a href={href(lang, `years/${years[i + 1]}/`)} rel="prev">{years[i + 1]}</a>}
-    {years[i - 1] && <a class="next" href={href(lang, `years/${years[i - 1]}/`)} rel="next">{years[i - 1]}</a>}
+    {i + 1 < years.length && <a href={href(lang, `years/${yearSlug(years[i + 1])}/`)} rel="prev">{yearName(years[i + 1], lang)}</a>}
+    {i > 0 && <a class="next" href={href(lang, `years/${yearSlug(years[i - 1])}/`)} rel="next">{yearName(years[i - 1], lang)}</a>}
   </nav>
 </Base>

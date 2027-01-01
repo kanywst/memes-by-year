@@ -1,7 +1,7 @@
 ---
 // The No. 1 of every year as a wall of pictures.
 import { byYear, years, type Lang } from '../lib/data';
-import { href } from '../lib/i18n';
+import { href, yearName, yearSlug } from '../lib/i18n';
 import Picture from './Picture.astro';
 interface Props { lang: Lang; skip?: number }
 const { lang, skip = 0 } = Astro.props;
@@ -9,6 +9,6 @@ const { lang, skip = 0 } = Astro.props;
 <ol class="wall">
   {years.slice(skip).map((y) => {
     const m = byYear.get(y)![0];
-    return <li><a href={href(lang, `years/${y}/`)}><Picture meme={m} lang={lang} decorative /><span class="tag"><b>{y}</b> {m.name[lang]}</span></a></li>;
+    return <li><a href={href(lang, `years/${yearSlug(y)}/`)}><Picture meme={m} lang={lang} decorative /><span class="tag"><b>{yearName(y, lang)}</b> {m.name[lang]}</span></a></li>;
   })}
 </ol>

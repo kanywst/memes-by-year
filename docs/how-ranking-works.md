@@ -2,7 +2,7 @@
 
 There are three rankings, all from the same score:
 
-- **By year**: memes that took off that year.
+- **By year**: memes that took off that year, from 1990 on. Before 1990 there is at most a meme or two per year, so those share one ranking.
 - **By country**: memes that took off in that country. A meme that took off in two countries counts in both. Memes with no clear home (`INT`) are only in the other two.
 - **Overall**: every year and every country.
 

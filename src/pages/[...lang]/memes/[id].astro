@@ -2,7 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import Picture from '../../../components/Picture.astro';
 import { WEIGHTS, credits, memes, type Field, type Lang, type Meme } from '../../../lib/data';
-import { FIELD_LONG, KIND, LABEL, STEPS, base, bothLangs, country, href, points, ui, when } from '../../../lib/i18n';
+import { FIELD_LONG, KIND, LABEL, STEPS, base, bothLangs, country, href, points, ui, when, yearIn, yearSlug } from '../../../lib/i18n';
 export const getStaticPaths = () => bothLangs().flatMap(({ params, props }) => memes.map((meme) => ({ params: { ...params, id: meme.id }, props: { ...props, meme } })));
 const { lang, meme: m } = Astro.props as { lang: Lang; meme: Meme };
 const ja = lang === 'ja';
@@ -17,7 +17,7 @@ const first = m.media.find((x) => x.type === 'commons' && credits[x.file]);
       {m.original && m.original !== m.name[lang] && <p class="orig">{m.original}</p>}
       <p class="what">{m.summary[lang]}</p>
       <ul class="places">
-        <li><a href={href(lang, `years/${m.year}/`)}><b>{m.rank}</b>{ja ? `${m.year}年（${m.of}件中）` : `of ${m.of} in ${m.year}`}</a></li>
+        <li><a href={href(lang, `years/${yearSlug(m.year)}/`)}><b>{m.rank}</b>{ja ? `${yearIn(m.year, lang)}（${m.of}件中）` : `of ${m.of} ${yearIn(m.year, lang).startsWith('before') ? '' : 'in '}${yearIn(m.year, lang)}`}</a></li>
         {m.countries.filter((c) => c !== 'INT').map((c) => <li><a href={href(lang, `countries/${c.toLowerCase()}/`)}><b>{m.inCountry[c][0]}</b>{ja ? `${country(c, lang)}（${m.inCountry[c][1]}件中）` : `of ${m.inCountry[c][1]} from ${country(c, lang)}`}</a></li>)}
         <li><a href={href(lang, 'overall/')}><b>{m.overall}</b>{ja ? `総合（${memes.length}件中）` : `of ${memes.length} overall`}</a></li>
       </ul>

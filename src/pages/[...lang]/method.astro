@@ -11,8 +11,8 @@ const keys = Object.keys(WEIGHTS) as Field[];
   <h1 class="head">{ui.method[lang]}</h1>
   <div class="prose">
     <p>{ja
-      ? `いま${memes.length}件を載せています。${years.at(-1)}年から${years[0]}年まで、${countries.length}か国・地域のミームです。年別・国別・総合の3つのランキングは、全部同じ点数から出しています。`
-      : `There are ${memes.length} memes here, from ${years.at(-1)} to ${years[0]} and from ${countries.length} countries and territories. The yearly, country and overall rankings all come from the same score.`}</p>
+      ? `いま${memes.length}件を載せています。${Math.min(...memes.map((m) => m.year))}年から${years[0]}年まで、${countries.length}か国・地域のミームです。年別・国別・総合の3つのランキングは、全部同じ点数から出しています。`
+      : `There are ${memes.length} memes here, from ${Math.min(...memes.map((m) => m.year))} to ${years[0]} and from ${countries.length} countries and territories. The yearly, country and overall rankings all come from the same score.`}</p>
     <h2>{ja ? '載せる条件' : 'What gets in'}</h2>
     <p>{ja ? '次の3つのうち、2つ以上を出典で確かめられたものだけを載せます。' : 'A meme needs at least two of these, shown by a source.'}</p>
     <ul>
