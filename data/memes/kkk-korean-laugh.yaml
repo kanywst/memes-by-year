@@ -18,6 +18,10 @@ sample: ㅋㅋㅋㅋㅋㅋㅋ
 note:
   en: Nobody knows exactly when it started. The year is the earliest study that recorded it, and use probably goes back to the late 1990s.
   ja: 正確な始まりは不明。年は記録した研究の時期に合わせた。実際の使用は1990年代末にさかのぼるとみられる。
+media:
+  - type: commons
+    file: "File:Samsung K652V.jpg"
+    alt: { en: "A Korean keyboard; the laugh is typed by pressing the ㅋ key, shared with Z, again and again", ja: "韓国語キーボード。Zと同じキーにある「ㅋ」を連打すると、この笑いになる" }
 sources:
   - { title: "ㅋㅋㅋ - 한국일보", url: "https://www.hankookilbo.com/News/Read/201507211545312014?t=20201224082358" }
   - { title: "ㅋㅋ - 위키백과", url: "https://ko.wikipedia.org/wiki/ㅋㅋ" }

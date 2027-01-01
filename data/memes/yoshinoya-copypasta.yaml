@@ -23,6 +23,10 @@ usage:
 sample: |
   昨日、近所の吉野家行ったんです。吉野家。
   そしたらなんか人がめちゃくちゃいっぱいで座れないんです。
+media:
+  - type: commons
+    file: "File:023 Yoshinoya fast food restaurant chain in Japan - gyudon bowl restaurant.jpg"
+    alt: { en: "A beef bowl on the counter of a Yoshinoya in Osaka in 2016, the kind of shop the rant is set in", ja: "2016年、大阪の吉野家のカウンターに置かれた牛丼。コピペの舞台はこういう店" }
 sources:
   - title: 「吉野家コピペ」17年の時を経てトレンドワードに 生みの親に聞く - BuzzFeed Japan
     url: https://www.buzzfeed.com/jp/takumiharimaya/yoshinoya-copipe

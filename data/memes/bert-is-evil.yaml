@@ -17,6 +17,11 @@ usage:
 note:
   en: Sesame Workshop said it was outraged and considered legal action. Ignacio had not made the bin Laden picture, but took his site down, saying it had "gotten too close to reality".
   ja: 制作元のセサミワークショップは強く抗議し、法的措置も検討した。ビンラディンの画像はイグナシオの作ではなかったが、彼は「現実に近づきすぎた」としてサイトを閉じた。
+media:
+  - type: youtube
+    id: ClVyOmBl0Nk
+    channel: "Where I'm From Podcast"
+    alt: { en: "A podcast interview with Dino Ignacio, who made the Bert Is Evil site", ja: "「Bert Is Evil」を作ったディノ・イグナシオに聞くポッドキャストのインタビュー" }
 sources:
   - { title: "BBC News, October 12, 2001: Bert in the frame with Bin Laden", url: "http://news.bbc.co.uk/2/hi/south_asia/1594600.stm" }
   - { title: "ABC News: The Wolf Files on the Bert poster", url: "https://abcnews.com/Entertainment/WolfFiles/story?id=92090&page=1" }

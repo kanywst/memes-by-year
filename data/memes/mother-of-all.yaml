@@ -16,6 +16,11 @@ usage:
   ja: 大げさに言って笑わせるときに使うことが多い。のちにアメリカ軍の巨大爆弾が「すべての爆弾の母」と呼ばれるなど、真面目な場面にも残った。
 sample: |
   the mother of all battles
+media:
+  - type: youtube
+    id: "H-2Zj86_Z9A"
+    channel: "Frontline by ITN"
+    alt: { en: "Saddam Hussein in a 1990 ITN interview, on the eve of the Gulf War. The phrase spread from his side's warning of \"the mother of all battles\"", ja: "湾岸戦争直前の1990年、ITNの取材に応じるサダム・フセイン。イラク側の「あらゆる戦いの母」という警告からこの言い回しが広まった" }
 sources:
   - { title: "American Dialect Society: All of the Words of the Year, 1990 to Present", url: "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/" }
   - { title: "Wikipedia: Snowclone", url: "https://en.wikipedia.org/wiki/Snowclone" }

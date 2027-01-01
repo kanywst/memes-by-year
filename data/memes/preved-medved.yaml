@@ -19,6 +19,10 @@ sample: Превед, медвед!
 note:
   en: Sources differ on the day. An interview-based anniversary article gives 3 February 2006, another history says late February.
   ja: 日付は資料で食い違う。作者の話をもとにした15周年の記事は2006年2月3日、別の年表は2月下旬としている。
+media:
+  - type: commons
+    file: "File:Aalst preved.JPG"
+    alt: { en: "\"Preveed!\" and a bear's face scrawled on a park hut in Aalst, Belgium. This is graffiti inspired by the meme, not the painting", ja: "ベルギーのアールストの公園にある小屋の落書き。「プレヴェード！」の文字とクマの顔が描かれている。ミームにちなんだもので、元の絵ではない" }
 sources:
   - { title: "Fishki.net: «Превед, медвед» — 15 лет (2021)", url: "https://m.fishki.net/3592195-preved-medved-samomu-znamenitomu-rossijskomu-memu-ispolnilosy-15-let.html" }
   - { title: "Хабр: Двадцать один год XXI века в мемах. Часть 2: 2006-2010", url: "https://habr.com/ru/companies/ruvds/articles/645755/" }

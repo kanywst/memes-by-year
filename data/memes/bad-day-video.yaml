@@ -17,6 +17,11 @@ usage:
 note:
   en: Wikipedia says the clip was online by 1997 at the latest. The year here is when its spread was reported.
   ja: Wikipediaは遅くとも1997年にはネット上にあったとする。ここでは広まりが報じられた年を採った。
+media:
+  - type: youtube
+    id: uJv0R45Xuz0
+    channel: "The Objective"
+    alt: { en: "A report by the Spanish newspaper The Objective on the story behind the clip (in Spanish)", ja: "この映像の裏話を伝えるスペインのニュースサイトThe Objectiveの動画（スペイン語）" }
 sources:
   - { title: "LA Weekly, June 24, 1998: Vinny and the Very Bad Day", url: "https://www.laweekly.com/vinny-and-the-very-bad-day" }
   - { title: "Wikipedia: Bad Day (viral video)", url: "https://en.wikipedia.org/wiki/Bad_Day_(viral_video)" }

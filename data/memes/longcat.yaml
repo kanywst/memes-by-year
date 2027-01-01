@@ -16,6 +16,10 @@ usage:
 note:
   en: "The cat's real name was Shiro. She died on 20 September 2020, aged 18, and news media outside Japan reported it too."
   ja: "猫の本名はシロ。飼い主は「のび子さん」とも呼ぶ。2020年9月20日に18歳で死に、海外メディアも報じた。"
+media:
+  - type: commons
+    file: "File:Operation Fail Game -15- (50365936092).png"
+    alt: { en: "People carry a giant cloth Longcat at an Anonymous protest against the Church of Scientology, 10 May 2008", ja: "2008年5月10日、サイエントロジー教会に抗議するアノニマスのデモで掲げられた、布製の巨大なロングキャット" }
 sources:
   - { title: "「のびーるたん」「Longcat」コラ画像で世界的人気　「胴が長すぎる猫」シロ、天国へ - J-CAST ニュース", url: "https://www.j-cast.com/2020/09/23394947.html" }
   - { title: "世界的なネットミーム「長く伸びた猫」が撮影から20年 - ねとらぼ", url: "https://nlab.itmedia.co.jp/cont/articles/3373389/" }

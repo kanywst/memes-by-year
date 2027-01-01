@@ -17,6 +17,11 @@ usage:
 sample: |
   you can't just repeat what I say
   yOu cAn'T jUsT rEpEaT wHaT i SaY
+media:
+  - type: youtube
+    id: NlLFnHGVNGA
+    channel: "SpongeBob SquarePants Official"
+    alt: { en: "The official SpongeBob channel shows the scene the picture comes from", ja: "スポンジ・ボブの公式チャンネルが、画像の元になった場面を紹介する動画" }
 sources:
   - { title: "The Daily Dot: Mocking Spongebob is the most insulting meme of 2017", url: "https://www.dailydot.com/unclick/mocking-spongebob-meme/" }
   - { title: "Know Your Meme: Mocking SpongeBob", url: "https://knowyourmeme.com/memes/mocking-spongebob" }

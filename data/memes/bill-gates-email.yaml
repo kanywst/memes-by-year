@@ -17,6 +17,10 @@ usage:
 note:
   en: One source says Mack studied at Iowa State, another at the University of Iowa.
   ja: マックの大学は、アイオワ州立大学とする資料とアイオワ大学とする資料がある。
+media:
+  - type: commons
+    file: "File:Bill Gates - World Economic Forum Annual Meeting Davos 1997.jpg"
+    alt: { en: "Bill Gates (left) at Davos in 1997, the year the email was written. He had nothing to do with it", ja: "メールが書かれた1997年、ダボス会議でのビル・ゲイツ（左）。本人はこのメールと無関係" }
 sources:
   - { title: "Museum of Hoaxes: Origin of the Bill Gates Email Hoax", url: "https://hoaxes.org/weblog/comments/bill_gates" }
   - { title: "TruthOrFiction: Microsoft and AOL Beta Test", url: "https://www.truthorfiction.com/msoffer/" }

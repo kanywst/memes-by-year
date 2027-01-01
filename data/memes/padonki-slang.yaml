@@ -21,6 +21,14 @@ sample: |
 note:
   en: The slang itself is older. 2004 is the year of the LiveJournal incident that made it a mass joke.
   ja: 書き方そのものはもっと古い。2004年は、LiveJournal の一件で誰もが知るネタになった年。
+media:
+  - type: commons
+    file: "File:Aalst preved.JPG"
+    alt: { en: "Graffiti in deliberately misspelled Russian, including \"Preveed!\", on a park hut in Aalst, Belgium", ja: "わざとつづりを崩したロシア語の落書き。「プレヴェード！」などと書かれている。ベルギーのアールストの公園で" }
+  - type: youtube
+    id: "nnv0DzNT7es"
+    channel: "Еврейский музей и центр толерантности"
+    alt: { en: "A lecture at the Jewish Museum and Tolerance Center in Moscow that compares the slang with the misspelled plays of Ilia Zdanevich", ja: "モスクワのユダヤ博物館・寛容センターでの講演。つづりを崩したイリヤ・ズダネヴィチの戯曲とパドンキ語を並べて論じる" }
 sources:
   - { title: "VATNIKSTAN: Десять интернет-мемов нулевых", url: "https://vatnikstan.ru/culture/memy-2000/" }
   - { title: "Wikipedia: Padonkaffsky jargon", url: "https://en.wikipedia.org/wiki/Padonkaffsky_jargon" }
