@@ -22,6 +22,9 @@ note:
   en: Sources disagree about the first newspaper report. Japanese Wikipedia names the Gifu Nichinichi Shimbun of 26 January 1979, but the Chunichi Shimbun cites the Nagoya Times of 22 January.
   ja: 最初の新聞記事には諸説ある。Wikipediaは1979年1月26日の岐阜日日新聞とするが、中日新聞は1月22日付の名古屋タイムズを挙げている。
 media:
+  - type: commons
+    file: "File:Ehon-Sayoshigure Kuchisake onna.jpg"
+    alt: { en: "A slit-mouthed woman, after the old Japanese picture book Ehon Sayoshigure. It is much older than the 1979 scare", ja: "古い絵本『絵本小夜時雨』に描かれた口の裂けた女。1979年の騒動よりずっと前のもの" }
   - type: youtube
     id: "ra-klEsqGzc"
     channel: "ホリプロ"
