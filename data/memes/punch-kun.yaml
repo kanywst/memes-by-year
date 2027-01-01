@@ -1,0 +1,33 @@
+name:
+  en: Punch the Monkey
+  ja: パンチくん
+year: 2026
+month: 2
+countries:
+  - JP
+  - INT
+platform: X
+kind: character
+labels:
+  - animals
+  - wholesome
+  - news
+summary:
+  en: A baby macaque at a zoo near Tokyo who dragged a toy orangutan everywhere because his mother had rejected him. People all over the world wanted him to make friends.
+  ja: 母ザルに育ててもらえず、オランウータンのぬいぐるみを抱えて歩いた市川市動植物園の子ザル。世界中の人が応援した。
+origin:
+  en: Punch was born on 26 July 2025 at Ichikawa City Zoo and raised by keepers. He joined the troop in January 2026, and photos of him with the IKEA toy spread in February. Clips passed 30 million views on TikTok and Instagram, Stephen Colbert talked about him, and IKEA reported higher sales in Japan, the US and South Korea.
+  ja: 2025年7月26日に生まれ、飼育員に育てられた。2026年1月に群れへ戻され、2月、イケアのぬいぐるみを連れた姿がSNSで広まる。TikTokやInstagramでは3000万回を超える動画も出て、米国のトーク番組でも取り上げられた。イケアは日本、米国、韓国で売り上げが伸びたと発表した。
+usage:
+  en: People posted him when they felt left out, or cheered when another monkey groomed him. Fan art spread on X and Reddit.
+  ja: 仲間外れにされた気持ちを重ねて投稿したり、群れになじむ様子を見守って喜んだりした。ファンアートも多く描かれた。
+note:
+  en: Punch died on 11 December 2026, aged one.
+  ja: パンチくんは2026年12月11日に1歳で死んだ。
+sources:
+  - title: How an abandoned, plush-loving macaque became the most beloved monkey on the internet - Euronews
+    url: https://www.euronews.com/2026/02/20/how-an-abandoned-plush-loving-macaque-became-the-most-beloved-monkey-on-the-internet
+  - title: ネット流行語100、2026年度の年間大賞は「超かぐや姫！」に決定 - 電ファミニコゲーマー
+    url: https://news.denfaminicogamer.jp/news/261215x
+  - title: Punch (monkey) - Wikipedia
+    url: https://en.wikipedia.org/wiki/Punch_(monkey)

@@ -1,0 +1,29 @@
+name: { en: "Russian warship, go fuck yourself", ja: ロシアの軍艦よ、くたばれ }
+original: Русский военный корабль, иди на хуй
+year: 2022
+month: 2
+countries: [UA, INT]
+platform: Ukrainska Pravda
+kind: phrase
+labels: [politics, news]
+summary:
+  en: The radio answer of a Ukrainian border guard to a Russian warship that ordered his post to surrender. It became the slogan of Ukraine's resistance.
+  ja: 降伏を迫るロシアの軍艦に、ウクライナの国境警備隊員が無線で返した言葉。ウクライナの抵抗を象徴する合言葉になった。
+origin:
+  en: On 24 February 2022, the first day of the full-scale invasion, the cruiser Moskva and a patrol ship approached Snake Island in the Black Sea. The recording of the exchange was published by Ukrainska Pravda and went around the world within a day. The guards were first reported dead but had been captured, and Roman Hrybov, believed to be the speaker, was freed in a prisoner swap in March.
+  ja: 全面侵攻の初日、2022年2月24日に、巡洋艦モスクワと哨戒艦が黒海のズミイヌイ島（スネーク島）に近づいた。やり取りの録音を「ウクライナ・プラウダ」が公開し、1日で世界中に広まった。警備隊員は戦死と伝えられたが実際は捕虜になっており、発言者とされるロマン・フリボウは3月の捕虜交換で解放された。
+usage:
+  en: Written on placards, billboards, T-shirts and a Ukrainian stamp. Online the pattern "Russian X, go…" was reused against anything Russian, and it came back in force when the Moskva sank on 14 April.
+  ja: デモのプラカード、街の看板、Tシャツ、そしてウクライナの切手にまで使われた。「ロシアの○○よ、…」と対象を入れ替える言い方も広まり、4月14日に巡洋艦モスクワが沈むと再び大きく盛り上がった。
+sample: Русский военный корабль, иди на хуй.
+media:
+  - type: commons
+    file: "File:Stamp of Ukraine s1985.jpg"
+    alt: { en: "The April 2022 Ukrainian stamp: a soldier gives the cruiser Moskva the finger", ja: 2022年4月のウクライナの切手。巡洋艦モスクワに中指を立てる兵士 }
+  - type: commons
+    file: "File:Russian ship, go f yourself. Bright. 2.jpg"
+    alt: { en: A billboard with the phrase in Ukraine, ja: この言葉を掲げたウクライナの看板 }
+sources:
+  - { title: "Wikipedia: Russian warship, go fuck yourself", url: "https://en.wikipedia.org/wiki/Russian_warship,_go_fuck_yourself" }
+  - { title: "CBS News: The Moskva sinks (2022)", url: "https://www.cbsnews.com/news/moskva-russia-navy-ship-sinks-ukraine-missile-strike/" }
+  - { title: "World Trademark Review: Snake Island soldier seeks trademark (2022)", url: "https://worldtrademarkreview.com/ukrainian-snake-island-soldier-seeks-trademark-iconic-phrase-major-brand-dilemma-grows-in-russia" }

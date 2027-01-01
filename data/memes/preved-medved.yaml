@@ -1,0 +1,25 @@
+name: { en: Preved Medved, ja: プレヴェド・メドヴェド }
+original: Превед, медвед!
+year: 2006
+month: 2
+countries: [RU, UA]
+platform: Dirty.ru
+kind: image
+labels: [animals, slang, internet-culture]
+summary:
+  en: A painting of a bear with raised arms surprising a couple in the grass, with the English word "Surprise!" swapped for "Preved!", a misspelled Russian "hi".
+  ja: 草むらの男女の前に、両手を上げたクマが現れる絵。元の英語のセリフ「Surprise!」を、ロシア語の「やあ（привет）」をわざと崩した「превед（プレヴェド）」に書き換えてある。
+origin:
+  en: The picture is "Bear Surprise" by the American artist and musician John Lurie. In February 2006 Roman Yatsenko, a user of the Russian community site Dirty.ru known as Lobbz, posted it with the new caption. Dirty.ru handed out two-week bans for it, but it had already moved to LiveJournal and from there into magazines, TV series and films.
+  ja: 元の絵は、アメリカの画家で音楽家のジョン・ルーリーが描いた「Bear Surprise」。2006年2月、ロシア語圏の投稿サイト Dirty.ru のユーザー Lobbz（ロマン・ヤツェンコ）がセリフを差し替えて載せた。Dirty.ru は使った人を2週間のアクセス禁止にしたが、すでに LiveJournal へ移っており、雑誌やドラマ、映画にまで広まった。
+usage:
+  en: People opened posts and comments with "Preved!" as a silly hello, and pasted the bear into other pictures wherever somebody was about to be interrupted.
+  ja: 書き込みの最初に置くふざけた挨拶として「プレヴェド！」が使われた。クマだけを切り抜いて、邪魔が入りそうな場面の画像に貼り付けるコラージュも大量に作られた。
+sample: Превед, медвед!
+note:
+  en: Sources differ on the day. An interview-based anniversary article gives 3 February 2006, another history says late February.
+  ja: 日付は資料で食い違う。作者の話をもとにした15周年の記事は2006年2月3日、別の年表は2月下旬としている。
+sources:
+  - { title: "Fishki.net: «Превед, медвед» — 15 лет (2021)", url: "https://m.fishki.net/3592195-preved-medved-samomu-znamenitomu-rossijskomu-memu-ispolnilosy-15-let.html" }
+  - { title: "Хабр: Двадцать один год XXI века в мемах. Часть 2: 2006-2010", url: "https://habr.com/ru/companies/ruvds/articles/645755/" }
+  - { title: "VATNIKSTAN: Десять интернет-мемов нулевых", url: "https://vatnikstan.ru/culture/memy-2000/" }

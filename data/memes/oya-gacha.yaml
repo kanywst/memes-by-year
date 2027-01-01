@@ -1,0 +1,30 @@
+name:
+  en: Oya gacha (parent lottery)
+  ja: 親ガチャ
+year: 2021
+month: 9
+countries:
+  - JP
+platform: Twitter
+kind: phrase
+labels:
+  - slang
+  - relationships
+  - politics
+summary:
+  en: You cannot choose your parents, just as you cannot choose what falls out of a capsule-toy machine (gacha). Some people draw a winner and some do not.
+  ja: 子は親を選べず、どんな家に生まれるかは運しだいだという考えを、カプセルトイやゲームの「ガチャ」にたとえた言葉。
+origin:
+  en: It had been a bitter joke among young net users since about 2015. In September 2021 an article by sociologist Takayoshi Doi set off a wide argument about poverty, abusive parents and effort. The word made that year's top ten buzzwords.
+  ja: 2015年ごろから、若者の自虐として使われていた。2021年9月に社会学者の土井隆義の論考が話題になり、格差や毒親、努力をめぐる論争になる。同年の新語・流行語大賞でトップテンに入った。
+usage:
+  en: '"I lost the parent lottery" is a complaint about money, looks or home life. The pattern spread to jobs ("placement gacha") and towns, and parents answer with "child gacha".'
+  ja: 家の経済力や容姿に不満があるとき「親ガチャに外れた」と言う。「配属ガチャ」「自治体ガチャ」など、自分で選べないもの全般に広がり、親の側の「子ガチャ」もある。
+note:
+  en: Critics say it blames parents or excuses giving up. Others say it gives children words for real hardship.
+  ja: 親に失礼だ、努力の放棄だという批判がある。一方で、つらい環境の子どもが声を上げる言葉になったという見方もある。
+sources:
+  - title: 第38回 2021年 新語・流行語大賞 授賞語
+    url: https://www.jiyu.co.jp/singo/index.php?eid=00038
+  - title: 親ガチャ - Wikipedia
+    url: https://ja.wikipedia.org/wiki/%E8%A6%AA%E3%82%AC%E3%83%81%E3%83%A3

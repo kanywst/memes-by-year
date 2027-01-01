@@ -1,0 +1,29 @@
+name:
+  en: Balse! (Barusu)
+  ja: バルス
+year: 2011
+month: 12
+countries:
+  - JP
+platform: Twitter
+kind: event
+labels:
+  - film-tv
+  - anime-manga
+summary:
+  en: "\"Balse\" is the spell of destruction in Studio Ghibli's Castle in the Sky. Whenever the film is on TV, viewers all tweet the word at the exact second it is spoken."
+  ja: 『天空の城ラピュタ』に出てくる滅びの呪文。テレビ放送で主人公たちが唱える瞬間に、視聴者がいっせいに「バルス」とツイートする。
+origin:
+  en: The broadcast of 9 December 2011 produced 25,088 tweets in one second, a world record at the time. On 2 August 2013, at 23:21:50, it reached 143,199 and took the record back from New Year greetings. Video site operator Dwango had organised a "Balse festival" to beat it.
+  ja: 2011年12月9日の放送で、1秒間に2万5088件という当時の世界記録を出した。2013年8月2日の放送では23時21分50秒に14万3199件に達し、「あけおめ」に抜かれていた記録を取り返した。ドワンゴが「バルス祭り」と題して参加を呼びかけていた。
+usage:
+  en: You wait with the word typed and press send together with everyone else. It happens again at each broadcast, and turns watching TV alone into a crowd event.
+  ja: 文字を打って待ち、みんなと同時に送信する。放送のたびにくり返され、離れた場所の視聴者が同じ瞬間を共有する行事になった。
+sample: バルス！
+sources:
+  - title: 「バルス」が再び世界新記録を樹立！ - シネマトゥデイ
+    url: https://www.cinematoday.jp/news/N0055315
+  - title: '"バルス"の瞬間ツイート数が世界一を更新! - マイナビニュース'
+    url: https://news.mynavi.jp/article/20130803-a072/
+  - title: 「バルス」1分間で34万5397ツイート 今年も盛り上がる - ORICON NEWS
+    url: https://www.oricon.co.jp/news/2065361/full/

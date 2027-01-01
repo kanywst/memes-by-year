@@ -1,0 +1,21 @@
+name: { en: Okak cat, ja: オカークの猫 }
+original: Окак
+year: 2025
+month: 5
+countries: [RU]
+platform: TikTok
+kind: image
+labels: [animals, reaction, absurd]
+summary:
+  en: A stretched, low-quality picture of a black cat in a hood, staring blankly, with the word "окак". It is "o kak", roughly "oh, so that's how it is", written as one word.
+  ja: フードをかぶった黒猫がぼんやりこちらを見ている、わざと粗くして引き伸ばした画像。添えられる「окак（オカーク）」は、「へえ、そうなんだ」にあたるロシア語「о как」を続けて書いたもの。
+origin:
+  en: The picture joins two stock photos more than ten years old, a cat's face in the dark and a hooded figure that the Czech photographer Přemysl Koch put on iStock in 2012. In early May 2025 it spread through Russian TikTok and Reels with a slowed-down music clip. The analytics firm Brand Analytics counted 7.97 million mentions in 2025, far ahead of every other meme in its Russian-language ranking.
+  ja: 暗闇の猫の顔と、チェコの写真家プシェミスル・コフが2012年に iStock に載せたフード姿の人物という、10年以上前の素材写真2枚を合成したもの。2025年5月初め、スローにした音楽とともにロシア語圏の TikTok とリールで広まった。分析会社 Brand Analytics によると2025年の言及は797万件で、ロシア語圏のミームでは断トツの1位だった。
+usage:
+  en: Dropped in at the moment a story takes an unexpected turn and there is nothing sensible left to say.
+  ja: 話が思わぬ方向に転んで、もう何も言うことがない瞬間に差し込む。驚きと諦めが半分ずつ混じった反応。
+sample: окак
+sources:
+  - { title: "РБК Тренды: Окак: что значит мем (2025)", url: "https://trends.rbc.ru/trends/social/682490859a794720e9f99a7e" }
+  - { title: "Brand Analytics: топ-25 самых популярных мемов 2025 года", url: "https://brandanalytics.ru/blog/brand-analytics-memes-2025-popular" }

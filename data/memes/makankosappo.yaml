@@ -1,0 +1,28 @@
+name:
+  en: Makankosappo (Hadoukening)
+  ja: マカンコウサッポウ
+year: 2013
+month: 3
+countries:
+  - JP
+  - US
+  - GB
+platform: Twitter
+kind: pose
+labels:
+  - anime-manga
+  - absurd
+summary:
+  en: A trick photo. One person strikes an attack pose and everyone around them jumps at the same moment, so they look blown away by an invisible blast.
+  ja: 中央の人が技を放つポーズを取り、周りの人が同時に跳んで、見えない力に吹き飛ばされたように見せる写真。
+origin:
+  en: Such photos had appeared on Japanese Twitter since February 2013. One that a high school girl posted on 25 March was retweeted over 20,000 times. It is named after a move in Dragon Ball. Britain's Daily Mail covered it on 2 April, and in the US, where people named it after Street Fighter's Hadouken, Capcom ran a photo contest.
+  ja: 2013年2月ごろからTwitterに出始め、3月25日に女子高校生が投稿した写真が2万回以上リツイートされて一気に広まった。名前は『ドラゴンボール』の技「魔貫光殺砲」から。4月2日に英デイリー・メールが紹介し、米国では「波動拳」と呼ばれ、カプコンがコンテストを開いた。
+usage:
+  en: Groups of friends took the photo and posted it. It needs only timing. Variants had someone punch the ground, or used Dragon Ball's Kamehameha.
+  ja: 友だち同士で撮って投稿した。決め手は跳ぶタイミング。地面に拳を突き立てる版や「かめはめ波」版も出た。
+sources:
+  - title: 日本の女子高校生発「マカンコウサッポウ」 - J-CASTニュース
+    url: https://www.j-cast.com/2013/04/09172660.html?p=all
+  - title: 女子高生の間で「マカンコウサッポウ」写真が謎の流行 - ねとらぼ
+    url: https://nlab.itmedia.co.jp/cont/articles/3228411/

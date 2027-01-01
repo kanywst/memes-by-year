@@ -1,0 +1,33 @@
+name:
+  en: Kaomoji (^_^)
+  ja: 顔文字 (^_^)
+year: 1986
+month: 6
+countries:
+  - JP
+platform: ASCII NET
+kind: text-art
+labels:
+  - internet-culture
+  - reaction
+  - tech
+summary:
+  en: A smiling face typed with ordinary keyboard characters. Unlike the Western :-), it is read upright, and the eyes show the emotion, not the mouth.
+  ja: 記号を並べて作る笑顔。欧米の :-) と違って横に倒さずに読め、口ではなく目で表情を見せる。
+origin:
+  en: It was posted in June 1986 on ASCII NET, a dial-up service, by Yasushi Wakabayashi, who ran its board on disability issues under the name Wakan. He used it to sign off his messages. It spread through the service's chat, and other users made endless variations.
+  ja: 1986年6月、パソコン通信「アスキーネット」の障害者関連の掲示板で、管理人の若林泰志（わかん）が文末のサインとして書き込んだ。アスキーネットのチャットで広まり、利用者が次々に変種を作った。
+usage:
+  en: You add it to the end of a sentence so that the reader knows you are smiling. Later faces cry, sweat, bow or flip tables.
+  ja: 文末に添えて、怒っていないことや気持ちを伝える。泣く、汗をかく、頭を下げるなど、数え切れない種類が生まれた。
+sample: (^_^)
+note:
+  en: ITmedia gives the date as 20 June 1986. Another article gives 2 June.
+  ja: 日付はITmediaが1986年6月20日、別の記事が6月2日としている。
+sources:
+  - title: 顔文字の起源はいつ？ - ITmedia エンタープライズ
+    url: https://www.itmedia.co.jp/enterprise/articles/0806/20/news008_2.html
+  - title: 「スタンプ」・「顔文字」・「絵文字」が誕生した理由 - 現代ビジネス
+    url: https://gendai.media/articles/-/154156
+  - title: （^_^）←この顔文字が最初に使われたのはいつ？ - BEST TiMES / エキサイトニュース
+    url: https://www.excite.co.jp/news/article/BestTimes_9716/

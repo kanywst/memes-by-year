@@ -1,0 +1,29 @@
+name: { en: Hide the Pain Harold, ja: ハイド・ザ・ペイン・ハロルド }
+original: Arató András
+year: 2011
+month: 9
+countries: [HU, INT]
+platform: Facepunch
+kind: character
+labels: [work-school, reaction]
+summary:
+  en: A white-haired man in stock photos who smiles with his mouth while his eyes seem to say that something is badly wrong.
+  ja: 素材写真に写る白髪の男性。口元は笑っているのに、目はつらさを隠しているように見える。
+origin:
+  en: András Arató, an electrical engineer from Budapest, was asked to model after a photographer saw his holiday pictures on the Hungarian site iWiW. On 13 September 2011 a user of the Facepunch forum posted some of the stock photos, and meme generators spread them. Arató kept quiet until March 2016, when he posted a photo in a Russian fan group with a note saying he was alive.
+  ja: モデルはブダペストの電気技師アラトー・アンドラーシュ。ハンガリーの SNS「iWiW」に載せた休暇の写真を見たカメラマンに誘われ、素材写真に出た。2011年9月13日、掲示板 Facepunch のユーザーが写真を貼り、ミーム作成サイトを通じて広まった。本人は長く黙っていたが、2016年3月、ロシアのファングループに「生きてるよ」と書いた紙を持つ写真を載せて名乗り出た。
+usage:
+  en: Posted when you have to look fine and are not, such as in an office call, after a bad exam or on your birthday.
+  ja: 仕事の会議、ひどい点の試験、誕生日など、平気な顔をしないといけないが実は全然平気でないときに貼る。
+note:
+  en: Arató was uneasy about it at first, then embraced it. He gives talks as Harold and has worked in adverts.
+  ja: 本人は最初戸惑ったが、のちに受け入れ、ハロルドとして講演や広告に出ている。
+media:
+  - type: youtube
+    id: FScfGU7rQaM
+    channel: TEDx Talks
+    alt: { en: András Arató tells his own story at TEDxKyiv, ja: TEDxKyivで自分の体験を語るアラトー・アンドラーシュ }
+sources:
+  - { title: "444.hu: Hogyan lett egy budapesti nyugdíjasból Hide the Pain Harold (2016)", url: "https://444.hu/2016/03/10/hogyan-lett-egy-budapesti-nyugdijasbol-hide-the-pain-harold-a-netes-vilagsztar" }
+  - { title: "TED: András Arató, How the internet made me into a meme", url: "https://www.ted.com/talks/andras_arato_how_the_internet_made_me_into_a_meme/transcript" }
+  - { title: "Wikipedia: Hide the Pain Harold", url: "https://en.wikipedia.org/wiki/Hide_the_Pain_Harold" }

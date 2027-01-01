@@ -1,0 +1,32 @@
+name:
+  en: Amabie Challenge
+  ja: アマビエチャレンジ
+year: 2020
+month: 3
+countries:
+  - JP
+platform: Twitter
+kind: challenge
+labels:
+  - hoax-legend
+  - art-design
+  - wholesome
+summary:
+  en: At the start of the pandemic, people drew Amabie, a long-haired sea creature with a beak and three legs, and posted it as a charm against the virus.
+  ja: 新型コロナの流行が始まったころ、くちばしと長い髪を持つ妖怪アマビエの絵を描いて投稿し、疫病退散を願った。
+origin:
+  en: The only record is a news sheet from 1846. The creature rises from the sea off Higo, foretells good harvests and sickness, and says to show people its picture. Posts took off after a tweet on 27 February 2020. On 17 March the late Shigeru Mizuki's studio shared his own drawing, and in April the health ministry put Amabie on its infection-control icon.
+  ja: 1846年の瓦版1枚だけに残る妖怪で、肥後の海に現れて豊作と疫病を予言し、自分の姿を写して人に見せよと告げた。2020年2月27日の投稿から広まり、3月17日には水木プロダクションが水木しげるの描いたアマビエを公開する。4月には厚生労働省が感染対策のアイコンに使った。
+usage:
+  en: Professional artists and beginners each posted their own version under a hashtag. More than 3,000 kinds of goods followed, and temples and shrines gave out Amabie charms.
+  ja: プロの漫画家も一般の人も、自分なりのアマビエを描いてハッシュタグを付けた。関連グッズは3千種類を超え、御守りを出す寺や神社もあった。
+note:
+  en: The 1846 text does not say that the picture keeps sickness away. That was added in 2020.
+  ja: 瓦版には、絵を見れば病気を防げるとは書かれていない。疫病退散の意味は2020年に強まったもの。
+sources:
+  - title: 水木しげるも描いていた！新型コロナで話題の妖怪アマビエ - BuzzFeed Japan
+    url: https://www.buzzfeed.com/jp/kotahatachi/amabie
+  - title: アマビエとは？ 1846年の瓦版1枚と、2020年の大拡散
+    url: https://genjuroku.com/amabie/
+  - title: 第37回 2020年 新語・流行語大賞 授賞語
+    url: https://www.jiyu.co.jp/singo/index.php?eid=00037

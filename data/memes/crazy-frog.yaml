@@ -1,0 +1,27 @@
+name: { en: Crazy Frog, ja: クレイジー・フロッグ }
+year: 2004
+countries: [SE, DE, GB]
+platform: Television
+kind: character
+labels: [music, advertising, nostalgia]
+summary:
+  en: A grey computer-animated frog in goggles that rides an invisible motorbike and goes "ring ding ding". The sound is a Swedish teenager imitating a moped.
+  ja: ゴーグルを付けた灰色の CG のカエルが、見えないバイクにまたがって「リンディンディン」と叫ぶ。声の正体は、スウェーデンの少年によるバイクの物まね。
+origin:
+  en: Daniel Malmedahl recorded his engine impression in 1997 and it drifted around file-sharing sites. In late 2003 the animator Erik Wernquist put a faster version under a 43-second clip he called "The Annoying Thing". Ringtone companies licensed it in 2004, renamed it Crazy Frog and filled television with adverts, and in 2005 the single "Axel F" went to number one in much of Europe.
+  ja: 1997年、ダニエル・マルメダールがエンジン音の物まねを録音し、ファイル共有で出回った。2003年末、アニメーターのエリック・ヴェルンクイストがそれを早回しにして、43秒の動画「The Annoying Thing（うっとうしいやつ）」を作った。2004年に着信音の会社が権利を得て「クレイジー・フロッグ」と改名し、テレビ CM を大量に流した。2005年のシングル「Axel F」は欧州の多くの国で1位になった。
+usage:
+  en: Kids used it as a ringtone and everyone else complained about it. It is now shared as shorthand for the ringtone era.
+  ja: 子どもは着信音にし、ほかの全員はうんざりした。今では「着メロ時代」を思い出すネタとして使われる。
+note:
+  en: The sound dates from 1997 and the animation from 2003. 2004 is when it reached the public as Crazy Frog.
+  ja: 音は1997年、アニメは2003年のもの。2004年は「クレイジー・フロッグ」として世に出た年。
+media:
+  - type: youtube
+    id: k85mRPqvMbE
+    channel: Crazy Frog
+    alt: { en: The Axel F video with the frog on its invisible motorbike, ja: 見えないバイクで走るカエルの「Axel F」ミュージックビデオ }
+sources:
+  - { title: "Stereogum: Crazy Frog's Crazy Hits came out 20 years ago (2025)", url: "https://stereogum.com/2316652/crazy-frog-ringtone-album/columns/sounding-board" }
+  - { title: "Vice: Ukrainian military video set to Crazy Frog (2022)", url: "https://www.vice.com/en/article/ukrainian-military-video-shows-russian-tanks-being-blown-up-to-crazy-frog-song/" }
+  - { title: "Wikipedia: Crazy Frog", url: "https://en.wikipedia.org/wiki/Crazy_Frog" }

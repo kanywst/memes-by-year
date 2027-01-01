@@ -1,0 +1,36 @@
+name:
+  en: Giko Neko
+  ja: ギコ猫
+year: 1998
+month: 12
+countries:
+  - JP
+platform: Ayashii World
+kind: text-art
+labels:
+  - animals
+  - internet-culture
+summary:
+  en: A cat drawn in text characters that talks rough. It tells people off with "Goruaa!" and "Itte yoshi", a pun that means both "you may go" and "drop dead".
+  ja: 文字で描かれた猫のキャラクター。「ゴルァ！！」と怒鳴り、「逝ってよし」と言い放つ口の悪さが持ち味。
+origin:
+  en: The name comes from "giko ha ha ha", a laugh used on the dial-up service NIFTY-Serve in 1992. The cat drawing shows up in message-board logs from December 1998, and it became a regular on Ayashii World and then 2channel. Toy maker Takara applied to register the name as a trademark in March 2002 and withdrew in June after users protested.
+  ja: 名前の元は、1992年にNIFTY-Serveで使われた「ギコハハハ」という笑い声。猫の絵は1998年12月の掲示板のログに初めて現れ、あやしいわーるどや2ちゃんねるで定番になった。2002年3月にタカラが商標を出願したが、ネット利用者の反発を受けて6月に取り下げた。
+usage:
+  en: You pasted the cat to scold another poster without getting truly angry. "Itte yoshi" became a catchphrase of its own.
+  ja: ほかの書き込みを叱るときに貼る。怒っているようで本気ではない。「逝ってよし」は単独の決まり文句としても使われた。
+sample: (,,ﾟДﾟ)＜ゴルァ！！
+note:
+  en: English Wikipedia dates the first drawing to 1997. The Japanese article cites logs from December 1998.
+  ja: 英語版Wikipediaは1997年とする。ここではログを根拠に挙げる日本語版の1998年12月を採った。
+media:
+  - type: commons
+    file: File:Gikoneko01.svg
+    alt:
+      en: Giko Neko drawn in text characters
+      ja: 文字で描いたギコ猫
+sources:
+  - title: ギコ猫 - Wikipedia
+    url: https://ja.wikipedia.org/wiki/%E3%82%AE%E3%82%B3%E7%8C%AB
+  - title: 「のまネコ」は「モナー」？ ネットで騒動に - ITmedia NEWS
+    url: https://www.itmedia.co.jp/news/articles/0509/09/news088.html

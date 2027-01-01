@@ -1,0 +1,29 @@
+name:
+  en: Yaruo
+  ja: やる夫
+year: 2006
+month: 7
+countries:
+  - JP
+platform: 2channel
+kind: character
+labels:
+  - internet-culture
+  - anime-manga
+summary:
+  en: A round-faced, lazy, boastful character drawn in text. Anonymous writers use him as the lead actor in long illustrated stories posted on message boards.
+  ja: 丸顔で調子のいいAAのキャラクター。掲示板で連載される長編の物語「やる夫スレ」の主役として使われる。
+origin:
+  en: He appeared on 8 July 2006 on 2channel's news board, as a poster who had been shut out of another board and would "do it here instead" (yaru o). At first people found him irritating. Stories began in 2007, and one from that December about Yaruo becoming a novelist showed how far the form could go. Goblin Slayer began as a story of this kind.
+  ja: 2006年7月8日、2ちゃんねるニュース速報板の「だからニュー速でやるお！」という書き込みに登場した。初めはうっとうしがられたが、2007年からAAで物語を作る動きが出る。同年12月の「やる夫が小説家になるようです」が転機になった。『ゴブリンスレイヤー』もやる夫スレの連載から生まれた。
+usage:
+  en: 'Titles follow a pattern: "It seems Yaruo will become a ...". There are also "Learn with Yaruo" threads that explain history or economics, with his thin friend Yaranai-o pointing out his mistakes.'
+  ja: 「やる夫が○○になるようです」が題の型。歴史や経済を解説する「やる夫で学ぶ」もあり、相方のやらない夫がツッコミを入れる。
+note:
+  en: An earlier version of the face dates from December 2005.
+  ja: 顔の原型になったAAは2005年12月に現れている。
+sources:
+  - title: スレ発ラノベ4を生み出した“やる夫スレ”とは？ - 電撃オンライン
+    url: https://dengekionline.com/articles/14434/
+  - title: やる夫 - Wikipedia
+    url: https://ja.wikipedia.org/wiki/%E3%82%84%E3%82%8B%E5%A4%AB

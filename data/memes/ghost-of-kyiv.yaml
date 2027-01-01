@@ -1,0 +1,25 @@
+name: { en: Ghost of Kyiv, ja: キーウの幽霊 }
+original: Привид Києва
+year: 2022
+month: 2
+countries: [UA, INT]
+platform: Twitter
+kind: character
+labels: [hoax-legend, politics, news]
+summary:
+  en: A nameless Ukrainian MiG-29 pilot said to have shot down six Russian planes on the first day of the invasion. He did not exist.
+  ja: 侵攻初日にロシア機を6機撃墜したとされる、名前のないウクライナの MiG-29 パイロット。実在しない。
+origin:
+  en: The story started in tweets about a lone jet over the capital on 24 February 2022. Ukraine's defence ministry shared a dogfight video that turned out to be from a flight simulator, former president Petro Poroshenko posted an old photo as the pilot, and the security service raised the count to ten planes. On 30 April the air force said the Ghost was "a superhero-legend" created by Ukrainians.
+  ja: 2022年2月24日、首都の上空を1機だけで飛ぶ戦闘機についてのツイートから始まった。国防省が載せた空中戦の動画はフライトシミュレーターの映像だと分かり、ポロシェンコ元大統領は古い写真を本人だとして投稿し、保安庁は撃墜数を10機に増やした。4月30日、空軍は「ウクライナ人が作り出したスーパーヒーローの伝説」だと認めた。
+usage:
+  en: Shared as fan art, game clips and ever-growing kill counts. After the air force statement the name was used for Ukraine's pilots as a group.
+  ja: ファンアートやゲームの映像、どんどん増える撃墜数とともに共有された。空軍の発表のあとは、ウクライナのパイロット全体を指す名前として残った。
+media:
+  - type: commons
+    file: "File:Ghost of Kyiv Art.jpg"
+    alt: { en: A painting of the Ghost of Kyiv, ja: 「キーウの幽霊」を描いた絵 }
+sources:
+  - { title: "Task & Purpose: The Ghost of Kyiv (25 February 2022)", url: "https://taskandpurpose.com/analysis/ghost-kyiv/" }
+  - { title: "The Times of Israel / AP: Ukraine admits Ghost of Kyiv is a myth (2022)", url: "https://www.timesofisrael.com/ukraine-admits-ghost-of-kyiv-fighter-pilot-is-a-myth/" }
+  - { title: "Wikipedia: Ghost of Kyiv", url: "https://en.wikipedia.org/wiki/Ghost_of_Kyiv" }

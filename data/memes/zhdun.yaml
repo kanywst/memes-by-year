@@ -1,0 +1,28 @@
+name: { en: Zhdun (the Waiting One), ja: ジドゥーン（待つ人） }
+original: Ждун
+year: 2017
+month: 1
+countries: [RU, UA, NL]
+platform: Pikabu
+kind: character
+labels: [art-design, absurd, reaction]
+summary:
+  en: A grey, legless creature with the head of an elephant seal, sitting with its hands folded and waiting. Russian speakers named it Zhdun, "the one who waits".
+  ja: ゾウアザラシの頭をした足のない灰色の生き物が、手を組んでじっと座っている像。ロシア語圏で「待つ人」を意味する「ジドゥーン」と名付けられた。
+origin:
+  en: It is a real sculpture, Homunculus Loxodontus, made in 2016 by the Dutch artist Margriet van Breevoort for an exhibition in Leiden. It shows patients waiting for the doctor. In January 2017 a photo appeared on the Russian site Pikabu, and within days the creature was all over Russian and Ukrainian social media and news.
+  ja: 実在の彫刻で、本名は「ホムンクルス・ロクソドントゥス」。オランダの作家マルフリート・ファン・ブレーフォールトが2016年にライデンの展覧会のために作り、診察を待つ患者を表している。2017年1月にロシアの投稿サイト Pikabu に写真が載ると、数日でロシアとウクライナの SNS やニュースに広まった。
+usage:
+  en: Posted for any endless wait, such as payday, spring or a reply. People also edited it into famous paintings and political photos.
+  ja: 給料日、春、返信など、いつまでも来ないものを待つ気持ちを表すときに貼る。名画や政治家の写真に座らせるコラージュも流行した。
+media:
+  - type: commons
+    file: "File:Beelden in Leiden 2016 04 crop.jpg"
+    alt: { en: The original sculpture on show in Leiden in 2016, ja: 2016年にライデンで展示された元の彫刻 }
+  - type: commons
+    file: "File:Homunculus loxodontus in Chita.jpg"
+    alt: { en: A copy of the sculpture in the Russian city of Chita, ja: ロシアの都市チタに置かれた複製 }
+sources:
+  - { title: "АиФ: Скульптура, ставшая мемом (2017, interview with the artist)", url: "https://aif.ru/society/people/skulptura_stavshaya_memom_aif_navestil_zhduna" }
+  - { title: "ГОРДОН: Кто такой Ждун? (2017)", url: "https://gordonua.com/news/society/kto-takoy-zhdun-kak-gollandskaya-skulptura-prevratilas-v-populyarnyy-internet-mem-172666.html" }
+  - { title: "Википедия: Ждун", url: "https://ru.wikipedia.org/wiki/%D0%96%D0%B4%D1%83%D0%BD" }

@@ -1,0 +1,32 @@
+name:
+  en: Kusa (grass)
+  ja: 草
+year: 2017
+countries:
+  - JP
+platform: 2channel
+kind: phrase
+labels:
+  - slang
+  - reaction
+  - internet-culture
+summary:
+  en: The Japanese "LOL". People first typed w, short for warai (laugh). A row of them, wwww, looks like grass, so people now just write the word for grass.
+  ja: 「笑った」という意味のネット用語。「笑い」を略した「w」を並べた「wwww」が草むらに見えることから、「草」だけで笑いを表すようになった。
+origin:
+  en: Message boards shortened warai to wara and then to w. "Kusa haeru" (grass grows) followed, and it was listed on Wikipedia as net slang by March 2009. Young people used it in everyday posts in the 2010s. It ranked sixth in Sanseido's words of 2017, and a Sanseido dictionary printed it in October 2018.
+  ja: 掲示板で「笑い」が「ワラ」「藁」になり、やがて「w」1字に縮まった。「草生える」という言い方が生まれ、2009年3月にはWikipediaにネットスラングとして載る。2010年代に若い世代へ広がり、2017年に三省堂「今年の新語」の6位、2018年10月には『三省堂現代新国語辞典』に収録された。
+usage:
+  en: "\"Too many people, kusa\" means \"so crowded it's funny\". More is a prairie (daisougen). \"Not even grass grows\" means it is not funny at all. It can sound mocking."
+  ja: 「人多すぎて草」のように文末に付ける。大笑いなら「大草原」、笑えないときは「草も生えない」。相手をばかにした響きになることもある。
+sample: 人多すぎて草
+note:
+  en: There is no single starting point. 2017 is the year dictionary editors recognised it; the word is older.
+  ja: はっきりした始まりはない。2017年は辞書の編者に新語として選ばれた年で、言葉自体はもっと古い。
+sources:
+  - title: 三省堂「今年の新語2017」 - nippon.com
+    url: https://www.nippon.com/ja/articles/-/2633?page=3
+  - title: 『三省堂現代新国語辞典』第6版 - nippon.com
+    url: https://www.nippon.com/ja/articles/-/2638
+  - title: 「草」の意味 - Weblio辞書
+    url: https://www.weblio.jp/content/%E8%8D%89

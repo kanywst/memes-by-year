@@ -1,0 +1,28 @@
+name: { en: Epic Sax Guy, ja: エピック・サックス・ガイ }
+year: 2010
+month: 5
+countries: [MD, INT]
+platform: YouTube
+kind: video
+labels: [music, film-tv]
+summary:
+  en: A saxophonist in sunglasses who thrusts his hips to a short, endlessly loopable riff at the Eurovision Song Contest.
+  ja: ユーロビジョンの舞台で、サングラスのサックス奏者が腰を振りながら短いフレーズを吹く。その数秒だけを延々と繰り返す動画。
+origin:
+  en: The player is Sergey Stepanov of SunStroke Project, who represented Moldova in Oslo in May 2010 with "Run Away" and finished 22nd. YouTube users cut out the solo, looped it and named him Epic Sax Guy. The band came back in 2017 with the sax still up front and finished third.
+  ja: 奏者はモルドバの SunStroke Project のセルゲイ・ステパノフ。2010年5月、オスロの大会に「Run Away」で出場し22位だった。YouTube のユーザーがソロだけを切り出してループさせ、この名を付けた。バンドは2017年、サックスを前面に出したまま再出場し、3位に入った。
+usage:
+  en: Used for ten-hour loops, remixes and bait-and-switch links called "sax-rolling", and as victory music in gaming clips.
+  ja: 10時間ループやリミックス、リックロールのように踏ませる「サックスロール」に使われた。ゲーム動画で勝った瞬間の曲としても定番。
+media:
+  - type: youtube
+    id: pHXDMe6QV-U
+    channel: Eurovision Song Contest
+    alt: { en: Moldova's Eurovision 2010 final performance with the sax solo, ja: サックスソロが出てくる2010年ユーロビジョン決勝のモルドバの演奏 }
+  - type: commons
+    file: "File:Sunstroke Project Red Carpet Kyiv 2017 2.jpg"
+    alt: { en: The band at Eurovision 2017 in Kyiv, ja: 2017年、キーウのユーロビジョンに戻ってきたバンド }
+sources:
+  - { title: "Newsorga: Who is Epic Sax Guy?", url: "https://www.newsorga.com/article/who-is-epic-sax-guy-the-saxophonist-behind-the-eurovision-meme" }
+  - { title: "Eurovision Song Contest: the 2010 final performance", url: "https://www.youtube.com/watch?v=pHXDMe6QV-U" }
+  - { title: "Wikipedia: Run Away (SunStroke Project and Olia Tira song)", url: "https://en.wikipedia.org/wiki/Run_Away_(SunStroke_Project_and_Olia_Tira_song)" }

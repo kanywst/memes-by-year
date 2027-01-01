@@ -1,0 +1,35 @@
+name:
+  en: Koi Dance
+  ja: 恋ダンス
+year: 2016
+month: 10
+countries:
+  - JP
+platform: YouTube
+kind: dance
+labels:
+  - film-tv
+  - music
+summary:
+  en: The dance that the cast performs over the closing credits of a TV romance, set to Gen Hoshino's song "Koi". The whole country tried to learn it.
+  ja: ドラマ『逃げるは恥だが役に立つ』のエンディングで、出演者が星野源の「恋」に合わせて踊るダンス。
+origin:
+  en: The drama started on TBS in October 2016, with choreography by MIKIKO. The record label allowed fan videos of about 90 seconds while the show was on air, and uploads poured in. On 20 December the US Embassy posted its own version, with Ambassador Caroline Kennedy in a Santa suit. It had a million views in about a day.
+  ja: 2016年10月に放送が始まったTBSのドラマで、振り付けはMIKIKO。レコード会社が放送期間中は90秒ほどの投稿を認めたこともあり、踊った動画が次々に上がった。12月20日には米国大使館版が公開され、サンタ姿のケネディ大使も踊って、1日ほどで100万回再生された。
+usage:
+  en: School dance clubs, TV announcers, companies and town halls filmed themselves doing it. The point was to get the quick hand moves right, with friends or colleagues.
+  ja: 高校のダンス部、地方局のアナウンサー、企業、自治体までが踊って投稿した。仲間と一緒に細かい手の動きをそろえて踊る。
+media:
+  - type: youtube
+    id: jhOVibLEDhA
+    channel: 星野源 Gen Hoshino
+    alt:
+      en: Gen Hoshino's official video for "Koi", with the dance
+      ja: 振り付けが見られる星野源「恋」の公式ミュージックビデオ
+sources:
+  - title: 「恋ダンス」異常人気が拡大中 ケネディ大使動画は100万回 - J-CASTニュース
+    url: https://www.j-cast.com/2016/12/21286688.html?p=all
+  - title: 米大使館「恋ダンス」に大反響 - ITmedia NEWS
+    url: https://www.itmedia.co.jp/news/articles/1612/21/news097.html
+  - title: 恋 (星野源の曲) - Wikipedia
+    url: https://ja.wikipedia.org/wiki/%E6%81%8B_(%E6%98%9F%E9%87%8E%E6%BA%90%E3%81%AE%E6%9B%B2)

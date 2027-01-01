@@ -1,0 +1,27 @@
+name: { en: Polandball (Countryballs), ja: ポーランドボール }
+original: Polandball
+year: 2009
+countries: [DE, PL]
+platform: Krautchan
+kind: character
+labels: [politics, art-design, internet-culture]
+summary:
+  en: Crude comics in which countries are balls painted with their flags, speaking broken English and acting out national stereotypes. Poland's flag is upside down on purpose.
+  ja: 国旗を塗ったボールを各国に見立て、片言の英語と国ごとの偏見でやり取りさせる雑な漫画。ポーランドの旗は、わざと上下逆に描く決まりになっている。
+origin:
+  en: In 2009 a British user called FALCO drew the first strips on the international board of the German imageboard Krautchan, to tease a Polish regular about his English. The idea spread to Facebook and Reddit, where r/polandball opened in 2011 and grew to more than 350,000 subscribers by 2017, and every other country got its own ball.
+  ja: 2009年、ドイツの画像掲示板 Krautchan の国際板で、イギリス人の FALCO が、常連のポーランド人の英語をからかうために描いたのが最初。Facebook や Reddit に広がり、2011年にできた r/polandball の登録者は2017年には35万人を超えた。ほかの国のボールも次々に生まれた。
+usage:
+  en: People draw them to joke about history and current events. The classic ending is Poland staring at the stars, because "Poland cannot into space".
+  ja: 歴史や時事ネタを国同士の会話にして茶化す。定番のオチは、星空を見上げるポーランドの「Poland cannot into space（ポーランドは宇宙に行けない）」。
+sample: Poland cannot into space.
+media:
+  - type: commons
+    file: "File:FALCO - Poland's Ice Cream.png"
+    alt: { en: One of the 2009 strips by FALCO, ja: FALCOが2009年に描いた漫画の1本 }
+  - type: commons
+    file: "File:Polandball comic about democracy.png"
+    alt: { en: "A later comic: Russia before and after the fall of the Berlin Wall", ja: のちに描かれた漫画。ベルリンの壁崩壊の前と後のロシア }
+sources:
+  - { title: "Krakow Post: How Polandball can of taking over internets (2015)", url: "http://www.krakowpost.com/9279/2015/05/how-polandball-can-of-taking-over-internets" }
+  - { title: "Institute of Network Cultures: Polandball is of Reddit (Sal Hagen, 2017)", url: "https://networkcultures.org/longform/2017/11/15/polandball-is-of-reddit-how-rpolandball-transcends-memes-through-carefully-curated-geopolitical-satire/" }

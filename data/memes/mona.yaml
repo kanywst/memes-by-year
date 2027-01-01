@@ -1,0 +1,39 @@
+name:
+  en: Mona
+  ja: モナー
+year: 2000
+countries:
+  - JP
+platform: 2channel
+kind: text-art
+labels:
+  - animals
+  - internet-culture
+summary:
+  en: A round-eyed cat made of text characters. It is the unofficial mascot of the anonymous forum 2channel. The name comes from its line "Omae mo na", "Same to you".
+  ja: 2ちゃんねるのマスコットのように扱われた、文字で描く猫。名前は決めぜりふの「オマエモナー」から来ている。
+origin:
+  en: It is thought to have begun in a 2channel thread titled "test", and was in use by 2000. Nobody owns it. When Avex sold a look-alike called Noma Neko in 2005, users fought back and the company gave up the trademark and its royalties.
+  ja: 2ちゃんねるの「てすと」というスレッドが始まりと考えられていて、2000年には使われていた。作者のいない共有のキャラクターで、2005年にエイベックスがよく似た「のまネコ」を商品にすると反発が広がり、同社は商標と使用料をあきらめた。
+usage:
+  en: '"Omae mo na" answers someone who criticises others for what they do themselves. Mona also turned up in manga and as a soft toy, and gave its name to the cryptocurrency Monacoin.'
+  ja: 「お前もな」は、自分を棚に上げた人への返し。漫画に出たり、ぬいぐるみになったりもして、仮想通貨モナコインの名前の元にもなった。
+sample: |
+  　 ∧＿∧
+  　（　´∀｀）＜ オマエモナー
+note:
+  en: No source used here gives an exact first date. Wikipedia places it on 2channel in 2000; the site opened in 1999.
+  ja: 正確な初出日を示す資料は見つからなかった。英語版Wikipediaは2000年としている。2ちゃんねるの開設は1999年。
+media:
+  - type: commons
+    file: File:Mona01.svg
+    alt:
+      en: Mona drawn in text characters
+      ja: 文字で描いたモナー
+sources:
+  - title: 「のまネコ」は「モナー」？ ネットで騒動に - ITmedia NEWS
+    url: https://www.itmedia.co.jp/news/articles/0509/09/news088.html
+  - title: モナー - Wikipedia
+    url: https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%8A%E3%83%BC
+  - title: 2channel - Wikipedia
+    url: https://en.wikipedia.org/wiki/2channel

@@ -1,0 +1,33 @@
+name:
+  en: Gue shinda ngo ("Ugh, I'm dead")
+  ja: グエー死んだンゴ
+year: 2025
+month: 10
+countries:
+  - JP
+platform: X
+kind: phrase
+labels:
+  - slang
+  - internet-culture
+  - wholesome
+summary:
+  en: A silly "Ugh, I'm dead" from old forum slang. A 22-year-old with cancer left it as a scheduled post for after his death, and readers answered with donations to cancer research.
+  ja: 掲示板で生まれた、ふざけた断末魔の言い回し。がんで亡くなった22歳の大学生が死後に届くよう予約投稿したとみられ、読んだ人たちが寄付で応えた。
+origin:
+  en: The phrase comes from the "nan demo jikkyo J" board of the 2010s. Kanaru Nakayama, a Hokkaido University student with a rare sarcoma, died on 12 October 2025. Two days later his account posted it. Strangers gave money to cancer centres as if it were the gift brought to a funeral. The National Cancer Center received a record 27,940 donations in that financial year, about 16 times the year before.
+  ja: 言い回しは2010年代の「なんでも実況J」で生まれた。希少がんと闘っていた北海道大学の中山奏琉さんが2025年10月12日に亡くなり、その2日後、本人のアカウントにこの一言が投稿された。見知らぬ人たちが香典代わりにがん研究へ寄付し、国立がん研究センターへの2025年度の寄付は過去最多の2万7940件、前年度の約16倍になった。
+usage:
+  en: Before, it was a joke for losing a game or an argument. To his post people replied "jobutsu shite kuremensu", "rest in peace" in the same silly dialect, because he had set the tone.
+  ja: もともとはゲームで負けたときなどに使う冗談。彼の投稿には、同じ掲示板言葉の「成仏してクレメンス」という返信が並んだ。
+sample: グエー死んだンゴ
+note:
+  en: The National Cancer Center received 1.176 billion yen in all that year. Not all of it can be credited to this post. His father has spoken to the press about what his son left behind.
+  ja: 同年度の寄付総額は約11億7600万円だが、すべてがこの投稿によるものとは言えない。父親は報道の取材に応じている。
+sources:
+  - title: 臨終の「グエー」、寄付呼び込む - 時事ドットコム
+    url: https://www.jiji.com/jc/article?k=2026092200340&g=soc
+  - title: 「ネット流行語100」2025年間大賞 - ドワンゴ
+    url: https://dwango.co.jp/news/5190845368107008/
+  - title: 中山奏琉 - Wikipedia
+    url: https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%A5%8F%E7%90%89

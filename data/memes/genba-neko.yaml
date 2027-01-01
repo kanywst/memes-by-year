@@ -1,0 +1,30 @@
+name:
+  en: Genba Neko (Work Site Cat)
+  ja: 現場猫
+year: 2018
+month: 8
+countries:
+  - JP
+platform: Futaba Channel
+kind: character
+labels:
+  - work-school
+  - animals
+  - reaction
+summary:
+  en: A cat in a yellow helmet points at something and shouts "Yoshi!", "All good!". It has checked nothing, and the accident is seconds away.
+  ja: ヘルメットをかぶった猫が指さして「ヨシ！」と言う画像。たいてい何も確認できておらず、このあと事故が起きる。
+origin:
+  en: In August 2016 illustrator Kumamine tweeted a cat on the phone asking why you are awake at night. Users of the image board Futaba Channel put its face on a worker's body, and the result flooded Twitter in August 2018. Kumamine took the joke back as his own "Shigoto Neko". The national accident prevention association has used it on real safety posters since 2020.
+  ja: 2016年8月、イラストレーターのくまみねが電話をする猫の絵をツイートした。ふたば☆ちゃんねるの利用者がその顔を作業員の体に合成し、2018年8月にTwitterで大流行する。くまみねはこれを逆輸入して「仕事猫」を描いた。2020年には中央労働災害防止協会の安全ポスターにも採用された。
+usage:
+  en: Post it with a photo of an obviously dangerous job, or about your own sloppy check at work. After the accident comes the cat on the phone, asking "Why...".
+  ja: 明らかに危ない作業の写真や、自分の雑な確認に添える。事故のあとは、電話をする猫の「どうして…」が続く。
+sample: ヨシ！
+sources:
+  - title: 中災防が現場猫の安全ポスターを作ってしまう。 - プラント百景
+    url: https://p100k.jp/research/genbaneko-poster/
+  - title: 人気の仕事猫が安全ポスターになった！ - Togetter
+    url: https://togetter.com/li/1465531
+  - title: 仕事猫 - Wikipedia
+    url: https://ja.wikipedia.org/wiki/%E4%BB%95%E4%BA%8B%E7%8C%AB

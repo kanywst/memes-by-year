@@ -1,0 +1,27 @@
+name: { en: Janusz the proboscis monkey, ja: テングザルのヤヌシュ }
+original: Nosacz (Typowy Polak)
+year: 2017
+countries: [PL]
+platform: Facebook
+kind: format
+labels: [animals, slang]
+summary:
+  en: Photos of proboscis monkeys, big nose and sour face, captioned as "typical Poles". The male is called Janusz, an old-fashioned name that in slang means a stingy, know-it-all middle-aged man.
+  ja: 大きな鼻と不機嫌な顔のテングザルの写真を「典型的なポーランド人」として扱う画像。オスの名前ヤヌシュは古風な男性名で、俗語では、けちで知ったかぶりの中高年男性を指す。
+origin:
+  en: The idea of dubbing a nature film about the monkey as a film about Poles came from the YouTuber Testoviron. According to the biologist Magdalena Lenda, the image memes appeared in Poland in 2016 and took off in 2017 with the Facebook page "Typowy Polak". She published a study in Conservation Biology on how they made a nearly unknown animal famous in Poland.
+  ja: テングザルの自然番組に「ポーランド人の記録映画」だと言って声を当てたのは、YouTuber の Testoviron。生物学者マグダレナ・レンダによると、画像のミームは2016年に現れ、2017年に Facebook ページ「典型的なポーランド人」とともに大きく広まった。ほぼ無名だった動物がポーランドで有名になった経緯を、彼女は学術誌 Conservation Biology で発表している。
+usage:
+  en: Poles use it to laugh at their fathers, neighbours and themselves, for example at hoarding free things or envying the neighbour's car.
+  ja: ただの物をため込む、隣の車をうらやむなど、父親や近所の人、そして自分たちの「あるある」を笑うときに使う。
+note:
+  en: The media scholar Marek Kochan criticised the series as symbolic violence against older and poorer people. Lenda found that the same jokes led fans to raise money for the species.
+  ja: メディア研究者マレク・コハンは、年配で貧しい人々への「象徴的暴力」だと批判した。一方レンダは、このネタをきっかけにファンが種の保護のための募金を始めたと報告している。
+media:
+  - type: commons
+    file: "File:Proboscis monkey (Nasalis larvatus) male head.jpg"
+    alt: { en: A male proboscis monkey, the animal in the meme, ja: ミームに使われる動物、テングザルのオス }
+sources:
+  - { title: "Nauka w Polsce: Ratujemy, tworząc memy", url: "https://naukawpolsce.pl/aktualnosci/news,82104,ratujemy-tworzac-memy.html" }
+  - { title: "Nauka w Polsce / PAP: Medioznawca o memach z Januszem Nosaczem (2024)", url: "https://naukawpolsce.pl/aktualnosci/news,103735,medioznawca-o-internetowych-memach-z-januszem-nosaczem-akty-przemocy" }
+  - { title: "ESKA: Małpa Polak (2018)", url: "https://www.eska.pl/news/malpa-polak-jak-sie-nazywa-co-to-za-gatunek-aa-NWKn-hVSr-Jcw7.html" }

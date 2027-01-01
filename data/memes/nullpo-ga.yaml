@@ -1,0 +1,31 @@
+name:
+  en: Nullpo / Ga!
+  ja: ぬるぽ／ガッ
+year: 2002
+month: 6
+countries:
+  - JP
+platform: 2channel
+kind: phrase
+labels:
+  - tech
+  - internet-culture
+  - absurd
+summary:
+  en: If someone writes "nullpo", you must answer "Ga!", the sound of a hit on the head. Nullpo is short for NullPointerException, a common error in Java programs.
+  ja: 誰かが「ぬるぽ」と書いたら、すぐ「ガッ」と殴って返す決まりごと。「ぬるぽ」はJavaのエラー「NullPointerException」を縮めたもの。
+origin:
+  en: It began in June 2002 in a thread on 2channel's programming board that proposed calling the error "nullpo". The second post replied with text art of someone being hit, "Ga!". Nobody knows why. Later posters copied it until it became a rule across the site.
+  ja: 2002年6月、2ちゃんねるのプログラマー板に立った「NullPointerExceptionを『ぬるぽ』と呼ぶスレ」が始まり。2番目の書き込みが、殴るAAで「ガッ」と返した。理由は分かっていない。それが型になり、板の外へ広がった。
+usage:
+  en: It means nothing and only tests whether anyone is there and knows the custom. When people moved to Mastodon in 2017, they started it again.
+  ja: 意味はない。人がいるか、決まりを知っているかを試す挨拶のようなもの。2017年にMastodonが流行ったときも、さっそく始まった。
+sample: |
+  ぬるぽ
+
+  ガッ
+sources:
+  - title: なぜ「ぬるぽ」と言ったら「ガッ」なのか - ねとらぼ
+    url: https://nlab.itmedia.co.jp/cont/articles/3266554/
+  - title: 漏れ「ぬるぽ」若者「何ですかそれ？」 - ライブドアニュース
+    url: https://news.livedoor.com/article/detail/24296177/

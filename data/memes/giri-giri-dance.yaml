@@ -1,0 +1,36 @@
+name:
+  en: Giri Giri Dance (Hai Yorokonde)
+  ja: ギリギリダンス（はいよろこんで）
+year: 2024
+month: 6
+countries:
+  - JP
+  - KR
+platform: TikTok
+kind: dance
+labels:
+  - music
+  - work-school
+summary:
+  en: A cheerful dance to "Hai Yorokonde" ("Yes, gladly") by Kocchi no Kento. The song is about overworked people, and its lyrics contain SOS in Morse code.
+  ja: こっちのけんと「はいよろこんで」のサビの踊り。明るい曲だが、無理を重ねる人の歌で、歌詞にモールス信号のSOSが入っている。
+origin:
+  en: The song came out on 27 May 2024 with a video by Kazuya Kanehisa in the style of Japanese cartoons of the 1950s and 60s. People copied the dance in short videos, and the video passed 10 million views in a month. It reached the Circle download chart in South Korea and Billboard's Global Excl. US chart.
+  ja: 2024年5月27日に公開。かねひさ和哉が手がけたMVは、昭和30〜40年代の大人漫画を思わせる絵柄だった。MVのダンスをまねたショート動画が広まり、1か月で1000万回再生を超える。韓国のチャートや、米国を除くビルボードの世界チャートにも入った。
+usage:
+  en: '"Giri giri" means "only just". People dance to the chorus in short videos, smiling while the words ask for help.'
+  ja: ショート動画でサビに合わせて踊る。助けを求める歌詞なのに、踊りは陽気なところが面白い。
+media:
+  - type: youtube
+    id: jzi6RNVEOtA
+    channel: こっちのけんと
+    alt:
+      en: Retro cartoon music video in which a man does the Giri Giri dance
+      ja: レトロな漫画調の男性がギリギリダンスを踊るミュージックビデオ
+sources:
+  - title: “ギリギリダンス”とは？ 元ネタ「はいよろこんで」で大ヒットの新ミーム - KAI-YOU
+    url: https://kai-you.net/article/89940
+  - title: TikTokで話題の「ギリギリダンス」 「SOS」叫ぶ歌詞の考察が楽しい - 高校生新聞
+    url: https://www.koukouseishinbun.jp/articles/-/11772
+  - title: Hai Yorokonde - Wikipedia
+    url: https://en.wikipedia.org/wiki/Hai_Yorokonde

@@ -1,0 +1,35 @@
+name:
+  en: Bad Apple!!
+  ja: Bad Apple!! 影絵
+year: 2009
+month: 10
+countries:
+  - JP
+  - INT
+platform: Niconico
+kind: video
+labels:
+  - music
+  - games
+  - tech
+summary:
+  en: A black-and-white silhouette music video of Touhou characters. Because every frame is only black or white, programmers use it to prove that anything can play video.
+  ja: 東方Projectのキャラクターが影絵で次々に入れ替わる白黒の映像。白と黒だけなので、何にでも映せる題材として世界中の技術者に使われる。
+origin:
+  en: The tune is from a 1998 Touhou game, rearranged by Alstroemeria Records in 2007. A user posted a storyboard in 2008 and asked for someone to animate it. Anira finished the job alone and uploaded it to Niconico on 27 October 2009. It passed 30 million views there in 2023.
+  ja: 曲は1998年の東方のゲームが元で、2007年にAlstroemeria Recordsが編曲した。2008年に絵コンテ風の動画で「誰か描いて」と呼びかけた人がいて、あにらが一人で作り、2009年10月27日にニコニコ動画へ投稿した。2023年には再生が3000万回を超えた。
+usage:
+  en: "\"Bad Apple but it's on...\" is the format: an oscilloscope, a graphing calculator, a Commodore 64, real apples, Excel cells. If a device has pixels, somebody ports it."
+  ja: 「○○でBad Apple!!」という形で、オシロスコープ、関数電卓、Excel、本物のリンゴなどに映す。新しい機械が出れば、誰かが移植する。
+media:
+  - type: youtube
+    id: i41KoE0iMYU
+    channel: Masayoshi Minoshima / ALSTROEMERIA RECORDS
+    alt:
+      en: Black and white silhouettes of Touhou characters changing from one to the next
+      ja: 東方のキャラクターが白黒の影絵で入れ替わっていく映像
+sources:
+  - title: 「『【東方】Bad Apple!! PV【影絵】』がニコニコ動画で3000万再生」 - 東方我楽多叢誌
+    url: https://touhougarakuta.com/news/230308a/
+  - title: Bad Apple!! - Wikipedia
+    url: https://en.wikipedia.org/wiki/Bad_Apple!!

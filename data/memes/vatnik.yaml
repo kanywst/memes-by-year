@@ -1,0 +1,27 @@
+name: { en: Vatnik, ja: ヴァートニク }
+original: Ватник
+year: 2011
+countries: [RU, UA]
+platform: VKontakte
+kind: character
+labels: [politics, slang]
+summary:
+  en: A square grey padded jacket with a face, a black eye and a red nose. It stands for a Russian who is loyal to the state no matter what, and the word became an insult for such people.
+  ja: 四角い灰色の綿入れジャケットに、あざのある目と赤い鼻の顔を付けたキャラクター。何があっても国を支持するロシア人を表し、そういう人を指す悪口にもなった。
+origin:
+  en: A vatnik is the cheap cotton-padded jacket worn by Soviet soldiers, workers and prisoners. In autumn 2011 the Russian blogger Anton Chadsky posted the character in a group on VKontakte. Use exploded in 2014 with Russia's war against Ukraine. Chadsky left Russia, and in 2016 a Russian court blocked the group's page.
+  ja: ヴァートニクは、ソ連の兵士や労働者、囚人が着た安い綿入れの上着のこと。2011年秋、ロシアのブロガー、アントン・チャツキーが VKontakte のグループにこのキャラクターを載せた。2014年にロシアのウクライナ侵攻が始まると一気に広まった。チャツキーは国外へ出て、2016年にはロシアの裁判所がグループのページを遮断した。
+usage:
+  en: Used to call someone a blind supporter of the Kremlin. In English-language posts about the war after 2022 it is used in the same way.
+  ja: 政権を無条件に支持する人を「ヴァートニク」と呼んでからかう。2022年以降は、戦争をめぐる英語の投稿でも同じ意味で使われている。
+note:
+  en: This is a political insult. Linguists quoted in 2014 already called it very offensive. Sources give September or November 2011 for the first post.
+  ja: 政治的な蔑称で、2014年の時点で言語学者が「非常に侮辱的な言葉」と述べている。最初の投稿は2011年9月説と11月説がある。
+media:
+  - type: commons
+    file: "File:Vatnik performance.jpg"
+    alt: { en: Activists in Ukraine dressed as vatniks at a "Boycott Russian Films" protest, ja: 「ロシア映画をボイコットしよう」運動でヴァートニクに扮するウクライナの活動家 }
+sources:
+  - { title: "Kyiv Post: Ukrainian wartime glossary (2015)", url: "https://archive.kyivpost.com/kyiv-post-plus/ukrainian-wartime-glossary-ukrop-vatnik-and-more-376978.html" }
+  - { title: "RFE/RL: Ukraine's lexicon of war (2014)", url: "https://www.rferl.org/a/ukraine-lexicon-of-war/26590324.html" }
+  - { title: "Wikipedia: Vatnik (slang)", url: "https://en.wikipedia.org/wiki/Vatnik_(slang)" }

@@ -1,0 +1,20 @@
+name: { en: NAFO Fellas, ja: NAFO（柴犬軍団） }
+year: 2022
+month: 5
+countries: [UA, INT]
+platform: Twitter
+kind: character
+labels: [politics, animals, internet-culture]
+summary:
+  en: Cartoon Shiba Inu dogs in uniforms and costumes, used as avatars by people who mock Russian propaganda and raise money for Ukraine. NAFO, the North Atlantic Fellas Organization, is a pun on NATO.
+  ja: 軍服や衣装を着た柴犬のアバター。ロシアのプロパガンダをからかい、ウクライナのために募金する人たちが使う。NAFO は「North Atlantic Fellas Organization（北大西洋野郎ども機構）」の略で、NATO のもじり。
+origin:
+  en: In May 2022 the artist Kama, whose real name is Kamil Dyszewski, started pasting doge-style dogs into photos from Ukraine "out of boredom". Demand for custom dogs grew, and people got one for donating to the Georgian Legion, a unit fighting for Ukraine. It hit the news in June, when the dogs piled onto the Russian diplomat Mikhail Ulyanov and he answered back.
+  ja: 2022年5月、カマことカミル・ディシェフスキが「暇だったから」と、ドージェ風の犬をウクライナの写真に貼り始めた。自分用の犬が欲しいという声が増え、ウクライナ側で戦うジョージア軍団に寄付すると作ってもらえる仕組みになった。6月、ロシアの外交官ミハイル・ウリヤノフに犬たちが群がって反論し、本人が言い返したことでニュースになった。
+usage:
+  en: Fellas answer official Russian posts in large numbers with jokes. Ulyanov's stiff reply "You pronounced this nonsense, not me" is quoted as a catchphrase.
+  ja: ロシア政府側の投稿に、大勢の犬アイコンが冗談で返信する。ウリヤノフの堅い返事「You pronounced this nonsense, not me（その戯言を発音したのは私ではなくあなただ）」は決まり文句になった。
+sources:
+  - { title: "Vice: Shiba Inu accounts chased a Russian diplomat offline (2022)", url: "https://www.vice.com/en/article/shitposting-shiba-inu-accounts-chased-a-russian-diplomat-offline/" }
+  - { title: "Meduza: Vilnius NAFO summit draws criticism (2023)", url: "https://meduza.io/en/feature/2023/07/10/vilnius-nafo-summit-draws-criticism-from-both-navalny-s-associates-and-russia-s-foreign-ministry" }
+  - { title: "Wikipedia: NAFO (group)", url: "https://en.wikipedia.org/wiki/NAFO_(group)" }

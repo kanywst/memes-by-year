@@ -1,0 +1,28 @@
+name:
+  en: Kuchisake-onna (Slit-Mouthed Woman)
+  ja: 口裂け女
+year: 1979
+month: 1
+countries:
+  - JP
+platform: Word of mouth
+kind: character
+labels:
+  - hoax-legend
+summary:
+  en: A woman in a mask stops children and asks "Am I pretty?". She takes the mask off and her mouth is slit to the ears. Schoolchildren across Japan passed the story on as fact.
+  ja: マスクをした女が子どもに「私、きれい？」と尋ね、マスクを外すと口が耳まで裂けている。全国の小中学生が本当の話として語り合った噂。
+origin:
+  en: The rumour started around Gifu at the end of 1978. The Nagoya Times ran local sightings on its front page on 22 January 1979, and by June the story had reached almost the whole country. Patrol cars were sent out in some towns and schools walked children home in groups. It died down in August, when the summer holidays cut off playground talk.
+  ja: 1978年の暮れに岐阜県あたりで広まり始めた。1979年1月22日付の名古屋タイムズが市民の目撃談を1面で伝え、6月ごろにはほぼ全国に届く。パトカーが出動した町や、集団下校をした学校もあった。夏休みで子どもの口コミが途切れた8月に、急に静まった。
+usage:
+  en: 'Children traded ways to survive her: say "pomade", or hand her a hard candy. Newspapers still bring her up when they explain how rumours travel.'
+  ja: 「ポマードと唱える」「べっこう飴を渡す」といった助かる方法まで一緒に広まった。噂の広がり方を語る例として、今も新聞などで取り上げられる。
+note:
+  en: Sources disagree about the first newspaper report. Japanese Wikipedia names the Gifu Nichinichi Shimbun of 26 January 1979, but the Chunichi Shimbun cites the Nagoya Times of 22 January.
+  ja: 最初の新聞記事には諸説ある。Wikipediaは1979年1月26日の岐阜日日新聞とするが、中日新聞は1月22日付の名古屋タイムズを挙げている。
+sources:
+  - title: 「口裂け女」のうわさは、やがて尾ひれがついて… - 中日新聞Web
+    url: https://www.chunichi.co.jp/article/1166094
+  - title: 口裂け女 - Wikipedia
+    url: https://ja.wikipedia.org/wiki/%E5%8F%A3%E8%A3%82%E3%81%91%E5%A5%B3

@@ -1,0 +1,26 @@
+name: { en: Padonki slang (Olbanian), ja: パドンキ語（オルバニア語） }
+original: Олбанский язык
+year: 2004
+countries: [RU]
+platform: LiveJournal
+kind: phrase
+labels: [slang, internet-culture]
+summary:
+  en: A way of writing Russian that is wrong on purpose. Words are spelled as they sound, or even worse than that, while the pronunciation stays the same.
+  ja: わざと間違えてつづるロシア語の書き方。発音は変えずに、耳で聞いたまま、あるいはそれ以上にひどいつづりで書く。
+origin:
+  en: The slang grew up among the padonki ("scumbags" with one letter wrong), a crowd around sites such as Udaff.com in the late 1990s and early 2000s. It got its other name in 2004, when an American on LiveJournal complained that he could not read a Russian post. Someone told him the language was "Albanian", and Russian users flooded him with "Learn Albanian!" until he posted that he had.
+  ja: 1990年代末から2000年代初めに、Udaff.com などに集まった「パドンキ（ろくでなしを意味する語の誤記）」と名乗る人たちの間で育った。2004年、LiveJournal でアメリカ人がロシア語の投稿を読めないと文句を言い、誰かが「これはアルバニア語だ」と答えた。そこから「アルバニア語を学べ！」の書き込みが殺到し、最後は本人が「学びました」とロシア語で投稿した。「オルバニア」はアルバニアをわざと崩したつづり。
+usage:
+  en: '"Afftar zhzhot" (the author is on fire) praised a good post, "afftar, drink poison" panned a bad one, and "Learn Olbanian!" was the answer to anyone who wrote or understood something badly.'
+  ja: 面白い投稿には「アフタル・ジョート（作者、燃えてる）」、つまらない投稿には「作者は毒を飲め」。文章がおかしい人や話の通じない人には「オルバニア語を学べ！」と返した。
+sample: |
+  Аффтар жжот!
+  Аффтар, выпей йаду!
+  Учи олбанский!
+note:
+  en: The slang itself is older. 2004 is the year of the LiveJournal incident that made it a mass joke.
+  ja: 書き方そのものはもっと古い。2004年は、LiveJournal の一件で誰もが知るネタになった年。
+sources:
+  - { title: "VATNIKSTAN: Десять интернет-мемов нулевых", url: "https://vatnikstan.ru/culture/memy-2000/" }
+  - { title: "Wikipedia: Padonkaffsky jargon", url: "https://en.wikipedia.org/wiki/Padonkaffsky_jargon" }

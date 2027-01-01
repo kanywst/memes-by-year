@@ -1,0 +1,29 @@
+name: { en: Trololo, ja: トロロ（Trololo） }
+original: Трололо
+year: 2010
+month: 2
+countries: [RU, INT]
+platform: YouTube
+kind: video
+labels: [music, nostalgia, absurd]
+summary:
+  en: A Soviet TV clip of the singer Eduard Khil in a brown suit, beaming and singing a whole song with no words, only "trololo" and "la la la".
+  ja: 茶色いスーツのソ連の歌手エドゥアルド・ヒーリが、満面の笑みで「トロロロ」「ラララ」とだけ歌う昔のテレビ映像。最後まで歌詞がない。
+origin:
+  en: Arkady Ostrovsky wrote the tune in 1966 and the clip was filmed in 1976. The song had words about a cowboy, but Khil said they would not have passed the censors, so it was sung without them. A YouTube user uploaded the clip on 26 November 2009. In February and March 2010 it spread worldwide, and Khil, then 75, heard about it from his grandson and from a reporter's call.
+  ja: 曲は1966年にアルカージー・オストロフスキーが作り、映像は1976年に撮られた。もとはカウボーイの歌詞があったが、検閲を通らないと考えて言葉なしにしたとヒーリは語っている。2009年11月26日に YouTube へ上がり、2010年2月から3月にかけて世界に広まった。当時75歳のヒーリは、孫と記者からの電話で人気を知った。
+usage:
+  en: Posted as a bait-and-switch in the way of a Rickroll. Because "trololo" contains "troll", it also became the sound of somebody trolling you.
+  ja: リックロールのように、別の動画だと思わせて踏ませるのが定番だった。「トロロ」に「トロール（荒らし・釣り）」が入っているので、人を釣ったときの笑い声としても使われた。
+media:
+  - type: youtube
+    id: oavMtUWDBTM
+    channel: RealPapaPit
+    alt: { en: "The 2009 upload of the clip: Eduard Khil sings without words on a yellow TV set", ja: "2009年に投稿された映像。黄色いセットで言葉のない歌を歌うエドゥアルド・ヒーリ" }
+  - type: commons
+    file: "File:Eduard Khil.jpg"
+    alt: { en: Eduard Khil, the singer in the clip, ja: 映像の歌手エドゥアルド・ヒーリ }
+sources:
+  - { title: "RFE/RL: 'Mr. Trololo' Reflects On His Internet Success (2010)", url: "https://www.rferl.org/a/Mr_Trololo_Forgotten_Soviet_Crooner_Internet_Sensation_Eduard_Khil_Hill/1994535.html" }
+  - { title: "Russia Beyond: Mr Trololo, \"Music is my biggest hero\" (2010)", url: "https://www.rbth.com/articles/2010/03/18/180310_khil.html" }
+  - { title: "YouTube: the 26 November 2009 upload", url: "https://www.youtube.com/watch?v=oavMtUWDBTM" }

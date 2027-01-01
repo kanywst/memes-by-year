@@ -1,0 +1,27 @@
+name: { en: Saint Javelin, ja: 聖ジャベリン }
+year: 2022
+month: 2
+countries: [UA, CA]
+platform: Twitter
+kind: image
+labels: [politics, art-design]
+summary:
+  en: An Orthodox-style icon of a haloed woman in green who holds a Javelin anti-tank missile where the child would normally be.
+  ja: 正教のイコン風に描かれた、緑の衣に光輪の女性。幼子を抱くはずの腕で、対戦車ミサイル「ジャベリン」を抱えている。
+origin:
+  en: It is based on Madonna Kalashnikov, a 2012 painting by the American artist Chris Shaw, and edited versions were already going round in Ukraine. Just before the invasion of February 2022 Christian Borys, a former journalist in Toronto, sold it as a 10-dollar sticker to help Ukrainian orphans, in a version by the designer Evgeniy Shalashov. By late March it had raised over a million dollars with orders from 60 countries.
+  ja: 元はアメリカの画家クリス・ショーが2012年に描いた「カラシニコフの聖母」で、ウクライナではすでに改変画像が出回っていた。2022年2月の侵攻直前、トロントの元記者クリスティアン・ボリスが、デザイナーのエフヘニー・シャラショフによる版を孤児支援の10ドルのステッカーとして売り出した。3月末には60か国から注文が入り、寄付は100万ドルを超えた。
+usage:
+  en: Posted to show support for Ukraine or to celebrate a destroyed tank. Other weapons got their own saints, such as Saint HIMARS.
+  ja: ウクライナへの支持を示すときや、戦車を撃破したというニュースに添えて貼られた。「聖ハイマース」など、ほかの兵器の聖人も次々に作られた。
+note:
+  en: Shaw was not asked before his painting was changed. He said he had mixed feelings but was glad some of the money went to good causes. A church body objected to a mural of it in Kyiv.
+  ja: ショーは事前に許可を求められていない。複雑な気持ちだが、収益の一部が良い目的に使われたのはうれしいと話している。キーウの壁画には教会の団体が抗議した。
+media:
+  - type: commons
+    file: "File:Saint Javelin art.svg"
+    alt: { en: An illustration of Saint Javelin holding the missile, ja: ミサイルを抱える聖ジャベリンのイラスト }
+sources:
+  - { title: "The Kyiv Independent: Iconic Saint Javelin helps fundraise over $1 million (2022)", url: "https://kyivindependent.com/national/iconic-saint-javelin-helps-fundraise-over-1-million-for-ukraine/" }
+  - { title: "Euronews: St Javelin and the missile that became a symbol (2022)", url: "https://www.euronews.com/next/2022/02/27/ukraine-war-st-javelin-and-the-missile-that-has-become-a-symbol-of-ukraine-s-resistance" }
+  - { title: "Vice: Who Is St. Javelin? (2022)", url: "https://www.vice.com/en/article/who-is-st-javelin-and-why-is-she-a-symbol-of-the-war-in-ukraine/" }
