@@ -1,0 +1,23 @@
+name: { en: Bert Is Evil, ja: バート・イズ・イービル }
+year: 1997
+month: 3
+countries: [US, INT]
+platform: Personal website
+kind: image
+labels: [film-tv, politics, absurd]
+summary:
+  en: A parody site with doctored photos that "prove" Bert from Sesame Street is a villain who keeps company with notorious people.
+  ja: 『セサミストリート』のバートは実は悪人だ、と主張するパロディサイト。悪名高い人物と一緒に写る合成写真を「証拠」として並べた。
+origin:
+  en: Dino Ignacio opened the site on March 30, 1997. When hosting got too expensive in 1998 he let other people copy it, and one of those copies posted a picture of Bert with Osama bin Laden. In October 2001 protesters in Dhaka, Bangladesh carried a poster with that picture. The print shop had taken it from the internet without noticing Bert.
+  ja: 1997年3月30日、ディノ・イグナシオが開設した。1998年に通信費がかさんで他の人にも複製を認めると、その一つがオサマ・ビンラディンとバートの合成写真を載せた。2001年10月、バングラデシュのダッカのデモで、この写真入りのポスターが掲げられた。印刷した店はネットから画像を拾い、バートに気づいていなかった。
+usage:
+  en: People made their own "evidence" by pasting Bert into news and crime photos. It is remembered as the joke that walked off the internet into a real protest.
+  ja: 事件や報道の写真にバートを合成し、新しい「証拠」を作って遊んだ。いまは、ネットの冗談が現実のデモに紛れ込んだ例として語られる。
+note:
+  en: Sesame Workshop said it was outraged and considered legal action. Ignacio had not made the bin Laden picture, but took his site down, saying it had "gotten too close to reality".
+  ja: 制作元のセサミワークショップは強く抗議し、法的措置も検討した。ビンラディンの画像はイグナシオの作ではなかったが、彼は「現実に近づきすぎた」としてサイトを閉じた。
+sources:
+  - { title: "BBC News, October 12, 2001: Bert in the frame with Bin Laden", url: "http://news.bbc.co.uk/2/hi/south_asia/1594600.stm" }
+  - { title: "ABC News: The Wolf Files on the Bert poster", url: "https://abcnews.com/Entertainment/WolfFiles/story?id=92090&page=1" }
+  - { title: "Wikipedia: Bert is Evil", url: "https://en.wikipedia.org/wiki/Bert_is_Evil" }

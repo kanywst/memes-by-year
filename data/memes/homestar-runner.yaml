@@ -1,0 +1,36 @@
+name:
+  en: Homestar Runner
+  ja: ホームスター・ランナー
+year: 2000
+month: 1
+countries:
+  - US
+platform: Flash
+kind: character
+labels:
+  - film-tv
+  - absurd
+  - nostalgia
+summary:
+  en: A free Flash cartoon site about a dim athlete and his friends. The star turned out to be Strong Bad, a masked bully who answers fan email.
+  ja: 間の抜けたスポーツマンと仲間たちを描く無料のFlashアニメサイト。いちばん人気が出たのは、覆面姿でファンメールに答える悪役ストロング・バッドだった。
+origin:
+  en: Brothers Mike and Matt Chapman of Atlanta launched the site in 2000, based on a picture book Mike made with a friend in 1996. The weekly Strong Bad Email began in August 2001 and spread by word of mouth. By June 2003 Wired reported almost 300,000 people watching each Monday.
+  ja: アトランタのマイクとマットのチャップマン兄弟が2000年に開設した。原型は、マイクが1996年に友人と作った絵本だ。2001年8月に週刊の「ストロング・バッド・メール」が始まると口コミで広がり、2003年6月のWiredは毎週月曜に約30万人が見ると伝えた。
+usage:
+  en: Fans quote its lines and draw Trogdor the Burninator, the dragon from email No. 58, on notebooks and shirts.
+  ja: ファンは作中のせりふを引用し、メール第58回に出てくるドラゴン「トログドー」をノートやTシャツに描いた。
+media:
+  - type: youtube
+    id: 90X5NJleYJQ
+    channel: homestarrunnerdotcom
+    alt:
+      en: Strong Bad Email No. 58, "Dragon", the cartoon that introduced Trogdor
+      ja: トログドーが初登場した「ストロング・バッド・メール」第58回「Dragon」
+sources:
+  - title: HomestarRunner Hits a Homer - Wired
+    url: https://www.wired.com/2003/06/homestarrunner-hits-a-homer/
+  - title: An Oral History of Homestar Runner, the Internet's Favorite Cartoon - io9
+    url: https://io9.gizmodo.com/an-oral-history-of-homestar-runner-the-internets-favor-1791519879
+  - title: Homestar Runner - Wikipedia
+    url: https://en.wikipedia.org/wiki/Homestar_Runner

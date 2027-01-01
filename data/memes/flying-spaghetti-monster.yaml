@@ -1,0 +1,36 @@
+name:
+  en: Flying Spaghetti Monster
+  ja: 空飛ぶスパゲッティ・モンスター
+year: 2005
+countries:
+  - US
+platform: Web
+kind: character
+labels:
+  - science
+  - politics
+  - absurd
+summary:
+  en: A god made of spaghetti and meatballs, invented to argue against teaching intelligent design in science class. Its followers call themselves Pastafarians.
+  ja: スパゲッティとミートボールでできた神。理科の授業で「インテリジェント・デザイン」を教えることへの反論として考え出された。信者は「パスタファリアン」を名乗る。
+origin:
+  en: In 2005 Bobby Henderson wrote an open letter to the Kansas State Board of Education. If intelligent design got class time, he said, his belief that a Flying Spaghetti Monster made the world should get equal time. He put the letter on his site venganza.org and it spread from there.
+  ja: 2005年、ボビー・ヘンダーソンがカンザス州教育委員会に公開書簡を送った。インテリジェント・デザインを教えるなら、世界を創ったのは空飛ぶスパゲッティ・モンスターだという自分の信仰にも同じ授業時間をよこせ、という内容だ。自身のサイトvenganza.orgに載せると一気に広まった。
+usage:
+  en: Invoked in arguments about religion and science. Fans wear colanders on their heads for ID photos, and New Zealand held its first legally recognised Pastafarian wedding in 2016.
+  ja: 宗教と科学をめぐる議論で引き合いに出される。身分証の写真に水切りざるをかぶって写る信者もいて、ニュージーランドでは2016年に初の公認の結婚式が開かれた。
+media:
+  - type: commons
+    file: File:Touched by His Noodly Appendage HD.jpg
+    alt:
+      en: A parody of Michelangelo's "The Creation of Adam" with the Flying Spaghetti Monster, by Niklas Jansson
+      ja: ミケランジェロの「アダムの創造」のパロディ。神の代わりに空飛ぶスパゲッティ・モンスターがいる（ニクラス・ヤンソン作）
+sources:
+  - title: Open Letter To Kansas School Board - Church of the Flying Spaghetti Monster
+    url: https://www.venganza.org/about/open-letter/
+  - title: New Zealand stages first Pastafarian wedding on pirate boat - BBC News
+    url: https://www.bbc.com/news/world-asia-36062126
+  - title: Flying Spaghetti Monster Is a Parody, Not a God, Court Rules - Newsweek
+    url: https://www.newsweek.com/flying-spaghetti-monster-parody-religion-447535
+  - title: Flying Spaghetti Monster - Wikipedia
+    url: https://en.wikipedia.org/wiki/Flying_Spaghetti_Monster

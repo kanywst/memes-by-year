@@ -1,0 +1,26 @@
+name: { en: Maps dance ("Wait, they don't love you like I love you"), ja: Waitチャレンジ（Maps ダンス） }
+original: 웨잇 챌린지
+year: 2024
+month: 9
+countries: [US, KR, INT]
+platform: TikTok
+kind: dance
+labels: [music, nostalgia]
+summary:
+  en: A small, bouncy dance to a sped-up Yeah Yeah Yeahs song from 2003, with a "stop" hand on the word "wait".
+  ja: ヤー・ヤー・ヤーズの2003年の曲「Maps」を早回しにし、「wait」で手のひらを前に出す小さなダンス。
+origin:
+  en: Two TikTok users posted routines to the song on 14 and 19 September 2024, and the second one became the standard. "Maps" spent eight weeks at the top of Billboard's TikTok chart that autumn. Korean celebrities took it up in January 2025 as the "Wait challenge".
+  ja: 2024年9月14日と19日に、2人の TikTok ユーザーがこの曲で踊る動画を投稿し、後の方が定番になった。「Maps」は秋に米ビルボードの TikTok チャートで8週1位。2025年1月には「ウェイト・チャレンジ」として韓国の芸能人に広まった。
+usage:
+  en: Sway your hips from side to side and slap them in time with the drums, then hold up a flat hand like a stop sign on "wait". It is done alone or in a pair, mostly standing in one place.
+  ja: ドラムに合わせて腰を左右に振り、腰を手でたたく。「wait」の所で「止まれ」のように手のひらを前に出す。その場で1人か2人で踊る。
+media:
+  - type: youtube
+    id: oIIxlgcuQRU
+    channel: YeahYeahYeahsVEVO
+    alt: { en: "The song people danced to: Yeah Yeah Yeahs, \"Maps\"", ja: ダンスに使われた曲、ヤー・ヤー・ヤーズ「Maps」の MV }
+sources:
+  - { title: "The Daily Dot: the Maps dance, explained", url: "https://www.dailydot.com/memes/maps-dance-yeah-yeah-yeahs-wait/" }
+  - { title: "Harper's Bazaar Korea: the challenges idols did in 2025", url: "https://www.harpersbazaar.co.kr/article/1893477" }
+  - { title: "Wikipedia: Maps (Yeah Yeah Yeahs song)", url: "https://en.wikipedia.org/wiki/Maps_(Yeah_Yeah_Yeahs_song)" }

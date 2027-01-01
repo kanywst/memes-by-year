@@ -1,0 +1,39 @@
+name:
+  en: Diet Coke and Mentos
+  ja: メントスコーラ
+year: 2006
+countries:
+  - US
+platform: YouTube
+kind: challenge
+labels:
+  - science
+  - food
+summary:
+  en: Drop Mentos into a bottle of Diet Coke and a fountain of foam shoots up. Filming it became a worldwide hobby.
+  ja: ダイエットコークにメントスを落とすと、泡が噴水のように吹き上がる。その様子を撮るのが世界中で流行した。
+origin:
+  en: Science teachers had long known the trick, and it was shown on US television in 1999. A clip of Steve Spangler's TV demonstration became popular online in September 2005. In 2006 Fritz Grobe and Stephen Voltz of Maine, known as EepyBird, filmed a choreographed fountain show with many bottles, and copies flooded video sites.
+  ja: 理科教師の間では以前から知られた実験で、1999年には米国のテレビでも披露された。2005年9月、スティーブ・スパングラーがテレビで実演した映像がネットで人気になった。2006年にはメーン州のフリッツ・グローブとスティーブン・ボルツ（EepyBird）が、何本ものボトルを使った噴水ショーを公開し、まねる動画があふれた。
+usage:
+  en: "Done in back gardens and schoolyards, then uploaded. Cities and companies have tried for the record: 2,865 fountains at once in Manila in 2010."
+  ja: 庭や校庭で試して動画を上げる。同時噴射の記録にも挑まれ、2010年にはマニラで2,865本が一斉に吹き上がった。
+media:
+  - type: commons
+    file: File:Diet Coke Mentos Geyser.jpg
+    alt:
+      en: A Diet Coke and Mentos fountain
+      ja: ダイエットコークとメントスの噴水
+  - type: youtube
+    id: h_2osOb2SMU
+    channel: EepyBird
+    alt:
+      en: An EepyBird fountain show
+      ja: EepyBirdの噴水ショー
+sources:
+  - title: Low-budget viral videos attract TV-sized audiences - The Boston Globe
+    url: https://archive.boston.com/business/personaltech/articles/2006/07/30/low_budget_viral_videos_attract_tv_sized_audiences/
+  - title: EepyBird
+    url: https://eepybird.com/
+  - title: Soda geyser - Wikipedia
+    url: https://en.wikipedia.org/wiki/Soda_geyser

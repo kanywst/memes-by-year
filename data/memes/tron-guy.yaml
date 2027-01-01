@@ -1,0 +1,39 @@
+name:
+  en: Tron Guy
+  ja: トロン・ガイ
+year: 2004
+month: 4
+countries:
+  - US
+platform: Slashdot
+kind: character
+labels:
+  - film-tv
+  - tech
+summary:
+  en: A programmer in a homemade glowing suit from the 1982 film Tron.
+  ja: 1982年の映画「トロン」の光るスーツを自作して着たプログラマー。
+origin:
+  en: Jay Maynard made the suit for the science fiction convention Penguicon, where it won a prize for workmanship. He sent his photos to Slashdot on April 18, 2004, and they spread to Fark, BoingBoing and other sites. He went on to appear on Jimmy Kimmel Live and was parodied in South Park in 2008.
+  ja: ジェイ・メイナードがSFイベント「Penguicon」のために作り、製作技術の賞を受けた衣装だ。2004年4月18日に写真をSlashdotへ投稿すると、FarkやBoingBoingなどに広がった。本人は米国の深夜番組「ジミー・キンメル・ライブ」に出演し、2008年には「サウスパーク」でパロディにされた。
+usage:
+  en: His photo stood for proud, all-in geekiness. At first it was posted to laugh at him; later many people were on his side.
+  ja: 好きなものに全力のオタクの象徴として貼られた。最初は笑いものにする投稿が多かったが、やがて応援する人も増えた。
+note:
+  en: Maynard shared the photos himself and has used the name Tron Guy ever since.
+  ja: 写真は本人が公開したもので、その後も自ら「トロン・ガイ」を名乗っている。
+media:
+  - type: commons
+    file: File:Tronguy.jpg
+    alt:
+      en: Jay Maynard in his Tron suit
+      ja: 「トロン」のスーツを着たジェイ・メイナード
+sources:
+  - title: "Exclusive: Tron Guy Reviews Tron: Legacy - Wired"
+    url: https://www.wired.com/2010/12/tron-guy-reviews-tron-legacy/
+  - title: TRON Guy's Costume - Banned from Movie Theater - TMZ
+    url: https://www.tmz.com/2010/12/21/tron-guy-replica-costume-tron-jay-maynard-not-allowed-movie-theatre-suit/
+  - title: Tron Guy - Know Your Meme
+    url: https://knowyourmeme.com/memes/people/tron-guy
+  - title: Tron Guy - Wikipedia
+    url: https://en.wikipedia.org/wiki/Tron_Guy

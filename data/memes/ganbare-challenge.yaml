@@ -1,0 +1,27 @@
+name: { en: Ganbare challenge, ja: 頑張りたい人へ（がんばれチャレンジ） }
+original: 간바레 챌린지
+year: 2026
+month: 2
+countries: [JP, KR]
+platform: TikTok
+kind: challenge
+labels: [music, wholesome, celebrities]
+summary:
+  en: A song made from a VTuber's words of encouragement. K-pop idols filmed it with the screen split in three, popping up in each part in turn.
+  ja: VTuber の励ましの声を曲にした「頑張りたい人へ」のダンス。韓国では画面を3つに割り、順番に現れる撮り方でアイドルに広まった。
+origin:
+  en: The producer Odamayo posted the song on 13 December 2025, built from stream audio of Todoroki Hajime of hololive's ReGLOSS. The dancer Michi Ando added moves on 30 December. In late February 2026 Yuna of the group CSR posted the three-way split version, and members of TOMORROW X TOGETHER, ITZY, IVE and SEVENTEEN followed.
+  ja: おだまよが、ホロライブ ReGLOSS の轟はじめの配信音声から作り、2025年12月13日に公開した。12月30日にダンサーの Michi Ando が振り付けを投稿した。2026年2月末、韓国のグループ CSR のユナが画面を3分割した版を上げると、TOMORROW X TOGETHER、ITZY、IVE、SEVENTEEN のメンバーが続いた。
+usage:
+  en: Split the screen into three strips. Appear in the first, then the second, then the third, with a new cheering pose each time you hear "ganbare" (you can do it).
+  ja: 画面を3つに分け、1つ目、2つ目、3つ目と順に現れて、「がんばれ」の声に合わせて違う応援ポーズを取る。
+sample: がんばれ
+media:
+  - type: youtube
+    id: mRlvkUaCoVQ
+    channel: おだまよ
+    alt: { en: The original video of the song by Odamayo, ja: おだまよによる「頑張りたい人へ」の元動画 }
+sources:
+  - { title: "Sports Kyunghyang: the Ganbare challenge (31 March 2026)", url: "https://sports.khan.co.kr/article/202603311829003" }
+  - { title: "note: how 「頑張りたい人へ」 spread to Korea", url: "https://note.com/keitarocomp/n/ncbc0b0fef00b?hl=en" }
+  - { title: "Wepick Letter: the Ganbare challenge", url: "https://letter.wepick.kr/post/23942" }

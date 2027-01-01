@@ -1,0 +1,45 @@
+name:
+  en: All Your Base Are Belong to Us
+  ja: All your base are belong to us（AYBABTU）
+year: 2001
+month: 2
+countries:
+  - US
+platform: Newgrounds
+kind: phrase
+labels:
+  - games
+  - absurd
+  - internet-culture
+summary:
+  en: A badly translated line from the Japanese shooter game Zero Wing. It means roughly "we have taken all your bases".
+  ja: 日本のシューティングゲーム「ゼロウィング」海外版の誤訳せりふ。原文は「君達の基地は、全てCATSがいただいた」。
+origin:
+  en: The line is in the intro of the European Mega Drive version. Joke images and a GIF went around forums first, and in late 2000 Jeffrey Ray Roberts made a dance track from it. On February 16, 2001 a user called Bad_CRC posted a Flash video to Newgrounds with the phrase pasted onto photos of signs and ads. Wired covered it a week later.
+  ja: 欧州版メガドライブのオープニングに出てくる一文だ。まず掲示板でGIFやコラ画像が出回り、2000年末にジェフリー・レイ・ロバーツがダンス曲にした。2001年2月16日、看板や広告にこの文をはめ込んだFlash動画をBad_CRCがNewgroundsに投稿して爆発的に広まり、1週間後にはWiredが記事にした。
+usage:
+  en: 'Announce a win or a takeover with it, or swap in another noun: "all your X are belong to us".'
+  ja: 勝利宣言や乗っ取り宣言に使う。「All your ○○ are belong to us」と名詞を入れ替えた改変も定番だ。
+sample: |-
+  All your base are belong to us.
+  You have no chance to survive make your time.
+media:
+  - type: commons
+    file: File:All your base are belong to us.png
+    alt:
+      en: The line as it appears in the Mega Drive version of Zero Wing
+      ja: メガドライブ版「ゼロウィング」の画面に出るせりふ
+  - type: commons
+    file: File:All your base are belong to us Aarhus.jpg
+    alt:
+      en: A 2004 festival sign in Aarhus, Denmark, with the phrase added in the small print
+      ja: デンマーク・オーフスの祭りの看板（2004年）。下の方に例の一文が入っている
+sources:
+  - title: When Gamer Humor Attacks - Wired
+    url: https://www.wired.com/2001/02/when-gamer-humor-attacks/
+  - title: Remembering "All Your Base" 20 years later - Ars Technica
+    url: https://arstechnica.com/gaming/2021/02/get-ready-to-feel-old-the-all-your-base-music-video-turns-20-today/
+  - title: The 'All Your Base Are Belong To Us' Video Is Now 20 Years Old - Kotaku
+    url: https://kotaku.com/the-all-your-base-are-belong-to-us-video-is-now-20-ye-1846281979
+  - title: All your base are belong to us - Wikipedia
+    url: https://en.wikipedia.org/wiki/All_your_base_are_belong_to_us

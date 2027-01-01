@@ -1,0 +1,34 @@
+name:
+  en: Flash Mob
+  ja: フラッシュモブ
+year: 2003
+month: 6
+countries:
+  - US
+platform: Email
+kind: event
+labels:
+  - internet-culture
+  - absurd
+summary:
+  en: A crowd of strangers gathers in a public place by prior arrangement, does something pointless together, and leaves within minutes.
+  ja: ネットなどで示し合わせた見知らぬ人々が公共の場に集まり、無意味なことを一斉にやって、数分で解散する遊び。
+origin:
+  en: Bill Wasik, an editor at Harper's Magazine, organised the first ones in Manhattan by forwarded email. On June 17, 2003 more than 130 people crowded around one rug at Macy's and said they were shopping together for a "love rug". By August 8 the BBC was reporting about 200 people at a London sofa shop, and listed mobs in more than 20 cities.
+  ja: 雑誌「ハーパーズ」の編集者ビル・ワシックが、転送メールで人を集めてマンハッタンで始めた。2003年6月17日、130人以上が百貨店メイシーズの1枚の敷物を囲み、「みんなで使うラブ・ラグを探している」と店員に告げた。8月8日のBBCは、ロンドンのソファ店に約200人が集まったと伝え、20を超える都市名を挙げた。
+usage:
+  en: At first the point was having no point. Later the name was used for surprise group dances, marriage proposals, ads and protests.
+  ja: 当初は「意味がないこと」が肝だった。後には、突然始まる集団ダンスやプロポーズ、広告、抗議行動もこの名で呼ばれるようになった。
+media:
+  - type: commons
+    file: File:Bang stroget.jpg
+    alt:
+      en: Flash mob participants lying on the ground in the Strøget shopping street, Copenhagen
+      ja: コペンハーゲンの商店街ストロイエで、地面に倒れ込むフラッシュモブの参加者
+sources:
+  - title: Smart mob storms London - BBC News
+    url: https://news.bbc.co.uk/2/hi/technology/3134559.stm
+  - title: Flash mob - Wikipedia
+    url: https://en.wikipedia.org/wiki/Flash_mob
+  - title: Flash Mob - Know Your Meme
+    url: https://knowyourmeme.com/memes/flash-mob

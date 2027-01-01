@@ -1,0 +1,35 @@
+name:
+  en: Chuck Norris Facts
+  ja: チャック・ノリス・ファクト
+year: 2005
+countries:
+  - US
+platform: Web
+kind: phrase
+labels:
+  - celebrities
+  - film-tv
+  - absurd
+summary:
+  en: Short fake "facts" that treat action star Chuck Norris as so tough that nature obeys him.
+  ja: アクション俳優チャック・ノリスは自然の法則さえ従えるほど強い、という調子のうその「事実」を並べるジョーク。
+origin:
+  en: It began with jokes about Vin Diesel on the forum Something Awful. Ian Spector, then a student, put up a random Vin Diesel fact generator in 2005, and when visitors voted on who should be next, Norris won. By January 2006 his site had passed 48 million hits, and the jokes were soon made in many languages.
+  ja: 始まりは、掲示板Something Awfulでのヴィン・ディーゼルのネタだった。学生だったイアン・スペクターが2005年に「ヴィン・ディーゼルの事実」をランダムに表示するサイトを作り、次の題材を投票で募ると、ノリスが選ばれた。2006年1月までにアクセスは4800万を超え、やがて各国語で作られるようになった。
+usage:
+  en: Write one sentence that states something impossible as plain fact. Other names get swapped in, often local heroes or coworkers.
+  ja: ありえない内容を、ごく当たり前の事実のように一文で言い切る。地元の英雄や同僚の名前に差し替えることも多い。
+sample: Chuck Norris doesn't wear a watch. He decides what time it is.
+media:
+  - type: commons
+    file: File:Chuck Norris shirt.jpg
+    alt:
+      en: "A T-shirt with a Spanish Chuck Norris fact: he passed translation without opening the dictionary"
+      ja: スペイン語版のTシャツ。「チャック・ノリスは辞書を開かずに翻訳の単位を取った」と書かれている
+sources:
+  - title: The 'Spector' behind those randomly generated facts - The Brown Daily Herald
+    url: https://www.browndailyherald.com/article/2006/01/the-spector-behind-those-randomly-generated-facts
+  - title: "'Chuck Norris Facts' Creator Explains How a Ben Stiller Movie Led to the Classic Meme - TODAY"
+    url: https://www.today.com/popculture/chuck-norris-facts-meme-rcna264717
+  - title: Chuck Norris facts - Wikipedia
+    url: https://en.wikipedia.org/wiki/Chuck_Norris_facts

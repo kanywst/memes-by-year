@@ -1,0 +1,30 @@
+name: { en: "\"Nani ga suki?\" (Ai Scream!)", ja: 何が好き？（愛♡スクリ〜ム！） }
+year: 2025
+month: 3
+countries: [JP, KR, INT]
+platform: TikTok
+kind: challenge
+labels: [anime-manga, music, food]
+summary:
+  en: A call and response from a Love Live! song. Someone calls your name, asks "What do you like?", and you name an ice-cream flavour, then say you like "you" even more.
+  ja: 『ラブライブ！』シリーズの曲の掛け合い。名前を呼ばれて「何が好き？」と聞かれ、アイスの味を答えてから「よりもあ・な・た」と返す。
+origin:
+  en: Three voice actors from different Love Live! series formed the unit AiScReam and released the song on 22 January 2025. A live clip took off on TikTok in early March. IVE posted theirs on 29 March, and TWICE, LE SSERAFIM, TOMORROW X TOGETHER and many other K-pop groups followed. South Korea became its biggest market outside Japan.
+  ja: シリーズの別々の作品の声優、降幡愛、大西亜玖璃、大熊和奏による AiScReam が2025年1月22日に発売した。3月初めにライブ映像が TikTok で広まり、3月29日に IVE が投稿すると、TWICE、LE SSERAFIM、TOMORROW X TOGETHER などが続いた。海外では韓国で最も聴かれた。
+usage:
+  en: Three people take turns. The caller shouts a name, the person answers "Haai!", hears "Nani ga suki?" and gives a flavour with a cute pose. People swap in their own names and favourite things.
+  ja: 3人で順番に回す。名前を呼ばれたら「はーい！」と返事をし、「何が好き？」に好きな味をかわいいポーズで答える。名前や答えを自分たちのものに替えて撮る。
+sample: 何が好き？
+media:
+  - type: youtube
+    id: 8Yy7Jzle338
+    channel: (Love Live! series)ラブライブ！シリーズ公式チャンネル
+    alt: { en: AiScReam "Ai Scream!" music video, ja: AiScReam「愛♡スクリ〜ム！」のミュージックビデオ }
+  - type: youtube
+    id: KMEavpqHnUc
+    channel: i-dle (아이들)
+    alt: { en: Three members of i-dle doing the challenge, ja: チャレンジに参加する i-dle のメンバー3人 }
+sources:
+  - { title: "Billboard JAPAN: 「愛♡スクリ～ム!」のヒットを読む", url: "https://www.billboard-japan.com/d_news/detail/149290/2" }
+  - { title: "Yahoo!ニュース エキスパート: K-POPアイドルと「愛♡スクリ～ム!」", url: "https://news.yahoo.co.jp/expert/articles/9b0dae426ca20775288c251fe762d14cb276cfb3" }
+  - { title: "Harper's Bazaar Korea: the challenges idols did in 2025", url: "https://www.harpersbazaar.co.kr/article/1893477" }

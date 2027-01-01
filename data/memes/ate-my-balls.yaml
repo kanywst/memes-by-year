@@ -1,0 +1,23 @@
+name: { en: "Mr. T Ate My Balls", ja: "ミスター・Tが俺のタマを食った（Ate My Balls）" }
+year: 1996
+countries: [US, INT]
+platform: Personal websites
+kind: format
+labels: [celebrities, absurd, internet-culture]
+summary:
+  en: Home-made web pages that use photos and cartoons of a celebrity to claim that he loves eating balls. Mr. T of The A-Team was the first.
+  ja: 有名人の写真や絵を並べて「こいつはタマを食うのが大好きだ」と言い張るだけの手作りページ。最初の題材は『特攻野郎Aチーム』のミスター・Tだった。
+origin:
+  en: It started in spring 1996 at the University of Illinois at Urbana-Champaign, where somebody wrote the line on an exit sign in student Nehal Patel's dormitory. Patel turned it into a web page. By August 1997 Yahoo listed more than 230 "Ate My Balls" pages, and there were other lists, including one in Japan.
+  ja: 1996年春、イリノイ大学アーバナ・シャンペーン校で、学生ネハル・パテルの寮の非常口の標識に誰かがこの文句を落書きした。パテルがそれをウェブページにした。1997年8月にはYahoo!の一覧に230以上の「Ate My Balls」ページが並び、日本にも一覧があった。
+usage:
+  en: Pick a famous name, take some pictures and write a silly story around them. Chewbacca, Bill Gates and the Beanie Babies all got pages.
+  ja: 好きな有名人を選び、写真にばかばかしい話を付ければ完成。チューバッカやビル・ゲイツ、ぬいぐるみのビーニーベイビーズまで餌食になった。
+sample: |
+  Mr. T Ate My Balls
+note:
+  en: It is one of the earliest web jokes that strangers copied as a template.
+  ja: 知らない人どうしが型として真似たウェブのネタとしては、ごく早い例。
+sources:
+  - { title: "Salon, August 10, 1997: Balls", url: "https://www.salon.com/1997/08/10/balls_2/" }
+  - { title: "Wikipedia: Ate my balls", url: "https://en.wikipedia.org/wiki/Ate_my_balls" }

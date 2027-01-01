@@ -1,0 +1,46 @@
+name:
+  en: Lolcats
+  ja: LOLcat（おもしろ猫画像）
+year: 2007
+month: 1
+countries:
+  - US
+platform: 4chan
+kind: image
+labels:
+  - animals
+  - internet-culture
+  - slang
+summary:
+  en: Cat photos with big captions in broken English, as if the cat were talking.
+  ja: 猫の写真に、猫が話しているような崩れた英語を大きく重ねた画像。
+origin:
+  en: Users of 4chan were posting captioned cats on "Caturday" by 2005. On January 11, 2007 Eric Nakagawa and Kari Unebasami of Hawaii put up a picture of a fat grey cat asking "I can has cheezburger?", and the blog they built around it made the style famous. Ben Huh bought the site that year and grew it into a business.
+  ja: 2005年には4chanで、土曜を「Caturday」と呼んで文字入りの猫画像を貼る習慣があった。2007年1月11日、ハワイのエリック・ナカガワとカリ・ウネバサミが「I can has cheezburger?」と尋ねる太った灰色の猫の画像を載せ、そこから始めたブログでこの形式が有名になった。同年にベン・ハーが買い取り、事業に育てた。
+usage:
+  en: Write the caption in "lolspeak", with wrong grammar and spelling. Regulars include Ceiling Cat, who watches from a hole in the ceiling. Fans even translated the Bible.
+  ja: 文法もつづりもわざと間違えた「lolspeak」で書く。天井の穴からのぞく「Ceiling Cat」のような常連キャラもいる。聖書を丸ごと訳す企画まで生まれた。
+sample: I CAN HAS CHEEZBURGER?
+note:
+  en: Captioned cats were on 4chan from about 2005. The year here is when they became widely known.
+  ja: 文字入りの猫画像は2005年ごろから4chanにあった。ここでは広く知られた年を採った。
+media:
+  - type: commons
+    file: File:CatLolCatExample.jpg
+    alt:
+      en: A lolcat with the caption "I are serious cat. This is serious thread."
+      ja: 「I are serious cat. This is serious thread.」と書かれたlolcat
+  - type: commons
+    file: File:Eva and Franco Mattes, Ceiling Cat.jpg
+    alt:
+      en: '"Ceiling Cat", a 2016 artwork by Eva and Franco Mattes based on the meme'
+      ja: このミームを基にしたエヴァ&フランコ・マッテスの作品「Ceiling Cat」（2016年）
+sources:
+  - title: "Behind the Memes: I Can Has Cheezburger - Wired"
+    url: https://www.wired.com/2008/04/behind-the-me-3/
+  - title: Huh? He's a weird burger and a net cult - The Sydney Morning Herald
+    url: https://www.smh.com.au/technology/huh-hes-a-weird-burger-and-a-net-cult-20080718-gdsmp9.html
+  - title: Lolcat - Wikipedia
+    url: https://en.wikipedia.org/wiki/Lolcat
+  - title: Ceiling Cat - Know Your Meme
+    url: https://knowyourmeme.com/memes/ceiling-cat

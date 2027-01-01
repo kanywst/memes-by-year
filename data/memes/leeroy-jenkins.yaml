@@ -1,0 +1,40 @@
+name:
+  en: Leeroy Jenkins
+  ja: リーロイ・ジェンキンス
+year: 2005
+month: 5
+countries:
+  - US
+platform: WarcraftMovies
+kind: video
+labels:
+  - games
+summary:
+  en: A World of Warcraft group carefully plans a hard fight. One player ignores it all, yells his own name and runs in, and everybody dies.
+  ja: 「World of Warcraft」の一団が難所の作戦を綿密に練っていると、一人が話を聞かず自分の名を叫んで突撃し、全滅する動画。
+origin:
+  en: The guild Pals for Life posted the clip in May 2005, with Ben Schulz as Leeroy. Many viewers took it as real. In 2017 the makers confirmed to Kotaku that it was staged as a joke about overplanned raids. Blizzard later put Leeroy into the game and into Hearthstone.
+  ja: ギルド「Pals for Life」が2005年5月に公開した。リーロイを演じたのはベン・シュルツ。本物の事故だと信じる人が多かったが、作戦を練りすぎるプレイヤーを茶化した芝居だったと、2017年に制作者がKotakuに認めた。Blizzardは後にリーロイを本編と「ハースストーン」に登場させている。
+usage:
+  en: Shout the name when someone, maybe you, charges in without a plan. "At least I have chicken" is the line for having no regrets.
+  ja: 無計画に突っ込むとき、あるいは突っ込んだ人に向けて名前を叫ぶ。「At least I have chicken（でもチキンはあるぜ）」は反省していないときの一言だ。
+sample: Alright, time's up, let's do this! Leeroooy Jenkins!
+note:
+  en: The sources give May 10 or May 11, 2005 as the upload date.
+  ja: 公開日は資料により2005年5月10日または11日とされる。
+media:
+  - type: youtube
+    id: 8hmgrHohDGM
+    channel: Anf Pal
+    alt:
+      en: An earlier take of the scene, released in 2017 by the player who recorded it
+      ja: 撮影したプレイヤーが2017年に公開した、撮り直し前のテイク
+sources:
+  - title: The Makers Of 'Leeroy Jenkins' Didn't Think Anyone Would Believe It Was Real - Kotaku
+    url: https://kotaku.com/the-makers-of-leeroy-jenkins-didnt-think-anyone-would-b-1821570730
+  - title: Leeroy Jenkins, World of Warcraft's greatest meme, turns 15 today - PC Gamer
+    url: https://www.pcgamer.com/leeroy-jenkins-world-of-warcrafts-greatest-meme-turns-15-today/
+  - title: The Legend of Leeroy Jenkins - Westword
+    url: https://www.westword.com/news/the-legend-of-leeroy-jenkins-5091880/
+  - title: Leeroy Jenkins - Wikipedia
+    url: https://en.wikipedia.org/wiki/Leeroy_Jenkins

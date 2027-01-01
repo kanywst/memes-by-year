@@ -1,0 +1,30 @@
+name: { en: REDRED ear-flapping dance, ja: REDREDダンス（CORTIS） }
+original: 팔랑귀 춤
+year: 2026
+month: 4
+countries: [KR, INT]
+platform: TikTok
+kind: dance
+labels: [music, slang, celebrities]
+summary:
+  en: The CORTIS dance in which hands flap like ears and then cross into an X. Good things are "green green" and bad things are "red red".
+  ja: 手を耳のようにぱたぱたさせ、腕で「X」を作る CORTIS の振り付け。良いことは「グリーングリーン」、だめなことは「レッドレッド」と言い分ける。
+origin:
+  en: CORTIS released "REDRED" on 20 April 2026 with moves made by the members. TikTok had 468,000 videos within eight days. J-Hope and Jung Kook of BTS did it, and it was the top song on TikTok Korea in 2026.
+  ja: CORTIS が2026年4月20日に発表し、振り付けもメンバーが作った。8日間で TikTok の動画は46万8000本になった。BTS の J-HOPE やジョングクも踊り、TikTok 韓国の2026年の曲で1位になった。
+usage:
+  en: Flap your hands beside your ears in the chorus, then cross your arms on "red red". In talk and captions, list what you approve of as "green green" and what you do not as "red red".
+  ja: サビで耳の横の手をぱたぱたさせ、「レッドレッド」で腕を交差させる。会話や字幕では、好きなものを「グリーングリーン」、嫌なものを「レッドレッド」と仕分ける。
+media:
+  - type: youtube
+    id: kuVNutQeBBA
+    channel: CORTIS
+    alt: { en: CORTIS practising the "REDRED" dance, ja: CORTIS が「REDRED」を踊る練習動画 }
+  - type: youtube
+    id: U6BDbXIah-Y
+    channel: HYBE LABELS
+    alt: { en: CORTIS "REDRED" music video, ja: CORTIS「REDRED」のミュージックビデオ }
+sources:
+  - { title: "Star News: REDRED passes 468,000 TikTok videos (28 April 2026)", url: "https://www.starnewskorea.com/en/music/2026/04/28/2026042814042395113" }
+  - { title: "Kyunghyang Shinmun: green green, red red (4 June 2026)", url: "https://www.khan.co.kr/article/202606042021005/" }
+  - { title: "TenAsia: the REDRED challenge (28 April 2026)", url: "https://www.tenasia.co.kr/article/2026042824334" }

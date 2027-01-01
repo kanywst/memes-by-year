@@ -1,0 +1,22 @@
+name: { en: "Bad Day (badday.mpg)", ja: "パソコンを殴る男（badday.mpg）" }
+year: 1998
+month: 6
+countries: [US, INT]
+platform: Email
+kind: video
+labels: [work-school, tech, reaction]
+summary:
+  en: Half a minute of what looks like security footage. An office worker punches his computer, then knocks the monitor off the desk with the keyboard.
+  ja: 防犯カメラの映像のような約30秒の動画。会社員がパソコンを殴り、キーボードを振り回してモニターを机から叩き落とす。
+origin:
+  en: It was staged. Loronix, a company in Durango, Colorado, filmed its shipping manager Vinny Licciardi for a promotional CD about its video surveillance system. The clip spread by email, and in June 1998 the LA Weekly and others traced it back to Loronix.
+  ja: 実は演技だった。コロラド州デュランゴのロロニクス社が、監視カメラ用システムの宣伝CDのために、出荷担当のビニー・リッチャルディを撮影したもの。動画はメールで広まり、1998年6月にLAウィークリーなどが出どころを突き止めた。
+usage:
+  en: It spoke for everyone who has wanted to hit a computer. In 2001 a Wired writer called the man "the patron saint of computer bashers".
+  ja: パソコンを殴りたくなったことのある人の気持ちを代弁する動画として回された。2001年にWiredの記者は、この男を「パソコンを殴る者たちの守護聖人」と呼んだ。
+note:
+  en: Wikipedia says the clip was online by 1997 at the latest. The year here is when its spread was reported.
+  ja: Wikipediaは遅くとも1997年にはネット上にあったとする。ここでは広まりが報じられた年を採った。
+sources:
+  - { title: "LA Weekly, June 24, 1998: Vinny and the Very Bad Day", url: "https://www.laweekly.com/vinny-and-the-very-bad-day" }
+  - { title: "Wikipedia: Bad Day (viral video)", url: "https://en.wikipedia.org/wiki/Bad_Day_(viral_video)" }

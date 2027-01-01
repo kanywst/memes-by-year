@@ -18,7 +18,7 @@ usage:
 media:
   - type: commons
     file: "File:Squid Game dalgona cookies.jpg"
-    alt: { en: "Dalgona candies stamped with the shapes from Squid Game", ja: "『イカゲーム』の形が刻まれたダルゴナ" }
+    alt: { en: "A box of four dalgona stamped with a circle, triangle, star and umbrella, with a needle", ja: "丸、三角、星、傘の形が刻まれた4枚のダルゴナと針" }
 sources:
   - { title: "What is the Squid Game cookie craze? - TODAY", url: "https://www.today.com/food/what-squid-game-cookie-craze-viral-food-challenge-explained-t232578" }
   - { title: "Dalgona - Wikipedia", url: "https://en.wikipedia.org/wiki/Dalgona" }

@@ -1,0 +1,23 @@
+name: { en: Celacanto Provoca Maremoto, ja: シーラカンスは津波を起こす }
+year: 1977
+countries: [BR]
+platform: Graffiti
+kind: phrase
+labels: [absurd, film-tv, art-design]
+summary:
+  en: '"Coelacanth causes tsunami", a sentence that appeared all over the walls of Rio de Janeiro and that nobody could explain.'
+  ja: ブラジルのリオデジャネイロの壁に次々と現れた「シーラカンスは津波を起こす」という落書き。誰も意味を説明できなかった。
+origin:
+  en: Carlos Alberto Teixeira, a 17-year-old student, began writing it in Ipanema in 1977. He took the line from National Kid, a Japanese superhero series he had seen on TV as a child. Friends joined in until there were about 25 of them, and newspapers guessed at codes between drug dealers or messages from aliens before Jornal do Brasil interviewed him.
+  ja: 1977年、17歳の学生カルロス・アルベルト・テイシェイラがイパネマで書き始めた。子どもの頃にテレビで見た日本の特撮番組『ナショナルキッド』のセリフが元になっている。友人が加わって約25人に増え、新聞は麻薬の売人の暗号だ、宇宙人の伝言だと書き立てた。やがてジョルナル・ド・ブラジル紙が本人に取材した。
+usage:
+  en: Written for no reason except to make passers-by wonder. Brazilians of that generation still quote it, and the Museu de Memes, a Brazilian meme archive, has an entry for it.
+  ja: 通りがかりの人を首をかしげさせるためだけに書かれた。当時を知るブラジル人はいまも口にし、ブラジルの「ミーム博物館」にも載っている。
+sample: |
+  CELACANTO PROVOCA MAREMOTO
+note:
+  en: Much of the story comes from Teixeira's own interviews. Other people have claimed the slogan too.
+  ja: 経緯の多くは本人の証言による。自分が書いたと名乗った人はほかにもいる。
+sources:
+  - { title: "Museu de Memes: Celacanto provoca maremoto", url: "https://museudememes.com.br/collection/celacanto-provoca-maremoto" }
+  - { title: "Carlos Alberto Teixeira: interview, 2001", url: "https://sites.google.com/view/catalisando/diversos/celacantoprovocamaremoto/entrevista" }

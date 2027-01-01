@@ -11,8 +11,8 @@ origin:
   en: Commercial artist Harvey Ball of Worcester, Massachusetts, drew it in about ten minutes for an insurance company, State Mutual, and was paid $45. The company gave out about 100 buttons in 1964, then reordered in batches of 10,000. Nobody registered the design, and by 1971 more than 50 million smiley buttons had been sold.
   ja: マサチューセッツ州ウースターの商業デザイナー、ハーベイ・ボールが、保険会社ステート・ミューチュアルのために10分ほどで描いた。報酬は45ドル。同社は1964年に約100個のバッジを配り、やがて1万個単位で追加注文した。誰も権利を登録しなかったため広く使われ、1971年までに5000万個以上が売れた。
 usage:
-  en: It says "be happy", sincerely or not. Artists and bands later bent it into something sarcastic, and emoji still follow its shape.
-  ja: 「にっこりいこう」という合図。のちに皮肉を込めた使い方も増えた。絵文字の笑顔もこの形を引き継いでいる。
+  en: It says "be happy". Others took it over for their own ends. The comic Watchmen put blood on it, acid house fans wore it, and Nirvana crossed out its eyes.
+  ja: 「にっこりいこう」という合図。のちに別の意味で使う人も出た。漫画『ウォッチメン』は血を付け、アシッドハウスのファンは目印にし、ニルヴァーナは目を×にした。
 note:
   en: Ball's claim is disputed, since simpler smiling faces were printed before his. Some sources date his drawing to 1963.
   ja: 似た笑顔のマークは以前からあり、ボールを作者とすることには異論もある。描いた年を1963年とする資料もある。
@@ -21,5 +21,6 @@ media:
     file: "File:Authentic Worcester-made smiley face, Harvey Ball.jpg"
     alt: { en: "Harvey Ball's smiley face at the Worcester Historical Museum", ja: "ウースター歴史博物館が所蔵するハーベイ・ボールのスマイリーフェイス" }
 sources:
+  - { title: "Wikipedia: Smiley", url: "https://en.wikipedia.org/wiki/Smiley" }
   - { title: "Los Angeles Times: Harvey Ball; Created 'Smiley Face' Design", url: "https://www.latimes.com/archives/la-xpm-2001-apr-14-me-51031-story.html" }
   - { title: "Wikipedia: Harvey Ball", url: "https://en.wikipedia.org/wiki/Harvey_Ball" }

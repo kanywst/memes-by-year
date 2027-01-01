@@ -1,0 +1,39 @@
+name:
+  en: Dean Scream
+  ja: ディーン・スクリーム
+year: 2004
+month: 1
+countries:
+  - US
+platform: Television
+kind: sound
+labels:
+  - politics
+  - news
+summary:
+  en: The hoarse yell US presidential candidate Howard Dean let out at the end of a rally speech, played and remixed until it became a joke.
+  ja: 米大統領選の候補者ハワード・ディーンが演説の最後に上げた、しゃがれた絶叫。繰り返し放送され、リミックスされて笑いの種になった。
+origin:
+  en: On January 19, 2004 Dean spoke to supporters after finishing third in the Iowa caucuses. He listed the states he would win next and ended with a shout. Within days bloggers had added dance beats to it, and on January 23 the BBC reported that web pages were overloaded by demand for the tracks.
+  ja: 2004年1月19日、アイオワ州党員集会で3位に終わったディーンは、次に勝つ州を次々に挙げ、最後に叫んだ。数日のうちにブロガーがダンスビートを付けて公開し、BBCは1月23日、アクセスが集中してつながらないページも出ていると伝えた。
+usage:
+  en: Used as a sound clip, and as shorthand for a politician losing control in public. It is often called the first political meme of the internet.
+  ja: 効果音として使うほか、政治家が人前で我を失う場面のたとえにもなる。ネット初の政治ミームと呼ばれることが多い。
+sample: And then we're going to Washington, DC, to take back the White House! Yeeaarrgghh!
+note:
+  en: Dean and his staff later said the campaign was already failing and the scream did not decide it.
+  ja: ディーンと陣営は後に、選挙戦はすでに失速しており、敗因はこの絶叫ではないと語っている。
+media:
+  - type: youtube
+    id: RwkNnMrsx7Q
+    channel: CNN
+    alt:
+      en: CNN footage of the speech in Iowa, January 2004
+      ja: 2004年1月、アイオワ州での演説（CNNの映像）
+sources:
+  - title: "'Dean scream' becomes online hit - BBC News"
+    url: https://news.bbc.co.uk/2/hi/americas/3422809.stm
+  - title: "The Dean Scream: An Oral History - Esquire"
+    url: https://www.esquire.com/news-politics/a41615/the-dean-scream-oral-history/
+  - title: Dean scream - Wikipedia
+    url: https://en.wikipedia.org/wiki/Dean_scream

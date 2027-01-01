@@ -1,0 +1,28 @@
+name:
+  en: Bonsai Kitten
+  ja: 盆栽子猫（Bonsai Kitten）
+year: 2000
+month: 12
+countries:
+  - US
+platform: Web
+kind: event
+labels:
+  - hoax-legend
+  - animals
+summary:
+  en: A joke website that claimed to sell kittens grown inside glass jars so that they take the shape of the jar. No cat was ever harmed, but many visitors believed it.
+  ja: 子猫をガラス瓶の中で育て、瓶の形にして売ると称したジョークサイト。実際に被害に遭った猫はいないが、本気にした人が続出した。
+origin:
+  en: A student at MIT put the site up in December 2000 under the name Dr. Michael Wong Chang. Complaints got it moved from host to host, and in February 2001 the FBI's Boston office served MIT with a subpoena about it. The site was already known as a hoax, yet petitions against it kept going around by email for years.
+  ja: 2000年12月、MITの学生が「マイケル・ウォン・チャン博士」の名で公開した。苦情が殺到してサーバーを転々とし、2001年2月にはFBIのボストン支局がMITに召喚状を送る騒ぎになった。作り話と判明した後も、閉鎖を求める署名メールは何年も回り続けた。
+usage:
+  en: Forwarded as an angry petition by people who thought it was real, and passed around as a joke by people who knew. It became a stock example of an internet hoax.
+  ja: 信じた人は抗議の署名として、ネタだと知る人は冗談として転送した。ネットのデマを語るときの定番の例になっている。
+sources:
+  - title: FBI Goes After Bonsaikitten.com - Wired
+    url: https://www.wired.com/2001/02/fbi-goes-after-bonsaikitten-com/
+  - title: FBI goes Bonsai Kitten hunting - The Register
+    url: https://www.theregister.com/offbeat/2001/02/10/fbi-goes-bonsai-kitten-hunting/944644
+  - title: Bonsai Kitten (Dec 2000) - Museum of Hoaxes
+    url: https://hoaxes.org/archive/permalink/bonsai_kitten

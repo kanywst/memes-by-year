@@ -1,0 +1,28 @@
+name: { en: Andre the Giant Has a Posse, ja: アンドレ・ザ・ジャイアントには仲間がいる（OBEY） }
+year: 1989
+countries: [US, INT]
+platform: Stickers
+kind: image
+labels: [art-design, sports, absurd]
+summary:
+  en: A sticker with the face of wrestler Andre the Giant and the line "has a posse". It means nothing, and it turned up on street signs everywhere.
+  ja: プロレスラー、アンドレ・ザ・ジャイアントの顔に「仲間がいるぞ」と添えたステッカー。意味は何もないのに、街じゅうの標識に貼られた。
+origin:
+  en: Shepard Fairey, a student at the Rhode Island School of Design, cut the first stencil in the summer of 1989 from a picture in a newspaper. Skaters carried the stickers from Providence to Boston, New York and beyond. Fairey, who called it an experiment in phenomenology, reduced it in 1996 to a bare face with the word OBEY.
+  ja: 1989年夏、ロードアイランド・スクール・オブ・デザインの学生だったシェパード・フェアリーが、新聞の写真から型紙を作った。スケーターの手でプロビデンスからボストン、ニューヨークへと広まった。「現象学の実験」と称したフェアリーは、1996年に顔と「OBEY」の一語だけの図案に作り替えた。
+usage:
+  en: Stick it up and let passers-by wonder what it is for. Others copied the layout, with height and weight included, to give their own heroes a posse.
+  ja: 貼っておき、通行人に「これは何だ」と思わせる。身長と体重まで書く形式を真似て、別の人物に「仲間」を付けたパロディも多い。
+sample: |
+  ANDRE THE GIANT HAS A POSSE
+media:
+  - type: commons
+    file: "File:Obey in Casas de Campos Street.jpg"
+    alt: { en: "The simplified OBEY version of the face on a wall in Malaga, Spain", ja: "スペインのマラガの壁に描かれた、簡略化後の「OBEY」の顔" }
+  - type: commons
+    file: "File:TATTOO the MIDGET has a bigger POSSE.jpg"
+    alt: { en: "A parody sticker with actor Herve Villechaize", ja: "俳優エルヴェ・ヴィルシェーズを使ったパロディのステッカー" }
+sources:
+  - { title: "Shepard Fairey: Manifesto, 1990", url: "https://obeygiant.com/articles/manifesto/" }
+  - { title: "The Art Story: Shepard Fairey", url: "https://www.theartstory.org/artist/fairey-shepard/" }
+  - { title: "Wikipedia: Andre the Giant Has a Posse", url: "https://en.wikipedia.org/wiki/Andre_the_Giant_Has_a_Posse" }

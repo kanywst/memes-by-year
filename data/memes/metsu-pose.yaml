@@ -1,0 +1,30 @@
+name: { en: Metsu pose (M!LK), ja: 滅ポーズ（好きすぎて滅！） }
+year: 2025
+month: 10
+countries: [JP]
+platform: TikTok
+kind: pose
+labels: [music, slang, celebrities]
+summary:
+  en: A dramatic two-handed pose for "I love it so much I'm done for", from a song by the boy group M!LK. The phrase became slang too.
+  ja: M!LK の「好きすぎて滅！」から生まれた、好きすぎて滅びそうな気持ちを両手で表すポーズ。「○○すぎて滅」という言い回しも広まった。
+origin:
+  en: M!LK released the song on 27 October 2025, a few months after their "Ii jan" had set off a pose craze of its own. Sako Makita made the choreography. By December schoolgirls were using the pose in photos. In 2026 the phrase was in the top ten of Japan's words of the year.
+  ja: 2025年10月27日に配信された。M!LK はその春の「イイじゃん」でもポーズを流行させている。振り付けは槙田紗子。12月には高校生の写真の定番になり、2026年の調査でも流行ポーズの1位に選ばれた。「好きすぎて滅！」は2026年の新語・流行語大賞のトップテンに入った。
+usage:
+  en: Put your index and middle fingers together on both hands. On "metsu!" push the right hand forward and hold the left sideways by your brow. Use it in photo booths and group shots, and write "[thing] sugite metsu" in captions.
+  ja: 両手とも人さし指と中指をそろえて伸ばす。「滅！」で右手を前に突き出し、左手は眉のあたりで横に構える。プリクラや集合写真で使い、文章では「かわいすぎて滅」のように書く。
+sample: 好きすぎて滅！
+media:
+  - type: youtube
+    id: ZVUxJsPfoX8
+    channel: M!LK
+    alt: { en: M!LK "Sukisugite Metsu!" music video, ja: M!LK「好きすぎて滅！」のミュージックビデオ }
+  - type: youtube
+    id: GW-XMhRQDFI
+    channel: M!LK
+    alt: { en: "M!LK \"Ii jan\", the pose song that came before it", ja: 先にポーズが流行した M!LK「イイじゃん」の MV }
+sources:
+  - { title: "高校生新聞: 「滅ポーズ」のやり方 (12 December 2025)", url: "https://www.koukouseishinbun.jp/articles/-/13664" }
+  - { title: "KAI-YOU: M!LK「好きすぎて滅！」の流行", url: "https://kai-you.net/article/97293" }
+  - { title: "Yahoo!ニュース: 2026年の流行ポーズ", url: "https://news.yahoo.co.jp/articles/d3c2962920ca0eb2d9ce18f4d5c075554a40f53b" }

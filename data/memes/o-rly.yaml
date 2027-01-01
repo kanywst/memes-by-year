@@ -1,0 +1,32 @@
+name:
+  en: O RLY?
+  ja: O RLY?（フクロウ）
+year: 2005
+countries:
+  - US
+platform: 4chan
+kind: image
+labels:
+  - reaction
+  - animals
+  - slang
+summary:
+  en: A snowy owl with its beak open and the words "O RLY?", short for "Oh really?". It is a sarcastic reply.
+  ja: くちばしを開けたシロフクロウに「O RLY?」（Oh really?＝へえ、そうなの？）と添えた画像。皮肉っぽい返事に使う。
+origin:
+  en: Nature photographer John White posted the photo to a Usenet group in February 2001. The owl was only panting to cool down. The phrase was already in use on the forum Something Awful in 2003, and the two were put together on 4chan in 2005. In May 2006 a computer worm even sent the owl to people's printers.
+  ja: 写真は自然写真家のジョン・ホワイトが2001年2月にUsenetへ投稿したもの。フクロウは体を冷やそうと口を開けていただけだ。言い回しのほうは2003年には掲示板Something Awfulで使われており、2005年に4chanで両者が組み合わさった。2006年5月には、このフクロウを勝手に印刷させるコンピューターワームまで現れた。
+usage:
+  en: Post it when you do not believe someone or the point is obvious. The set replies are "YA RLY" and "NO WAI!!". World of Warcraft has auctioneers named O'Reely and Yarly.
+  ja: 話が信じられないときや、分かりきったことを言われたときに貼る。返しは「YA RLY」（マジで）、「NO WAI!!」（ありえない）が定番。「World of Warcraft」にはO'ReelyとYarlyという競売人がいる。
+sample: |-
+  O RLY?
+  YA RLY
+  NO WAI!!
+sources:
+  - title: 14 Pop Culture Easter Eggs in World of Warcraft - Wired
+    url: https://www.wired.com/2008/01/14-pop-culture/
+  - title: O RLY? - Know Your Meme
+    url: https://knowyourmeme.com/memes/o-rly
+  - title: O RLY? - Wikipedia
+    url: https://en.wikipedia.org/wiki/O_RLY%3F

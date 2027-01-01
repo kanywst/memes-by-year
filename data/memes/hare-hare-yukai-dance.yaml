@@ -20,6 +20,13 @@ origin:
 usage:
   en: Anyone at an anime event could join in, because everyone knew the steps. It opened the way for the "I tried dancing it" videos that followed.
   ja: 振り付けをみんなが知っているので、イベントで流れれば誰でも加われた。「踊ってみた」動画の先駆けになった。
+media:
+  - type: youtube
+    id: Lz8hIzfXU1s
+    channel: KADOKAWAanime
+    alt:
+      en: The ending animation in which Haruhi and her friends do the dance
+      ja: ハルヒたちが踊るエンディング映像
 sources:
   - title: 「驚異的人数でハレ晴レユカイを踊るoff」海外メディアにも登場 - アニメ!アニメ!
     url: https://animeanime.jp/article/2007/04/13/1726.html

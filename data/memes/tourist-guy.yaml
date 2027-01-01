@@ -1,0 +1,33 @@
+name:
+  en: Tourist Guy
+  ja: ツーリスト・ガイ
+year: 2001
+month: 9
+countries:
+  - INT
+platform: Email
+kind: image
+labels:
+  - hoax-legend
+  - news
+summary:
+  en: A faked photo of a tourist on the roof of the World Trade Center with a plane coming at the tower behind him. People then pasted the same man into other disasters.
+  ja: 世界貿易センターの展望台に立つ観光客の背後に、旅客機が迫っている合成写真。その後、同じ男性をほかの惨事の写真に貼り込む遊びが広まった。
+origin:
+  en: The original photo was taken in November 1997 and shows a Hungarian man named Péter. Shortly after September 11, 2001 he added the plane and emailed it to a few friends as a joke, and it spread worldwide as if it had been found in the rubble. A Brazilian businessman claimed to be the man before Wired confirmed the real one in November 2001.
+  ja: 元の写真は1997年11月に撮られたもので、写っているのはハンガリー人のペーテルだ。2001年9月11日の直後、彼は飛行機を合成して数人の友人にメールで送った。それが「がれきの中のカメラにあった写真」として世界中に転送された。ブラジル人実業家が本人だと名乗り出たが、11月にWiredが本物を突き止めた。
+usage:
+  en: People edited him into the Titanic, the Hindenburg, the Kennedy motorcade and disaster films, as the man who is always there when things go wrong.
+  ja: タイタニック号、ヒンデンブルク号、ケネディ大統領の車列、災害映画などに彼を合成し、「悪いことが起きる場所に必ずいる男」として楽しんだ。
+note:
+  en: He said he made the picture only for friends, and he first asked Wired not to print his surname, so it is left out here.
+  ja: 本人は友人向けの冗談だったと話しており、当初は姓の公表も望まなかったため、ここでは姓を載せていない。
+sources:
+  - title: He's the Real Tourist Guy - Wired
+    url: https://www.wired.com/2001/11/hes-the-real-tourist-guy/
+  - title: "'Tourist Guy': Is He or Isn't He? - Wired"
+    url: https://www.wired.com/2001/11/tourist-guy-is-he-or-isnt-he/
+  - title: Myth information - The Sydney Morning Herald
+    url: https://www.smh.com.au/technology/myth-information-20020712-gdfg0t.html
+  - title: Tourist guy - Wikipedia
+    url: https://en.wikipedia.org/wiki/Tourist_guy

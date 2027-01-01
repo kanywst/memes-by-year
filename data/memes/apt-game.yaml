@@ -1,0 +1,27 @@
+name: { en: APT. (the apartment game), ja: アパートゲーム（APT.） }
+original: 아파트 게임
+year: 2024
+month: 10
+countries: [KR, INT]
+platform: YouTube and TikTok
+kind: challenge
+labels: [music, celebrities, food]
+summary:
+  en: A Korean drinking game with stacked hands and the chant "apateu, apateu". Rosé and Bruno Mars turned it into a worldwide hit.
+  ja: 「アパトゥ、アパトゥ」と唱えながら手を積み重ねる韓国の飲み会ゲーム。ロゼとブルーノ・マーズの曲になり、世界中で遊ばれた。
+origin:
+  en: The game was already common at Korean student parties. Rosé of BLACKPINK taught it to people in the studio, and it became the song "APT.", released on 18 October 2024. The video passed 177 million views in ten days, and people abroad began to learn the rules as well as the dance.
+  ja: もともと韓国の学生の飲み会で定番だったゲーム。BLACKPINK のロゼがスタジオの仲間に教えたことから曲になり、2024年10月18日に「APT.」として発表された。MV は10日で1億7700万回再生され、海外の人も踊りと一緒にルールを覚えた。
+usage:
+  en: Everyone chants "apateu" and someone calls a number. All pile up their hands, then the bottom hand moves to the top, counting one floor at a time. Whoever's hand lands on the number drinks. In dance clips people copy only the chant and the hand moves.
+  ja: 全員で「アパトゥ」と唱え、誰かが数字を言う。みんなの手を積み重ね、一番下の手を上に移しながら1階、2階と数えていく。言った数字の階に当たった手の人が飲む。ダンス動画では掛け声と手の動きだけをまねる。
+sample: 아파트 아파트
+media:
+  - type: youtube
+    id: ekr2nIex040
+    channel: ROSÉ
+    alt: { en: ROSÉ and Bruno Mars "APT." music video, ja: ロゼ＆ブルーノ・マーズ「APT.」のミュージックビデオ }
+sources:
+  - { title: "The Korea Times: how the APT. game works (28 October 2024)", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20241028/want-to-play-k-pop-star-roses-favorite-drinking-game-this-is-how-the-apt-game-works" }
+  - { title: "The Korea Herald: TikTok Korea's songs of summer 2025", url: "https://www.koreaherald.com/article/10569621" }
+  - { title: "Wikipedia: APT. (song)", url: "https://en.wikipedia.org/wiki/APT._(song)" }

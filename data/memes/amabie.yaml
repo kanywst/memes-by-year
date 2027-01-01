@@ -23,6 +23,17 @@ usage:
 note:
   en: The 1846 text does not say that the picture keeps sickness away. That was added in 2020.
   ja: 瓦版には、絵を見れば病気を防げるとは書かれていない。疫病退散の意味は2020年に強まったもの。
+media:
+  - type: commons
+    file: File:Higo Amabie.jpg
+    alt:
+      en: The 1846 news sheet with a long-haired, beaked sea creature standing on three legs
+      ja: 長い髪とくちばしを持つアマビエを描いた1846年の瓦版
+  - type: commons
+    file: File:アマビエ像.jpg
+    alt:
+      en: An Amabie statue at Suwa Shrine in Tachikawa, Tokyo
+      ja: 立川市の諏訪神社にあるアマビエ像
 sources:
   - title: 水木しげるも描いていた！新型コロナで話題の妖怪アマビエ - BuzzFeed Japan
     url: https://www.buzzfeed.com/jp/kotahatachi/amabie

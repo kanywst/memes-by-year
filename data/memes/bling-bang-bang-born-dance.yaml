@@ -1,0 +1,28 @@
+name: { en: Bling-Bang-Bang-Born dance (BBBB dance), ja: BBBBダンス（Bling-Bang-Bang-Born） }
+year: 2024
+month: 1
+countries: [JP, KR, INT]
+platform: TikTok
+kind: dance
+labels: [anime-manga, music]
+summary:
+  en: The deadpan arm-and-hip twist from the opening of the anime "Mashle", danced to a fast rap song by Creepy Nuts.
+  ja: アニメ『マッシュル-MASHLE-』のオープニングで、主人公が真顔で腕と腰をひねる踊り。Creepy Nuts の早口ラップに合わせて踊る。
+origin:
+  en: The song came out on 7 January 2024 with the second season of the anime. By 20 January there were about 45,000 TikTok videos, and by the end of the year more than 3 million. K-pop groups such as RIIZE and TOMORROW X TOGETHER danced it, and it was Billboard Japan's TikTok song of the year.
+  ja: 曲は2024年1月7日、アニメ第2期の放送に合わせて配信された。TikTok の動画は1月20日までに約4万5000本、年末には300万本を超えた。RIIZE や TOMORROW X TOGETHER など K-POP グループも踊り、ビルボードジャパンの年間 TikTok チャートで1位になった。
+usage:
+  en: Stand straight with a blank face and twist both arms and your hips left and right on the "bling-bang-bang" chorus. The less you smile, the closer it is to Mash in the anime.
+  ja: 真顔でまっすぐ立ち、サビの「Bling-Bang-Bang」で両腕と腰を左右にひねる。笑わないほど、アニメのマッシュに近くなる。
+media:
+  - type: youtube
+    id: 210R0ozmLwg
+    channel: アニプレックス チャンネル
+    alt: { en: The "Mashle" opening with the dance, ja: ダンスが出てくる『マッシュル』第2期のオープニング映像 }
+  - type: youtube
+    id: mLW35YMzELE
+    channel: Creepy Nuts
+    alt: { en: "Creepy Nuts × Mashle collaboration video", ja: Creepy Nuts と『マッシュル』のコラボ MV }
+sources:
+  - { title: "Real Sound: Bling-Bang-Bang-Bornが広まった1年 (December 2024)", url: "https://realsound.jp/2024/12/post-1882926.html" }
+  - { title: "Billboard JAPAN: 2024年 年間TikTok Songs Chart", url: "https://www.billboard-japan.com/d_news/detail/144159/2" }

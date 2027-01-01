@@ -1,0 +1,29 @@
+name: { en: Dihydrogen Monoxide, ja: ジヒドロゲンモノオキシド（DHMO） }
+year: 1990
+countries: [US, INT]
+platform: Photocopied fliers
+kind: copypasta
+labels: [science, hoax-legend]
+summary:
+  en: A scary leaflet about a colorless chemical that kills thousands and is found in every river. Everything in it is true, and the chemical is water.
+  ja: 無色無臭で多くの人の命を奪い、どの川からも検出される化学物質の危険を訴える文書。書いてあることはすべて事実で、正体は水である。
+origin:
+  en: Eric Lechner and Lars Norpchen publicized it at the University of California, Santa Cruz in 1990, on photocopied fliers. Craig Jackson put a "Coalition to Ban DHMO" on the web in 1994. In 1997 a 14-year-old in Idaho, Nathan Zohner, showed the warnings to 50 classmates and 43 signed for a ban.
+  ja: 1990年、カリフォルニア大学サンタクルーズ校でエリック・レクナーとラーズ・ノープチェンがビラにして広めた。1994年にはクレイグ・ジャクソンが「DHMO禁止連合」をウェブに開く。1997年、アイダホ州の14歳の生徒ネイサン・ゾナーが同級生50人に警告文を見せたところ、43人が禁止に賛成した。
+usage:
+  en: Post it to see who signs first and thinks later, or to mock badly written scare stories. Officials have fallen for it, including a California city in 2004 and a New Zealand MP in 2007.
+  ja: 反射的に「禁止しろ」と言う人を釣ったり、雑な健康不安記事をからかったりするときに使う。2004年にはカリフォルニア州の市役所が、2007年にはニュージーランドの国会議員が引っかかった。
+sample: |
+  Dihydrogen monoxide:
+  is the major component of acid rain
+  contributes to the "greenhouse effect"
+  may cause severe burns
+media:
+  - type: commons
+    file: "File:Danger sign hydrogen.jpg"
+    alt: { en: "Joke sign at a fountain: Danger! Water contains high levels of hydrogen", ja: "噴水に立てられた冗談の看板「危険！　水に高濃度の水素が含まれています」" }
+sources:
+  - { title: "ABC Science (Australia): dihydrogen monoxide", url: "https://www.abc.net.au/science/articles/2006/05/17/1631494.htm" }
+  - { title: "NBC News, March 2004: city nearly falls for the water hoax", url: "https://www.nbcnews.com/id/wbna4534017" }
+  - { title: "New Zealand Herald, September 2007: MP tries to ban water", url: "https://www.nzherald.co.nz/nz/mp-tries-to-ban-water/XM4GJ7XG3WC4ANBIFP2IVFNANE/" }
+  - { title: "Wikipedia: Dihydrogen monoxide parody", url: "https://en.wikipedia.org/wiki/Dihydrogen_monoxide_parody" }

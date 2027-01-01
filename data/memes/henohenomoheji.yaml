@@ -22,6 +22,17 @@ sample: へのへのもへじ
 note:
   en: 1848 is the earliest dated example in the sources used here. The face is probably older.
   ja: 1848年は、参照した資料で確認できる最も古い例の年。実際の誕生はもっと前の可能性が高い。
+media:
+  - type: commons
+    file: File:Henohenomoheji.svg
+    alt:
+      en: A face made of the seven letters he-no-he-no-mo-he-ji
+      ja: 七文字で描いた「へのへのもへじ」の顔
+  - type: commons
+    file: File:Face of Japanese scarecrow.jpg
+    alt:
+      en: A scarecrow with the letter face
+      ja: へのへのもへじの顔をしたかかし
 sources:
   - title: （^_^）←この顔文字が最初に使われたのはいつ？ - BEST TiMES / エキサイトニュース
     url: https://www.excite.co.jp/news/article/BestTimes_9716/

@@ -1,0 +1,30 @@
+name: { en: Exploding Whale, ja: クジラ爆破事件 }
+year: 1990
+month: 5
+countries: [US, INT]
+platform: Bulletin board systems
+kind: video
+labels: [news, animals, absurd]
+summary:
+  en: A 1970 TV news report in which Oregon officials blow up a dead whale with half a ton of dynamite, and the crowd has to run from falling blubber.
+  ja: 1970年のテレビニュースの映像。オレゴン州の当局が浜に打ち上がったクジラの死骸を約500キロのダイナマイトで爆破し、見物人が降ってくる脂肪の塊から逃げ回る。
+origin:
+  en: The blast took place in Florence, Oregon on November 12, 1970 and was filmed by Paul Linnman and Doug Brazil of the station KATU. Humor columnist Dave Barry wrote about it on May 20, 1990. His column was copied to bulletin boards without his name or the date, so people called the state thinking it had just happened. The footage followed on the web.
+  ja: 爆破は1970年11月12日、オレゴン州フローレンスで行われ、テレビ局KATUのポール・リンマンとダグ・ブラジルが撮影した。1990年5月20日、コラムニストのデイブ・バリーが記事で紹介する。この文章が筆者名も日付もないまま電子掲示板に転載され、最近の出来事だと思った人から州に問い合わせが相次いだ。やがて映像もウェブで広まった。
+usage:
+  en: Shared as proof that a confident plan can go very wrong.
+  ja: 自信満々の計画が派手に失敗する例として持ち出される。
+note:
+  en: The year is when the story began to circulate online, not the year of the explosion. Florence named a park after the whale in 2020.
+  ja: 年は爆破ではなく、話がネットで広まり始めた時期。フローレンス市は2020年、公園に「爆発クジラ記念公園」と名付けた。
+media:
+  - type: commons
+    file: "File:Exploding whale in Florence, Oregon 1970.jpg"
+    alt: { en: "The explosion on the beach at Florence, Oregon, 1970", ja: "1970年、オレゴン州フローレンスの浜での爆発の瞬間" }
+  - type: youtube
+    id: V6CLumsir34
+    channel: KATU News
+    alt: { en: "KATU's 2020 remaster of its own 1970 report", ja: "KATUが1970年の自社の映像を2020年に修復したもの" }
+sources:
+  - { title: "KATU: The Exploding Whale, 50th anniversary", url: "https://katu.com/news/local/the-exploding-whale-50th-anniversary-of-legendary-oregon-event" }
+  - { title: "Wikipedia: Exploding whale", url: "https://en.wikipedia.org/wiki/Exploding_whale" }

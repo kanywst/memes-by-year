@@ -1,0 +1,28 @@
+name: { en: Leetspeak (1337), ja: リート（1337） }
+year: 1980
+countries: [US, INT]
+platform: Bulletin board systems
+kind: phrase
+labels: [slang, tech, games]
+summary:
+  en: A way of writing that swaps letters for numbers and symbols that look like them, so that "leet" becomes "1337".
+  ja: アルファベットを形の似た数字や記号に置き換える書き方。「leet」は「1337」になる。
+origin:
+  en: It grew on American bulletin board systems in the early 1980s, where users with "elite" status could reach hidden files and chat rooms. The spelling also slipped past filters that looked for words about hacking. It later moved to online games and the web, and psychologists published a paper on how easily people read it in 2008.
+  ja: 1980年代初め、アメリカの電子掲示板で生まれた。隠しファイルやチャットに入れる「エリート（elite）」会員の名が元になっている。ハッキング関連の言葉をはじくフィルターを避けるのにも役立った。やがてオンラインゲームやウェブに広がり、2008年には、人がリートをどれだけ楽に読めるかを調べた心理学の論文も出た。
+usage:
+  en: Once a sign that you belonged, now mostly a joke about wanting to look like a hacker. It left words such as "pwned" behind.
+  ja: もとは仲間の証しだったが、いまはハッカー気取りをからかうときに使うことが多い。「pwned（やられた）」などの言葉を残した。
+sample: |
+  1337 5P34K
+  31337 H4X0R
+note:
+  en: The sources only say "early 1980s", so the exact year is a placeholder.
+  ja: 資料には「1980年代初め」とだけあり、年は目安として置いた。
+media:
+  - type: commons
+    file: "File:Leet 31337 h4x0r.jpg"
+    alt: { en: "Laptop with a sticker reading 31337 h4x0r, elite hacker", ja: "「31337 h4x0r（エリートハッカー）」と書かれたステッカー付きのノートパソコン" }
+sources:
+  - { title: "Perea, Dunabeitia and Carreiras (2008): R34D1NG W0RD5 W1TH NUMB3R5", url: "https://www.uv.es/~mperea/leet1.pdf" }
+  - { title: "Wikipedia: Leet", url: "https://en.wikipedia.org/wiki/Leet" }

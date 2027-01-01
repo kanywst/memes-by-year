@@ -1,0 +1,26 @@
+name: { en: Anger mark challenge (Ira Ira), ja: 怒りマークチャレンジ（イライラ） }
+original: 이라이라 챌린지
+year: 2025
+month: 5
+countries: [JP, KR]
+platform: TikTok
+kind: challenge
+labels: [music, anime-manga, celebrities]
+summary:
+  en: Pretending to sulk while pointing at the manga anger mark on your forehead, to a song that repeats "ira ira" (annoyed).
+  ja: 「イ・イ・イライラ」という歌に合わせ、おでこに描いた漫画の怒りマーク（💢）を指さしてむくれてみせるチャレンジ。
+origin:
+  en: The song is "Ikari Mark" by the Japanese group Cho Yankees, who debuted on 5 March 2025. After it spread on TikTok, K-pop idols such as IVE and TOMORROW X TOGETHER did it from around June. It came third on TikTok Korea's list of the songs of summer 2025.
+  ja: 曲は2025年3月5日にデビューした超☆ヤンキースの「怒りマーク」。TikTok で広まったあと、6月ごろには IVE や TOMORROW X TOGETHER など K-POP アイドルも挑戦した。TikTok 韓国が発表した2025年夏の曲で3位に入った。
+usage:
+  en: Draw the mark on your forehead or add it as a sticker. Point at it on each "ira" with a sulky face, as if someone has just annoyed you.
+  ja: おでこに怒りマークを描くか、スタンプで付ける。「イ・イ・イライラ」に合わせ、むくれた顔でそれを指さす。
+media:
+  - type: youtube
+    id: crnvFcsv0FY
+    channel: IVE
+    alt: { en: Jang Wonyoung of IVE doing the challenge, ja: チャレンジをする IVE のチャン・ウォニョン }
+sources:
+  - { title: "Yahoo!ニュース エキスパート: K-POPアイドルに広まる「怒りマーク」", url: "https://news.yahoo.co.jp/expert/articles/a5c003c35abe769c86d57d784e6e5e2d1a5be7fb" }
+  - { title: "The Korea Herald: TikTok Korea's songs of summer 2025", url: "https://www.koreaherald.com/article/10569621" }
+  - { title: "Harper's Bazaar Korea: the challenges idols did in 2025", url: "https://www.harpersbazaar.co.kr/article/1893477" }

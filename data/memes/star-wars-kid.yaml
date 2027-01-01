@@ -1,0 +1,38 @@
+name:
+  en: Star Wars Kid
+  ja: スター・ウォーズ・キッド
+year: 2003
+month: 4
+countries:
+  - CA
+platform: P2P
+kind: video
+labels:
+  - film-tv
+  - internet-culture
+summary:
+  en: A Canadian teenager swings a golf ball retriever like a lightsaber. He filmed it for himself, and classmates put it online.
+  ja: カナダの少年が、ゴルフボール拾いの棒をライトセーバーに見立てて振り回す映像。自分用に撮ったものを、同級生がネットに流した。
+origin:
+  en: Ghyslain Raza taped it at his school in Trois-Rivières, Quebec, in November 2002. It appeared online on the evening of April 14, 2003 and spread through file sharing and blogs, with many versions adding glowing sabers and music. In November 2006 the BBC reported an estimate of 900 million views, the most of any viral video.
+  ja: ギスラン・ラザが2002年11月、ケベック州トロワリビエールの学校で撮影した。2003年4月14日の夜にネットに現れ、ファイル共有やブログで拡散し、光る剣や音楽を足した改変版が次々に作られた。2006年11月、BBCは推定再生数9億回でバイラル動画の首位だと伝えた。
+usage:
+  en: People edited the clip into film scenes. Today it is mostly mentioned when talking about online bullying and consent.
+  ja: 当時は映画の場面に合成する改変が流行した。今では、ネットいじめや本人の同意を考える例として語られることが多い。
+note:
+  en: Raza never agreed to this. He was bullied badly and his family sued classmates. He has spoken about it since 2013, and told his own story in a 2022 National Film Board of Canada documentary.
+  ja: 本人の同意なく広まったもので、ラザはひどいいじめを受け、家族は同級生側を提訴した。2013年から自ら経験を語り始め、2022年にはカナダ国立映画庁のドキュメンタリーで胸の内を明かした。
+media:
+  - type: youtube
+    id: bTfFn0TMZl0
+    channel: NFB
+    alt:
+      en: 'Teaser for the documentary Raza took part in, "Star Wars Kid: The Rise of the Digital Shadows"'
+      ja: "ラザ本人が参加したドキュメンタリー「Star Wars Kid: The Rise of the Digital Shadows」の予告映像"
+sources:
+  - title: Star Wars Kid is top viral video - BBC News
+    url: https://news.bbc.co.uk/2/hi/entertainment/6187554.stm
+  - title: "Star Wars Kid: The Rise of the Digital Shadows - National Film Board of Canada"
+    url: https://www.nfb.ca/film/star-wars-kid-the-rise-of-the-digital-shadows/
+  - title: Star Wars Kid - Wikipedia
+    url: https://en.wikipedia.org/wiki/Star_Wars_Kid

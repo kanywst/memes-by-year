@@ -12,8 +12,8 @@ origin:
   en: Students at Edward H. White High School in Jacksonville, Florida, are believed to have started it. In the first days of November 2016 sports teams copied it, often with the song Black Beatles by Rae Sremmurd. Hillary Clinton filmed one on her plane the night before the US election on 8 November.
   ja: 始めたのはフロリダ州ジャクソンビルのエドワード・H・ホワイト高校の生徒とされる。2016年11月の初めにスポーツチームが次々と真似し、レイ・シュリマーの「Black Beatles」を流すのが定番になった。アメリカ大統領選の前夜には、ヒラリー・クリントンも機内で撮影した。
 usage:
-  en: Made by teams, classes, offices and wedding parties to show off a big group and one good camera move. Google researchers later used about 2,000 of the videos to teach a computer to judge depth.
-  ja: チームやクラス、職場、結婚式などで、大人数の団結とカメラの動きを見せるために撮った。後に Google の研究者が、止まった人々の動画を集めて、映像から奥行きを読み取る学習に使った。
+  en: Made by teams, classes, offices and wedding parties to show off a big group and one good camera move. Google researchers later used thousands of the videos to teach a computer to judge depth.
+  ja: チームやクラス、職場、結婚式などで、大人数の団結とカメラの動きを見せるために撮った。後に Google の研究者が、止まった人々の動画を何千本も集めて、映像から奥行きを読み取る学習に使った。
 media:
   - type: commons
     file: "File:Mannequin Challenge.jpg"

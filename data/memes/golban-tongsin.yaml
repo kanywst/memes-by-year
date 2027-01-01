@@ -1,0 +1,26 @@
+name: { en: The hips that won't stop, ja: 骨盤が止まらないチャレンジ（骨盤通信） }
+original: 골반통신
+year: 2025
+month: 10
+countries: [KR]
+platform: Instagram and TikTok
+kind: challenge
+labels: [absurd, ai-generated, music]
+summary:
+  en: A Korean trend of shaking your hips non-stop with a straight face, as if they had a mind of their own, in front of over-the-top AI-made scenes.
+  ja: 腰が勝手に動いて止まらない、という設定で、真顔のまま腰を振り続ける韓国の流行。背景には AI で作った大げさな場面を合成する。
+origin:
+  en: The Korean creator Pong-gwi started it as a series in October 2025, using the instrumental of AOA's 2014 hit "Miniskirt". Idols including members of NMIXX, NCT WISH and ILLIT joined in. One clip had 13.8 million views by 26 October, and the 11-year-old song returned to the Melon chart.
+  ja: 2025年10月、韓国のクリエイター「퐁귀」が AOA の2014年のヒット曲「Miniskirt」の伴奏を使ったシリーズとして始めた。NMIXX、NCT WISH、ILLIT のメンバーも参加した。10月26日時点で1380万回再生の動画もあり、11年前の曲が Melon のチャートに戻った。
+usage:
+  en: Look serious, shake your hips to the instrumental and never stop, whatever happens in the background. Add a caption such as "Is it because my hips won't stop?"
+  ja: 真剣な顔で伴奏に合わせて腰を振り、背景で何が起きても止めない。「骨盤が止まらないせいだろうか？」のような字幕を付ける。
+sample: 골반이 멈추지 않는 탓일까?
+media:
+  - type: youtube
+    id: q6f-LLM1H6U
+    channel: AOA
+    alt: { en: "The song behind the trend: AOA, \"Miniskirt\"", ja: 元の曲、AOA「Miniskirt（短いスカート）」の MV }
+sources:
+  - { title: "Etoday: the hips that will not stop (October 2025)", url: "https://www.etoday.co.kr/news/view/2517532" }
+  - { title: "Daum News: the hip challenge and the return of AOA's song (27 October 2025)", url: "https://v.daum.net/v/20251027060625520" }

@@ -1,0 +1,42 @@
+name:
+  en: Rickroll
+  ja: リックロール
+year: 2007
+month: 5
+countries:
+  - US
+platform: 4chan
+kind: video
+labels:
+  - music
+  - internet-culture
+summary:
+  en: A link promises one thing and opens Rick Astley's 1987 song "Never Gonna Give You Up" instead.
+  ja: 気を引くリンクを開くと、リック・アストリーの1987年の曲「ギヴ・ユー・アップ」（Never Gonna Give You Up）が流れる釣り。
+origin:
+  en: It grew out of "duckrolling" on 4chan, where links led to a picture of a duck on wheels. On May 15, 2007 Shawn Cotter, a 19-year-old in the US Air Force in South Korea, uploaded the song and passed it off on 4chan as a new Grand Theft Auto IV trailer. In 2008 protesters played it outside Scientology buildings, YouTube used it for April Fools' Day, and Astley sang it himself at the Macy's Thanksgiving parade.
+  ja: 元は4chanの「ダックロール」。リンク先に車輪の付いたアヒルの画像が待っている釣りだった。2007年5月15日、韓国駐留の米空軍にいた19歳のショーン・コッターがこの曲を投稿し、4chanで「グランド・セフト・オートIV」の新予告編と偽って貼った。2008年にはサイエントロジーへの抗議で流され、YouTubeのエイプリルフール企画にも使われ、感謝祭のパレードではアストリー本人が歌った。
+usage:
+  en: Hide the link behind something people want to click. It also works offline, with QR codes, loudspeakers or the first letters of a text.
+  ja: 誰もが押したくなる言葉にリンクを隠す。QRコードや場内放送、文章の縦読みなど、ネットの外でも使われる。
+media:
+  - type: youtube
+    id: dQw4w9WgXcQ
+    channel: Rick Astley
+    alt:
+      en: The official video for "Never Gonna Give You Up"
+      ja: 「Never Gonna Give You Up」の公式ミュージックビデオ
+  - type: commons
+    file: File:Rick Astley Macy Parade cropped.jpg
+    alt:
+      en: Rick Astley at the 2008 Macy's Thanksgiving Day Parade
+      ja: 2008年、メイシーズの感謝祭パレードに出たリック・アストリー
+sources:
+  - title: Meet Shawn Cotter, the Man Behind the Rickroll - Observer
+    url: https://observer.com/2012/09/meet-shawn-cotter-the-man-behind-the-rickroll/
+  - title: An Oral History of Rickrolling - MEL Magazine
+    url: https://melmagazine.com/en-us/story/an-oral-history-of-rickrolling
+  - title: The history of the Rickroll - Mashable
+    url: https://mashable.com/article/history-of-rickroll-meme
+  - title: Rickrolling - Wikipedia
+    url: https://en.wikipedia.org/wiki/Rickrolling

@@ -1,0 +1,31 @@
+name: { en: "\"Yoonjeong-a!\" \"Why, teacher?\"", ja: ユンジョンア（왜요쌤） }
+original: 윤정아 왜요쌤
+year: 2026
+month: 1
+countries: [KR]
+platform: Instagram
+kind: format
+labels: [work-school, absurd]
+summary:
+  en: A scolding skit for two with a limp, swaying dance. The teacher calls a name twice, the pupil answers "Why, teacher?", gets told off and says sorry.
+  ja: 脱力して揺れながらやる2人組の叱られコント。先生役が名前を2回呼び、生徒役が「何ですか、先生」と答え、注意されて謝る。
+origin:
+  en: It imitates a pupil in a piano-school sketch on the YouTube channel of the comedian Jung Yi-rang. A short reel posted by two schoolchildren on 5 January 2026 made it a craze. TWICE, actors, the Coast Guard and the convenience chain CU made their own, and it came third in TikTok Korea's trends of the year.
+  ja: コメディアンのチョン・イランが YouTube で公開している、ピアノ教室のコントに出てくる生徒のまねである。2026年1月5日に小学生2人が上げた短いリールで流行した。TWICE、俳優、海洋警察、コンビニの CU なども自分の版を作り、TikTok 韓国の2026年のトレンドで3位になった。
+usage:
+  en: One calls "Yoonjeong-a, Yoonjeong-a", the other replies "Wae-yo ssaem". Then "I told you not to ...", and "Sorry, teacher". Both sway loosely with a confident face. Swap in your own name and offence, such as eating at night.
+  ja: 1人が「ユンジョンア、ユンジョンア」と呼び、もう1人が「ウェヨ、セム」と返す。続けて「○○するなって言ったよね」「すみません、先生」。2人とも自信満々の顔でゆらゆら揺れる。名前と叱られる理由を自分のものに替える。
+sample: 윤정아 윤정아 / 왜요쌤 왜요쌤
+media:
+  - type: youtube
+    id: X8KVwi-ExXE
+    channel: 정이랑의 진기명기
+    alt: { en: The piano-school sketch by Jung Yi-rang that the skit imitates, ja: 元ネタになったチョン・イランのピアノ教室コント }
+  - type: youtube
+    id: l41gLWpd7tU
+    channel: 성규시즌
+    alt: { en: Sunggyu of INFINITE doing the skit, ja: まねをする INFINITE のソンギュ }
+sources:
+  - { title: "Etoday: the memes of 2026 (December 2026)", url: "https://www.etoday.co.kr/news/view/2664143" }
+  - { title: "Newsis: TikTok Korea's trends of 2026 (7 December 2026)", url: "https://www.newsis.com/view/NISX20261207_0003898273" }
+  - { title: "Wepick Letter: the 'Yoonjeong-a' meme", url: "https://letter.wepick.kr/post/24112" }

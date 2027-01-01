@@ -1,0 +1,31 @@
+name:
+  en: Series of Tubes
+  ja: インターネットは管の集まり（Series of Tubes）
+year: 2006
+month: 6
+countries:
+  - US
+platform: Blogs
+kind: phrase
+labels:
+  - politics
+  - tech
+summary:
+  en: A US senator's explanation of the internet. People quote it to make fun of politicians who regulate technology they do not understand.
+  ja: 米上院議員によるインターネットの説明。技術を分かっていない政治家をからかうときに引用される。
+origin:
+  en: Senator Ted Stevens of Alaska said it on June 28, 2006, arguing against a net neutrality amendment. He chaired the committee in charge of internet rules. The group Public Knowledge put the audio online that day, a Wired blog followed, and The Daily Show joked about it in July.
+  ja: アラスカ州選出のテッド・スティーブンス上院議員が2006年6月28日、ネット中立性の修正案に反対する場で述べた。彼はネットの規制を担当する委員会の委員長だった。その日のうちに市民団体Public Knowledgeが音声を公開し、Wiredのブログが続き、7月には「ザ・デイリー・ショー」がネタにした。
+usage:
+  en: Call the internet "the tubes", or blame a slow connection on clogged tubes.
+  ja: ネットのことを「the tubes（管）」と呼んだり、回線が遅いのを「管が詰まった」せいにしたりする。
+sample: The Internet is not something that you just dump something on. It's not a big truck. It's a series of tubes.
+sources:
+  - title: Senator Stevens Speaks on Net Neutrality - Public Knowledge
+    url: https://publicknowledge.org/senator-stevens-speaks-on-net-neutrality/
+  - title: Your Own Personal Internet - Wired
+    url: https://www.wired.com/2006/06/your-own-person/
+  - title: A Remembrance and Defense of Ted Stevens' 'Series of Tubes' - PCMag
+    url: https://www.pcmag.com/news/a-remembrance-and-defense-of-ted-stevens-series-of-tubes
+  - title: Series of tubes - Wikipedia
+    url: https://en.wikipedia.org/wiki/Series_of_tubes

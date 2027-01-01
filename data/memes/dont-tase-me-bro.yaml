@@ -1,0 +1,39 @@
+name:
+  en: Don't Tase Me, Bro!
+  ja: Don't tase me, bro!（テーザーはやめてくれ）
+year: 2007
+month: 9
+countries:
+  - US
+platform: YouTube
+kind: phrase
+labels:
+  - politics
+  - news
+summary:
+  en: What a student shouted at campus police just before they used a Taser on him at a John Kerry talk.
+  ja: ジョン・ケリーの講演会で、テーザー銃を撃たれる直前の学生が大学警察に叫んだ言葉。
+origin:
+  en: Andrew Meyer, 21, pressed Senator Kerry with questions at the University of Florida on September 17, 2007, and officers dragged him away. Within days the videos had almost three million views, and the line was on T-shirts and in remixes. The New Oxford American Dictionary put "tase" among its words of 2007.
+  ja: 2007年9月17日、フロリダ大学の学生アンドリュー・マイヤー（21）がケリー上院議員に質問を浴びせ、警官に取り押さえられた。動画は数日で300万回近く再生され、せりふはTシャツやリミックス曲になった。新オックスフォード米語辞典は「tase」を2007年の注目語の一つに選んだ。
+usage:
+  en: "A joking plea to be spared: \"Don't X me, bro!\" It also comes up in debates about police force."
+  ja: 「Don't ○○ me, bro!」の形で、冗談めかして勘弁を願うときに使う。警察の力の行使をめぐる議論でも引かれる。
+sample: Don't tase me, bro!
+note:
+  en: This was a real arrest. Meyer has spoken about it in public, registered the phrase as a trademark and wrote a book about becoming a meme.
+  ja: 実際の拘束の場面である。マイヤーは後に公の場でこの件を語り、言葉を商標登録し、ミームになった経験を本にした。
+media:
+  - type: youtube
+    id: 6bVa6jn4rpE
+    channel: GainesvilleSun
+    alt:
+      en: The local newspaper's video of the incident
+      ja: 地元紙が撮影した当日の映像
+sources:
+  - title: "'Don't tase me, bro' a global sensation - The Sydney Morning Herald"
+    url: https://www.smh.com.au/technology/dont-tase-me-bro-a-global-sensation-20070920-gdr5kv.html
+  - title: Student Tasered at Kerry forum - CNN
+    url: http://www.cnn.com/2007/US/09/18/student.tasered/index.html
+  - title: University of Florida Taser incident - Wikipedia
+    url: https://en.wikipedia.org/wiki/University_of_Florida_Taser_incident

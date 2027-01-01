@@ -1,0 +1,38 @@
+name:
+  en: This Is Sparta!
+  ja: This is Sparta!（スパルタ！）
+year: 2006
+month: 10
+countries:
+  - US
+platform: YTMND
+kind: phrase
+labels:
+  - film-tv
+  - absurd
+summary:
+  en: King Leonidas shouts this in the film 300 just before he kicks a Persian messenger into a pit.
+  ja: 映画「300〈スリーハンドレッド〉」で、レオニダス王がペルシアの使者を穴に蹴り落とす直前に叫ぶせりふ。
+origin:
+  en: Gerard Butler plays the king. The line was in the trailer, and a user called heksaur made the first YTMND page with it on October 10, 2006, months before the US release on March 9, 2007. Once the film was out, parodies and the chopped-up "Sparta Remix" music videos spread widely.
+  ja: 王を演じたのはジェラルド・バトラー。予告編に入っていたこのせりふを使い、heksaurという利用者が2006年10月10日に最初のページをYTMNDに作った。米国公開（2007年3月9日）の5か月前だ。公開後は、パロディや、声を切り刻んで曲にする「スパルタ・リミックス」が広まった。
+usage:
+  en: Shout it before kicking something or doing something drastic. In the "This is X!" form you can put in any place or thing.
+  ja: 何かを蹴る前や、思い切ったことをする前に叫ぶ。「This is ○○!」と、場所や物の名前を入れ替えても使う。
+sample: |-
+  This is madness!
+  Madness? This is Sparta!
+media:
+  - type: youtube
+    id: UrIbxk7idYA
+    channel: Warner Bros.
+    alt:
+      en: Official trailer for 300
+      ja: 映画「300」の公式予告編
+sources:
+  - title: This Is A Story About 'This Is Sparta!' - HuffPost
+    url: https://www.huffpost.com/entry/this-is-sparta-300_n_58c05eaae4b0ed718269740b
+  - title: This Is Sparta! - Know Your Meme
+    url: https://knowyourmeme.com/memes/this-is-sparta
+  - title: 300 (film) - Wikipedia
+    url: https://en.wikipedia.org/wiki/300_(film)

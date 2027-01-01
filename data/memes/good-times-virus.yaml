@@ -1,0 +1,26 @@
+name: { en: Good Times Virus, ja: Good Timesウイルス }
+year: 1994
+month: 11
+countries: [US, INT]
+platform: Email
+kind: copypasta
+labels: [hoax-legend, tech]
+summary:
+  en: A warning about an email called "Good Times" that would wipe your hard drive if you read it. There was no such virus. The warning itself was what spread.
+  ja: 「Good Times」という件名のメールを読むとハードディスクが消える、という警告文。そんなウイルスは存在せず、広まったのは警告のほうだった。
+origin:
+  en: The earliest known copy was posted to a mailing list on November 15, 1994. A version that began "Happy Chanukah everyone" set off a panic in early December, and on December 6 a US government computer security team declared it a hoax. It kept returning with new details, was translated, and was passed on by companies, government offices and radio stations.
+  ja: 確認できる最も古い文面は、1994年11月15日にメーリングリストへ投稿されたもの。12月初めに「ハヌカおめでとう」で始まる版が騒ぎになり、同月6日にはアメリカ政府のコンピューター安全対策チームがデマだと発表した。その後も細部を変えて何度も現れ、翻訳もされ、企業や役所、ラジオ局まで広めてしまった。
+usage:
+  en: Sincere users forwarded it to everyone they knew. Others wrote parodies, and it became the model for later fake virus alerts.
+  ja: 信じた人が善意で知り合い全員に転送した。パロディも作られ、後のデマのウイルス警告の手本になった。
+sample: |
+  If you get anything called "Good Times", DON'T read it or download it.
+  It is a virus that will erase your hard drive.
+  Forward this to all your friends. It may help them a lot.
+note:
+  en: Nobody knows who started it. The hacker group Cult of the Dead Cow claimed it in 1997.
+  ja: 誰が始めたのかは不明。1997年にハッカー集団「Cult of the Dead Cow」が自分たちの仕業だと名乗った。
+sources:
+  - { title: "Les Jones: Good Times Virus Hoax FAQ", url: "http://fgouget.free.fr/goodtimes/goodtimes.html" }
+  - { title: "Wikipedia: Goodtimes virus", url: "https://en.wikipedia.org/wiki/Goodtimes_virus" }

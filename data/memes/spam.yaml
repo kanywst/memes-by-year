@@ -1,0 +1,26 @@
+name: { en: Spam, ja: スパム }
+year: 1993
+month: 3
+countries: [US, INT]
+platform: Usenet
+kind: phrase
+labels: [internet-culture, film-tv, food]
+summary:
+  en: The word for unwanted messages sent in bulk. It is a joke about a comedy sketch in which Vikings drown out every conversation by chanting the name of a canned meat.
+  ja: 大量に送りつけられる迷惑な投稿やメールのこと。缶詰の商品名を連呼するバイキングの歌声で会話がかき消される、というコントから取った冗談だった。
+origin:
+  en: The Monty Python sketch was broadcast in December 1970. In the late 1980s players of online text games called it "spamming" when someone flooded a chat. On March 31, 1993 Richard Depew's faulty program posted about 200 messages to a Usenet newsgroup, and people there called it spam. In April 1994 two lawyers posted a green card ad to thousands of newsgroups, and the word stuck.
+  ja: 元のモンティ・パイソンのコントは1970年12月に放送された。1980年代後半、文字だけのオンラインゲームで、チャットを文字で埋める行為を「スパム」と呼ぶようになる。1993年3月31日、リチャード・デピューのプログラムの不具合でUsenetに約200件の投稿が流れ、これもスパムと呼ばれた。1994年4月、2人の弁護士がグリーンカード抽選の広告を数千のニュースグループに投稿し、言葉が定着した。
+usage:
+  en: First an in-joke among Usenet users, now the ordinary word in many languages. To spam is to repeat anything until nobody can talk.
+  ja: もとはUsenetの内輪の冗談だったが、いまは多くの言語でふつうの言葉になった。同じものを連投して場を埋めることも「スパムする」と言う。
+sample: |
+  Spam, spam, spam, spam...
+media:
+  - type: youtube
+    id: y9B75hH26yU
+    channel: Monty Python
+    alt: { en: "The Monty Python sketch that gave spam its name", ja: "「スパム」の語源になったモンティ・パイソンのコント" }
+sources:
+  - { title: "Brad Templeton: Origin of the term spam to mean net abuse", url: "https://www.templetons.com/brad/spamterm.html" }
+  - { title: "Wikipedia: Spam (Monty Python sketch)", url: "https://en.wikipedia.org/wiki/Spam_(Monty_Python_sketch)" }

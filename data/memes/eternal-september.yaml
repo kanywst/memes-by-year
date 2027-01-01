@@ -1,0 +1,25 @@
+name: { en: Eternal September, ja: 永遠の9月 }
+year: 1994
+month: 1
+countries: [US, INT]
+platform: Usenet
+kind: phrase
+labels: [internet-culture, tech, nostalgia]
+summary:
+  en: A name for the moment when newcomers never stopped arriving on Usenet, so the old regulars could no longer teach them the manners of the place.
+  ja: Usenetに新人が絶え間なく押し寄せ、古参が作法を教えきれなくなった状態を指す言葉。
+origin:
+  en: Every September new university students got online and annoyed Usenet until they learned the rules. From 1993 commercial services such as Delphi and AOL opened the door to the general public, and the flood did not end. On January 25, 1994 Dave Fischer wrote that "September 1993 will go down in net history as the September that never ended".
+  ja: 毎年9月になると大学の新入生がUsenetに現れ、慣れるまで騒ぎを起こしていた。1993年以降、DelphiやAOLなどの商用サービスが一般の人にも入り口を開き、新人の波が途切れなくなる。1994年1月25日、デイブ・フィッシャーが「1993年9月は、終わらなかった9月としてネットの歴史に残る」と書いた。
+usage:
+  en: Said when a community changes after a rush of new users. There is even a program that prints today's date as a day in September 1993.
+  ja: 新規の利用者が増えて場の空気が変わったときに、古参がぼやいて使う。今日の日付を「1993年9月の何日目」として表示するプログラムまである。
+sample: |
+  September 1993 will go down in net history as the September that never ended.
+media:
+  - type: commons
+    file: "File:Internet is Full - Go Away t-shirt.jpg"
+    alt: { en: "1994 T-shirt reading The Internet is full. Go away!", ja: "「インターネットは満員。帰れ」と書かれた1994年のTシャツ" }
+sources:
+  - { title: "VICE: It's September, Forever", url: "https://www.vice.com/en/article/its-september-forever/" }
+  - { title: "Wikipedia: Eternal September", url: "https://en.wikipedia.org/wiki/Eternal_September" }

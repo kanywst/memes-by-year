@@ -1,0 +1,35 @@
+name:
+  en: Chocolate Rain
+  ja: チョコレート・レイン
+year: 2007
+month: 4
+countries:
+  - US
+platform: YouTube
+kind: video
+labels:
+  - music
+summary:
+  en: A young man with a very deep voice sings a long song over a simple loop, and leans away from the microphone to breathe.
+  ja: 若い男性が驚くほど低い声で、単調な伴奏に乗せて長い歌を歌う。息継ぎのたびにマイクから離れる。
+origin:
+  en: Tay Zonday uploaded it in April 2007. The song is about racism in America, though many people noticed the voice first. It spread that summer through 4chan, then to covers by other people. Dr Pepper had him record a version for an ad in November, and it won a YouTube award in 2008.
+  ja: テイ・ゾンデイが2007年4月に投稿した。歌詞は米国の人種差別を歌ったものだが、多くの人はまず声に驚いた。その夏に4chan経由で広まり、カバー動画が続々と作られた。11月にはドクターペッパーの宣伝用に替え歌を録音し、2008年にはYouTubeの賞を受けた。
+usage:
+  en: People cover it or parody it with new words. The on-screen note about moving away from the mic to breathe is a joke of its own.
+  ja: カバーや替え歌にする。「息を吸うためにマイクから離れています」という画面の断り書きも、単独でネタになった。
+sample: "**I move away from the mic to breathe in"
+media:
+  - type: youtube
+    id: EwTZ2xpQwpA
+    channel: TayZonday
+    alt:
+      en: The original "Chocolate Rain" video
+      ja: 「Chocolate Rain」のオリジナル動画
+sources:
+  - title: New Cherry Chocolate Rain - Wired
+    url: https://www.wired.com/2007/11/new-cherry-choc/
+  - title: "'Chocolate Rain' dance - Chicago Tribune"
+    url: https://www.chicagotribune.com/2008/02/15/chocolate-rain-dance/
+  - title: Chocolate Rain - Wikipedia
+    url: https://en.wikipedia.org/wiki/Chocolate_Rain

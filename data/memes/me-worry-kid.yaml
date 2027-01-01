@@ -34,5 +34,6 @@ media:
     channel: CBC
     alt: { en: "1977 CBC interview in which Mad publisher Bill Gaines talks about the history of the face", ja: "『MAD』の発行人ビル・ゲインズが顔の由来を語る1977年のCBCの映像" }
 sources:
+  - { title: "Wikipedia: Alfred E. Neuman", url: "https://en.wikipedia.org/wiki/Alfred_E._Neuman" }
   - { title: "Peter Jensen Brown: The Real Alfred E.", url: "https://therealalfrede.blogspot.com/2013/03/the-real-alfred-e.html" }
   - { title: "CBC Archives: The real history of Mad Magazine's Alfred E. Neuman", url: "https://www.youtube.com/watch?v=KkAiFuB6shg" }

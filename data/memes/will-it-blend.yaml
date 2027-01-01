@@ -1,0 +1,36 @@
+name:
+  en: Will It Blend?
+  ja: Will It Blend?（ミキサーで粉砕）
+year: 2006
+month: 10
+countries:
+  - US
+platform: YouTube
+kind: video
+labels:
+  - advertising
+  - tech
+summary:
+  en: A blender company's founder in a lab coat puts things that should not be blended, such as an iPhone, into a blender.
+  ja: ミキサー会社の創業者が白衣姿で、iPhoneなど入れてはいけない物を次々とミキサーにかける動画シリーズ。
+origin:
+  en: Tom Dickson of the Utah company Blendtec made the first video in October 2006, with 50 glass marbles. By October 2007 the iPod clip had 4.4 million views and the iPhone one 2.4 million.
+  ja: 米ユタ州のBlendtec社のトム・ディクソンが2006年10月、ガラス玉50個を砕く動画から始めた。1年後の2007年10月には、iPodの回が440万回、iPhoneの回が240万回再生されていた。
+usage:
+  en: '"Will it blend? That is the question" gets asked about any new gadget. Marketers still cite it as an early hit in online video ads.'
+  ja: 新しい機器が出るたびに「Will it blend? That is the question.（さあ、砕けるか？）」と言われた。動画広告の初期の成功例としても語られる。
+sample: Will it blend? That is the question.
+media:
+  - type: youtube
+    id: qg1ckCkm8YI
+    channel: Blendtec's Will It Blend?
+    alt:
+      en: Tom Dickson blends an iPhone
+      ja: iPhoneをミキサーにかけるトム・ディクソン
+sources:
+  - title: Can he blend it? Yes, he can - The Age
+    url: https://www.theage.com.au/national/can-he-blend-it-yes-he-can-20071028-ge65s3.html
+  - title: Will It Blend? - Know Your Meme
+    url: https://knowyourmeme.com/memes/will-it-blend
+  - title: Will It Blend? - Wikipedia
+    url: https://en.wikipedia.org/wiki/Will_It_Blend%3F

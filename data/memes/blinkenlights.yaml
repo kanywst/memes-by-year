@@ -1,0 +1,28 @@
+name: { en: Blinkenlights, ja: ブリンケンライツ（Blinkenlights） }
+year: 1955
+countries: [US, GB, DE]
+platform: Photocopied office signs
+kind: copypasta
+labels: [tech, work-school, absurd]
+summary:
+  en: A warning sign in fake German that tells visitors to keep their fingers off the computer and just watch the blinking lights.
+  ja: でたらめなドイツ語で「機械に触るな、光るランプを眺めていろ」と命じる、コンピューター室の張り紙。
+origin:
+  en: The hackers' dictionary known as the Jargon File traces it to IBM in 1955 and to London University by the early 1960s. Joke signs in mock German were already common in Allied machine shops during the war. Staff copied it from office to office, and folklorist Michael Preston listed it in a 1974 study of photocopied jokes. German hackers answered with a version in broken English.
+  ja: ハッカーの用語集『Jargon File』によると、1955年にはIBMにあり、1960年代初めにはロンドン大学でも見つかっている。似たドイツ語もどきの張り紙は、戦時中の連合国の工場ですでによく見られた。職場から職場へコピーで広まり、民俗学者マイケル・プレストンが1974年にコピー機で広まる笑い話の研究で取り上げた。ドイツのハッカーは、崩れた英語の版を作って応じた。
+usage:
+  en: Taped next to expensive equipment. The last word is now the normal nickname for status lights on servers and routers.
+  ja: 高価な機械の横に貼る。最後の単語は、サーバーやルーターの点滅ランプを指す愛称として定着した。
+sample: |
+  ACHTUNG! ALLES LOOKENSPEEPERS!
+  Das computermachine ist nicht fuer gefingerpoken und mittengrabben.
+  Ist easy schnappen der springenwerk, blowenfusen und poppencorken mit spitzensparken.
+  Das rubbernecken sichtseeren keepen das cotten-pickenen hans in das pockets muss;
+  relaxen und watchen das blinkenlichten.
+media:
+  - type: commons
+    file: "File:Blinkenlights sign.svg"
+    alt: { en: "A redrawn version of the sign that hung at Stanford", ja: "スタンフォード大学にあった張り紙を描き直したもの" }
+sources:
+  - { title: "The Jargon File: blinkenlights", url: "http://www.catb.org/jargon/html/B/blinkenlights.html" }
+  - { title: "Wikipedia: Blinkenlights", url: "https://en.wikipedia.org/wiki/Blinkenlights" }
