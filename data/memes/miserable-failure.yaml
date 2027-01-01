@@ -1,0 +1,28 @@
+name:
+  en: '"Miserable failure" Google bomb'
+  ja: グーグル爆弾「miserable failure」
+year: 2003
+month: 12
+countries:
+  - US
+platform: Blogs
+kind: challenge
+labels:
+  - politics
+  - tech
+summary:
+  en: Search Google for "miserable failure" and the first result was George W. Bush's official biography.
+  ja: Googleで「miserable failure（みじめな失敗作）」と検索すると、ブッシュ大統領の公式経歴ページが1番目に出るいたずら。
+origin:
+  en: In October 2003 bloggers agreed to link those words to the White House page, because Google ranked pages by the text of links to them. It took about six weeks. The BBC reported on December 7 that as few as 32 linking pages may have been enough. Google changed its system to stop such tricks in January 2007.
+  ja: Googleはリンクに使われた言葉も順位の材料にしていた。2003年10月、ブロガーたちが示し合わせてこの言葉からホワイトハウスのページにリンクを張り、約6週間で1位にした。BBCは12月7日、わずか32ページのリンクで足りたという新聞の見方を伝えた。Googleは2007年1月に仕組みを変え、この手のいたずらを防いだ。
+usage:
+  en: "Tell a friend to type the words and press \"I'm Feeling Lucky\". Opponents answered in kind: in 2004 \"waffles\" led to John Kerry."
+  ja: 友人に検索させ、「I'm Feeling Lucky」を押させて驚かせる。反対派もやり返し、2004年には「waffles（優柔不断）」でジョン・ケリーのサイトが出るようにした。
+sources:
+  - title: "'Miserable failure' links to Bush - BBC News (2003)"
+    url: http://news.bbc.co.uk/2/hi/americas/3298443.stm
+  - title: Miserable Failure - Snopes (2003)
+    url: https://www.snopes.com/fact-check/someone-set-us-up-the-google-bomb/
+  - title: Political Google bombs in the 2004 U.S. presidential election - Wikipedia
+    url: https://en.wikipedia.org/wiki/Political_Google_bombs_in_the_2004_U.S._presidential_election

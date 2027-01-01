@@ -1,0 +1,31 @@
+name:
+  en: Hatten är din
+  ja: ハッテン・エー・ディン
+original: Hatten är din
+year: 2000
+countries:
+  - SE
+platform: Email
+kind: video
+labels:
+  - music
+  - absurd
+summary:
+  en: A Flash video for an Arabic love song, with subtitles in Swedish words that only sound like the lyrics. The title means "The hat is yours".
+  ja: アラビア語のラブソングに、音が似ているだけのスウェーデン語の字幕を付けたFlash動画。題名は「その帽子は君のもの」という意味。日本でいう空耳だ。
+origin:
+  en: Patrik Nyberg and Johan Gröndahl heard Swedish words in songs by the Lebanese singer Azar Habib, from a cassette Nyberg's father had brought home from Lebanon. They put the lyrics and an MP3 online, and people passed them on by email. In 2000 Martin Holmström turned one of the songs into a Flash animation. By April 2001 the newspaper Aftonbladet was calling the joke a popular movement.
+  ja: パトリック・ニーベリとヨハン・グレンダールが、レバノンの歌手アザール・ハビブの歌をスウェーデン語に聞き違えたのが始まり。カセットはニーベリの父がレバノンから持ち帰ったものだった。2人が歌詞とMP3をネットに置くと、メールで広まった。2000年にマルティン・ホルムストレムがその1曲をFlashアニメにした。2001年4月には新聞アフトンブラーデットが「国民運動になった」と書いている。
+usage:
+  en: People played it at drinking parties and wrote their own misheard lyrics. The American teenager Neil Cicierega named it as an inspiration for his "animutation" cartoons.
+  ja: 飲み会で流し、自分でも空耳の歌詞を作って遊んだ。アメリカのニール・シシエレガは、自作アニメ「アニミューテーション」の手本の一つに挙げている。
+note:
+  en: The sister video "Ansiktsburk", made by the web agency Kramgo from the same tape, spread at the same time. The Swedish Internet Museum calls it the country's first viral hit.
+  ja: 同じカセットから生まれた「Ansiktsburk」も同じ時期に広まった。ウェブ制作会社クラムゴーの作で、スウェーデンのインターネット博物館は同国初のバイラルヒットと呼んでいる。
+sources:
+  - title: Fylleskämt blev folkrörelse - Aftonbladet (2001, archived)
+    url: https://web.archive.org/web/2012/http://www.aftonbladet.se/pryl/dator/article10207575.ab
+  - title: Ansiktsburk - Internetmuseum
+    url: https://www.internetmuseum.se/tidslinjen/ansiktsburk-hatten-ar-din/
+  - title: Hatten är din - Wikipedia
+    url: https://en.wikipedia.org/wiki/Hatten_%C3%A4r_din

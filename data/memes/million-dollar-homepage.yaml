@@ -1,0 +1,26 @@
+name:
+  en: The Million Dollar Homepage
+  ja: ミリオンダラー・ホームページ
+year: 2005
+month: 8
+countries:
+  - GB
+platform: Websites
+kind: image
+labels:
+  - tech
+  - advertising
+summary:
+  en: One web page made of a million pixels, each sold as advertising for one dollar.
+  ja: 100万ピクセルの広告枠を1ピクセル1ドルで売り、本当に100万ドルを稼いだ1枚のウェブページ。
+origin:
+  en: Alex Tew, a 21-year-old from Wiltshire in England, launched it on August 26, 2005 to pay for university. Friends and family bought the first $1,000, which he spent on a press release. The last 1,000 pixels were sold on eBay in January 2006, for a total of $1,037,100.
+  ja: イングランドのウィルトシャーに住む21歳のアレックス・テューが2005年8月26日、大学の学費を稼ぐために始めた。友人と家族が最初の1000ドル分を買い、その金で報道向けの発表を出した。最後の1000ピクセルは2006年1月にeBayで売れ、総額は103万7100ドルになった。
+usage:
+  en: Copies appeared within months, selling pixels, pennies and even tattoos. The page is still online as a crowded snapshot of the web in 2005.
+  ja: 数か月のうちに、ピクセルだけでなく入れ墨まで売る類似サイトが次々に現れた。ページは今も残り、2005年のネットをそのまま見せている。
+sources:
+  - title: The million-dollar student - BBC News (2006)
+    url: http://news.bbc.co.uk/2/hi/technology/4585026.stm
+  - title: The Million Dollar Homepage - Wikipedia
+    url: https://en.wikipedia.org/wiki/The_Million_Dollar_Homepage

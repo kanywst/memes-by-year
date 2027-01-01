@@ -16,6 +16,10 @@ usage:
   ja: どう見ても損な買い物や投資を自慢するときに貼る。理由もなく株価が急騰したときにも使う。
 sample: |
   stonks
+media:
+  - type: commons
+    file: "File:Stonks emoji.png"
+    alt: { en: "A free emoji-style drawing of the stonks picture: a bald man in a suit in front of a rising line", ja: "「Stonks」の画像を絵文字風に描いた自由利用できるイラスト。スーツ姿の頭の丸い男と右肩上がりの線" }
 sources:
   - { title: "Slate: What We Talk About When We Talk About Stonks (2021)", url: "https://slate.com/business/2021/01/stonks-not-stocks-got-it.html" }
   - { title: "Wikipedia: Meme Man", url: "https://en.wikipedia.org/wiki/Meme_Man" }

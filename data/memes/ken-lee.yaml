@@ -19,6 +19,11 @@ sample: Ken Lee, tulibu dibu douchoo
 note:
   en: Hasan was a private person who chose to audition on television. She went back on air to sing it again.
   ja: ハサンは一般人だが、自分でテレビの予選に応募し、その後も番組に戻って歌っている。
+media:
+  - type: youtube
+    id: Hat1Hc9SNwE
+    channel: "MariahCareyVEVO"
+    alt: { en: "Mariah Carey's official video for \"Without You\", the song Valentina Hasan was singing as \"Ken Lee\"", ja: "ヴァレンティナ・ハサンが「ケン・リー」と歌った曲、マライア・キャリー「Without You」の公式ビデオ" }
 sources:
   - { title: "Lifestyle.bg: «Кен Лий» на второ място в британска класация (2008)", url: "https://lifestyle.bg/stars/ken-liy-na-vtoro-myasto-v-britanska-klasatsiya-za-klipove.html" }
   - { title: "Nick Nasev: I found the actual Ken Lee (2026)", url: "https://www.nicknasev.com/blog/i-found-the-actual-ken-lee" }

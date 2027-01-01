@@ -1,0 +1,38 @@
+name:
+  en: Masyanya
+  ja: マシャーニャ
+original: Масяня
+year: 2002
+countries:
+  - RU
+platform: Mult.ru
+kind: character
+labels:
+  - film-tv
+  - absurd
+summary:
+  en: A rude, cheerful girl with a big head and three hairs, from home-made Flash cartoons set in St Petersburg.
+  ja: 大きな頭に毛が数本、口は悪いが陽気な女の子。サンクトペテルブルクが舞台の、手作りFlashアニメの主人公だ。
+origin:
+  en: The artist Oleg Kuvaev drew a few cartoons for friends in autumn 2001 and opened Mult.ru on October 22. In March 2002 the project took five awards at Russia's National Internet Prize. By September the site had more than 1.5 million visitors a month, and the NTV channel began showing the cartoons.
+  ja: 画家のオレグ・クワエフが2001年秋に友人向けの短編を作り、10月22日にサイト「Mult.ru」を開いた。2002年3月にはロシアの「国民インターネット賞」で5部門を受賞。9月にはサイトの訪問者が月150万人を超え、テレビ局NTVでも放送が始まった。
+usage:
+  en: Russians quoted her street slang and her laugh, and used her picture on phones. The cartoons were many people's first proof that the web could move and talk.
+  ja: 独特の話し方や笑い声をまねし、携帯の待ち受けにも使った。文字ばかりだったロシアのネットが「動いてしゃべる」と知った最初の作品になった。
+note:
+  en: Kuvaev still makes new episodes. Russia blocked the site in March 2022 after an episode against the war in Ukraine.
+  ja: クワエフは今も新作を作っている。ロシア当局は2022年3月、ウクライナ侵攻を批判する回の公開後にサイトを遮断した。
+media:
+  - type: youtube
+    id: nZeBWUPaEaU
+    channel: Masyanya Kuvaeva
+    alt:
+      en: Masyanya episode 32, on the creator's channel
+      ja: 作者のチャンネルにある「マシャーニャ」第32話
+sources:
+  - title: Масяня забрала пять лучших номинаций - Lenta.ru (2002)
+    url: https://lenta.ru/news/2002/03/23/nip/
+  - title: Закрыто. Так лучше? - Nezavisimaya Gazeta (2002)
+    url: http://www.ng.ru/internet/2002-09-27/10_masynia.html
+  - title: Масяня - Wikipedia
+    url: https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D1%8F%D0%BD%D1%8F

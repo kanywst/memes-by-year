@@ -1,0 +1,31 @@
+name:
+  en: Obama "Hope" poster
+  ja: オバマの「HOPE」ポスター
+year: 2008
+countries:
+  - US
+platform: Street posters
+kind: format
+labels:
+  - politics
+  - art-design
+summary:
+  en: A portrait of Barack Obama in flat red, beige and blue with one word below it. People remade it with every other face and word they could think of.
+  ja: 赤、ベージュ、青で塗り分けたバラク・オバマの肖像に、単語を一つ添えたポスター。顔と言葉を入れ替えたパロディーが大量に作られた。
+origin:
+  en: The street artist Shepard Fairey made it in a day for the 2008 election, from a news photo by Mannie Garcia. It spread as posters, stickers and image files; one printer had made more than 200,000 stickers by July. The Smithsonian's National Portrait Gallery took a version in January 2009. The Associated Press and Fairey fought over the photo and settled in 2011.
+  ja: ストリートアーティストのシェパード・フェアリーが2008年の大統領選に向けて、マニー・ガルシアの報道写真を元に1日で作った。ポスター、ステッカー、画像データで広まり、ある印刷所は7月までにステッカーを20万枚以上刷った。2009年1月にはスミソニアンの国立肖像画美術館に入った。写真の権利をめぐってAP通信と争いになり、2011年に和解した。
+usage:
+  en: "Put anyone in the same three colours with one capital word: HOPE for a hero, NOPE for somebody you oppose."
+  ja: 好きな顔を同じ色で塗り、大文字の単語を1語添える。応援なら「HOPE」、反対なら「NOPE」。
+media:
+  - type: commons
+    file: File:Obama Campaign Centennial Colorado 2008 (3060213961).jpg
+    alt:
+      en: '"Hope" posters on the wall of an Obama campaign office in Colorado, 2008'
+      ja: 2008年、コロラド州のオバマ陣営の事務所に貼られた「HOPE」ポスター
+sources:
+  - title: Gallery gets iconic Obama image - BBC News (2009)
+    url: http://news.bbc.co.uk/2/hi/entertainment/7817466.stm
+  - title: Barack Obama "Hope" poster - Wikipedia
+    url: https://en.wikipedia.org/wiki/Barack_Obama_%22Hope%22_poster

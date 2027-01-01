@@ -1,0 +1,36 @@
+name:
+  en: Googlewhack
+  ja: グーグルワック
+year: 2002
+month: 1
+countries:
+  - US
+  - GB
+platform: Websites
+kind: challenge
+labels:
+  - tech
+  - internet-culture
+summary:
+  en: "A game: find two dictionary words that give exactly one result when you search for them on Google."
+  ja: Googleで遊ぶゲーム。辞書に載っている単語を2つ入れ、検索結果がちょうど1件になる組み合わせを探す。
+origin:
+  en: Gary Stock named it on his site UnBlinking on January 8, 2002 and opened a board to record finds. Three weeks later CNET called it the latest pursuit of bored web surfers, and by March the board held 35,000 confirmed whacks. The British comedian Dave Gorman travelled the world to meet people behind the pages and made a show and a book of it.
+  ja: ゲイリー・ストックが2002年1月8日に自分のサイト「UnBlinking」で名付け、見つけた組を登録する場も作った。3週間後にはCNETが「暇なネット利用者の新しい遊び」と紹介し、3月には登録が3万5000件に達した。イギリスのコメディアン、デイヴ・ゴーマンは該当ページの作者に会う旅をして、舞台と本にした。
+usage:
+  en: Publish your find and it stops working, because the page you wrote it on becomes the second result. The game died as Google indexed more of the web.
+  ja: 見つけた組をネットに書くと、そのページが2件目になって成立しなくなる。Googleの検索対象や仕組みが変わり、今ではほぼ遊べない。
+media:
+  - type: youtube
+    id: R0Z-PybQ8Gw
+    channel: Google TechTalks
+    alt:
+      en: A talk about googlewhacks, recorded at Google
+      ja: Google社内で行われたグーグルワックについての講演
+sources:
+  - title: Have you Googlewhacked? - CNET (2002)
+    url: https://www.cnet.com/tech/services-and-software/have-you-googlewhacked/
+  - title: "Googlewhacking: The Search for 'The One' - UnBlinking (archived)"
+    url: https://web.archive.org/web/20020206050214/http://www.unblinking.com/heh/googlewhack.htm
+  - title: Googlewhack - Wikipedia
+    url: https://en.wikipedia.org/wiki/Googlewhack

@@ -1,0 +1,36 @@
+name:
+  en: Schnappi, the little crocodile
+  ja: シュナッピ（小さなワニ）
+original: Schnappi, das kleine Krokodil
+year: 2005
+month: 1
+countries:
+  - DE
+platform: File sharing
+kind: sound
+labels:
+  - music
+  - animals
+summary:
+  en: A German children's song about a baby crocodile, sung by a small girl, that topped the pop charts after grown-ups traded it as an MP3.
+  ja: 小さな女の子が歌う、赤ちゃんワニのドイツの童謡。大人たちがMP3で回し合い、ヒットチャートの1位になった。
+origin:
+  en: Iris Gruttmann wrote it in 2001 for a children's series linked to the TV show Die Sendung mit der Maus, and her five-year-old niece Joy sang it. In 2004 internet users turned the cassette track into an MP3 and passed it around. Released as a single, it was in its third week at number one in Germany by January 19, 2005, and it sold across Europe and beyond.
+  ja: イリス・グルットマンが2001年、子ども番組『マウス』関連の作品として書き、5歳のめいのジョイが歌った。2004年、ネットの利用者がカセットの音源をMP3にして回し始めた。シングルになると、2005年1月19日の時点でドイツで3週連続の1位。国外でも売れた。
+usage:
+  en: People sent the file as a silly surprise, sang "Schni-schna-schnappi" and used it as a ringtone. Liking it was part of the joke.
+  ja: 不意打ちで音源を送りつけ、「シュニ・シュナ・シュナッピ」と歌い、着信音にもした。いい大人が童謡を推すこと自体が冗談だった。
+media:
+  - type: youtube
+    id: hVRw7jtSiEA
+    channel: Schnappi - Topic
+    alt:
+      en: The song, from the artist's official audio channel
+      ja: 公式音源チャンネルの「シュナッピ」
+sources:
+  - title: In die Charts gespamt - taz (2005)
+    url: https://taz.de/In-die-Charts-gespamt/!651482/
+  - title: „Schnappi“ wird 15 - Musikexpress (2019)
+    url: https://www.musikexpress.de/schnappi-das-kleine-krokodil-joy-gruttmann-1046627/
+  - title: Schnappi - Wikipedia
+    url: https://de.wikipedia.org/wiki/Schnappi

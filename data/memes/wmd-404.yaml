@@ -1,0 +1,27 @@
+name:
+  en: '"Weapons of Mass Destruction cannot be displayed"'
+  ja: 「大量破壊兵器は表示できません」
+year: 2003
+countries:
+  - GB
+platform: Email
+kind: image
+labels:
+  - politics
+  - tech
+summary:
+  en: A web page that looks like a browser error message but says the weapons of mass destruction cannot be found.
+  ja: ブラウザーのエラー画面そっくりに作った、「お探しの大量破壊兵器は見つかりません」という偽ページ。
+origin:
+  en: Anthony Cox made it in Britain in February 2003, in under 45 minutes, after reading about the search for weapons in Iraq and then hitting a real 404 error. Links went round by email. In the first four days of July it had nearly four million page views, because it had become Google's first result for "weapons of mass destruction".
+  ja: イギリスのアンソニー・コックスが2003年2月、イラクの兵器査察の記事を読んだ直後に本物の404エラーに当たり、45分足らずで作った。リンクはメールで回った。7月には「weapons of mass destruction」のGoogle検索で1位になり、最初の4日間だけで400万回近く表示された。
+usage:
+  en: "Forward the link without comment, or tell people to search for the weapons on Google. It said what many thought: the reason for the war could not be found."
+  ja: 何も言わずにリンクを送るか、「Googleで大量破壊兵器を探してみて」と勧める。戦争の理由とされた兵器が見つからないことへの皮肉だ。
+sources:
+  - title: The war on the web, by Anthony Cox - The Guardian (2003, archived)
+    url: https://web.archive.org/web/20040601/http://www.guardian.co.uk/online/story/0,3605,994676,00.html
+  - title: Cannot find Weapons of Mass Destruction - the page itself (archived)
+    url: https://web.archive.org/web/2008/http://www.coxar.pwp.blueyonder.co.uk/
+  - title: "'Miserable failure' links to Bush - BBC News (2003)"
+    url: http://news.bbc.co.uk/2/hi/americas/3298443.stm

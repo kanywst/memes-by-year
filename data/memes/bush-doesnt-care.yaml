@@ -1,0 +1,30 @@
+name:
+  en: "\"George Bush doesn't care about black people\""
+  ja: 「ジョージ・ブッシュは黒人のことなんて気にしちゃいない」
+year: 2005
+month: 9
+countries:
+  - US
+platform: Television
+kind: phrase
+labels:
+  - politics
+  - celebrities
+summary:
+  en: The sentence Kanye West said, off script, on a live charity show for the victims of Hurricane Katrina.
+  ja: ハリケーン・カトリーナの被災者を支援する生放送で、カニエ・ウェストが台本にない一言として言い放った言葉。
+origin:
+  en: On September 2, 2005 West and the comedian Mike Myers were presenting NBC's A Concert for Hurricane Relief. West left the script to attack the slow response in New Orleans and ended with this line, while Myers stared. NBC cut it from the West Coast broadcast. Four days later the Houston duo The Legendary K.O. released a protest song with the line as its title, free online.
+  ja: 2005年9月2日、NBCの支援番組でウェストとコメディアンのマイク・マイヤーズが並んで話していた。ウェストは台本を離れてニューオーリンズへの対応の遅さを批判し、最後にこの一言を放った。隣のマイヤーズは驚いて固まった。西海岸向けの放送ではカットされた。4日後、ヒューストンの2人組ザ・レジェンダリーK.O.が、この言葉を題名にした抗議の歌をネットで無料公開した。
+usage:
+  en: Used in anger at first. Later the pattern "X doesn't care about Y people" became a joke for any person or company that ignores a group.
+  ja: 最初は怒りの言葉として使われた。やがて「〇〇は△△のことなんて気にしちゃいない」という形で、誰かを無視する人や会社をからかう決まり文句になった。
+sample: |
+  George Bush doesn't care about black people.
+sources:
+  - title: Rapper Blasts Bush Over Katrina - CBS News (2005)
+    url: https://www.cbsnews.com/news/rapper-blasts-bush-over-katrina/
+  - title: A Concert for Hurricane Relief - Wikipedia
+    url: https://en.wikipedia.org/wiki/A_Concert_for_Hurricane_Relief
+  - title: George Bush Doesn't Care About Black People - Wikipedia
+    url: https://en.wikipedia.org/wiki/George_Bush_Doesn't_Care_About_Black_People

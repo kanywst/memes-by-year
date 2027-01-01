@@ -1,0 +1,41 @@
+name:
+  en: Freedom fries
+  ja: フリーダムフライ
+year: 2003
+month: 3
+countries:
+  - US
+platform: Restaurants
+kind: phrase
+labels:
+  - politics
+  - food
+summary:
+  en: A new name for French fries, used in America to punish France for opposing the war in Iraq.
+  ja: フライドポテトの英語名「フレンチフライ」を言い換えたもの。イラク戦争に反対したフランスへの当てつけだった。
+origin:
+  en: Neal Rowland renamed the fries at his restaurant Cubbie's in Beaufort, North Carolina, in February 2003. He was thinking of the First World War, when sauerkraut became "liberty cabbage". On March 11 two Republican congressmen put "freedom fries" and "freedom toast" on the menus of the House cafeterias. The old names were back by August 2006.
+  ja: 2003年2月、ノースカロライナ州ボーフォートの飲食店「カビーズ」の店主ニール・ローランドがメニューの名前を変えた。第一次大戦中に米国でザワークラウトを「自由キャベツ」と呼んだ例にならったものだ。3月11日には共和党の下院議員2人が、議会の食堂でも「フリーダムフライ」「フリーダムトースト」に改めさせた。2006年8月までに元の名前に戻っている。
+usage:
+  en: Some restaurants copied it in earnest. Others made it a joke, putting "freedom" in front of anything to mock showy patriotism.
+  ja: 本気でまねた店もあったが、冗談の種にもなった。何にでも「フリーダム」を付けて、大げさな愛国心をからかう。
+media:
+  - type: commons
+    file: File:Cubbies-Freedom Fries.jpg
+    alt:
+      en: Cubbie's, the restaurant that started it, with a sign saying "Now serving freedom fries"
+      ja: 言い出した店「カビーズ」。看板に「フリーダムフライあります」とある
+  - type: commons
+    file: File:Freedom-Fries-Menu.jpg
+    alt:
+      en: A cafeteria menu in the US Congress listing freedom fries
+      ja: 「フリーダムフライ」と書かれた米議会の食堂のメニュー
+sources:
+  - title: House cafeterias change names for 'french' fries - CNN (2003)
+    url: https://www.cnn.com/2003/ALLPOLITICS/03/11/sprj.irq.fries/
+  - title: US Congress opts for "freedom fries" - BBC News (2003)
+    url: http://news.bbc.co.uk/2/hi/americas/2842493.stm
+  - title: French fries back on House menu - BBC News (2006)
+    url: http://news.bbc.co.uk/2/hi/americas/5240572.stm
+  - title: Freedom fries - Wikipedia
+    url: https://en.wikipedia.org/wiki/Freedom_fries

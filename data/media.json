@@ -788,6 +788,16 @@
     "licenseUrl": null,
     "page": "https://commons.wikimedia.org/wiki/File:Just_for_fun_-_Bernie_on_the_Moon_(50863852347).jpg"
   },
+  "File:Kabedon 2014-09-03.jpg": {
+    "src": null,
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Kabedon_2014-09-03.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Asanagi",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Kabedon_2014-09-03.jpg"
+  },
   "File:Kaomoji (45607122581).jpg": {
     "src": null,
     "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Kaomoji_%2845607122581%29.jpg/960px-Kaomoji_%2845607122581%29.jpg",
@@ -1274,6 +1284,16 @@
     "license": "Public domain",
     "licenseUrl": null,
     "page": "https://commons.wikimedia.org/wiki/File:Stamp_of_Ukraine_s1985.jpg"
+  },
+  "File:Stonks emoji.png": {
+    "src": null,
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Stonks_emoji.png",
+    "width": 960,
+    "height": 813,
+    "author": "Di (they-them)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stonks_emoji.png"
   },
   "File:Street Art in Barcelona in April 2023 04.jpg": {
     "src": null,

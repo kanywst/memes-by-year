@@ -1,0 +1,34 @@
+name:
+  en: Xianxingzhe (the "China Cannon" robot)
+  ja: 先行者（中華キャノン）
+original: 先行者
+year: 2001
+month: 3
+countries:
+  - JP
+platform: Samurai Damashii (text site)
+kind: image
+labels:
+  - tech
+  - absurd
+summary:
+  en: China's first humanoid robot, which Japanese web users turned into a comic hero. They claimed the part sticking out at its crotch was a gun, the "China Cannon".
+  ja: 中国初の人型ロボットを、日本のネットがネタにしたもの。股間から突き出た部品を大砲に見立て、「中華キャノン」と呼んだ。
+origin:
+  en: The National University of Defense Technology showed the robot in November 2000. On March 3, 2001 the Japanese text site Samurai Damashii made fun of its photograph, and a reader's GIFs of it firing followed. Games and 3D films were made about it. In 2002 its developers were guests at the robot contest ROBO-ONE in Tokyo, but the robot stayed home as a "state secret".
+  ja: 中国の国防科学技術大学が2000年11月に発表した。2001年3月3日、テキストサイト「侍魂」が写真に突っ込みを入れる記事を載せ、砲撃するGIFアニメも作られて一気に広まった。ゲームや3Dムービーも登場した。2002年には開発者が東京のロボット大会ROBO-ONEに招かれたが、本体は「国家機密」として持ち出せなかった。
+usage:
+  en: People made the robot fire its cannon in GIFs, games and drawings. A magazine gave away a plastic model of the cannon version in 2002.
+  ja: GIFやゲーム、イラストで中華キャノンを撃たせて遊んだ。2002年には雑誌「ネットランナー」が「中華キャノン」のプラモデルを付録にした。
+note:
+  en: The joke looked down on Chinese technology. The developers took it in good humour and sent their own film of the robot.
+  ja: 中国の技術を下に見る笑いでもあった。ただし開発者側は友好的で、本物の動画も送っている。
+sources:
+  - title: 「ROBO-ONE」に「先行者」！！ - ITmedia (2002)
+    url: https://www.itmedia.co.jp/news/bursts/0201/31/09.html
+  - title: 「先行者」がプラモに？ - ITmedia (2002)
+    url: https://www.itmedia.co.jp/news/0205/29/njbt_17.html
+  - title: 侍魂 ロボット技術の最先端
+    url: https://samuraidamasii.com/tamasiitop/robotyuugoku/robotyuugoku.htm
+  - title: 先行者 - Wikipedia
+    url: https://ja.wikipedia.org/wiki/%E5%85%88%E8%A1%8C%E8%80%85

@@ -1,0 +1,27 @@
+name:
+  en: FAIL / Epic fail
+  ja: FAIL（エピック・フェイル）
+year: 2008
+countries:
+  - US
+platform: Fail Blog
+kind: phrase
+labels:
+  - slang
+  - internet-culture
+summary:
+  en: The single word FAIL, in capitals, stamped on a photo of something that went badly wrong. A very bad one is an "epic fail".
+  ja: ひどい失敗の写真に大文字で「FAIL」と書き込む遊び。特にひどいものは「エピック・フェイル」と呼ぶ。
+origin:
+  en: 'The usage goes back to at least 2003. It is often traced to the clumsy English of the 1998 arcade game Blazing Star. It went mainstream in 2008: Fail Blog opened in January, and in September a protester held up a sign saying "FAIL" behind the US Treasury secretary at a Senate hearing on the bank bailout. Slate asked in October why everyone was suddenly saying it.'
+  ja: 使われ始めは遅くとも2003年で、1998年のアーケードゲーム『ブレイジングスター』の変な英語が元だとよく言われる。一般に広まったのは2008年。1月に「Fail Blog」が始まり、9月には銀行救済をめぐる上院の公聴会で、財務長官の後ろの傍聴人が「FAIL」と書いた紙を掲げた。10月にはSlateが「なぜ急にみんなfailと言うのか」という記事を載せた。
+usage:
+  en: Say "fail" about any blunder, your own included. The opposite is "epic win". You can also attach it to a name, as in "CNNfail".
+  ja: 他人でも自分でも、失敗を見たら「フェイル」と言う。反対語は「エピック・ウィン」。「CNNfail」のように名前の後ろに付けることもある。
+sources:
+  - title: "Epic Win: Goodbye, schadenfreude; hello, fail - Slate (2008, archived)"
+    url: https://web.archive.org/web/2009/http://www.slate.com/id/2202262/
+  - title: How Fail Went From Verb to Interjection - The New York Times (2009, archived)
+    url: https://web.archive.org/web/2012/http://www.nytimes.com/2009/08/09/magazine/09FOB-onlanguage-t.html
+  - title: Fail Blog - Wikipedia
+    url: https://en.wikipedia.org/wiki/Fail_Blog

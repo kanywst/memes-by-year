@@ -1,0 +1,33 @@
+name:
+  en: I Am Canadian (The Rant)
+  ja: アイ・アム・カナディアン
+year: 2000
+month: 3
+countries:
+  - CA
+platform: Television
+kind: video
+labels:
+  - advertising
+  - politics
+summary:
+  en: A beer advert in which an ordinary man called Joe walks on stage and lists everything a Canadian is not, louder and louder, until he shouts "I am Canadian!"
+  ja: 普通の男ジョーが舞台に立ち、カナダ人への誤解を一つずつ否定していくビールのCM。声はだんだん大きくなり、最後に「アイ・アム・カナディアン！」と叫ぶ。
+origin:
+  en: Molson launched "The Rant" in March 2000. Glen Hunt wrote it and the actor Jeff Douglas played Joe. It won prizes at home and abroad, and business schools taught it as a case. In 2025, when Donald Trump talked of making Canada a US state, people shared it again and Douglas made a new version.
+  ja: モルソン社が2000年3月に流したCMで、通称は「ザ・ラント（まくし立て）」。脚本はグレン・ハント、ジョー役は俳優のジェフ・ダグラス。国内外で賞を取り、経営学の授業でも扱われた。2025年、トランプ大統領がカナダを米国の州にすると言い出すと再び広く共有され、ダグラスは新版を作った。
+usage:
+  en: Canadians quote it to say "we are not Americans", half as a joke. The list format is easy to rewrite for another country or group.
+  ja: カナダ人が「アメリカ人とは違う」と半分冗談で言うときに引く。「私は〜ではない」と並べる形なので、ほかの国や集団に置き換えやすい。
+media:
+  - type: youtube
+    id: _OzbmriDgQc
+    channel: Jeff Douglas
+    alt:
+      en: Jeff Douglas, who played Joe in 2000, in his 2025 follow-up "We Are Canadian"
+      ja: 2000年にジョーを演じたジェフ・ダグラスによる2025年の続編「We Are Canadian」
+sources:
+  - title: The 'I am Canadian' ad is back in a big way - CBC Radio
+    url: https://www.cbc.ca/radio/asithappens/i-am-canadian-returns-1.7452665
+  - title: I Am Canadian - Wikipedia
+    url: https://en.wikipedia.org/wiki/I_Am_Canadian

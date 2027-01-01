@@ -1,0 +1,31 @@
+name:
+  en: Tashiro Festival
+  ja: 田代祭
+year: 2001
+month: 12
+countries:
+  - JP
+platform: 2channel
+kind: event
+labels:
+  - internet-culture
+  - celebrities
+summary:
+  en: Users of the Japanese forum 2channel voted a disgraced comedian to the top of Time magazine's online Person of the Year poll, above Osama bin Laden.
+  ja: 2ちゃんねるの利用者が米タイム誌の「パーソン・オブ・ザ・イヤー」のネット投票に押しかけ、逮捕されたばかりのタレント田代まさしを1位にした騒ぎ。
+origin:
+  en: The TV entertainer Masashi Tashiro was arrested in December 2001. Forum users began voting for him as a prank, and on December 21 ITmedia reported him in first place. He had more than 80,000 votes by the next day. The script used to vote again and again was nicknamed the "Tashiro Cannon". Time chose Rudy Giuliani.
+  ja: 2001年12月、タレントの田代まさしが逮捕された。2ちゃんねるで投票が呼びかけられ、12月21日にはITmediaが首位に立ったと報じた。翌日には8万票を超えた。連続投票用のスクリプトは「田代砲」と呼ばれた。実際にタイム誌が選んだのはルドルフ・ジュリアーニだった。
+usage:
+  en: '"Matsuri" (festival) is the word for a crowd of forum users piling onto one target for fun. "Tashiro Cannon" stayed in use for tools that flood a site with requests.'
+  ja: ネットで大勢が一つの対象に押しかけて騒ぐ「祭り」の代表例になった。「田代砲」は、サイトに大量のアクセスを送る道具の呼び名として残った。
+note:
+  en: Tashiro talked about the vote himself in a live show on Niconico on April 1, 2009.
+  ja: 田代本人は2009年4月1日、ニコニコ生放送で西村博之と対談し、この投票について語っている。
+sources:
+  - title: 1位はなんと？TIME「PERSON OF THE YEAR」投票にネットの“力” - ITmedia (2001)
+    url: https://www.itmedia.co.jp/news/bursts/0112/21/10.html
+  - title: 田代まさし生アーカイブ公開！ - ニコニコインフォ (2009, archived)
+    url: https://web.archive.org/web/20090411142954/http://blog.nicovideo.jp/niconews/2009/04/002774.html
+  - title: 田代祭 - Wikipedia
+    url: https://ja.wikipedia.org/wiki/%E7%94%B0%E4%BB%A3%E7%A5%AD

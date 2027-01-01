@@ -1,0 +1,35 @@
+name:
+  en: Lazy Sunday
+  ja: レイジー・サンデー
+year: 2005
+month: 12
+countries:
+  - US
+platform: YouTube
+kind: video
+labels:
+  - film-tv
+  - music
+summary:
+  en: "Two men rap at full aggression about a mild afternoon: cupcakes, then a cinema trip to see The Chronicles of Narnia."
+  ja: カップケーキを食べて映画『ナルニア国物語』を見に行くだけの午後を、2人の男が本気のラップで歌い上げるコント。
+origin:
+  en: Andy Samberg and Chris Parnell performed it on Saturday Night Live on December 17, 2005. Fans put copies on YouTube, then a new site, and it spread overnight. NBC had them taken down in February 2006. The network's lawyer later argued that clips like this had built YouTube.
+  ja: 2005年12月17日、アンディ・サムバーグとクリス・パーネルが『サタデー・ナイト・ライブ』で披露した。できたばかりのYouTubeに視聴者が録画を上げ、一晩で広まった。NBCは2006年2月に削除させた。のちに同局の法務責任者は、YouTubeを育てたのはこうした動画だと主張した。
+usage:
+  en: People quoted "the Chronic-what-cles of Narnia" and made raps about their own dull towns and errands.
+  ja: 「クロニック・ワット・クルズ・オブ・ナルニア」のくだりをまねし、自分の地味な日常をラップにした。
+media:
+  - type: youtube
+    id: sRhTeaa_B98
+    channel: Saturday Night Live
+    alt:
+      en: '"Lazy Sunday" on the Saturday Night Live channel'
+      ja: 『サタデー・ナイト・ライブ』公式チャンネルの「Lazy Sunday」
+sources:
+  - title: Did "Lazy Sunday" make YouTube's $1.5 billion sale possible? - Ars Technica (2008)
+    url: https://arstechnica.com/uncategorized/2008/11/did-lazy-sunday-make-youtubes-1-5-billion-sale-possible/
+  - title: "Hollywood Flashback: 'SNL's' 'Lazy Sunday' Put YouTube on the Map in 2005 - The Hollywood Reporter"
+    url: https://www.hollywoodreporter.com/news/hollywood-flashback-snls-lazy-sunday-put-youtube-map-2005-1044829
+  - title: Lazy Sunday - Wikipedia
+    url: https://en.wikipedia.org/wiki/Lazy_Sunday_(The_Lonely_Island_song)

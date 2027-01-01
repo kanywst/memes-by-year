@@ -1,0 +1,29 @@
+name:
+  en: Bushisms
+  ja: ブッシュイズム
+year: 2000
+countries:
+  - US
+platform: Web magazines
+kind: phrase
+labels:
+  - politics
+  - slang
+summary:
+  en: The verbal slips of George W. Bush, collected and quoted as jokes. The most famous is "They misunderestimated me".
+  ja: ジョージ・W・ブッシュの言い間違いを集めて笑う遊び。一番有名なのは「misunderestimated」。「誤解」と「過小評価」が混ざった、存在しない単語だ。
+origin:
+  en: Jacob Weisberg started the running list "The Complete Bushisms" in Slate, with a page dated March 2000, while Bush was running for president. Bush said "misunderestimated" in Bentonville, Arkansas, on November 6, 2000, the day before the election. The list went on through his eight years in office and became books.
+  ja: 大統領選のさなかの2000年、ジェイコブ・ワイズバーグがウェブ誌Slateで「ブッシュイズム全集」を始めた。記事の日付は2000年3月。「misunderestimated」は投票前日の11月6日、アーカンソー州ベントンビルでの発言だ。リストは在任8年の間ずっと増え続け、本にもなった。
+usage:
+  en: People quoted the lines to mock the president, or used "misunderestimate" on purpose as a joke word. The same kind of list was later made for other leaders.
+  ja: 大統領をからかうために引用したり、わざと「misunderestimate」を使って笑いを取ったりした。ほかの政治家の語録にも「〜イズム」の形が使われた。
+sample: |
+  They misunderestimated me.
+sources:
+  - title: The Complete Bushisms - Slate
+    url: https://slate.com/news-and-politics/2000/03/the-complete-bushisms.html
+  - title: The 'misunderestimated' president? - BBC News
+    url: http://news.bbc.co.uk/2/hi/americas/7809160.stm
+  - title: Bushism - Wikipedia
+    url: https://en.wikipedia.org/wiki/Bushism

@@ -1,0 +1,36 @@
+name:
+  en: John Titor
+  ja: ジョン・タイター
+year: 2001
+countries:
+  - US
+platform: Web forums
+kind: character
+labels:
+  - hoax-legend
+  - science
+summary:
+  en: A forum user who said he was a soldier from the year 2036, sent back in time to fetch an old IBM computer.
+  ja: 2036年から来た兵士だと名乗ったネット掲示板の書き込み主。古いIBMのコンピューターを手に入れるため過去へ送られたと話した。
+origin:
+  en: His first online post came on November 2, 2000, and the posts stopped in 2001. He answered questions, described his time machine and predicted a nuclear war in 2015. The predictions failed. A 2009 investigation pointed to a Florida lawyer and his brothers, who deny it, and nobody has claimed the posts.
+  ja: 最初の書き込みは2000年11月2日で、2001年に姿を消した。質問に答え、タイムマシンの仕組みを説明し、2015年の核戦争などを予言したが、外れた。2009年の調査はフロリダの弁護士とその兄弟の作り話だと疑ったが、本人たちは否定し、名乗り出た人はいない。
+usage:
+  en: People still pick the posts apart, and "I am John Titor" works as a joke for anyone who claims to know the future. The Japanese game and anime Steins;Gate borrowed him.
+  ja: 今も書き込みの検証が続き、未来を知っていると言う人への冗談にも使われる。日本ではゲームとアニメ『STEINS;GATE』に登場し、広く知られた。
+note:
+  en: The posts ran from late 2000 into 2001. We use 2001, when they ended and the story spread.
+  ja: 書き込みは2000年末から2001年まで続いた。ここでは書き込みが終わった2001年とした。
+media:
+  - type: commons
+    file: File:IBM 5100 - MfK Bern.jpg
+    alt:
+      en: An IBM 5100, the computer Titor said he had come for
+      ja: タイターが取りに来たと話したコンピューター、IBM 5100
+sources:
+  - title: The Oral History of John Titor - Thrillist
+    url: https://www.thrillist.com/entertainment/nation/john-titor-time-traveler-predictions-story
+  - title: "John Titor: Who was the time traveler that visited Rochester? - Post Bulletin"
+    url: https://www.postbulletin.com/rochester-magazine/john-titor-who-was-the-time-traveler-that-visited-rochester
+  - title: John Titor - Wikipedia
+    url: https://en.wikipedia.org/wiki/John_Titor

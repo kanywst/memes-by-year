@@ -1,0 +1,35 @@
+name:
+  en: "\"I'm not like you\" (Yasuo Fukuda)"
+  ja: あなたとは違うんです
+original: あなたとは違うんです
+year: 2008
+month: 9
+countries:
+  - JP
+platform: Television
+kind: phrase
+labels:
+  - politics
+  - slang
+summary:
+  en: The line with which Japan's prime minister snapped at a reporter while announcing that he was quitting.
+  ja: 福田康夫首相が辞任会見の最後に、記者に向かって気色ばんで言った一言。
+origin:
+  en: On September 1, 2008 a reporter told Yasuo Fukuda that he sounded as if it were none of his business. He replied, "I can see myself objectively. I am not like you." It spread on 2channel at once, and T-shirts followed. It won first place in the online buzzword award and a top-ten place in the national one, which he politely declined.
+  ja: 2008年9月1日、「会見が他人事のように聞こえる」と言われた福田首相が、「私は自分自身を客観的に見ることができるんです。あなたとは違うんです」と言い返した。2ちゃんねるですぐ流行語になり、Tシャツも作られた。この年のネット流行語大賞で金賞を取り、新語・流行語大賞でもトップテンに選ばれたが、本人は受賞を辞退した。
+usage:
+  en: Say it with a straight face to refuse being put in the same group as somebody, or to dodge a question.
+  ja: 相手と一緒にされたくないときや、痛いところを突かれたときに、真顔で言い返す。
+sample: |
+  私は自分自身を客観的に見ることができるんです。あなたとは違うんです。
+media:
+  - type: commons
+    file: File:Fukuda at Davos.jpg
+    alt:
+      en: Prime Minister Yasuo Fukuda speaking in Davos in January 2008
+      ja: 2008年1月、ダボス会議で演説する福田康夫首相
+sources:
+  - title: 第25回 2008年 新語・流行語大賞 - 自由国民社
+    url: https://www.jiyu.co.jp/singo/index.php?eid=00025
+  - title: 福田康夫 - Wikipedia
+    url: https://ja.wikipedia.org/wiki/%E7%A6%8F%E7%94%B0%E5%BA%B7%E5%A4%AB

@@ -1,0 +1,34 @@
+name:
+  en: Comical Ali / Baghdad Bob
+  ja: コミカル・アリ（サハフ情報相）
+year: 2003
+month: 4
+countries:
+  - INT
+platform: Television
+kind: character
+labels:
+  - politics
+  - news
+summary:
+  en: Iraq's information minister, who told TV cameras that there were no American troops in Baghdad while they were already in the city.
+  ja: 米軍がすでにバグダッドに入っているのに、「米兵は一人もいない」とテレビカメラの前で言い続けたイラクの情報相。
+origin:
+  en: Mohammed Saeed al-Sahhaf gave daily briefings during the invasion of Iraq in March and April 2003. British media called him Comical Ali, after the general known as Chemical Ali, and Americans said Baghdad Bob. A group of friends in New York built the site "We Love the Iraqi Information Minister" to collect his lines. The BBC called it an internet phenomenon on April 16.
+  ja: ムハンマド・サイード・アッ＝サッハーフは、2003年3〜4月のイラク戦争で毎日会見を開いた。英国では「ケミカル・アリ」と呼ばれた将軍をもじって「コミカル・アリ」、米国では「バグダッド・ボブ」と呼ばれた。ニューヨークの友人グループが発言集のサイト「We Love the Iraqi Information Minister」を作り、BBCは4月16日に「ネット現象」と報じた。
+usage:
+  en: Put his confident denials next to a picture of an obvious disaster. His nicknames are still used for spokesmen who insist that all is well.
+  ja: 明らかにまずい状況の写真に、自信たっぷりの否定の言葉を添える。「問題ない」と言い張る報道官を、今も彼の名で呼ぶ。
+media:
+  - type: commons
+    file: File:Al-Sahhaf Speech OnIraqSatChannel 2003.png
+    alt:
+      en: Al-Sahhaf speaking on Iraqi television in 2003
+      ja: 2003年、イラクのテレビで話すサッハーフ情報相
+sources:
+  - title: Iraqi minister turns web celebrity - BBC News (2003)
+    url: http://news.bbc.co.uk/2/hi/technology/2950749.stm
+  - title: "Profile: Mohammed Saeed al-Sahhaf - BBC News (2003)"
+    url: https://news.bbc.co.uk/2/hi/middle_east/2927031.stm
+  - title: Muhammad Saeed al-Sahhaf - Wikipedia
+    url: https://en.wikipedia.org/wiki/Muhammad_Saeed_al-Sahhaf
