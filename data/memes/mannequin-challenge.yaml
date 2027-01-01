@@ -1,4 +1,4 @@
-name: { en: Mannequin Challenge, ja: マネキンチャレンジ }
+name: { en: "Mannequin Challenge", ja: "マネキンチャレンジ" }
 year: 2016
 month: 11
 countries: [US, INT]
@@ -17,7 +17,7 @@ usage:
 media:
   - type: commons
     file: "File:Mannequin Challenge.jpg"
-    alt: { en: Martial arts students frozen mid-move in a gym in November 2016, ja: 2016年11月、体育館で技の途中のまま静止する武道教室の生徒たち }
+    alt: { en: "Martial arts students frozen mid-move in a gym in November 2016", ja: "2016年11月、体育館で技の途中のまま静止する武道教室の生徒たち" }
 sources:
   - { title: "arXiv: Learning the Depths of Moving People by Watching Frozen People (2019)", url: "https://arxiv.org/abs/1904.11111" }
   - { title: "Wikipedia: Mannequin Challenge", url: "https://en.wikipedia.org/wiki/Mannequin_Challenge" }

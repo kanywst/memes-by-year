@@ -1,4 +1,4 @@
-name: { en: Storm Area 51, ja: エリア51襲撃計画 }
+name: { en: "Storm Area 51", ja: "エリア51襲撃計画" }
 year: 2019
 month: 6
 countries: [US]
@@ -19,10 +19,10 @@ sample: |
 media:
   - type: commons
     file: "File:Crowd gathered at the back gate of Area 51.jpg"
-    alt: { en: A few dozen people under floodlights at the back gate of Area 51 at night, ja: 夜、照明に照らされたエリア51の裏門に集まった数十人 }
+    alt: { en: "A few dozen people under floodlights at the back gate of Area 51 at night", ja: "夜、照明に照らされたエリア51の裏門に集まった数十人" }
   - type: commons
     file: "File:I skipped Raiding area 51 to save earth. -Melbourneclimatestrike IMG 5159 (48764956072).jpg"
-    alt: { en: A climate march sign in Melbourne on the same day that reads "I skipped raiding Area 51 to save Earth", ja: メルボルンの気候デモで掲げられた「地球を救うためエリア51襲撃は休んだ」という看板 }
+    alt: { en: "A climate march sign in Melbourne on the same day that reads \"I skipped raiding Area 51 to save Earth\"", ja: "メルボルンの気候デモで掲げられた「地球を救うためエリア51襲撃は休んだ」という看板" }
 sources:
   - { title: "ABC News: Half a million people pledge to storm Area 51 (2019)", url: "https://abcnews.com/US/half-million-people-pledge-storm-area-51-aliens/story?id=64291285" }
   - { title: "Wikipedia: Storm Area 51", url: "https://en.wikipedia.org/wiki/Storm_Area_51" }

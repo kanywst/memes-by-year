@@ -1,4 +1,4 @@
-name: { en: Loss (Is This Loss?), ja: Loss（4コマの棒線） }
+name: { en: "Loss (Is This Loss?)", ja: "Loss（4コマの棒線）" }
 year: 2008
 month: 6
 countries: [US]
@@ -23,7 +23,7 @@ note:
 media:
   - type: commons
     file: "File:Minimalist loss.svg"
-    alt: { en: The four panels reduced to a few black lines, ja: 4コマを数本の黒い線だけで表した図 }
+    alt: { en: "The four panels reduced to a few black lines", ja: "4コマを数本の黒い線だけで表した図" }
 sources:
   - { title: "Gizmodo: One of the Net's Longest-Running Webcomics Has Done Something Weird to Its Most Memed Strip (2018)", url: "https://gizmodo.com/one-of-the-nets-longest-running-webcomics-has-done-some-1826508119" }
   - { title: "Wikipedia: Loss (comic)", url: "https://en.wikipedia.org/wiki/Loss_(comic)" }

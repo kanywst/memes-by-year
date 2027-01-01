@@ -1,4 +1,4 @@
-name: { en: Harambe, ja: ハランベ（射殺されたゴリラ） }
+name: { en: "Harambe", ja: "ハランベ（射殺されたゴリラ）" }
 year: 2016
 month: 5
 countries: [US]
@@ -20,7 +20,7 @@ note:
 media:
   - type: commons
     file: "File:Memorial to Harambe.jpg"
-    alt: { en: A board at the zoo covered with cards and drawings that honour Harambe, ja: ハランベに寄せたカードや絵で埋まった掲示板 }
+    alt: { en: "A board at the zoo covered with cards and drawings that honour Harambe", ja: "ハランベに寄せたカードや絵で埋まった掲示板" }
 sources:
   - { title: "New York Magazine: The Dark Internet Humor of Harambe Jokes (2016)", url: "https://nymag.com/intelligencer/2016/07/harambe-forever.html" }
   - { title: "Wikipedia: Killing of Harambe", url: "https://en.wikipedia.org/wiki/Killing_of_Harambe" }

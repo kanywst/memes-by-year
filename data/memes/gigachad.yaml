@@ -1,0 +1,23 @@
+name: { en: "GigaChad", ja: "ギガチャド" }
+year: 2017
+month: 10
+countries: [INT]
+platform: 4chan
+kind: character
+labels: [internet-culture, reaction, slang]
+summary:
+  en: Black-and-white photos of a man with an enormous jaw and a perfect body. He is the calm, unbeatable version of "Chad", internet slang for a man who has it all.
+  ja: 巨大な顎と完璧な肉体を持つ男の白黒写真。何もかも手にした男を指すネット俗語「チャド」の最上級で、何を言われても動じない。
+origin:
+  en: The photos belong to Sleek'N'Tears, an art project by the Russian photographer Krista Sudmalis, and the model is named as Ernest Khalimov. In October 2017 they were shared on Reddit's bodybuilding board, and a 4chan user called him Gigachad the next day. The picture reached a far wider public in February and March 2021 through "Average Fan vs. Average Enjoyer" videos.
+  ja: 写真はロシアの写真家クリスタ・スドマリスの作品シリーズ「Sleek'N'Tears」のもので、モデル名はアーネスト・ハリモフとされる。2017年10月に Reddit のボディビル板で紹介され、翌日 4chan で「ギガチャド」と呼ばれた。2021年2月から3月に「Average Fan vs. Average Enjoyer（ありがちなファンと、ありがちな愛好家）」という動画で使われ、一気に広く知られた。
+usage:
+  en: Put beside an opinion to claim it is right without any argument, or as a reply that means "yes, and?" It is used for praise and for mocking that kind of confidence.
+  ja: 自分の意見の横に置き、理屈抜きで「これが正しい」と言い切る。「そうだが、何か？」という返事にもなる。本気で褒めるときにも、その自信過剰を茶化すときにも使う。
+note:
+  en: The photos are heavily edited and it is disputed whether Khalimov exists as shown. The word Chad was spread by incel forums, which are known for misogyny.
+  ja: 写真は大きく加工されていて、ハリモフが写真どおりの姿で実在するのかは議論がある。「チャド」という言葉は、女性蔑視で知られるインセル（不本意な独身者）の掲示板で広まった。
+sources:
+  - { title: "The Daily Dot: Meme History: Gigachad", url: "https://dailydot.com/meme-history-gigachad" }
+  - { title: "Know Your Meme: GigaChad", url: "https://knowyourmeme.com/memes/gigachad" }
+  - { title: "Wikipedia: Chad (slang)", url: "https://en.wikipedia.org/wiki/Chad_(slang)" }

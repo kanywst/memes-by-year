@@ -1,4 +1,4 @@
-name: { en: Water Bottle Flip, ja: ボトルフリップ }
+name: { en: "Water Bottle Flip", ja: "ボトルフリップ" }
 year: 2016
 month: 5
 countries: [US, INT]
@@ -17,7 +17,7 @@ usage:
 media:
   - type: commons
     file: "File:Water bottle flipping.gif"
-    alt: { en: A person flips a water bottle and it lands upright, ja: 投げたペットボトルが1回転して立つ様子 }
+    alt: { en: "A person flips a water bottle and it lands upright", ja: "投げたペットボトルが1回転して立つ様子" }
 sources:
   - { title: "TODAY: Why water bottle flipping craze is getting on parents' last nerves (2016)", url: "http://www.today.com/parents/water-bottle-flipping-craze-sweeps-nation-gets-parents-last-nerves-t103602" }
   - { title: "Wikipedia: Bottle flipping", url: "https://en.wikipedia.org/wiki/Bottle_flipping" }

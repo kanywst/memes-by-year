@@ -1,4 +1,4 @@
-name: { en: The Dress, ja: 青黒・白金ドレス（ザ・ドレス） }
+name: { en: "The Dress", ja: "青黒・白金ドレス（ザ・ドレス）" }
 year: 2015
 month: 2
 countries: [GB, INT]
@@ -17,10 +17,10 @@ usage:
 media:
   - type: commons
     file: "File:Dressgate sample.PNG"
-    alt: { en: Stripes in colours taken from the photo beside darker and lighter readings of them, ja: 写真の縞の色と、その見え方の違いを並べた色見本 }
+    alt: { en: "Stripes in colours taken from the photo beside darker and lighter readings of them", ja: "写真の縞の色と、その見え方の違いを並べた色見本" }
   - type: commons
     file: "File:What color is the dress? (16650679546).jpg"
-    alt: { en: A handwritten sign that asks Governor Walker what colour the dress is, ja: 「ウォーカー知事、ドレスは何色？」と手書きされた紙 }
+    alt: { en: "A handwritten sign that asks Governor Walker what colour the dress is", ja: "「ウォーカー知事、ドレスは何色？」と手書きされた紙" }
 sources:
   - { title: "Slate: What color is this dress? (Pascal Wallisch, 2015)", url: "https://slate.com/technology/2015/02/what-color-is-this-dress-a-scientist-explains-visual-ambiguity-and-color-constancy.html" }
   - { title: "Wikipedia: The dress", url: "https://en.wikipedia.org/wiki/The_dress" }

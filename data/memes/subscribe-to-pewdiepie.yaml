@@ -1,4 +1,4 @@
-name: { en: Subscribe to PewDiePie (PewDiePie vs T-Series), ja: PewDiePie対T-Series（PewDiePieをチャンネル登録せよ） }
+name: { en: "Subscribe to PewDiePie (PewDiePie vs T-Series)", ja: "PewDiePie対T-Series（PewDiePieをチャンネル登録せよ）" }
 year: 2018
 month: 8
 countries: [INT]
@@ -23,7 +23,7 @@ media:
   - type: youtube
     id: Ah5MYGQBYRo
     channel: PewDiePie
-    alt: { en: PewDiePie asks fans to end the Subscribe to PewDiePie meme in April 2019, ja: 2019年4月、PewDiePie がこのミームを終わりにするよう呼びかけた動画 }
+    alt: { en: "PewDiePie asks fans to end the Subscribe to PewDiePie meme in April 2019", ja: "2019年4月、PewDiePie がこのミームを終わりにするよう呼びかけた動画" }
 sources:
   - { title: "Mashable: T-Series finally surpassed PewDiePie in YouTube subscribers (2019)", url: "https://mashable.com/article/t-series-surpassed-pewdiepie-youtube-most-subscribed" }
   - { title: "Wikipedia: PewDiePie vs T-Series", url: "https://en.wikipedia.org/wiki/PewDiePie_vs_T-Series" }

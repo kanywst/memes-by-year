@@ -1,4 +1,4 @@
-name: { en: Drakeposting (Drake Yes / No), ja: ドレイクのNO／YES画像 }
+name: { en: "Drakeposting (Drake Yes / No)", ja: "ドレイクのNO／YES画像" }
 year: 2015
 month: 10
 countries: [INT]
@@ -15,10 +15,13 @@ usage:
   en: Put the thing you reject beside the top picture and the thing you prefer beside the bottom one, often the worse choice. Cats and other characters have taken Drake's place.
   ja: 上に嫌なもの、下に好きなものを書く。あえて駄目なほうを選ぶのが笑いどころ。猫や別のキャラクターに置き換えた版も多い。
 media:
+  - type: commons
+    file: "File:Wikipeposting.png"
+    alt: { en: "The same two-panel layout redrawn with Wikipe-tan, who rejects the word Wiki and approves of Wp", ja: "同じ2段の型をウィキペたんで描き直したもの。上の「Wiki」を嫌がり、下の「Wp」に満足している" }
   - type: youtube
     id: uxpDa-c-4Mc
     channel: DrakeVEVO
-    alt: { en: The official Hotline Bling video that both stills come from, ja: 2枚の画像の元になった「Hotline Bling」の公式ミュージックビデオ }
+    alt: { en: "The official Hotline Bling video that both stills come from", ja: "2枚の画像の元になった「Hotline Bling」の公式ミュージックビデオ" }
 sources:
   - { title: "Tech Insider: Director X on Drake's Hotline Bling dance moves (2015)", url: "https://www.businessinsider.com/director-x-on-drakes-hotline-bling-dance-moves-2015-10" }
   - { title: "Know Your Meme: Drakeposting", url: "https://knowyourmeme.com/memes/drakeposting" }

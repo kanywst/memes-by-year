@@ -1,4 +1,4 @@
-name: { en: Left Shark, ja: レフト・シャーク（左のサメ） }
+name: { en: "Left Shark", ja: "レフト・シャーク（左のサメ）" }
 year: 2015
 month: 2
 countries: [US]
@@ -17,7 +17,7 @@ usage:
 media:
   - type: commons
     file: "File:Katy Perry - Super Bowl XLIX Halftime 02.jpg"
-    alt: { en: Katy Perry on stage between two dancers in blue shark suits, ja: 青いサメの着ぐるみ2匹に挟まれて歌うケイティ・ペリー }
+    alt: { en: "Katy Perry on stage between two dancers in blue shark suits", ja: "青いサメの着ぐるみ2匹に挟まれて歌うケイティ・ペリー" }
 sources:
   - { title: "Business Insider: We finally know the identity of the left dancing shark (2015)", url: "https://www.businessinsider.com/super-bowl-who-is-the-left-shark-2015-2" }
   - { title: "Wikipedia: Left Shark", url: "https://en.wikipedia.org/wiki/Left_Shark" }

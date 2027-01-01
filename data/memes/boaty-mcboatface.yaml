@@ -1,4 +1,4 @@
-name: { en: Boaty McBoatface, ja: ボーティ・マクボートフェイス }
+name: { en: "Boaty McBoatface", ja: "ボーティ・マクボートフェイス" }
 year: 2016
 month: 3
 countries: [GB]
@@ -17,7 +17,7 @@ usage:
 media:
   - type: commons
     file: "File:Drawing of BoatyMcBoatface.png"
-    alt: { en: Drawing of the yellow torpedo-shaped submersible with its name on the side, ja: 横に名前が書かれた黄色い魚雷形の潜水艇のイラスト }
+    alt: { en: "Drawing of the yellow torpedo-shaped submersible with its name on the side", ja: "横に名前が書かれた黄色い魚雷形の潜水艇のイラスト" }
 sources:
   - { title: "BBC News: Boaty McBoatface submarine set for first voyage (2017)", url: "https://www.bbc.co.uk/news/science-environment-39232973" }
   - { title: "Wikipedia: Boaty McBoatface", url: "https://en.wikipedia.org/wiki/Boaty_McBoatface" }

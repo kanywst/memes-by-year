@@ -1,4 +1,4 @@
-name: { en: Ice Bucket Challenge, ja: アイス・バケツ・チャレンジ }
+name: { en: "Ice Bucket Challenge", ja: "アイス・バケツ・チャレンジ" }
 year: 2014
 month: 7
 countries: [US, INT]
@@ -17,7 +17,7 @@ usage:
 media:
   - type: commons
     file: "File:Doing the ALS Ice Bucket Challenge (14927191426).jpg"
-    alt: { en: A person tips a red bucket of ice water over their own head in a garden, ja: 庭で赤いバケツの氷水を自分の頭にかける人 }
+    alt: { en: "A person tips a red bucket of ice water over their own head in a garden", ja: "庭で赤いバケツの氷水を自分の頭にかける人" }
 sources:
   - { title: "TIME: Here's How the ALS Ice Bucket Challenge Actually Started (2014)", url: "https://time.com/3136507/als-ice-bucket-challenge-started/" }
   - { title: "Wikipedia: Ice Bucket Challenge", url: "https://en.wikipedia.org/wiki/Ice_Bucket_Challenge" }

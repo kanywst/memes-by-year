@@ -1,4 +1,4 @@
-name: { en: Eating Tide Pods, ja: 洗剤ボールを食べるネタ（タイド・ポッド） }
+name: { en: "Eating Tide Pods", ja: "洗剤ボールを食べるネタ（タイド・ポッド）" }
 year: 2017
 month: 12
 countries: [US]
@@ -20,7 +20,7 @@ note:
 media:
   - type: commons
     file: "File:Tide Pod (29694766644).jpg"
-    alt: { en: A single detergent capsule with blue and white swirls, ja: 青と白の渦模様の入ったジェルボール洗剤1個 }
+    alt: { en: "A single detergent capsule with blue and white swirls", ja: "青と白の渦模様の入ったジェルボール洗剤1個" }
 sources:
   - { title: "Mashable: Everything you need to know about the internet's new obsession with eating Tide pods", url: "https://mashable.com/article/tide-pod-twitter-explained" }
   - { title: "Wikipedia: Consumption of Tide Pods", url: "https://en.wikipedia.org/wiki/Consumption_of_Tide_Pods" }

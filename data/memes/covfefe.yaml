@@ -1,4 +1,4 @@
-name: { en: Covfefe, ja: covfefe（トランプの謎の単語） }
+name: { en: "Covfefe", ja: "covfefe（トランプの謎の単語）" }
 year: 2017
 month: 5
 countries: [US]
@@ -19,7 +19,7 @@ sample: |
 media:
   - type: commons
     file: "File:Covfefe (30700206057).jpg"
-    alt: { en: Artwork in a Montreal gallery that shows an old coffee tin labelled Covfefe, ja: モントリオールの画廊に飾られた「Covfefe」と書かれた古いコーヒー缶の作品 }
+    alt: { en: "Artwork in a Montreal gallery that shows an old coffee tin labelled Covfefe", ja: "モントリオールの画廊に飾られた「Covfefe」と書かれた古いコーヒー缶の作品" }
 sources:
   - { title: "Fortune: Trump Covfefe Tweet More Searched Than Paris Climate Agreement (2017)", url: "https://fortune.com/2017/05/31/covfefe-trump-paris-climate/" }
   - { title: "Wikipedia: Covfefe", url: "https://en.wikipedia.org/wiki/Covfefe" }
