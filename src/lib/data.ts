@@ -15,7 +15,7 @@ export interface Meme {
   id: string; name: Text; original?: string; year: number; month?: number; countries: string[]; platform: string;
   kind: string; labels: string[]; summary: Text; origin: Text; usage: Text; sample?: string; note?: Text;
   media: Media[]; sources: Source[]; scores?: Scores; total: number;
-  rank: number; of: number; overall: number;
+  rank: number; of: number; overall: number; inCountry: Record<string, [place: number, of: number]>;
 }
 export interface Watch {
   id: string; name: Text; original?: string; countries: string[]; platform: string; kind: string; labels: string[];
@@ -32,7 +32,7 @@ export const credits: Record<string, Credit> = existsSync(join(data, 'media.json
 export const memes: Meme[] = readdirSync(join(data, 'memes')).filter((f) => f.endsWith('.yaml')).map((f) => {
   const id = f.slice(0, -5);
   const s = scores[id];
-  return { media: [], ...read(`memes/${f}`), id, scores: s, total: s ? (Object.keys(WEIGHTS) as Field[]).reduce((t, k) => t + (s[k] / 5) * WEIGHTS[k], 0) : 0, rank: 0, of: 0, overall: 0 };
+  return { media: [], ...read(`memes/${f}`), id, scores: s, total: s ? (Object.keys(WEIGHTS) as Field[]).reduce((t, k) => t + (s[k] / 5) * WEIGHTS[k], 0) : 0, rank: 0, of: 0, overall: 0, inCountry: {} };
 });
 
 const byScore = (a: Meme, b: Meme) => b.total - a.total || a.year - b.year || a.id.localeCompare(b.id);
@@ -47,6 +47,7 @@ for (const { meme, place } of overall) meme.overall = place;
 
 export const countries = [...new Set(memes.flatMap((m) => m.countries))].filter((c) => c !== 'INT').sort();
 export const byCountry = new Map(countries.map((c) => [c, ranked(memes.filter((m) => m.countries.includes(c)))]));
+for (const [c, rows] of byCountry) for (const { meme, place } of rows) meme.inCountry[c] = [place, rows.length];
 
 export const years = [...new Set(memes.map((m) => m.year))].sort((a, b) => b - a);
 export const byYear = new Map<number, Meme[]>();
