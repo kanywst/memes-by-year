@@ -14,6 +14,10 @@ origin:
 usage:
   en: Fellas answer official Russian posts in large numbers with jokes. Ulyanov's stiff reply "You pronounced this nonsense, not me" is quoted as a catchphrase.
   ja: ロシア政府側の投稿に、大勢の犬アイコンが冗談で返信する。ウリヤノフの堅い返事「You pronounced this nonsense, not me（その戯言を発音したのは私ではなくあなただ）」は決まり文句になった。
+media:
+  - type: commons
+    file: "File:Destroyed tank in front of Russian embassy Berlin 2023-02-24 07.jpg"
+    alt: { en: "A cut-out NAFO dog on a wrecked Russian tank outside the Russian embassy in Berlin, 24 February 2023", ja: "ベルリンのロシア大使館前に置かれたロシア軍の壊れた戦車と、その上に立つNAFOの犬のパネル（2023年2月24日）" }
 sources:
   - { title: "Vice: Shiba Inu accounts chased a Russian diplomat offline (2022)", url: "https://www.vice.com/en/article/shitposting-shiba-inu-accounts-chased-a-russian-diplomat-offline/" }
   - { title: "Meduza: Vilnius NAFO summit draws criticism (2023)", url: "https://meduza.io/en/feature/2023/07/10/vilnius-nafo-summit-draws-criticism-from-both-navalny-s-associates-and-russia-s-foreign-ministry" }

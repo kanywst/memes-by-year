@@ -5,7 +5,7 @@ Memes from around the world, sorted by year and ranked on the same five tests. E
 **Site: <https://kanywst.github.io/memes-by-year/>** ([日本語](https://kanywst.github.io/memes-by-year/ja/))
 
 - [Yearly rankings](https://kanywst.github.io/memes-by-year/years/), [country rankings](https://kanywst.github.io/memes-by-year/countries/) and the [overall ranking](https://kanywst.github.io/memes-by-year/overall/)
-- [What is spreading this year](https://kanywst.github.io/memes-by-year/now/), checked every month
+- [What is spreading this year](https://kanywst.github.io/memes-by-year/now/), checked every week
 - [How the score works](https://kanywst.github.io/memes-by-year/method/)
 
 ## Data

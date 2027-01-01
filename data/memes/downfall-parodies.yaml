@@ -17,6 +17,10 @@ usage:
 note:
   en: The director, Oliver Hirschbiegel, has said he enjoys them. Know Your Meme lists an earlier re-subtitled clip from April 2006.
   ja: 監督のオリヴァー・ヒルシュビーゲルは、パロディを楽しんでいると話している。Know Your Memeには2006年4月のもっと古い動画も載っている。
+media:
+  - type: commons
+    file: "File:Bruno Ganz DFF Tokyo 2005.jpg"
+    alt: { en: "Bruno Ganz, who plays Hitler in the film, at the German Film Festival in Tokyo in June 2005", ja: "ヒトラーを演じた俳優ブルーノ・ガンツ。2005年6月、東京のドイツ映画祭で" }
 sources:
   - { title: "The Irish Times: Oliver Hirschbiegel, from Hitler to Princess Diana and back again (2015)", url: "https://www.irishtimes.com/culture/film/oliver-hirschbiegel-from-hitler-to-princess-diana-and-back-again-1.2301956" }
   - { title: "Know Your Meme: Downfall / Hitler Reacts", url: "https://knowyourmeme.com/memes/downfall-hitler-reacts" }

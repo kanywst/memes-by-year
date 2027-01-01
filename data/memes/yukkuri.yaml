@@ -19,6 +19,10 @@ usage:
   en: Creators who do not want to use their own voice let the two heads explain games, science or true crime as a dialogue. The phrase itself is a greeting.
   ja: 自分の声を出したくない投稿者が、2人の掛け合いでゲーム実況や解説をさせる。台詞は「ごゆっくり」くらいの挨拶。
 sample: ゆっくりしていってね！！！
+media:
+  - type: commons
+    file: "File:Wikipe-tan yukkuri.png"
+    alt: { en: "Wikipe-tan, a Wikipedia mascot, drawn as a yukkuri head, with the phrase turned into \"Edit it easy!!\"", ja: "ウィキペディアの擬人化キャラクター「ウィキペたん」をゆっくり風に描いた絵。せりふは「Edit it easy!!」ともじっている" }
 sources:
   - title: 「ゆっくり茶番劇」商標問題を、ドワンゴ視点の時系列で振り返ってみる - 電ファミニコゲーマー
     url: https://news.denfaminicogamer.jp/kikakuthetower/220603z

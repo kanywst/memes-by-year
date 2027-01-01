@@ -1,9 +1,9 @@
-# Monthly update
+# Weekly update
 
-About once a month. The site is only useful if the current year is current.
+Once a week, for the newest year only (2027 now). Older years change when someone finds a mistake or a gap.
 
 1. Open `data/watch/<year>.yaml`. For each item, look for anything new since `checked`. Update `status`, `why`, `sources` and `checked`. Remove items with nothing new for 90 days.
-2. Look for new ones in the sources below. Add what has clearly spread, following [watching-a-year.md](watching-a-year.md).
+2. Look for new ones in the sources below. Add what has clearly spread, following [watching-a-year.md](watching-a-year.md). Every item needs a picture.
 3. Move an item to `data/memes/` once it passes the bar in [adding-a-meme.md](adding-a-meme.md), and score it in `data/scores.yaml` following [how-ranking-works.md](how-ranking-works.md).
 4. Run `npm run media`, `npm run validate:online` and `npm run ci`, then push to `main`.
 

@@ -19,6 +19,28 @@ const text = (v) => typeof v === 'string' && v.trim().length > 0;
 const both = (v) => v && text(v.en) && text(v.ja) && Object.keys(v).length === 2;
 const url = (v) => { try { return /^https?:$/.test(new URL(v).protocol); } catch { return false; } };
 
+async function checkMedia(id, media, bad) {
+  for (const i of media ?? []) {
+    if (!both(i.alt)) bad('media.alt needs en and ja');
+    if (i.type === 'commons') {
+      if (!/^File:.+\.\w+$/.test(i.file ?? '')) bad('commons media needs file: "File:..."');
+    } else if (i.type === 'youtube') {
+      if (!/^[\w-]{11}$/.test(i.id ?? '')) bad('youtube media needs an 11-character id');
+      if (!text(i.channel)) bad('youtube media needs channel');
+    } else bad(`unknown media type ${i.type}`);
+    if (!online) continue;
+    try {
+      if (i.type === 'commons') {
+        commons.push([id, i.file]);
+      } else {
+        const r = await fetch(`https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=${i.id}`);
+        if (!r.ok) bad(`YouTube ${i.id}: HTTP ${r.status}`);
+        else { const j = await r.json(); if (j.author_name !== i.channel) bad(`YouTube ${i.id}: channel is "${j.author_name}", not "${i.channel}"`); }
+      }
+    } catch (e) { bad(`${i.file ?? i.id}: ${e.cause?.message ?? e.message}`); }
+  }
+}
+
 for (const f of readdirSync(dir).filter((f) => f.endsWith('.yaml')).sort()) {
   const id = f.replace(/\.yaml$/, '');
   if (only.length && !only.includes(id)) continue;
@@ -45,26 +67,11 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith('.yaml')).sort()) {
   if (m.note !== undefined && !both(m.note)) bad('note needs en and ja');
   if (!Array.isArray(m.sources) || m.sources.length < 2) bad('at least 2 sources');
   for (const s of m.sources ?? []) if (!text(s.title) || !url(s.url)) bad(`bad source ${JSON.stringify(s)}`);
-  for (const i of m.media ?? []) {
-    if (!both(i.alt)) bad('media.alt needs en and ja');
-    if (i.type === 'commons') {
-      if (!/^File:.+\.\w+$/.test(i.file ?? '')) bad('commons media needs file: "File:..."');
-    } else if (i.type === 'youtube') {
-      if (!/^[\w-]{11}$/.test(i.id ?? '')) bad('youtube media needs an 11-character id');
-      if (!text(i.channel)) bad('youtube media needs channel');
-    } else bad(`unknown media type ${i.type}`);
-    if (!online) continue;
-    try {
-      if (i.type === 'commons') {
-        commons.push([id, i.file]);
-      } else {
-        const r = await fetch(`https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=${i.id}`);
-        if (!r.ok) bad(`YouTube ${i.id}: HTTP ${r.status}`);
-        else { const j = await r.json(); if (j.author_name !== i.channel) bad(`YouTube ${i.id}: channel is "${j.author_name}", not "${i.channel}"`); }
-      }
-    } catch (e) { bad(`${i.file ?? i.id}: ${e.cause?.message ?? e.message}`); }
-  }
+  await checkMedia(id, m.media, bad);
 }
+const wdir = new URL('../data/watch/', import.meta.url);
+const watched = only.length ? [] : readdirSync(wdir).filter((f) => f.endsWith('.yaml')).map((f) => [f, parse(readFileSync(new URL(f, wdir), 'utf8')).items ?? []]);
+for (const [f, items] of watched) for (const i of items) await checkMedia(`watch/${i.id}`, i.media, (m) => errors.push(`watch/${f} ${i.id}: ${m}`));
 // Commons limits unregistered clients, so ask about 50 files per request.
 for (let n = 0; n < commons.length; n += 50) {
   const batch = commons.slice(n, n + 50);
@@ -99,10 +106,9 @@ if (!only.length) {
   }
   for (const [y, list] of Object.entries(load('order.yaml')))
     for (const id of list) if (all.find(([i]) => i === id)?.[1].year !== Number(y)) errors.push(`order.yaml: ${id} is not a ${y} meme`);
-  const wdir = new URL('../data/watch/', import.meta.url);
-  for (const f of readdirSync(wdir).filter((f) => f.endsWith('.yaml'))) {
+  for (const [f, items] of watched) {
     const seen = new Set();
-    for (const i of parse(readFileSync(new URL(f, wdir), 'utf8')).items ?? []) {
+    for (const i of items) {
       const bad = (m) => errors.push(`watch/${f} ${i.id}: ${m}`);
       if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(i.id ?? '') || seen.has(i.id)) bad('id must be unique kebab-case');
       seen.add(i.id);

@@ -1,0 +1,17 @@
+---
+// The flags of the countries a meme took off in, with their names beside them.
+import type { Lang } from '../lib/data';
+import { base, country, href, ui } from '../lib/i18n';
+import { WORLD } from '../lib/icons';
+import Icon from './Icon.astro';
+interface Props { codes: string[]; lang: Lang; link?: boolean; size?: number }
+const { codes, lang, link = false, size = 24 } = Astro.props;
+const named = codes.filter((c) => c !== 'INT');
+---
+<span class="flags">
+  {named.length === 0 && <span class="flag-item"><Icon path={WORLD} size={size} />{ui.notYear[lang]}</span>}
+  {named.map((c) => {
+    const inner = <><img class="flag" src={`${base}/flags/${c.toLowerCase()}.svg`} width={size} height={size * 0.75} alt="" />{country(c, lang)}</>;
+    return link ? <a class="flag-item" href={href(lang, `countries/${c.toLowerCase()}/`)}>{inner}</a> : <span class="flag-item">{inner}</span>;
+  })}
+</span>

@@ -19,9 +19,10 @@ export interface Meme {
 }
 export interface Watch {
   id: string; name: Text; original?: string; countries: string[]; platform: string; kind: string; labels: string[];
-  status: 'rising' | 'peaking' | 'fading'; firstSeen: string; checked: string; summary: Text; why: Text; sources: Source[];
+  media?: Media[]; status: 'rising' | 'peaking' | 'fading'; firstSeen: string; checked: string; summary: Text; why: Text; sources: Source[];
 }
-export interface Credit { src: string; width: number; height: number; author: string; license: string; licenseUrl: string | null; page: string }
+/** `src` is our copy; until it is fetched, `remote` shows the file from Commons. */
+export interface Credit { src: string | null; remote?: string; width: number; height: number; author: string; license: string; licenseUrl: string | null; page: string }
 
 const data = join(process.cwd(), 'data');
 const read = (p: string) => parse(readFileSync(join(data, p), 'utf8'));
@@ -46,13 +47,17 @@ export const overall = ranked(memes);
 for (const { meme, place } of overall) meme.overall = place;
 
 export const countries = [...new Set(memes.flatMap((m) => m.countries))].filter((c) => c !== 'INT').sort();
-export const byCountry = new Map(countries.map((c) => [c, ranked(memes.filter((m) => m.countries.includes(c)))]));
-for (const [c, rows] of byCountry) for (const { meme, place } of rows) meme.inCountry[c] = [place, rows.length];
-
 /** Before this year there is at most a meme or two per year, so they share one ranking, kept under year 0. */
 export const FIRST_YEAR = 1990;
 export const EARLY = 0;
 export const bucket = (year: number) => (year < FIRST_YEAR ? EARLY : year);
+/** Each country's ranking, year by year, newest first. */
+export const byCountry = new Map(countries.map((c) => {
+  const own = memes.filter((m) => m.countries.includes(c));
+  const ys = [...new Set(own.map((m) => bucket(m.year)))].sort((a, b) => b - a);
+  return [c, ys.map((year) => ({ year, rows: ranked(own.filter((m) => bucket(m.year) === year)) }))] as const;
+}));
+for (const [c, list] of byCountry) for (const { rows } of list) for (const { meme, place } of rows) meme.inCountry[c] = [place, rows.length];
 export const years = [...new Set(memes.map((m) => bucket(m.year)))].sort((a, b) => b - a);
 export const byYear = new Map<number, Meme[]>();
 for (const y of years) {
@@ -69,6 +74,8 @@ for (const y of years) {
 export const overridden = (y: number) => Boolean(order[y]?.length);
 export const watch: { year: number; updated: string; items: Watch[] }[] = readdirSync(join(data, 'watch')).filter((f) => f.endsWith('.yaml')).sort().reverse()
   .map((f) => ({ year: Number(f.slice(0, 4)), ...read(`watch/${f}`) }));
+
+export const flagCodes = [...new Set([...countries, ...watch.flatMap((w) => w.items.flatMap((i) => i.countries))])].filter((c) => c !== 'INT');
 
 /** False when a meme has neither a picture nor words of its own, so a tile could only repeat its name. */
 export const hasPicture = (m: Meme) => Boolean(m.sample) || m.media.some((x) => x.type === 'youtube' || credits[x.file]);

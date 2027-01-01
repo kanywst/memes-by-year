@@ -1,7 +1,10 @@
 ---
 // One line of a ranking table.
 import { WEIGHTS, hasPicture, type Field, type Lang, type Meme } from '../lib/data';
-import { href, places, points, yearSlug } from '../lib/i18n';
+import { KIND, href, points, yearSlug } from '../lib/i18n';
+import { KIND_ICON, platformIcon } from '../lib/icons';
+import Flags from './Flags.astro';
+import Icon from './Icon.astro';
 import Picture from './Picture.astro';
 interface Props { meme: Meme; lang: Lang; place: string; showYear?: boolean }
 const { meme, lang, place, showYear = false } = Astro.props;
@@ -9,9 +12,10 @@ const { meme, lang, place, showYear = false } = Astro.props;
 <tr>
   <td class="place">{place}</td>
   <td class="thumb">{hasPicture(meme) && <Picture meme={meme} lang={lang} decorative />}</td>
-  <th scope="row"><a href={href(lang, `memes/${meme.id}/`)}>{meme.name[lang]}</a></th>
+  <th scope="row"><a href={href(lang, `memes/${meme.id}/`)}>{meme.name[lang]}</a>
+    <span class="meta"><span class="with"><Icon path={KIND_ICON[meme.kind]} />{KIND[meme.kind][lang]}</span><span class="with"><Icon {...platformIcon(meme.platform)} size={16} />{meme.platform}</span></span></th>
   {showYear && <td class="yr"><a href={href(lang, `years/${yearSlug(meme.year)}/`)}>{meme.year}</a></td>}
-  <td class="where">{places(meme, lang)}</td>
+  <td class="where"><Flags codes={meme.countries} lang={lang} /></td>
   <td class="total">{meme.total}</td>
-  {(Object.keys(WEIGHTS) as Field[]).map((k) => <td class="part">{meme.scores ? points(meme.scores, k, WEIGHTS[k]) : '–'}</td>)}
+  {(Object.keys(WEIGHTS) as Field[]).map((k) => <td class="part">{meme.scores ? points(meme.scores, k, WEIGHTS[k]) : '–'}<span class="meter" style={`--v:${(meme.scores?.[k] ?? 0) / 5}`}></span></td>)}
 </tr>

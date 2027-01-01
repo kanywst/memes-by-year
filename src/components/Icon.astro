@@ -1,0 +1,5 @@
+---
+interface Props { path: string; solid?: boolean; size?: number }
+const { path, solid = false, size = 18 } = Astro.props;
+---
+<svg class:list={['ic', { solid }]} width={size} height={size} viewBox="0 0 24 24" aria-hidden="true"><Fragment set:html={path} /></svg>

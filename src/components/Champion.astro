@@ -1,17 +1,22 @@
 ---
 // The No. 1 of a list, presented with its picture, reason and score.
 import { hasPicture, type Lang, type Meme } from '../lib/data';
-import { href } from '../lib/i18n';
+import { KIND, href } from '../lib/i18n';
+import { KIND_ICON, platformIcon } from '../lib/icons';
+import Flags from './Flags.astro';
+import Icon from './Icon.astro';
 import Picture from './Picture.astro';
 import Scores from './Scores.astro';
-interface Props { meme: Meme; lang: Lang; title: string; level?: 1 | 2 }
-const { meme, lang, title } = Astro.props;
+interface Props { meme: Meme; lang: Lang; title: string; compact?: boolean }
+const { meme, lang, title, compact = false } = Astro.props;
+const Title = compact ? 'h3' : 'h2';
 ---
-<section class:list={['champion', { plain: !hasPicture(meme) }]}>
+<section class:list={['champion', { plain: !hasPicture(meme), compact }]}>
   {hasPicture(meme) && <a class="shot" href={href(lang, `memes/${meme.id}/`)} tabindex="-1" aria-hidden="true"><Picture meme={meme} lang={lang} eager decorative /></a>}
   <div>
     <p class="no">{title}</p>
-    <h2><a href={href(lang, `memes/${meme.id}/`)}>{meme.name[lang]}</a></h2>
+    <Title><a href={href(lang, `memes/${meme.id}/`)}>{meme.name[lang]}</a></Title>
+    <p class="meta"><Flags codes={meme.countries} lang={lang} link size={28} /><span class="with"><Icon path={KIND_ICON[meme.kind]} size={22} />{KIND[meme.kind][lang]}</span><span class="with"><Icon {...platformIcon(meme.platform)} size={19} />{meme.platform}</span></p>
     <p class="what">{meme.summary[lang]}</p>
     <Scores meme={meme} lang={lang} />
   </div>

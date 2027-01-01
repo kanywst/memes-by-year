@@ -1,8 +1,11 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import Flags from '../../../components/Flags.astro';
+import Icon from '../../../components/Icon.astro';
 import Picture from '../../../components/Picture.astro';
+import { FIELD_ICON, KIND_ICON, platformIcon } from '../../../lib/icons';
 import { WEIGHTS, credits, hasPicture, memes, type Field, type Lang, type Meme } from '../../../lib/data';
-import { FIELD_LONG, KIND, LABEL, STEPS, base, bothLangs, country, href, points, ui, when, yearIn, yearSlug } from '../../../lib/i18n';
+import { FIELD_LONG, KIND, LABEL, STEPS, base, bothLangs, country, fileUrl, href, points, ui, when, yearIn, yearSlug } from '../../../lib/i18n';
 export const getStaticPaths = () => bothLangs().flatMap(({ params, props }) => memes.map((meme) => ({ params: { ...params, id: meme.id }, props: { ...props, meme } })));
 const { lang, meme: m } = Astro.props as { lang: Lang; meme: Meme };
 const ja = lang === 'ja';
@@ -10,7 +13,7 @@ const keys = Object.keys(WEIGHTS) as Field[];
 const shown = m.media.filter((x) => x.type === 'youtube' || credits[x.file]);
 const first = m.media.find((x) => x.type === 'commons' && credits[x.file]);
 ---
-<Base lang={lang} path={`memes/${m.id}/`} title={m.name[lang]} description={m.summary[lang]} image={first?.type === 'commons' ? `${base}/media/${credits[first.file].src}` : undefined}>
+<Base lang={lang} path={`memes/${m.id}/`} title={m.name[lang]} description={m.summary[lang]} image={first?.type === 'commons' ? fileUrl(credits[first.file]) : undefined}>
   <article class="meme">
     <header>
       <h1>{m.name[lang]}</h1>
@@ -18,14 +21,14 @@ const first = m.media.find((x) => x.type === 'commons' && credits[x.file]);
       <p class="what">{m.summary[lang]}</p>
       <ul class="places">
         <li><a href={href(lang, `years/${yearSlug(m.year)}/`)}><b>{m.rank}</b>{ja ? `${yearIn(m.year, lang)}（${m.of}件中）` : `of ${m.of} ${yearIn(m.year, lang).startsWith('before') ? '' : 'in '}${yearIn(m.year, lang)}`}</a></li>
-        {m.countries.filter((c) => c !== 'INT').map((c) => <li><a href={href(lang, `countries/${c.toLowerCase()}/`)}><b>{m.inCountry[c][0]}</b>{ja ? `${country(c, lang)}（${m.inCountry[c][1]}件中）` : `of ${m.inCountry[c][1]} from ${country(c, lang)}`}</a></li>)}
+        {m.countries.filter((c) => c !== 'INT').map((c) => <li><a href={href(lang, `countries/${c.toLowerCase()}/#y${yearSlug(m.year)}`)}><b>{m.inCountry[c][0]}</b><img class="flag" src={`${base}/flags/${c.toLowerCase()}.svg`} width="28" height="21" alt="" />{ja ? `${country(c, lang)}の${yearIn(m.year, lang)}（${m.inCountry[c][1]}件中）` : `of ${m.inCountry[c][1]} from ${country(c, lang)}, ${yearIn(m.year, lang)}`}</a></li>)}
         <li><a href={href(lang, 'overall/')}><b>{m.overall}</b>{ja ? `総合（${memes.length}件中）` : `of ${memes.length} overall`}</a></li>
       </ul>
     </header>
     <div class="media">
       {shown.length === 0 && hasPicture(m) && <Picture meme={m} lang={lang} />}
       {shown.map((x) => x.type === 'commons'
-        ? <figure><img src={`${base}/media/${credits[x.file].src}`} width={credits[x.file].width} height={credits[x.file].height} alt={x.alt[lang]} />
+        ? <figure><img src={fileUrl(credits[x.file])} width={credits[x.file].width} height={credits[x.file].height} alt={x.alt[lang]} />
             <figcaption>{x.alt[lang]}{ja ? '。' : '. '}<a href={credits[x.file].page}>{credits[x.file].author}</a>{ja ? '、' : ', '}{credits[x.file].licenseUrl ? <a href={credits[x.file].licenseUrl}>{credits[x.file].license}</a> : credits[x.file].license}</figcaption></figure>
         : <figure><button class="yt" type="button" data-id={x.id} aria-label={`${ui.play[lang]}: ${x.alt[lang]}`}><img src={`https://i.ytimg.com/vi/${x.id}/hqdefault.jpg`} width="480" height="360" alt="" /><svg viewBox="0 0 68 48" aria-hidden="true"><path d="M0 0h68v48H0z" /><path d="m27 13 20 11-20 11z" fill="#fff" /></svg></button>
             <figcaption>{x.alt[lang]}{ja ? '。YouTube: ' : '. YouTube: '}<a href={`https://www.youtube.com/watch?v=${x.id}`}>{x.channel}</a></figcaption></figure>)}
@@ -39,7 +42,7 @@ const first = m.media.find((x) => x.type === 'commons' && credits[x.file]);
         <h2>{ui.score[lang]}</h2>
         <blockquote>{m.scores.because[lang]}</blockquote>
         <table class="detail"><tbody>
-          {keys.map((k) => <tr><th scope="row">{FIELD_LONG[k][lang]}</th><td class="bar"><span style={`--v:${m.scores![k] / 5}`}></span></td><td class="num">{points(m.scores!, k, WEIGHTS[k])}<small>/{WEIGHTS[k]}</small></td><td>{STEPS[k][lang][m.scores![k]]}</td></tr>)}
+          {keys.map((k) => <tr><th scope="row"><span class="with"><Icon path={FIELD_ICON[k]} size={22} />{FIELD_LONG[k][lang]}</span></th><td class="bar"><span style={`--v:${m.scores![k] / 5}`}></span></td><td class="num">{points(m.scores!, k, WEIGHTS[k])}<small>/{WEIGHTS[k]}</small></td><td>{STEPS[k][lang][m.scores![k]]}</td></tr>)}
           <tr class="sum"><th scope="row">{ui.total[lang]}</th><td></td><td class="num">{m.total}<small>/100</small></td><td></td></tr>
         </tbody></table>
       </>}
@@ -48,9 +51,9 @@ const first = m.media.find((x) => x.type === 'commons' && credits[x.file]);
     </div>
     <dl class="facts">
       <div><dt>{ui.year[lang]}</dt><dd>{when(m, lang)}</dd></div>
-      <div><dt>{ui.country[lang]}</dt><dd>{m.countries.map((c) => c === 'INT' ? (m.countries.length > 1 ? null : ui.notYear[lang]) : country(c, lang)).filter(Boolean).join(ja ? '、' : ', ')}</dd></div>
-      <div><dt>{ui.platform[lang]}</dt><dd>{m.platform}</dd></div>
-      <div><dt>{ui.form[lang]}</dt><dd><a href={`${href(lang, 'search/')}?form=${m.kind}`}>{KIND[m.kind][lang]}</a></dd></div>
+      <div><dt>{ui.country[lang]}</dt><dd><Flags codes={m.countries} lang={lang} link /></dd></div>
+      <div><dt>{ui.platform[lang]}</dt><dd class="with"><Icon {...platformIcon(m.platform)} size={20} />{m.platform}</dd></div>
+      <div><dt>{ui.form[lang]}</dt><dd><a href={`${href(lang, 'search/')}?form=${m.kind}`} class="with"><Icon path={KIND_ICON[m.kind]} size={20} />{KIND[m.kind][lang]}</a></dd></div>
       <div><dt>{ui.labels[lang]}</dt><dd class="tags">{m.labels.map((l) => <a href={`${href(lang, 'search/')}?label=${l}`}>{LABEL[l][lang]}</a>)}</dd></div>
     </dl>
   </article>

@@ -2,22 +2,24 @@
 import Base from '../../../layouts/Base.astro';
 import Picture from '../../../components/Picture.astro';
 import { byCountry, countries, type Lang } from '../../../lib/data';
-import { bothLangs, country, href } from '../../../lib/i18n';
+import { base, bothLangs, country, href, yearName, yearSlug } from '../../../lib/i18n';
 export const getStaticPaths = bothLangs;
 const { lang } = Astro.props as { lang: Lang };
-const title = lang === 'ja' ? '国別ランキング' : 'Rankings by country';
-const list = countries.map((c) => ({ c, rows: byCountry.get(c)! })).sort((a, b) => b.rows.length - a.rows.length || country(a.c, lang).localeCompare(country(b.c, lang), lang));
+const ja = lang === 'ja';
+const title = ja ? '国別・年別ランキング' : 'Every country, year by year';
+const size = (c: string) => byCountry.get(c)!.reduce((n, y) => n + y.rows.length, 0);
+const list = [...countries].sort((a, b) => size(b) - size(a) || country(a, lang).localeCompare(country(b, lang), lang));
 ---
 <Base lang={lang} path="countries/" title={title} here="countries">
   <h1 class="head">{title}</h1>
-  <p class="lead">{lang === 'ja' ? 'ミームは、最初に大きく広まった国に入れています。2つの国で同時に広まったものは両方に入ります。' : 'A meme belongs to the country where it first took off. One that took off in two countries is in both.'}</p>
+  <p class="lead">{ja ? 'それぞれの国の、新しい年から順に1位を並べています。ミームは、最初に大きく広まった国に入れています。' : 'Each country\'s No. 1 for its latest years. A meme belongs to the country where it first took off.'}</p>
   <ul class="lands">
-    {list.map(({ c, rows }) => (
-      <li><a href={href(lang, `countries/${c.toLowerCase()}/`)}>
-        <Picture meme={rows[0].meme} lang={lang} decorative />
-        <span><b>{country(c, lang)}</b><i>{rows.length}</i></span>
-        <em>{lang === 'ja' ? '1位 ' : 'No. 1: '}{rows[0].meme.name[lang]}</em>
-      </a></li>
-    ))}
+    {list.map((c) => {
+      const to = href(lang, `countries/${c.toLowerCase()}/`);
+      return <li>
+        <a class="land" href={to}><img class="flag" src={`${base}/flags/${c.toLowerCase()}.svg`} width="64" height="48" alt="" /><b>{country(c, lang)}</b><i>{ja ? `${size(c)}件` : size(c) === 1 ? '1 meme' : `${size(c)} memes`}</i></a>
+        <ol>{byCountry.get(c)!.slice(0, 5).map(({ year, rows }) => <li><a href={`${to}#y${yearSlug(year)}`}><Picture meme={rows[0].meme} lang={lang} decorative /><b>{yearName(year, lang)}</b><span>{rows[0].meme.name[lang]}</span></a></li>)}</ol>
+      </li>;
+    })}
   </ul>
 </Base>

@@ -19,6 +19,10 @@ sample: |
 note:
   en: He says hackers altered his page. He went along with the fame, later said that the film character Borat was based on him, and told a Turkish newspaper in 2020 that he was living quietly in Izmir.
   ja: 本人はページを改ざんされたと話している。有名になったことは受け入れ、のちに映画の主人公ボラットは自分がモデルだと主張した。2020年にはトルコの新聞が、イズミルで静かに暮らす様子を伝えている。
+media:
+  - type: commons
+    file: "File:Mahir Cagri.jpg"
+    alt: { en: "Mahir Çağrı at the ROFLCon internet culture conference in 2010", ja: "2010年、ネット文化の催しROFLConに登場したマヒル・チャール" }
 sources:
   - { title: "Hurriyet Daily News: First Turkish internet celebrity lives a calm life in Izmir", url: "https://www.hurriyetdailynews.com/first-turkish-internet-celebrity-lives-a-calm-life-in-izmir-157981" }
   - { title: "Wikipedia: Mahir Cagri", url: "https://en.wikipedia.org/wiki/Mahir_%C3%87a%C4%9Fr%C4%B1" }

@@ -18,6 +18,11 @@ sample: |
   me: doesn't study
   me: fails the test
   me: *surprised Pikachu face*
+media:
+  - type: youtube
+    id: Icbk_6iIL0o
+    channel: "The Daily Dot"
+    alt: { en: "A short history of the Surprised Pikachu meme by the news site The Daily Dot", ja: "びっくりピカチュウの歴史を短くまとめたニュースサイトThe Daily Dotの動画" }
 sources:
   - { title: "The Daily Dot: Surprised Pikachu meme", url: "https://www.dailydot.com/unclick/surprised-pikachu-meme/" }
   - { title: "Wikipedia: Pikachu", url: "https://en.wikipedia.org/wiki/Pikachu" }

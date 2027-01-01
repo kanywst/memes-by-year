@@ -3,16 +3,26 @@ import Base from '../../../layouts/Base.astro';
 import Champion from '../../../components/Champion.astro';
 import Table from '../../../components/Table.astro';
 import { byCountry, countries, type Lang } from '../../../lib/data';
-import { bothLangs, country, href, ui } from '../../../lib/i18n';
+import { base, bothLangs, country, href, yearIn, yearName, yearSlug } from '../../../lib/i18n';
 export const getStaticPaths = () => bothLangs().flatMap(({ params, props }) => countries.map((c) => ({ params: { ...params, code: c.toLowerCase() }, props: { ...props, c } })));
 const { lang, c } = Astro.props as { lang: Lang; c: string };
-const rows = byCountry.get(c)!;
+const ja = lang === 'ja';
+const list = byCountry.get(c)!;
 const name = country(c, lang);
-const title = lang === 'ja' ? `${name}のミームランキング` : `Top memes from ${name}`;
+const title = ja ? `${name}の年別ミームランキング` : `Top memes from ${name}, year by year`;
+const of = (y: number) => (ja ? `${name}、${yearIn(y, lang)}の1位` : `No. 1 from ${name}, ${yearIn(y, lang)}`);
 ---
 <Base lang={lang} path={`countries/${c.toLowerCase()}/`} title={title} here="countries">
-  <h1 class="head">{title}</h1>
-  <Champion meme={rows[0].meme} lang={lang} title={lang === 'ja' ? `${name}の1位` : `No. 1 from ${name}`} />
-  {rows.length > 1 && <Table rows={rows.slice(1)} all={rows.map((r) => r.place)} lang={lang} showYear caption={title} />}
-  <p class="more"><a href={href(lang, 'countries/')}>{lang === 'ja' ? 'ほかの国を見る' : `All ${ui.countries.en.toLowerCase()}`}</a></p>
+  <h1 class="head flagged"><img class="flag" src={`${base}/flags/${c.toLowerCase()}.svg`} width="80" height="60" alt="" />{name}</h1>
+  <nav class="yearbar" aria-label={ja ? `${name}の年` : `Years for ${name}`}>{list.map(({ year }) => <a href={`#y${yearSlug(year)}`}>{yearName(year, lang)}</a>)}</nav>
+  {list.map(({ year, rows }) => (
+    <section class="in-year" id={`y${yearSlug(year)}`}>
+      <h2><a href={href(lang, `years/${yearSlug(year)}/`)}>{yearName(year, lang)}</a></h2>
+      <div>
+        <Champion meme={rows[0].meme} lang={lang} title={of(year)} compact />
+        {rows.length > 1 && <Table rows={rows.slice(1)} all={rows.map((r) => r.place)} lang={lang} showYear={!year} caption={`${name} ${yearName(year, lang)}`} compact />}
+      </div>
+    </section>
+  ))}
+  <p class="more"><a href={href(lang, 'countries/')}>{ja ? 'ほかの国を見る' : 'All countries'}</a></p>
 </Base>

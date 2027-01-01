@@ -1,19 +1,21 @@
 ---
 import { WEIGHTS, type Field, type Lang, type Meme } from '../lib/data';
 import { FIELD, FIELD_LONG, placeText, ui } from '../lib/i18n';
+import { FIELD_ICON } from '../lib/icons';
+import Icon from './Icon.astro';
 import Row from './Row.astro';
-interface Props { rows: { meme: Meme; place: number }[]; all?: number[]; lang: Lang; showYear?: boolean; caption: string }
-const { rows, lang, showYear = false, caption } = Astro.props;
+interface Props { rows: { meme: Meme; place: number }[]; all?: number[]; lang: Lang; showYear?: boolean; caption: string; compact?: boolean }
+const { rows, lang, showYear = false, caption, compact = false } = Astro.props;
 const all = Astro.props.all ?? rows.map((r) => r.place);
 ---
-<table class="ranking">
+<table class:list={['ranking', { compact }]}>
   <caption class="vh">{caption}</caption>
   <thead>
     <tr>
       <th scope="col">{ui.rank[lang]}</th><td></td><th scope="col">{ui.meme[lang]}</th>
       {showYear && <th scope="col">{ui.year[lang]}</th>}
       <th scope="col" class="where">{ui.country[lang]}</th><th scope="col" class="num">{ui.total[lang]}</th>
-      {(Object.keys(WEIGHTS) as Field[]).map((k) => <th scope="col" class="num part" title={FIELD_LONG[k][lang]}>{FIELD[k][lang]}</th>)}
+      {(Object.keys(WEIGHTS) as Field[]).map((k) => <th scope="col" class="num part" title={FIELD_LONG[k][lang]}><Icon path={FIELD_ICON[k]} size={22} />{FIELD[k][lang]}</th>)}
     </tr>
   </thead>
   <tbody>{rows.map((r) => <Row meme={r.meme} lang={lang} place={placeText(r.place, all)} showYear={showYear} />)}</tbody>

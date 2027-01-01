@@ -1,7 +1,9 @@
-import { EARLY, FIRST_YEAR, bucket, type Field, type Lang, type Meme, type Scores, type Text } from './data';
+import { EARLY, FIRST_YEAR, bucket, type Credit, type Field, type Lang, type Meme, type Scores, type Text } from './data';
 
 export const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 export const href = (lang: Lang, path = '') => `${base}/${lang === 'ja' ? 'ja/' : ''}${path}`;
+
+export const fileUrl = (c: Credit) => (c.src ? `${base}/media/${c.src}` : c.remote!);
 
 export const ui = {
   site: { en: 'Memes by Year', ja: '世界ミーム年鑑' },

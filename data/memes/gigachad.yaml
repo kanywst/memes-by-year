@@ -17,6 +17,11 @@ usage:
 note:
   en: The photos are heavily edited and it is disputed whether Khalimov exists as shown. The word Chad was spread by incel forums, which are known for misogyny.
   ja: 写真は大きく加工されていて、ハリモフが写真どおりの姿で実在するのかは議論がある。「チャド」という言葉は、女性蔑視で知られるインセル（不本意な独身者）の掲示板で広まった。
+media:
+  - type: youtube
+    id: TZudFcSE2ts
+    channel: "Know Your Meme"
+    alt: { en: "Know Your Meme's video asking whether Ernest Khalimov, the man in the GigaChad pictures, is real", ja: "GigaChadの画像の男性エルネスト・ハリモフは実在するのかを調べるKnow Your Memeの解説動画" }
 sources:
   - { title: "The Daily Dot: Meme History: Gigachad", url: "https://dailydot.com/meme-history-gigachad" }
   - { title: "Know Your Meme: GigaChad", url: "https://knowyourmeme.com/memes/gigachad" }

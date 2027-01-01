@@ -1,7 +1,11 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { watch, type Lang } from '../../lib/data';
-import { KIND, STATUS, bothLangs, places } from '../../lib/i18n';
+import Flags from '../../components/Flags.astro';
+import Icon from '../../components/Icon.astro';
+import Picture from '../../components/Picture.astro';
+import { credits, watch, type Lang } from '../../lib/data';
+import { KIND, STATUS, bothLangs } from '../../lib/i18n';
+import { KIND_ICON, platformIcon } from '../../lib/icons';
 export const getStaticPaths = bothLangs;
 const { lang } = Astro.props as { lang: Lang };
 const { year, updated, items } = watch[0];
@@ -12,13 +16,14 @@ const order = ['rising', 'peaking', 'fading'];
 <Base lang={lang} path="now/" title={title} here="now">
   <h1 class="head">{title}</h1>
   <p class="lead">{lang === 'ja'
-    ? `いま広がっているミームです。まだ順位は付けません。毎月見直し、年末まで残ったものを${year}年のランキングに入れます。最終更新は${day(updated)}。`
-    : `Memes that are spreading right now. They have no rank yet. We check them every month, and the ones that last until December go into the ${year} ranking. Last updated ${day(updated)}.`}</p>
+    ? `いま広がっているミームです。まだ順位は付けません。毎週見直し、年末まで残ったものを${year}年のランキングに入れます。最終更新は${day(updated)}。`
+    : `Memes that are spreading right now. They have no rank yet. We check them every week, and the ones that last until December go into the ${year} ranking. Last updated ${day(updated)}.`}</p>
   <ul class="now">
     {[...items].sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status)).map((i) => (
       <li id={i.id}>
+        {i.media?.length ? <figure><div class="shot"><Picture meme={i} lang={lang} /></div>{i.media.slice(0, 1).map((x) => <figcaption>{x.type === 'youtube' ? <>YouTube: <a href={`https://www.youtube.com/watch?v=${x.id}`}>{x.channel}</a></> : credits[x.file] && <><a href={credits[x.file].page}>{credits[x.file].author}</a>{lang === 'ja' ? '、' : ', '}{credits[x.file].license}</>}</figcaption>)}</figure> : <div />}
         <div><span class:list={['status', i.status]}>{STATUS[i.status][lang]}</span><h2>{i.name[lang]}</h2>{i.original && <p class="orig">{i.original}</p>}
-          <p class="meta">{places(i, lang)}{lang === 'ja' ? '、' : ', '}{i.platform}{lang === 'ja' ? '、' : ', '}{KIND[i.kind][lang]}</p></div>
+          <p class="meta"><Flags codes={i.countries} lang={lang} /><span class="with"><Icon path={KIND_ICON[i.kind]} size={20} />{KIND[i.kind][lang]}</span><span class="with"><Icon {...platformIcon(i.platform)} />{i.platform}</span></p></div>
         <div><p>{i.summary[lang]}</p><p class="why">{i.why[lang]}</p>
           <ul class="src">{i.sources.map((s) => <li><a href={s.url}>{s.title}</a></li>)}</ul></div>
       </li>

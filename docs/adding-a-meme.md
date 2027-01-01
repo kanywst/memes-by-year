@@ -23,7 +23,7 @@ usage:                 # how people used it: when would you post this, and what 
 sample: |              # only for phrases, short copypasta and text art: the text itself, in the original language
   ...
 note: { en: ..., ja: ... }   # only when needed: disputed origin, later political use, harm to a real person
-media:                 # leave out if nothing qualifies
+media:                 # every entry needs one
   - type: commons      # freely licensed file on Wikimedia Commons
     file: "File:Example.jpg"
     alt: { en: ..., ja: ... }
@@ -49,7 +49,7 @@ One entry per idea: variants go into the entry of the meme they came from. When 
 
 - Write only what an opened source says. If sources disagree on the year, take the best documented one and say so in `note`.
 - At least one source should be something other than a wiki or Know Your Meme: news, a paper, an archive, the creator.
-- Media order: Commons, then YouTube. Anything else is somebody's copyright, so link to it as a source instead.
+- Every meme has a picture. Take the first that exists: the original on Commons or its owner's YouTube channel; a video about it from a news outlet or broadcaster on YouTube; a Commons picture of the person, place or thing behind it. For the last two, the alt text says what is shown and how it relates. Anything else is somebody's copyright, so link to it as a source instead.
 - Quote no more than a line or two of song lyrics or other copyrighted text.
 - Japanese is written as Japanese, not translated word for word. Use the name people in Japan use.
 - Leave out sexual or gore shock content, hate content, and memes whose whole point is mocking a private person or a child. If someone became a meme against their will but has since spoken about it publicly, include it with a `note`, and use only the name they use in public.
