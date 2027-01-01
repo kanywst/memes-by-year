@@ -21,7 +21,7 @@ const get = async (u) => {
     const r = await fetch(u, { headers: UA });
     if (r.ok) return r;
     if (i === 5 || ![429, 500, 502, 503].includes(r.status)) throw new Error(`HTTP ${r.status} ${u}`);
-    await new Promise((s) => setTimeout(s, Math.min(20, Number(r.headers.get('retry-after')) || 2 * (i + 1)) * 1000));
+    await new Promise((s) => setTimeout(s, Math.min(90, Number(r.headers.get('retry-after')) || 2 * (i + 1)) * 1000));
   }
 };
 
