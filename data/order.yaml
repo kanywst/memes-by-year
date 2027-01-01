@@ -1,0 +1,4 @@
+# The maintainer's own order for a year. Overrides the computed one. List ids from first to last;
+# ids left out follow in computed order.
+# 2026: [some-id, another-id]
+{}

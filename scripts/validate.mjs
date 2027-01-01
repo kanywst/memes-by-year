@@ -1,0 +1,98 @@
+// Checks data/memes/*.yaml. --online also asks Commons and YouTube whether each image or video exists.
+// Usage: node scripts/validate.mjs [--online] [id ...]
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { parse } from 'yaml';
+
+export const KINDS = ['image', 'video', 'phrase', 'text-art', 'copypasta', 'dance', 'pose', 'challenge', 'character', 'sound', 'format', 'event'];
+export const LABELS = ['animals', 'games', 'anime-manga', 'film-tv', 'music', 'politics', 'sports', 'tech', 'work-school', 'food', 'celebrities', 'advertising', 'news', 'relationships', 'science', 'slang', 'reaction', 'absurd', 'wholesome', 'hoax-legend', 'nostalgia', 'art-design', 'ai-generated', 'internet-culture'];
+const LICENSE_OK = /^(CC0|CC BY(-SA)? \d\.\d|Public domain|MIT|Apache|GPL|LGPL|OFL|FAL|Copyrighted free use|Attribution)/i;
+const args = process.argv.slice(2);
+const online = args.includes('--online');
+const only = args.filter((a) => !a.startsWith('--'));
+const dir = new URL('../data/memes/', import.meta.url);
+const errors = [];
+const all = [];
+
+const text = (v) => typeof v === 'string' && v.trim().length > 0;
+const both = (v) => v && text(v.en) && text(v.ja);
+const url = (v) => { try { return /^https?:$/.test(new URL(v).protocol); } catch { return false; } };
+
+for (const f of readdirSync(dir).filter((f) => f.endsWith('.yaml')).sort()) {
+  const id = f.replace(/\.yaml$/, '');
+  if (only.length && !only.includes(id)) continue;
+  const bad = (m) => errors.push(`${id}: ${m}`);
+  let m;
+  try { m = parse(readFileSync(new URL(f, dir), 'utf8')); } catch (e) { bad(`YAML: ${e.message}`); continue; }
+  all.push([id, m]);
+  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id)) bad('file name must be kebab-case ascii');
+  if (!both(m.name)) bad('name.en and name.ja are required');
+  if (!Number.isInteger(m.year) || m.year < 1800 || m.year > 2027) bad('year must be an integer');
+  if (m.month !== undefined && !(Number.isInteger(m.month) && m.month >= 1 && m.month <= 12)) bad('month must be 1-12');
+  if (!(Array.isArray(m.countries) && m.countries.length && m.countries.every((c) => /^([A-Z]{2}|INT)$/.test(c)))) bad('countries: ISO 3166 alpha-2 codes, or INT');
+  if (!text(m.platform)) bad('platform is required');
+  if (!KINDS.includes(m.kind)) bad(`kind must be one of ${KINDS.join(', ')}`);
+  if (!(Array.isArray(m.labels) && m.labels.length >= 1 && m.labels.length <= 3 && m.labels.every((l) => LABELS.includes(l)))) bad(`labels: 1 to 3 of ${LABELS.join(', ')}`);
+  for (const k of ['summary', 'origin', 'usage']) if (!both(m[k])) bad(`${k}.en and ${k}.ja are required`);
+  if (m.sample !== undefined && !text(m.sample)) bad('sample must be text');
+  if (m.note !== undefined && !both(m.note)) bad('note needs en and ja');
+  if (!Array.isArray(m.sources) || m.sources.length < 2) bad('at least 2 sources');
+  for (const s of m.sources ?? []) if (!text(s.title) || !url(s.url)) bad(`bad source ${JSON.stringify(s)}`);
+  for (const i of m.media ?? []) {
+    if (!both(i.alt)) bad('media.alt needs en and ja');
+    if (i.type === 'commons') {
+      if (!/^File:.+\.\w+$/.test(i.file ?? '')) bad('commons media needs file: "File:..."');
+    } else if (i.type === 'youtube') {
+      if (!/^[\w-]{11}$/.test(i.id ?? '')) bad('youtube media needs an 11-character id');
+      if (!text(i.channel)) bad('youtube media needs channel');
+    } else bad(`unknown media type ${i.type}`);
+    if (!online) continue;
+    try {
+      if (i.type === 'commons') {
+        const r = await fetch('https://commons.wikimedia.org/w/api.php?format=json&action=query&prop=imageinfo&iiprop=extmetadata&titles=' + encodeURIComponent(i.file), { headers: { 'user-agent': 'memes-by-year/0.1 (static site build)' } });
+        const p = Object.values((await r.json()).query.pages)[0];
+        const lic = p.imageinfo?.[0]?.extmetadata?.LicenseShortName?.value;
+        if (!p.imageinfo) bad(`not on Commons: ${i.file}`);
+        else if (!LICENSE_OK.test(lic ?? '')) bad(`license "${lic}" not accepted: ${i.file}`);
+      } else {
+        const r = await fetch(`https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=${i.id}`);
+        if (!r.ok) bad(`YouTube ${i.id}: HTTP ${r.status}`);
+        else { const j = await r.json(); if (j.author_name !== i.channel) bad(`YouTube ${i.id}: channel is "${j.author_name}", not "${i.channel}"`); }
+      }
+    } catch (e) { bad(`${i.file ?? i.id}: ${e.cause?.message ?? e.message}`); }
+  }
+}
+if (!only.length) {
+  const ids = new Set(all.map(([id]) => id));
+  const load = (p) => { const u = new URL(`../data/${p}`, import.meta.url); return existsSync(u) ? parse(readFileSync(u, 'utf8')) ?? {} : {}; };
+  const scores = load('scores.yaml');
+  for (const id of ids) if (!scores[id]) errors.push(`scores.yaml: no scores for ${id}`);
+  for (const [id, s] of Object.entries(scores)) {
+    if (!ids.has(id)) errors.push(`scores.yaml: no meme called ${id}`);
+    for (const k of ['reach', 'press', 'lasting', 'offshoots']) if (!Number.isInteger(s[k]) || s[k] < 0 || s[k] > 5) errors.push(`scores.yaml: ${id}.${k} must be 0-5`);
+  }
+  for (const [y, list] of Object.entries(load('order.yaml')))
+    for (const id of list) if (all.find(([i]) => i === id)?.[1].year !== Number(y)) errors.push(`order.yaml: ${id} is not a ${y} meme`);
+  const wdir = new URL('../data/watch/', import.meta.url);
+  for (const f of readdirSync(wdir).filter((f) => f.endsWith('.yaml'))) {
+    const seen = new Set();
+    for (const i of parse(readFileSync(new URL(f, wdir), 'utf8')).items ?? []) {
+      const bad = (m) => errors.push(`watch/${f} ${i.id}: ${m}`);
+      if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(i.id ?? '') || seen.has(i.id)) bad('id must be unique kebab-case');
+      seen.add(i.id);
+      for (const k of ['name', 'summary', 'why']) if (!both(i[k])) bad(`${k}.en and ${k}.ja are required`);
+      if (!KINDS.includes(i.kind)) bad(`unknown kind ${i.kind}`);
+      if (!i.labels?.length || !i.labels.every((l) => LABELS.includes(l))) bad('unknown or missing labels');
+      if (!['rising', 'peaking', 'fading'].includes(i.status)) bad('status must be rising, peaking or fading');
+      for (const k of ['firstSeen', 'checked']) if (Number.isNaN(Date.parse(i[k]))) bad(`${k} must be a date`);
+      if (!i.sources?.length || !i.sources.every((s) => text(s.title) && url(s.url))) bad('needs a source with title and url');
+    }
+  }
+}
+const names = new Map();
+for (const [id, m] of all) {
+  const k = m?.name?.en?.toLowerCase();
+  if (names.has(k)) errors.push(`${id}: same English name as ${names.get(k)}`);
+  names.set(k, id);
+}
+if (errors.length) { console.error(errors.join('\n')); console.error(`\n${errors.length} problem(s) in ${all.length} memes`); process.exit(1); }
+console.log(`${all.length} memes OK${online ? ' (media checked online)' : ''}`);
