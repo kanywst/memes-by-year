@@ -36,9 +36,8 @@ h2.head { font-size: clamp(28px, 3.6vw, 42px); padding-top: 60px; }
 .pic { width: 100%; height: 100%; object-fit: cover; background: var(--tile); }
 .pic.video { object-fit: cover; aspect-ratio: 16 / 9; }
 .pic.words { display: flex; align-items: center; justify-content: center; text-align: center; padding: 6%; overflow: hidden; container-type: size; color: var(--ink); font-weight: 600; line-height: 1.15; }
-.pic.words span { font-size: clamp(9px, 11cqi, 64px); overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
-.pic.words.small span { font-size: clamp(8px, 7cqi, 40px); }
-.pic.words.art span { display: block; white-space: pre; font: 400 clamp(5px, 5.4cqi, 30px)/1.15 'MS PGothic', 'IPAMonaPGothic', 'Mona', 'Hiragino Kaku Gothic ProN', sans-serif; }
+.pic.words span { font-size: var(--fs); overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.pic.words.art span { display: block; white-space: pre; font: 400 var(--fs)/1.1 'MS PGothic', 'IPAMonaPGothic', 'Mona', 'Hiragino Kaku Gothic ProN', sans-serif; }
 
 .champion { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(20px, 3.4vw, 46px); padding: 32px var(--pad) 30px; align-items: center; }
 .champion .shot { aspect-ratio: 5 / 3; overflow: hidden; display: block; }
