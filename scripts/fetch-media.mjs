@@ -21,33 +21,39 @@ const get = async (u) => {
     const r = await fetch(u, { headers: UA });
     if (r.ok) return r;
     if (i === 5 || ![429, 500, 502, 503].includes(r.status)) throw new Error(`HTTP ${r.status} ${u}`);
-    await new Promise((s) => setTimeout(s, 2000 * (i + 1)));
+    await new Promise((s) => setTimeout(s, Math.min(20, Number(r.headers.get('retry-after')) || 2 * (i + 1)) * 1000));
   }
 };
 
 let failed = 0;
 const result = {};
-const queue = [...wanted].sort();
-async function worker() {
-  for (let file; (file = queue.shift()); ) {
-    if (known[file] && existsSync(new URL(known[file].src, out))) { result[file] = known[file]; continue; }
+const missing = [];
+for (const file of [...wanted].sort()) {
+  if (known[file] && existsSync(new URL(known[file].src, out))) result[file] = known[file];
+  else missing.push(file);
+}
+const pause = (ms) => new Promise((s) => setTimeout(s, ms));
+// Commons limits unregistered clients, so ask about 50 files at a time and download one by one.
+for (let i = 0; i < missing.length; i += 50) {
+  const batch = missing.slice(i, i + 50);
+  const api = 'https://commons.wikimedia.org/w/api.php?format=json&action=query&prop=imageinfo&iiprop=url|extmetadata|mime&iiurlwidth=960&titles=' + encodeURIComponent(batch.join('|'));
+  const { query } = await (await get(api)).json();
+  const title = new Map((query.normalized ?? []).map((n) => [n.from, n.to]));
+  for (const file of batch) {
     try {
-      const api = 'https://commons.wikimedia.org/w/api.php?format=json&action=query&prop=imageinfo&iiprop=url|extmetadata|mime&iiurlwidth=960&titles=' + encodeURIComponent(file);
-      const info = Object.values((await (await get(api)).json()).query.pages)[0].imageinfo?.[0];
+      const info = Object.values(query.pages).find((p) => p.title === (title.get(file) ?? file))?.imageinfo?.[0];
       if (!info) throw new Error('not on Commons');
       const x = info.extmetadata;
-      const base = createHash('sha1').update(file).digest('hex').slice(0, 12);
       const animated = info.mime === 'image/gif';
       const buf = Buffer.from(await (await get(animated ? info.url : info.thumburl)).arrayBuffer());
-      const img = sharp(buf, { animated }).resize({ width: 960, withoutEnlargement: true }).webp({ quality: 80 });
-      const { info: meta, data } = await img.toBuffer({ resolveWithObject: true });
-      const src = `${base}.webp`;
+      const { info: meta, data } = await sharp(buf, { animated }).resize({ width: 960, withoutEnlargement: true }).webp({ quality: 80 }).toBuffer({ resolveWithObject: true });
+      const src = `${createHash('sha1').update(file).digest('hex').slice(0, 12)}.webp`;
       writeFileSync(new URL(src, out), data);
       result[file] = { src, width: meta.width, height: meta.pageHeight ?? meta.height, author: plain(x.Artist?.value) || 'Unknown author', license: plain(x.LicenseShortName?.value), licenseUrl: x.LicenseUrl?.value ?? null, page: info.descriptionurl };
+      await pause(400);
     } catch (e) { failed++; console.error(`${file}: ${e.message}`); }
   }
 }
-await Promise.all([worker(), worker(), worker()]);
 writeFileSync(index, JSON.stringify(Object.fromEntries(Object.entries(result).sort()), null, 2) + '\n');
 const keep = new Set(Object.values(result).map((r) => r.src));
 if (!failed) for (const f of readdirSync(out)) if (!keep.has(f)) rmSync(new URL(f, out));
