@@ -17,12 +17,12 @@ jobs:
       - name: Check every source URL
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
-          # Some publishers answer bots with 403, 406 or 429; those pages were checked by hand.
+          # Some publishers answer bots with 307, 403, 406 or 429; those pages were checked by hand.
           args: >-
             --no-progress
             --max-concurrency 8
             --timeout 30
-            --accept '200..=299,403,406,429'
+            --accept '200..=299,307,403,406,429'
             --user-agent 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36'
             'data/**/*.yaml'
           fail: true
