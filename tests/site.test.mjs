@@ -63,3 +63,11 @@ test('the method page matches the documented steps', () => {
 test('pictures carry an author and a licence', () => {
   for (const [file, c] of Object.entries(JSON.parse(readFileSync(new URL('../data/media.json', import.meta.url), 'utf8')))) assert.ok(c.author && c.license && c.page, file);
 });
+
+test('a shared first place is announced as shared', () => {
+  for (const [page, text] of html) {
+    if (!/^years\/[^/]+\/index\.html$/.test(page) || page === 'years/index.html') continue;
+    const shared = /class="place"[^>]*>=1</.test(text);
+    assert.equal(/class="no"[^>]*>Joint No\. 1/.test(text), shared, page);
+  }
+});
