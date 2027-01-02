@@ -2,7 +2,7 @@ name: { en: The Blair Witch Legend, ja: ブレア・ウィッチの伝説 }
 year: 1999
 month: 7
 countries: [US, INT]
-platform: Website
+platform: Websites
 kind: event
 labels: [hoax-legend, film-tv, internet-culture]
 summary:

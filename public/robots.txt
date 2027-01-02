@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://kanywst.github.io/memes-by-year/sitemap-index.xml

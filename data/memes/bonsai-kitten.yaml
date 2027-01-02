@@ -5,7 +5,7 @@ year: 2000
 month: 12
 countries:
   - US
-platform: Web
+platform: Websites
 kind: event
 labels:
   - hoax-legend

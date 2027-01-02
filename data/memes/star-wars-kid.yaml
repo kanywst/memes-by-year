@@ -5,7 +5,7 @@ year: 2003
 month: 4
 countries:
   - CA
-platform: P2P
+platform: File sharing
 kind: video
 labels:
   - film-tv
