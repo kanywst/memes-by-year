@@ -28,7 +28,8 @@ const nav = [
     <link rel="alternate" hreflang="en" href={abs(href('en', path))} />
     <link rel="alternate" hreflang="ja" href={abs(href('ja', path))} />
     <link rel="alternate" hreflang="x-default" href={abs(href('en', path))} />
-    <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
+    <link rel="icon" href={`${base}/favicon.png`} type="image/png" sizes="96x96" />
+    <link rel="apple-touch-icon" href={`${base}/apple-touch-icon.png`} />
     <meta property="og:title" content={title ?? ui.site[lang]} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={abs(href(lang, path))} />
@@ -44,7 +45,7 @@ const nav = [
   <body>
     <a class="skip" href="#main">{lang === 'ja' ? '本文へ' : 'Skip to content'}</a>
     <header class="site">
-      <a class="name" href={href(lang)}><img src={`${base}/favicon.svg`} width="38" height="38" alt="" />{ui.site[lang]}</a>
+      <a class="name" href={href(lang)}><img src={`${base}/logo-small.webp`} width="56" height="56" alt="" />{ui.site[lang]}</a>
       <nav aria-label={lang === 'ja' ? 'メニュー' : 'Main'}>
         {nav.map(([to, label, key]) => <a href={href(lang, to)} aria-current={here === key ? 'page' : undefined}>{label}</a>)}
       </nav>

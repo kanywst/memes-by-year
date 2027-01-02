@@ -1,3 +1,5 @@
+<img src="public/logo.png" alt="A smug monkey wearing a blue first-place rosette" width="150" align="right">
+
 # Memes by Year
 
 Memes from around the world, sorted by year and ranked on the same five tests. Each one says what it is, where it came from and how people use it, with sources. In English and Japanese.
