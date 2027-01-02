@@ -18,8 +18,8 @@ const i = years.indexOf(year);
   <h1 class="vh">{title}</h1>
   <Champion meme={list[0]} lang={lang} title={lang === 'ja' ? `${yearIn(year, lang)}の1位` : `No. 1 ${year ? 'of ' : 'from '}${yearIn(year, lang)}`} />
   {overridden(year) && <p class="aside">{ui.ownOrder[lang]}</p>}
-  {rows.length > 1 && <RunnersUp rows={rows.slice(1, 3)} all={rows.map((r) => r.place)} lang={lang} showYear={!year} />}
-  {rows.length > 3 && <Table rows={rows.slice(3)} all={rows.map((r) => r.place)} lang={lang} showYear={!year} caption={title} />}
+  {rows.length > 1 && <RunnersUp rows={rows.slice(1, 5)} all={rows.map((r) => r.place)} lang={lang} showYear={!year} />}
+  {rows.length > 5 && <Table rows={rows.slice(5)} all={rows.map((r) => r.place)} lang={lang} showYear={!year} caption={title} />}
   <nav class="pager" aria-label={lang === 'ja' ? '前後の年' : 'Other years'}>
     {i + 1 < years.length && <a href={href(lang, `years/${yearSlug(years[i + 1])}/`)} rel="prev">{yearName(years[i + 1], lang)}</a>}
     {i > 0 && <a class="next" href={href(lang, `years/${yearSlug(years[i - 1])}/`)} rel="next">{yearName(years[i - 1], lang)}</a>}

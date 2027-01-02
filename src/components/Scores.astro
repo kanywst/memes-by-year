@@ -1,12 +1,10 @@
 ---
 import { WEIGHTS, type Field, type Lang, type Meme } from '../lib/data';
-import { FIELD_ICON } from '../lib/icons';
-import Icon from './Icon.astro';
 import { FIELD, points, ui } from '../lib/i18n';
 interface Props { meme: Meme; lang: Lang }
 const { meme, lang } = Astro.props;
 ---
 <dl class="scores">
   <div class="sum"><dt><span>{ui.outOf[lang]}</span></dt><dd>{meme.total}</dd></div>
-  {meme.scores && (Object.keys(WEIGHTS) as Field[]).map((k) => <div><dt><Icon path={FIELD_ICON[k]} size={22} /><span>{FIELD[k][lang]}</span></dt><dd>{points(meme.scores!, k, WEIGHTS[k])}<small>/{WEIGHTS[k]}</small></dd></div>)}
+  {meme.scores && (Object.keys(WEIGHTS) as Field[]).map((k) => <div><dt><span>{FIELD[k][lang]}</span></dt><dd>{points(meme.scores!, k, WEIGHTS[k])}<small>/{WEIGHTS[k]}</small><i class="meter" style={`--v:${points(meme.scores!, k, WEIGHTS[k]) / WEIGHTS[k]}`}></i></dd></div>)}
 </dl>

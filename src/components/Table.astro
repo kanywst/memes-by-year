@@ -15,7 +15,7 @@ const all = Astro.props.all ?? rows.map((r) => r.place);
       <th scope="col">{ui.rank[lang]}</th><td></td><th scope="col">{ui.meme[lang]}</th>
       {showYear && <th scope="col">{ui.year[lang]}</th>}
       <th scope="col" class="where">{ui.country[lang]}</th><th scope="col" class="num">{ui.total[lang]}</th>
-      {(Object.keys(WEIGHTS) as Field[]).map((k) => <th scope="col" class="num part" title={FIELD_LONG[k][lang]}><Icon path={FIELD_ICON[k]} size={22} />{FIELD[k][lang]}</th>)}
+      {(Object.keys(WEIGHTS) as Field[]).map((k) => <th scope="col" class="num part" title={FIELD_LONG[k][lang]}><Icon path={FIELD_ICON[k]} size={22} />{FIELD[k][lang]}<small>/{WEIGHTS[k]}</small></th>)}
     </tr>
   </thead>
   <tbody>{rows.map((r) => <Row meme={r.meme} lang={lang} place={placeText(r.place, all)} showYear={showYear} />)}</tbody>

@@ -1,12 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
-import Champion from '../../components/Champion.astro';
+import Hall from '../../components/Hall.astro';
 import RunnersUp from '../../components/RunnersUp.astro';
 import Table from '../../components/Table.astro';
-import Wall from '../../components/Wall.astro';
-import YearBar from '../../components/YearBar.astro';
 import { byYear, years, type Lang } from '../../lib/data';
-import { bothLangs, href, ui } from '../../lib/i18n';
+import { bothLangs, href } from '../../lib/i18n';
 export const getStaticPaths = bothLangs;
 const { lang } = Astro.props as { lang: Lang };
 const y = years[0];
@@ -14,12 +12,11 @@ const list = byYear.get(y)!;
 const rows = list.map((meme) => ({ meme, place: meme.rank }));
 ---
 <Base lang={lang} path="">
-  <h1 class="vh">{ui.site[lang]}</h1>
-  <YearBar lang={lang} />
-  <Champion meme={list[0]} lang={lang} title={lang === 'ja' ? `${y}年の1位` : `No. 1 of ${y}`} />
-  <RunnersUp rows={rows.slice(1, 3)} all={rows.map((r) => r.place)} lang={lang} />
-  <Table rows={rows.slice(3, 10)} all={rows.map((r) => r.place)} lang={lang} caption={lang === 'ja' ? `${y}年のランキング` : `Ranking for ${y}`} />
+  <h1 class="banner">{lang === 'ja' ? '世界のミーム、それぞれの年の1位' : 'The No. 1 meme of every year'}</h1>
+  <p class="rule"><a href={href(lang, 'method/')}>{lang === 'ja' ? '広がり、寿命、知名度、派生、参加の5つの基準で、100点満点で採点' : 'Scored out of 100 on spread, staying power, fame offline, offshoots and how easy it is to join in'}</a></p>
+  <Hall lang={lang} />
+  <h2 class="head">{lang === 'ja' ? `${y}年の2位から` : `${y}, from No. 2`}</h2>
+  <RunnersUp rows={rows.slice(1, 5)} all={rows.map((r) => r.place)} lang={lang} />
+  <Table rows={rows.slice(5, 10)} all={rows.map((r) => r.place)} lang={lang} caption={lang === 'ja' ? `${y}年のランキング` : `Ranking for ${y}`} />
   <p class="more"><a href={href(lang, `years/${y}/`)}>{lang === 'ja' ? `${y}年の全${list.length}件を見る` : `See all ${list.length} from ${y}`}</a></p>
-  <h2 class="head">{ui.winners[lang]}</h2>
-  <Wall lang={lang} skip={1} />
 </Base>

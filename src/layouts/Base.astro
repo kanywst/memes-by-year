@@ -44,7 +44,7 @@ const nav = [
   <body>
     <a class="skip" href="#main">{lang === 'ja' ? '本文へ' : 'Skip to content'}</a>
     <header class="site">
-      <a class="name" href={href(lang)}>{ui.site[lang]}</a>
+      <a class="name" href={href(lang)}><img src={`${base}/favicon.svg`} width="38" height="38" alt="" />{ui.site[lang]}</a>
       <nav aria-label={lang === 'ja' ? 'メニュー' : 'Main'}>
         {nav.map(([to, label, key]) => <a href={href(lang, to)} aria-current={here === key ? 'page' : undefined}>{label}</a>)}
       </nav>

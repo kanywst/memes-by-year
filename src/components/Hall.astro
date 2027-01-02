@@ -1,0 +1,32 @@
+---
+// The front page: the newest No. 1 large, and the No. 1 of every other year around it.
+import { byYear, watch, years, type Lang } from '../lib/data';
+import { base, country, href, ui, yearName, yearSlug } from '../lib/i18n';
+import { WORLD } from '../lib/icons';
+import Icon from './Icon.astro';
+import Picture from './Picture.astro';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ja = lang === 'ja';
+const [now, ...past] = years;
+const top = byYear.get(now)![0];
+// The newest memes fill what is left of the last row, for each number of columns the grid can have.
+const rest = (cols: number, big: number) => cols - ((big + past.length) % cols);
+// Long names lose what stands in brackets, so that a tile never cuts a name short.
+const short = (name: string) => (name.length > (ja ? 12 : 24) ? name.replace(/\s*[（(].*?[）)]/g, '') || name : name);
+const fits = (n: number) => ({ no8: n > rest(8, 12) - 2, no6: n > rest(6, 12) - 2, no3: n > rest(3, 0) - 2 });
+---
+<section class="hall">
+  <a class="top" href={href(lang, `years/${now}/`)}>
+    <span class="shot"><Picture meme={top} lang={lang} eager decorative /></span>
+    <span class="win"><span><span class="no">{ja ? `${now}年の1位` : `No. 1 of ${now}`}</span><b>{top.name[lang]}</b></span><strong>{top.total}<small>{ui.outOf[lang]}</small></strong></span>
+  </a>
+  <ol>
+    {past.map((y) => {
+      const m = byYear.get(y)![0];
+      return <li><a href={href(lang, `years/${yearSlug(y)}/`)}><span class="shot"><Picture meme={m} lang={lang} decorative /></span><span class="cap"><b>{yearName(y, lang)}{m.countries[0] === 'INT' && <Icon path={WORLD} size={18} />}{m.countries.filter((c) => c !== 'INT').slice(0, 2).map((c) => <img class="flag" src={`${base}/flags/${c.toLowerCase()}.svg`} width="20" height="15" alt={country(c, lang)} />)}</b><span>{short(m.name[lang])}</span></span></a></li>;
+    })}
+    {watch[0] && <li class="next"><a href={href(lang, 'now/')}>{ja ? `${watch[0].year}年にいま伸びているミーム` : `Rising now in ${watch[0].year}`}</a></li>}
+    {watch[0]?.items.slice(0, 7).map((i, n) => <li class:list={fits(n)}><a href={href(lang, `now/#${i.id}`)}><span class="shot"><Picture meme={i} lang={lang} decorative /></span><span class="cap"><span>{short(i.name[lang])}</span></span></a></li>)}
+  </ol>
+</section>

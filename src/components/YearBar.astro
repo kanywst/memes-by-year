@@ -1,11 +1,13 @@
 ---
-import { years, type Lang } from '../lib/data';
+// Every year with its No. 1, in one row that scrolls.
+import { byYear, years, type Lang } from '../lib/data';
 import { href, ui, yearName, yearSlug } from '../lib/i18n';
+import Picture from './Picture.astro';
 interface Props { lang: Lang; year?: number }
 const { lang, year } = Astro.props;
 ---
-<nav class="yearbar" aria-label={ui.years[lang]}>
-  {years.map((y) => <a href={href(lang, `years/${yearSlug(y)}/`)} aria-current={y === year ? 'page' : undefined}>{yearName(y, lang)}</a>)}
+<nav class="yearbar strip" aria-label={ui.years[lang]}>
+  {years.map((y) => <a href={href(lang, `years/${yearSlug(y)}/`)} aria-current={y === year ? 'page' : undefined}><span class="shot"><Picture meme={byYear.get(y)![0]} lang={lang} decorative /></span>{yearName(y, lang)}</a>)}
 </nav>
 <script is:inline>
   { const bar = document.querySelector('.yearbar'), on = bar.querySelector('[aria-current]'); if (on) bar.scrollLeft = on.offsetLeft - bar.clientWidth / 2 + on.offsetWidth / 2; }
