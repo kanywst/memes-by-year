@@ -13,7 +13,7 @@ const { meme, lang, title, compact = false, showYear = false } = Astro.props;
 const Title = compact ? 'h3' : 'h2';
 ---
 <section class:list={['champion', compact ? 'compact' : 'hero', { plain: !hasPicture(meme) }]}>
-  {hasPicture(meme) && <a class="shot" href={href(lang, `memes/${meme.id}/`)} tabindex="-1" aria-hidden="true"><Picture meme={meme} lang={lang} eager decorative /></a>}
+  {hasPicture(meme) && <a class="shot" href={href(lang, `memes/${meme.id}/`)} tabindex="-1" aria-hidden="true"><Picture meme={meme} lang={lang} eager={!compact} decorative /></a>}
   <div class="about">
     <p class="no">{title}</p>
     <Title><a href={href(lang, `memes/${meme.id}/`)}>{meme.name[lang]}</a></Title>
