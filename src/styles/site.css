@@ -144,7 +144,7 @@ header.site .name { display: flex; align-items: center; gap: 12px; } header.site
 .runners { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 26px 20px; padding-top: 26px; } .runners li { max-width: 620px; gap: 0 12px; grid-template-columns: 1fr auto; align-content: start; align-items: center; } .runners .named { grid-column: 1 / -1; } .runners .sum { display: flex; align-items: center; gap: 10px; } .runners h3 { font-size: 20px; margin: 2px 0 5px; } .runners :is(.place, .sum) { padding-top: 6px; } .runners .place { font-size: 36px; } .runners .sum strong { font-size: 28px; } .runners .total-bar { width: 52px; } .runners .meta { font-size: 16px; }
 
 @media (min-width: 1001px) { .yearbar:not(.strip) { flex-wrap: wrap; } .yearbar:not(.strip) a { padding-inline: 9.5px; } }
-@media (max-width: 1100px) { .hall { grid-template-columns: repeat(6, minmax(0, 1fr)); } .hall .top { grid-row: span 3; } }
+@media (max-width: 1100px) { header.site { column-gap: 16px; } header.site nav { column-gap: 15px; } header.site .name { font-size: 23px; gap: 9px; } .hall { grid-template-columns: repeat(6, minmax(0, 1fr)); } .hall .top { grid-row: span 3; } }
 @media (max-width: 1000px) { .ranking .part { display: none; } }
 @media (max-width: 800px) {
   .phone { display: inline; } .ranking .meta { gap: 2px 12px; } .meta .with.on { display: none; } .champion .meta .with.on, .runners .meta .with.on { display: inline-flex; } .ranking .total .total-bar { width: 52px; margin: 5px 0 0 auto; }
