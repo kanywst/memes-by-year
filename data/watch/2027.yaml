@@ -334,8 +334,8 @@ items:
       en: "The video is the game. Notes slide toward a line in time with a well-known song, and you curl the toes of your left or right foot when each one lands. Creators make new versions with other songs and harder patterns."
       ja: "動画そのものがゲームになっている。有名な曲に合わせて流れてくる印が線に重なった瞬間、左右の指定された足の指をぎゅっと曲げる。曲や難易度を変えた新作が次々に作られている。"
     why:
-      en: "Virlo first saw the format on October 27, 2026, but it jumped at the end of the year: 168 creators posted one in the seven days to January 1, 2027, up from 40 the week before. The 350 videos it counted have 184 million views in total."
-      ja: "Virloが最初に確認したのは2026年10月27日だが、伸びたのは年末だ。2027年1月1日までの7日間に168人が投稿し、前の週の40人から4倍以上に増えた。集計した350本の再生回数は合計1億8400万回に上る。"
+      en: "Virlo first saw the format on October 27, 2026, but it jumped at the end of the year: 271 creators posted one in the seven days to January 2, 2027, up from 113 the week before. The 655 videos it counted have 312.8 million views in total."
+      ja: "Virloが最初に確認したのは2026年10月27日だが、伸びたのは年末だ。2027年1月2日までの7日間に271人が投稿し、前の週の113人から2.4倍に増えた。集計した655本の再生回数は合計3億1280万回に上る。"
     media:
       - type: youtube
         id: "kvhyEzF74_o"
@@ -400,15 +400,15 @@ items:
     platform: TikTok
     kind: sound
     labels: [animals, wholesome]
-    status: peaking
+    status: fading
     firstSeen: 2026-12-22
     checked: 2027-01-02
     summary:
       en: "A voice speaks for a round cat in Jamaican-style English: \"Mommy say me fat. Me no fat, me fluffy.\" People play it over videos of their own chubby or very furry pets."
       ja: "丸々とした猫になりきった声が、ジャマイカ風の英語で「ママは太ってるって言うけど、太ってない。ふわふわなだけ」と言い張る音声。ぽっちゃりした、または毛の多い自分のペットの動画に重ねる。"
     why:
-      en: "The sound was posted on December 18, 2026. Virlo counted 274 creators using it in the seven days to January 1, 2027, the most of any trend on its list, and 116.1 million views in total. New posts were highest on December 27 and have slowed since."
-      ja: "音声の初出は2026年12月18日。Virloの集計では、2027年1月1日までの7日間に274人が使い、同サイトの一覧で最多だった。再生回数は合計1億1610万回。新しい投稿は12月27日が最も多く、その後は減っている。"
+      en: "The sound was posted on December 18, 2026. Virlo counted 247 creators using it in the seven days to January 2, 2027, and 125.7 million views in total. New posts are dropping fast, from 83 creators on December 27 to 9 on December 31."
+      ja: "音声の初出は2026年12月18日。Virloの集計では、2027年1月2日までの7日間に247人が使い、再生回数は合計1億2570万回。ただし新しく投稿した人は12月27日の83人から31日には9人まで減り、急に落ち着いてきた。"
     media:
       - type: commons
         file: "File:Fat Cat Sleeping.jpg"

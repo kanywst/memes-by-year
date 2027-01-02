@@ -1,5 +1,5 @@
-name: { en: Chinese People Can Fly, ja: 中国人は飛べる（中国人会飛） }
-original: 中国人会飞
+name: { en: Chinese People Can Fly, ja: 中国人は飛べる（中国人能飛） }
+original: 中国人能飞
 year: 2026
 month: 7
 countries: [CN]
@@ -10,8 +10,8 @@ summary:
   en: A rap hook that flatly says Chinese people can fly. Users put it over fighter jets, rockets, kung fu films and anyone who leaves the ground.
   ja: 「中国人は飛べる」と真顔で言い切るラップの一節。戦闘機、ロケット、カンフー映画など、とにかく宙に浮くものの映像に重ねる。
 origin:
-  en: Skai Isyourgod performed it in a freestyle for the American show On The Radar, released on 18 July 2026, over a sample of K-391's "Summertime". A defence newspaper used it for a video of jets and rockets on 28 July, and it was trending on Weibo by 5 August. Editors added flying heroes from films and Wan Hu, the man of legend who strapped rockets to his chair.
-  ja: ラッパーの揽佬（Skai Isyourgod）が、2026年7月18日公開の米番組「On The Radar」のフリースタイルで披露した。曲にはK-391の「Summertime」が使われている。7月28日に国防系の新聞が戦闘機とロケットの映像に使い、8月5日にはWeiboのトレンドに入った。映画の飛ぶ達人や、椅子にロケットを付けた伝説の人物「万戸」の映像も加わった。
+  en: Skai Isyourgod performed it in a freestyle for the American show On The Radar, released on 18 July 2026, over a sample of K-391's "Summertime". The full song with Chalky Wong followed on 7 August. A defence newspaper used it for a video of jets and rockets on 28 July, and it was trending on Weibo by 5 August. Editors added flying heroes from films and Wan Hu, the man of legend who strapped rockets to his chair.
+  ja: ラッパーの揽佬（Skai Isyourgod）が、2026年7月18日公開の米番組「On The Radar」のフリースタイルで披露した。曲にはK-391の「Summertime」が使われていて、真龍（Chalky Wong）との完成版は8月7日に出た。7月28日に国防系の新聞が戦闘機とロケットの映像に使い、8月5日にはWeiboのトレンドに入った。映画の飛ぶ達人や、椅子にロケットを付けた伝説の人物「万戸」の映像も加わった。
 usage:
   en: Laid over any video of someone jumping, falling or flying. It is half national pride and half a joke about it.
   ja: 跳ぶ、落ちる、飛ぶ映像なら何にでも付ける。お国自慢と、それを茶化す気持ちが半分ずつ入っている。
@@ -22,5 +22,5 @@ media:
     alt: { en: "Official music video for the song", ja: "曲の公式ミュージックビデオ" }
 sources:
   - { title: "RADII Buzzwords: Chinese People Can Fly - RADII", url: "https://radii.co/article/radii-buzzwords-chinese-people-can-fly-wild-no-work-day" }
-  - { title: "中国人会飞 - 新浪财经", url: "https://finance.sina.com.cn/roll/2026-08-06/doc-inimkskx2927214.shtml" }
+  - { title: "新潮观鱼：“中国人能飞”为什么火了？一篇看懂最新梗 - 新浪财经", url: "https://finance.sina.com.cn/roll/2026-08-06/doc-inimkskx2927214.shtml" }
   - { title: "Chinese People Can Fly - Wikipedia", url: "https://en.wikipedia.org/wiki/Chinese_People_Can_Fly" }

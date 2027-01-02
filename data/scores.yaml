@@ -1162,12 +1162,12 @@ gaejugi:
 ganbare-challenge:
   spread: 3
   lasting: 2
-  known: 1
+  known: 2
   offshoots: 1
   joinable: 3
   because:
-    en: Idols encouraged each other in three equal strips across Japan and Korea, but the encouragement hardly left their fans.
-    ja: 日韓のアイドルが画面を3等分して励ましたが、声が届いたのはほぼファンの間だけだった。
+    en: Idols encouraged each other in three equal strips across Japan and Korea, and students, office workers and pets joined in, though the cheering is only months old.
+    ja: 日韓のアイドルが画面を3等分して励ましたが、学生や会社員やペットまで続いたが、まだ数か月の流行である。
 ganesha-drinking-milk:
   spread: 4
   lasting: 0
@@ -1736,14 +1736,14 @@ jia-junpeng:
     en: A call to dinner for one boy drew 300,000 replies from people not invited, all in one country and one summer.
     ja: 他人の夕飯の呼び出しに30万件の返信が付いたが、ひと夏の中国国内の出来事だった。
 jimothy-raccoon:
-  spread: 2
+  spread: 3
   lasting: 2
-  known: 3
-  offshoots: 1
+  known: 4
+  offshoots: 2
   joinable: 2
   because:
-    en: Ten million views in a week and an evening at the baseball followed from his shape alone, though he remained chiefly an American concern.
-    ja: 体形だけで週に1000万回再生され球場の催しにもなったが、主に米国内の数か月の人気だった。
+    en: Ten million views in a week and an evening at the baseball followed from his shape alone, and games and Google then adopted him, though he has been famous only for months.
+    ja: 体形だけで1週間に1000万回再生され、ゲームやGoogleにまで登場したが、まだ数か月の人気である。
 jinmenken:
   spread: 2
   lasting: 2
@@ -2080,12 +2080,12 @@ makmende:
 malfoid:
   spread: 3
   lasting: 2
-  known: 1
-  offshoots: 1
+  known: 3
+  offshoots: 2
   joinable: 3
   because:
-    en: Illustrators in several countries took her up at once and a film studio responded with copyright strikes, but the wider public never met her.
-    ja: 各国の絵師が一斉に描き、映画会社が著作権を申し立てるに至ったが、知るのはほぼファンだけだ。
+    en: Illustrators in several countries took her up at once and a film studio responded with copyright strikes, and media in several countries explained her, all within a few months.
+    ja: 各国の絵師が一斉に描き、映画会社が著作権を申し立て、各国のメディアが解説したが、まだ数か月の人気である。
 mannequin-challenge:
   spread: 4
   lasting: 1

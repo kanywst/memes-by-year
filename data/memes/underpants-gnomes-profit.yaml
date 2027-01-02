@@ -14,6 +14,9 @@ origin:
 usage:
   en: Write a list of steps, put question marks before the end and finish with "Profit!"
   ja: 手順を箇条書きにし、最後の手前を「???」にして「Profit!」で終える。
+note:
+  en: The date is the broadcast. The earliest forum post Know Your Meme found with the list is from April 2004, and it treats the joke as already common.
+  ja: 年月は放送日。箇条書きの形で確認できる古い投稿は2004年4月のもので、その時点ですでに定番として扱われている。
 sample: |
   1. Collect underpants
   2. ???
@@ -24,6 +27,7 @@ media:
     channel: South Park Studios
     alt: { en: "The gnomes explain their plan, from the original episode", ja: 小人たちが計画を説明する本編の場面 }
 sources:
+  - { title: "Know Your Meme: ???? PROFIT!!!!", url: "https://knowyourmeme.com/memes/profit" }
   - { title: "Meme.com: ???? PROFIT!!!!", url: "https://meme.com/memes/profit" }
   - { title: "explain xkcd: 490, Morning Routine", url: "https://www.explainxkcd.com/wiki/index.php/490:_Morning_Routine" }
   - { title: "Wikipedia: Gnomes (South Park)", url: "https://en.wikipedia.org/wiki/Gnomes_(South_Park)" }
