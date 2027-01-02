@@ -3,8 +3,8 @@ import Base from '../../layouts/Base.astro';
 import Champion from '../../components/Champion.astro';
 import RunnersUp from '../../components/RunnersUp.astro';
 import Table from '../../components/Table.astro';
-import { overall, type Lang } from '../../lib/data';
-import { bothLangs } from '../../lib/i18n';
+import { firsts, overall, type Lang } from '../../lib/data';
+import { bothLangs, firstTitle } from '../../lib/i18n';
 export const getStaticPaths = bothLangs;
 const { lang } = Astro.props as { lang: Lang };
 const rows = overall.slice(0, 100);
@@ -12,7 +12,7 @@ const title = lang === 'ja' ? '総合ランキング' : 'The overall ranking';
 ---
 <Base lang={lang} path="overall/" title={title} here="overall">
   <h1 class="banner">{title}</h1>
-  <Champion meme={rows[0].meme} lang={lang} title={lang === 'ja' ? '総合1位' : 'No. 1 of all time'} showYear />
+  <Champion meme={rows[0].meme} lang={lang} title={firstTitle(firsts(overall).length > 1, lang === 'ja' ? '総合' : 'of all time', lang)} showYear />
   <RunnersUp rows={rows.slice(1, 5)} all={overall.map((r) => r.place)} lang={lang} showYear />
   <Table rows={rows.slice(5)} all={overall.map((r) => r.place)} lang={lang} showYear caption={title} />
 </Base>

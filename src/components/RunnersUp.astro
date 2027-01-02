@@ -1,8 +1,9 @@
 ---
 // Second to fifth place, side by side with their pictures.
 import { hasPicture, type Lang, type Meme } from '../lib/data';
-import { KIND, href, placeText, yearIn } from '../lib/i18n';
+import { KIND, href, placeText } from '../lib/i18n';
 import { KIND_ICON, platformIcon } from '../lib/icons';
+import { platformName } from '../lib/platforms';
 import Bar from './Bar.astro';
 import Flags from './Flags.astro';
 import Icon from './Icon.astro';
@@ -13,12 +14,12 @@ const { rows, all, lang, showYear = false } = Astro.props;
 <ol class="runners">
   {rows.map(({ meme, place }) => (
     <li>
-      <a class="shot" href={href(lang, `memes/${meme.id}/`)} tabindex="-1" aria-hidden="true">{hasPicture(meme) && <Picture meme={meme} lang={lang} eager decorative />}</a>
+      <a class="shot" href={href(lang, `memes/${meme.id}/`)} tabindex="-1" aria-hidden="true">{hasPicture(meme) && <Picture meme={meme} lang={lang} eager decorative sizes="(max-width: 800px) 46vw, 300px" />}</a>
       <b class="place">{placeText(place, all)}</b>
       <div class="sum"><strong>{meme.total}</strong><Bar total={meme.total} /></div>
       <div class="named">
         <h3><a href={href(lang, `memes/${meme.id}/`)}>{meme.name[lang]}</a></h3>
-        <p class="meta"><Flags codes={meme.countries} lang={lang} />{showYear && <span>{yearIn(meme.year, lang)}</span>}<span class="with"><Icon path={KIND_ICON[meme.kind]} />{KIND[meme.kind][lang]}</span><span class="with"><Icon {...platformIcon(meme.platform)} size={16} />{meme.platform}</span></p>
+        <p class="meta"><Flags codes={meme.countries} lang={lang} />{showYear && <span>{lang === 'ja' ? `${meme.year}年` : meme.year}</span>}<span class="with"><Icon path={KIND_ICON[meme.kind]} />{KIND[meme.kind][lang]}</span><span class="with"><Icon {...platformIcon(meme.platform)} size={16} />{platformName(meme.platform, lang)}</span></p>
       </div>
     </li>
   ))}

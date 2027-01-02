@@ -53,13 +53,6 @@ export const countries = [...new Set(memes.map(home))].filter((c) => c !== 'INT'
 export const FIRST_YEAR = 1990;
 export const EARLY = 0;
 export const bucket = (year: number) => (year < FIRST_YEAR ? EARLY : year);
-/** Each country's ranking, year by year, newest first. */
-export const byCountry = new Map(countries.map((c) => {
-  const own = memes.filter((m) => home(m) === c);
-  const ys = [...new Set(own.map((m) => bucket(m.year)))].sort((a, b) => b - a);
-  return [c, ys.map((year) => ({ year, rows: ranked(own.filter((m) => bucket(m.year) === year)) }))] as const;
-}));
-for (const [c, list] of byCountry) for (const { rows } of list) for (const { meme, place } of rows) meme.inCountry[c] = [place, rows.length];
 export const years = [...new Set(memes.map((m) => bucket(m.year)))].sort((a, b) => b - a);
 export const byYear = new Map<number, Meme[]>();
 for (const y of years) {
@@ -73,8 +66,24 @@ for (const y of years) {
   for (const m of list) m.of = list.length;
   byYear.set(y, list);
 }
+/** Each country's ranking, year by year, newest first. */
+export const byCountry = new Map(countries.map((c) => {
+  const ys = years.filter((y) => byYear.get(y)!.some((m) => home(m) === c));
+  // Taken from the year's own ranking, so that an order set by hand counts here too.
+  return [c, ys.map((year) => {
+    const own = byYear.get(year)!.filter((m) => home(m) === c);
+    return { year, rows: own.map((meme) => ({ meme, place: own.findIndex((m) => m.rank === meme.rank) + 1 })) };
+  })] as const;
+}));
+for (const [c, list] of byCountry) for (const { rows } of list) for (const { meme, place } of rows) meme.inCountry[c] = [place, rows.length];
 export const overridden = (y: number) => Boolean(order[y]?.length);
-export const watch: { year: number; updated: string; items: Watch[] }[] = readdirSync(join(data, 'watch')).filter((f) => f.endsWith('.yaml')).sort().reverse()
+/** Everyone in first place: two or more when they share it. */
+export const firsts = (rows: { meme: Meme; place: number }[]) => rows.filter((r) => r.place === 1).map((r) => r.meme);
+export const yearRows = (y: number) => byYear.get(y)!.map((meme) => ({ meme, place: meme.rank }));
+/** The picture that stands for an entry: a Commons file we have, else the first video. */
+export const cover = (media: Media[] = []) => media.find((m) => m.type === 'commons' && credits[m.file]) ?? media.find((m) => m.type === 'youtube');
+/** Empty between settling one year and starting the next. */
+export const watch: { year: number; updated: string; items: Watch[] }[] = (existsSync(join(data, 'watch')) ? readdirSync(join(data, 'watch')) : []).filter((f) => f.endsWith('.yaml')).sort().reverse()
   .map((f) => ({ year: Number(f.slice(0, 4)), ...read(`watch/${f}`) }));
 
 export const flagCodes = [...new Set([...memes.flatMap((m) => m.countries), ...watch.flatMap((w) => w.items.flatMap((i) => i.countries))])].filter((c) => c !== 'INT');

@@ -28,6 +28,7 @@ const nav = [
     <link rel="alternate" hreflang="en" href={abs(href('en', path))} />
     <link rel="alternate" hreflang="ja" href={abs(href('ja', path))} />
     <link rel="alternate" hreflang="x-default" href={abs(href('en', path))} />
+    <link rel="sitemap" href={`${base}/sitemap-index.xml`} />
     <link rel="icon" href={`${base}/favicon.png`} type="image/png" sizes="96x96" />
     <link rel="apple-touch-icon" href={`${base}/apple-touch-icon.png`} />
     <meta property="og:title" content={title ?? ui.site[lang]} />

@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Picture from '../../components/Picture.astro';
 import { bucket, countries, memes, overall, years, type Lang } from '../../lib/data';
 import { KIND, LABEL, bothLangs, country, href, places, ui, yearName } from '../../lib/i18n';
+import { platformName } from '../../lib/platforms';
 export const getStaticPaths = bothLangs;
 const { lang } = Astro.props as { lang: Lang };
 const ja = lang === 'ja';
@@ -24,7 +25,7 @@ const labels = Object.keys(LABEL).map((k) => [k, LABEL[k][lang], count((m) => m.
   <ul class="cards">
     {overall.map(({ meme: m }) => (
       <li data-form={m.kind} data-label={m.labels.join(' ')} data-country={m.countries.join(' ')} data-year={bucket(m.year)}
-        data-text={[m.name.en, m.name.ja, m.original, m.summary[lang], m.platform, m.year].join(' ').toLowerCase()}>
+        data-text={[m.name.en, m.name.ja, m.original, m.summary[lang], m.platform, platformName(m.platform, lang), m.year].join(' ').toLowerCase()}>
         <a href={href(lang, `memes/${m.id}/`)}><Picture meme={m} lang={lang} decorative /><b>{m.name[lang]}</b><span>{m.year}{ja ? '年、' : ', '}{places(m, lang)}</span></a>
       </li>
     ))}

@@ -3,6 +3,8 @@ import { EARLY, FIRST_YEAR, bucket, type Credit, type Field, type Lang, type Mem
 export const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 export const href = (lang: Lang, path = '') => `${base}/${lang === 'ja' ? 'ja/' : ''}${path}`;
 
+/** A 480-pixel copy for tiles and tables. */
+export const smallUrl = (c: Credit) => (c.src ? `${base}/media/s/${c.src}` : c.remote!);
 export const fileUrl = (c: Credit) => (c.src ? `${base}/media/${c.src}` : c.remote!);
 
 export const ui = {
@@ -16,7 +18,6 @@ export const ui = {
   countries: { en: 'Countries', ja: '国別' },
   all: { en: 'Search', ja: '検索' },
   method: { en: 'How we score', ja: '採点の基準' },
-  nowNav: { en: '2027 so far', ja: '2027年の途中経過' },
   rank: { en: 'Rank', ja: '順位' },
   meme: { en: 'Meme', ja: 'ミーム' },
   year: { en: 'Year', ja: '年' },
@@ -115,6 +116,10 @@ export const when = (m: Meme, lang: Lang) => {
 export const points = (s: Scores, k: Field, w: number) => (s[k] / 5) * w;
 /** "=2" when several share a place. */
 export const placeText = (place: number, all: number[]) => `${all.filter((p) => p === place).length > 1 ? '=' : ''}${place}`;
+/** "No. 1 of 2016", or "Joint No. 1 of 2000" when several share it. Japanese: `where` goes in front. */
+export const firstTitle = (joint: boolean, where: string, lang: Lang) => (lang === 'ja' ? `${where}${joint ? '同率' : ''}1位` : `${joint ? 'Joint No. 1' : 'No. 1'} ${where}`);
+/** Names of everyone in first place, for a tile. */
+export const names = (list: { name: Text }[], lang: Lang) => list.map((m) => m.name[lang]).join(' / ');
 /** Route params for a page that exists in both languages: English at the root, Japanese under /ja/. */
 export const bothLangs = () => [
   { params: { lang: undefined }, props: { lang: 'en' as Lang } },

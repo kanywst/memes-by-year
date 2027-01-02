@@ -1,8 +1,9 @@
 ---
 // The No. 1 of a list, presented with its picture, reason and score.
 import { hasPicture, type Lang, type Meme } from '../lib/data';
-import { KIND, href, yearIn } from '../lib/i18n';
+import { KIND, href } from '../lib/i18n';
 import { KIND_ICON, platformIcon } from '../lib/icons';
+import { platformName } from '../lib/platforms';
 import Flags from './Flags.astro';
 import Icon from './Icon.astro';
 import Picture from './Picture.astro';
@@ -16,7 +17,7 @@ const Title = compact ? 'h3' : 'h2';
   <div class="about">
     <p class="no">{title}</p>
     <Title><a href={href(lang, `memes/${meme.id}/`)}>{meme.name[lang]}</a></Title>
-    <p class="meta"><Flags codes={meme.countries} lang={lang} link size={28} />{showYear && <span>{yearIn(meme.year, lang)}</span>}<span class="with"><Icon path={KIND_ICON[meme.kind]} size={22} />{KIND[meme.kind][lang]}</span><span class="with"><Icon {...platformIcon(meme.platform)} size={19} />{meme.platform}</span></p>
+    <p class="meta"><Flags codes={meme.countries} lang={lang} link size={28} />{showYear && <span>{lang === 'ja' ? `${meme.year}年` : meme.year}</span>}<span class="with"><Icon path={KIND_ICON[meme.kind]} size={22} />{KIND[meme.kind][lang]}</span><span class="with"><Icon {...platformIcon(meme.platform)} size={19} />{platformName(meme.platform, lang)}</span></p>
     <p class="what">{meme.summary[lang]}</p>
     <Scores meme={meme} lang={lang} />
   </div>

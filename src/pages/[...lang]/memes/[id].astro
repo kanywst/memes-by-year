@@ -4,13 +4,20 @@ import Flags from '../../../components/Flags.astro';
 import Icon from '../../../components/Icon.astro';
 import Picture from '../../../components/Picture.astro';
 import { FIELD_ICON, KIND_ICON, platformIcon } from '../../../lib/icons';
-import { WEIGHTS, bucket, credits, hasPicture, memes, type Field, type Lang, type Meme } from '../../../lib/data';
+import { WEIGHTS, bucket, byCountry, byYear, overall, credits, hasPicture, memes, type Field, type Lang, type Meme } from '../../../lib/data';
 import { FIELD, KIND, LABEL, STEPS, base, bothLangs, country, fileUrl, href, points, ui, when, yearIn, yearSlug } from '../../../lib/i18n';
+import { platformName } from '../../../lib/platforms';
 export const getStaticPaths = () => bothLangs().flatMap(({ params, props }) => memes.map((meme) => ({ params: { ...params, id: meme.id }, props: { ...props, meme } })));
 const { lang, meme: m } = Astro.props as { lang: Lang; meme: Meme };
 const ja = lang === 'ja';
 const keys = Object.keys(WEIGHTS) as Field[];
 const shown = m.media.filter((x) => x.type === 'youtube' || credits[x.file]);
+// Shared places say so: "Joint No. 2", 「同率2位」.
+const shares = (places: number[], place: number) => places.filter((p) => p === place).length > 1;
+const inYear = shares(byYear.get(bucket(m.year))!.map((x) => x.rank), m.rank);
+const inAll = shares(overall.map((x) => x.place), m.overall);
+const inLand = (c: string, place: number) => shares(byCountry.get(c)!.find((x) => x.year === bucket(m.year))!.rows.map((x) => x.place), place);
+const no = (place: number, joint: boolean) => (ja ? `${joint ? '同率' : ''}${place}位` : `${joint ? 'Joint No.' : 'No.'} ${place}`);
 const first = m.media.find((x) => x.type === 'commons' && credits[x.file]);
 ---
 <Base lang={lang} path={`memes/${m.id}/`} title={m.name[lang]} description={m.summary[lang]} image={first?.type === 'commons' ? fileUrl(credits[first.file]) : undefined}>
@@ -20,9 +27,9 @@ const first = m.media.find((x) => x.type === 'commons' && credits[x.file]);
       {m.original && m.original !== m.name[lang] && <p class="orig">{m.original}</p>}
       <p class="what">{m.summary[lang]}</p>
       <ul class="places">
-        {m.of > 1 && <li><a href={href(lang, `years/${yearSlug(m.year)}/`)}>{ja ? <>{yearIn(m.year, lang)}の<b>{m.rank}位</b></> : <><b>No. {m.rank}</b> {bucket(m.year) ? 'in' : ''} {yearIn(m.year, lang)}</>}</a></li>}
-        {Object.entries(m.inCountry).filter(([, [, of]]) => of > 1).map(([c, [place]]) => <li><a href={href(lang, `countries/${c.toLowerCase()}/#y${yearSlug(m.year)}`)}><img class="flag" src={`${base}/flags/${c.toLowerCase()}.svg`} width="32" height="24" alt="" />{ja ? <>{country(c, lang)}の{yearIn(m.year, lang)}の<b>{place}位</b></> : <><b>No. {place}</b> from {country(c, lang)} that year</>}</a></li>)}
-        <li><a href={href(lang, 'overall/')}>{ja ? <>総合<b>{m.overall}位</b></> : <><b>No. {m.overall}</b> overall</>}</a></li>
+        {m.of > 1 && <li><a href={href(lang, `years/${yearSlug(m.year)}/`)}>{ja ? <>{yearIn(m.year, lang)}の<b>{no(m.rank, inYear)}</b></> : <><b>{no(m.rank, inYear)}</b> {bucket(m.year) ? 'in' : ''} {yearIn(m.year, lang)}</>}</a></li>}
+        {Object.entries(m.inCountry).filter(([, [, of]]) => of > 1).map(([c, [place]]) => <li><a href={href(lang, `countries/${c.toLowerCase()}/#y${yearSlug(m.year)}`)}><img class="flag" src={`${base}/flags/${c.toLowerCase()}.svg`} width="32" height="24" alt="" />{ja ? <>{country(c, lang)}の{yearIn(m.year, lang)}の<b>{no(place, inLand(c, place))}</b></> : <><b>{no(place, inLand(c, place))}</b> from {country(c, lang)} that year</>}</a></li>)}
+        <li><a href={href(lang, 'overall/')}>{ja ? <>総合<b>{no(m.overall, inAll)}</b></> : <><b>{no(m.overall, inAll)}</b> overall</>}</a></li>
       </ul>
     </header>
     <div class="media">
@@ -52,7 +59,7 @@ const first = m.media.find((x) => x.type === 'commons' && credits[x.file]);
     <dl class="facts">
       <div><dt>{ui.year[lang]}</dt><dd>{when(m, lang)}</dd></div>
       <div><dt>{ui.country[lang]}</dt><dd><Flags codes={m.countries} lang={lang} link /></dd></div>
-      <div><dt>{ui.platform[lang]}</dt><dd class="with"><Icon {...platformIcon(m.platform)} size={20} />{m.platform}</dd></div>
+      <div><dt>{ui.platform[lang]}</dt><dd class="with"><Icon {...platformIcon(m.platform)} size={20} />{platformName(m.platform, lang)}</dd></div>
       <div><dt>{ui.form[lang]}</dt><dd><a href={`${href(lang, 'search/')}?form=${m.kind}`} class="with"><Icon path={KIND_ICON[m.kind]} size={20} />{KIND[m.kind][lang]}</a></dd></div>
       <div><dt>{ui.labels[lang]}</dt><dd class="tags">{m.labels.map((l) => <a href={`${href(lang, 'search/')}?label=${l}`}>{LABEL[l][lang]}</a>)}</dd></div>
     </dl>

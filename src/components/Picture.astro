@@ -1,15 +1,14 @@
 ---
 // A meme's picture: a Commons file, else the thumbnail of the original video, else its own words set as type.
-import { credits, type Lang, type Meme } from '../lib/data';
-import { fileUrl } from '../lib/i18n';
+import { cover, credits, type Lang, type Meme } from '../lib/data';
+import { fileUrl, smallUrl } from '../lib/i18n';
 type Shown = Pick<Meme, 'name' | 'kind'> & { media?: Meme['media']; sample?: string };
-interface Props { meme: Shown; lang: Lang; eager?: boolean; decorative?: boolean }
-const { meme, lang, eager = false, decorative = false } = Astro.props;
-const commons = meme.media?.find((m) => m.type === 'commons' && credits[m.file]);
-const video = meme.media?.find((m) => m.type === 'youtube');
-const pic = commons ?? video;
-const c = commons?.type === 'commons' ? credits[commons.file] : undefined;
-const src = c ? fileUrl(c) : video?.type === 'youtube' ? `https://i.ytimg.com/vi/${video.id}/${eager ? 'hqdefault' : 'mqdefault'}.jpg` : undefined;
+interface Props { meme: Shown; lang: Lang; eager?: boolean; decorative?: boolean; sizes?: string }
+const { meme, lang, eager = false, decorative = false, sizes } = Astro.props;
+const pic = cover(meme.media);
+const c = pic?.type === 'commons' ? credits[pic.file] : undefined;
+// Tiles get the small copy. `sizes` lets the browser choose; only the large announcements always load the full one.
+const src = c ? (eager && !sizes ? fileUrl(c) : smallUrl(c)) : pic?.type === 'youtube' ? `https://i.ytimg.com/vi/${pic.id}/${eager ? 'hqdefault' : 'mqdefault'}.jpg` : undefined;
 const art = meme.kind === 'text-art' && meme.sample;
 const words = art ? meme.sample!.replace(/\n+$/, '') : (meme.sample?.trim().split('\n')[0] ?? meme.name[lang]);
 // Set the words as large as the tile allows. Full-width characters count double.
@@ -19,5 +18,5 @@ const per = art ? Math.max(...lines.map(width)) : Math.max(9, width(words) / Mat
 const size = `min(${Math.min(30, 165 / per).toFixed(1)}cqi, ${(art ? 78 / lines.length : 21).toFixed(1)}cqb)`;
 ---
 {src && pic
-  ? <img class:list={['pic', { video: !c }]} src={src} alt={decorative ? '' : pic.alt[lang]} width={c?.width ?? (eager ? 480 : 320)} height={c?.height ?? (eager ? 360 : 180)} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+  ? <img class:list={['pic', { video: !c }]} src={src} srcset={c?.src && sizes ? `${smallUrl(c)} 480w, ${fileUrl(c)} ${c.width}w` : undefined} sizes={c?.src && sizes ? sizes : undefined} alt={decorative ? '' : pic.alt[lang]} width={c?.width ?? (eager ? 480 : 320)} height={c?.height ?? (eager ? 360 : 180)} loading={eager ? 'eager' : 'lazy'} decoding="async" />
   : <span class:list={['pic', 'words', { art }]} style={`--fs:${size}`} aria-hidden={decorative ? 'true' : undefined}><span>{words}</span></span>}

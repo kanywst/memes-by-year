@@ -3,10 +3,11 @@ import Base from '../../layouts/Base.astro';
 import Flags from '../../components/Flags.astro';
 import Icon from '../../components/Icon.astro';
 import Picture from '../../components/Picture.astro';
-import { credits, watch, type Lang } from '../../lib/data';
+import { cover, credits, watch, type Lang } from '../../lib/data';
 import { KIND, STATUS, bothLangs } from '../../lib/i18n';
 import { KIND_ICON, platformIcon } from '../../lib/icons';
-export const getStaticPaths = bothLangs;
+import { platformName } from '../../lib/platforms';
+export const getStaticPaths = () => (watch.length ? bothLangs() : []);
 const { lang } = Astro.props as { lang: Lang };
 const { year, updated, items } = watch[0];
 const title = lang === 'ja' ? `${year}年の途中経過` : `${year} so far`;
@@ -21,9 +22,9 @@ const order = ['rising', 'peaking', 'fading'];
   <ul class="now">
     {[...items].sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status)).map((i) => (
       <li id={i.id}>
-        {i.media?.length ? <figure><div class="shot"><Picture meme={i} lang={lang} /></div>{i.media.slice(0, 1).map((x) => <figcaption>{x.alt[lang]}{lang === 'ja' ? '。' : '. '}{x.type === 'youtube' ? <>YouTube: <a href={`https://www.youtube.com/watch?v=${x.id}`}>{x.channel}</a></> : credits[x.file] && <><a href={credits[x.file].page}>{credits[x.file].author}</a>{lang === 'ja' ? '、' : ', '}{credits[x.file].license}</>}</figcaption>)}</figure> : <div />}
+        {i.media?.length ? <figure><div class="shot"><Picture meme={i} lang={lang} /></div>{[cover(i.media)!].map((x) => <figcaption>{x.alt[lang]}{lang === 'ja' ? '。' : '. '}{x.type === 'youtube' ? <>YouTube: <a href={`https://www.youtube.com/watch?v=${x.id}`}>{x.channel}</a></> : credits[x.file] && <><a href={credits[x.file].page}>{credits[x.file].author}</a>{lang === 'ja' ? '、' : ', '}{credits[x.file].license}</>}</figcaption>)}</figure> : <div />}
         <div><span class:list={['status', i.status]}>{STATUS[i.status][lang]}</span><h2>{i.name[lang]}</h2>{i.original && <p class="orig">{i.original}</p>}
-          <p class="meta"><Flags codes={i.countries} lang={lang} /><span class="with"><Icon path={KIND_ICON[i.kind]} size={20} />{KIND[i.kind][lang]}</span><span class="with"><Icon {...platformIcon(i.platform)} />{i.platform}</span></p></div>
+          <p class="meta"><Flags codes={i.countries} lang={lang} /><span class="with"><Icon path={KIND_ICON[i.kind]} size={20} />{KIND[i.kind][lang]}</span><span class="with"><Icon {...platformIcon(i.platform)} />{platformName(i.platform, lang)}</span></p></div>
         <div><p>{i.summary[lang]}</p>
           <details><summary>{lang === 'ja' ? '広がっている根拠' : 'How we know it is spreading'}</summary><p class="why">{i.why[lang]}</p>
           <ul class="src">{i.sources.map((s) => <li><a href={s.url}>{s.title}</a></li>)}</ul></details></div>

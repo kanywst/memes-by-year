@@ -3,6 +3,7 @@
 import { WEIGHTS, hasPicture, type Field, type Lang, type Meme } from '../lib/data';
 import { KIND, href, points, yearSlug } from '../lib/i18n';
 import { KIND_ICON, platformIcon } from '../lib/icons';
+import { platformName } from '../lib/platforms';
 import Bar from './Bar.astro';
 import Flags from './Flags.astro';
 import Icon from './Icon.astro';
@@ -14,7 +15,7 @@ const { meme, lang, place, showYear = false } = Astro.props;
   <td class="place">{place}</td>
   <td class="thumb">{hasPicture(meme) && <Picture meme={meme} lang={lang} decorative />}</td>
   <th scope="row"><a href={href(lang, `memes/${meme.id}/`)}>{meme.name[lang]}</a>
-    <span class="meta"><span class="phone"><Flags codes={meme.countries} lang={lang} /></span><span class="with"><Icon path={KIND_ICON[meme.kind]} />{KIND[meme.kind][lang]}</span><span class="with on"><Icon {...platformIcon(meme.platform)} size={16} />{meme.platform}</span></span></th>
+    <span class="meta"><span class="phone"><Flags codes={meme.countries} lang={lang} /></span><span class="with"><Icon path={KIND_ICON[meme.kind]} />{KIND[meme.kind][lang]}</span><span class="with on"><Icon {...platformIcon(meme.platform)} size={16} />{platformName(meme.platform, lang)}</span></span></th>
   {showYear && <td class="yr"><a href={href(lang, `years/${yearSlug(meme.year)}/`)}>{meme.year}</a></td>}
   <td class="where"><Flags codes={meme.countries} lang={lang} /></td>
   <td class="total">{meme.total}<span class="phone"><Bar total={meme.total} /></span></td>
