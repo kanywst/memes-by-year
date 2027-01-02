@@ -1,31 +1,5 @@
-updated: 2027-01-02
+updated: 2027-01-03
 items:
-  - id: huss-huss-huss
-    name: { en: "Huss Huss Huss", ja: "ハス・ハス・ハス（huss huss huss）" }
-    countries: [US, INT]
-    platform: TikTok
-    kind: sound
-    labels: [games, absurd, work-school]
-    status: peaking
-    firstSeen: 2026-11-19
-    checked: 2027-01-02
-    summary:
-      en: "A Roblox character dribbles a basketball and says everybody in his town goes out partying except him, panting \"huss, huss, huss\" between lines. People lip-sync it over a clip of themselves studying, training or working late. A remix also has its own dance."
-      ja: "Robloxのキャラがバスケの練習をしながら「この町ではみんなパーティーに行く、俺以外は」と語り、合間に「ハッ、ハッ、ハッ」と息を切らす動画が元ネタ。勉強や筋トレ、残業をしている自分の映像にこの音声を重ねて口パクする。リミックスに合わせて踊る版もある。"
-    why:
-      en: "The original was posted on November 13, 2026 and passed 36 million views in six days. On December 24 ViralRemix counted about 24,800 new videos a day for the dance, 21% above its weekly average. New Engen still listed it on January 1, 2027."
-      ja: "元動画は2026年11月13日の投稿で、6日間で3600万回を超えた。ViralRemixの12月24日の集計では、ダンス動画が1日に約2万4800本増え、直近1週間の平均を21%上回っている。New Engenの2027年1月1日版のトレンド一覧にも残っている。"
-    media:
-      - type: youtube
-        id: "_C4muhAyJNU"
-        channel: "Meme Encyclopedia"
-        alt: { en: "The blocky cartoon boy in a blue cap from the original clip, in a Know Your Meme video that explains it", ja: "元動画に出てくる青い帽子のブロック風キャラ。Know Your Memeによる解説動画" }
-    sources:
-      - { title: "Know Your Meme: Huss Huss Huss / In This Town Everybody Goes Out Partying Except Me", url: "https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me" }
-      - { title: "ViralRemix: Current TikTok Trends Today (December 24, 2026)", url: "https://viralremix.org/tiktok-trends" }
-      - { title: "New Engen: TikTok Trends, January 2027", url: "https://newengen.com/insights/tiktok-trends/" }
-      - { title: "Zormeki: huss huss hussとは", url: "https://zormeki.com/ja/words/huss-huss-huss/" }
-
   - id: el-silbon
     name: { en: "El Silbón (The Whistler)", ja: "エル・シルボン（口笛男）" }
     original: "El Silbón"
@@ -541,3 +515,26 @@ items:
       - { title: "ETV Bharat: Yearender 2026 (December 31, 2026)", url: "https://www.etvbharat.com/en/bharat/yearender-2026-the-people-trends-and-moments-the-internet-obsessed-over-enn26123001770" }
       - { title: "Newsband: Yashraj Mukhate gives Anupamaa's 'No Cap Bro' dialogue a rap twist", url: "https://www.newsband.in/article_detail/yashraj-mukhate-gives-anupamaas-no-cap-bro-dialogue-a-rap-twist" }
       - { title: "WallMag: Gen Z Garba", url: "https://magazine.wallmag.io/yashraj-mukhate-anupamaa-gen-z-garba-remix/" }
+
+  - id: age-in-2007-2017-2027
+    name: { en: "Age in 2007, 2017, 2027", ja: "2007年・2017年・2027年の年齢" }
+    countries: [INT]
+    platform: TikTok and Instagram
+    kind: format
+    labels: [nostalgia, internet-culture]
+    status: rising
+    firstSeen: 2027-01-02
+    checked: 2027-01-03
+    summary:
+      en: "People list how old they were in 2007 and 2017 and how old they are in 2027, as three lines of text over a video of themselves or a birthday cake. The same rhythmic sound plays in every version."
+      ja: "2007年、2017年、2027年にそれぞれ何歳かを、自分の映像や誕生日ケーキの上に3行の文字で並べる。どの動画でも同じリズムの音源を使う。"
+    why:
+      en: "On January 2, 2027 Virlo counted 475 creators on TikTok and Instagram in seven days and none the week before, with 127.7 million views in total. The busiest day was December 31, when 192 creators posted one."
+      ja: "Virloの2027年1月2日の集計では、TikTokとInstagramで直近7日間に475人が投稿し、その前の週は0人だった。再生回数は合計1億2770万回。最も多かった12月31日には192人が投稿している。"
+    media:
+      - type: commons
+        file: "File:Celebrating a 50th birthday with a cake featuring lit candles and chocolate frosting.jpg"
+        alt: { en: "A birthday cake with number candles, the kind of shot used in the trend, not a video from it", ja: "数字のろうそくを立てた誕生日ケーキ。このトレンドでよく使われる構図の例で、実際の投稿ではない" }
+    sources:
+      - { title: "Virlo: The Age in 2007, 2017, 2027 trend on TikTok", url: "https://virlo.ai/trends/age-in-2007-2017-2027" }
+      - { title: "TrendRundown: What is the 2007, 2017, 2027 age trend?", url: "https://trendrundown.com/x/what-is-the-2007-2017-2027-age-trend" }

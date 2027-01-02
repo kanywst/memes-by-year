@@ -673,6 +673,15 @@ cool-s:
   because:
     en: Schoolchildren have passed it on by pencil for half a century, without the internet and without knowing whom to thank.
     ja: ネットに頼らず半世紀も鉛筆で受け継がれた。誰に感謝すべきかは今も分からない。
+cortisol-spike:
+  spread: 3
+  lasting: 2
+  known: 2
+  offshoots: 2
+  joinable: 3
+  because:
+    en: The gauge fits any clip and gave rise to a dance, and "low cortisol" was among the top meme searches in India.
+    ja: メーターはどんな動画にも重ねられ、ダンスの派生も生まれた。インドでは「low cortisol」がミーム検索の年間上位に入った。
 covfefe:
   spread: 3
   lasting: 2
@@ -1555,6 +1564,15 @@ how-you-think-you-look:
   because:
     en: It anticipated the internet's favourite comparison by a century, but no one can show that anything descended from it.
     ja: 「理想と現実」を100年近く先取りしたが、後のネタがここから生まれた証拠はない。
+huss-huss-huss:
+  spread: 3
+  lasting: 1
+  known: 2
+  offshoots: 2
+  joinable: 3
+  because:
+    en: It went from one Roblox clip to remixes, dances and a children's catchphrase, but it was only seven weeks old at the end of the year.
+    ja: 1本のRoblox動画からリミックスやダンスが生まれ、子どもたちの口ぐせにもなった。ただ、年末の時点でまだ7週間しかたっていない。
 hyakugojyuuichi:
   spread: 2
   lasting: 2
@@ -2824,6 +2842,15 @@ schnappi:
   because:
     en: Adults traded a nursery song until it led the German charts and sold across Europe, and they had recovered within months.
     ja: 大人が童謡を回し合ってドイツの首位に押し上げ欧州各国でも売れたが、数か月で我に返った。
+scientists-reveal-the-hi:
+  spread: 2
+  lasting: 2
+  known: 1
+  offshoots: 2
+  joinable: 3
+  because:
+    en: Anyone could swap the animal or the last word, and it made the year-end meme lists, but hardly any news outlet covered it.
+    ja: 動物や最後の単語を誰でも差し替えられ、ミームの年間ランキングにも入った。一方、報道はほとんどなかった。
 sea-shanty-tiktok:
   spread: 3
   lasting: 1
@@ -2968,6 +2995,15 @@ soda-pop-dance:
   because:
     en: Real idols and Novak Djokovic learned a routine from a band that does not exist, for the length of one summer.
     ja: 実在のアイドルもテニス王者も架空のグループに踊りを習ったが、熱はほぼひと夏だった。
+son-anthony-mackie:
+  spread: 2
+  lasting: 2
+  known: 2
+  offshoots: 2
+  joinable: 3
+  because:
+    en: Endless puns kept one edited face going all year, and it reached the actor himself, but it stayed mostly in English-language comment sections.
+    ja: だじゃれの改変が1年を通して続き、俳優本人の目の前にも届いた。ただ、主な舞台は英語圏のコメント欄だった。
 sore-anata-no-kansou:
   spread: 2
   lasting: 3
@@ -3283,6 +3319,15 @@ vatnik:
   because:
     en: A drawing of a jacket gave Russian, and later English, a lasting political insult, and a court blocked the page where it began.
     ja: 上着の絵がロシア語の政治的な悪口として10年以上残り、裁判所は発祥のページを遮断した。
+verity:
+  spread: 3
+  lasting: 2
+  known: 3
+  offshoots: 2
+  joinable: 3
+  because:
+    en: Children sang it for months, rewrote it with new names, and a Hollywood film borrowed the line for its promotion.
+    ja: 子どもたちが何か月も歌い、名前を変えた替え歌も増え、ハリウッド映画の宣伝にまでセリフが使われた。
 very-demure:
   spread: 3
   lasting: 2
