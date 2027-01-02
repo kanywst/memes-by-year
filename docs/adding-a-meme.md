@@ -1,6 +1,6 @@
 # Adding a meme
 
-One file per meme: `data/memes/<id>.yaml`. Run `npm run validate:online -- <id>` when done.
+One file per meme: `data/memes/<id>.yaml`. Then add its score to `data/scores.yaml` ([how-ranking-works.md](how-ranking-works.md)), run `npm run media` to fetch its picture, and check it with `npm run validate:online -- <id>` and `npm run ci`.
 
 ```yaml
 name: { en: Dancing Baby, ja: ダンシング・ベイビー }
@@ -8,7 +8,7 @@ original: ~            # native-script name when it is neither English nor Japan
 year: 1996             # the year it became a meme (started spreading), not the year of the source material
 month: 10              # omit when no source gives it
 countries: [US]        # where it took off, first country first: that is the one it is ranked under. ISO alpha-2, or INT
-platform: Email        # where it first spread: 4chan, Usenet, 2channel, Vine, TikTok...
+platform: Email        # where it first spread: 4chan, Usenet, 2channel, TikTok... A new name also goes into src/lib/platforms.ts
 kind: video            # image video phrase text-art copypasta dance pose challenge character sound format event
 labels: [tech]         # what it is about: 1 to 3 from LABELS in scripts/validate.mjs, strongest first
 summary:               # what it is, 1-2 plain sentences. Someone who never saw it must get it
@@ -27,7 +27,7 @@ media:                 # every entry needs one
   - type: commons      # freely licensed file on Wikimedia Commons
     file: "File:Example.jpg"
     alt: { en: ..., ja: ... }
-  - type: youtube      # the original upload, or the rights holder's own channel. Never a re-upload
+  - type: youtube      # the original upload, the rights holder, or a news outlet's report. Never a re-upload
     id: abcdefghijk
     channel: Exact channel name
     alt: { en: ..., ja: ... }

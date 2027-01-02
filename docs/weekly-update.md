@@ -4,10 +4,10 @@ Once a week, for the newest year only (2027 now). Older years change when someon
 
 1. Open `data/watch/<year>.yaml`. For each item, look for anything new since `checked`. Update `status`, `why`, `sources` and `checked`. Remove items with nothing new for 90 days.
 2. Look for new ones in the sources below. Add what has clearly spread, following [watching-a-year.md](watching-a-year.md). Every item needs a picture.
-3. Move an item to `data/memes/` once it passes the bar in [adding-a-meme.md](adding-a-meme.md), and score it in `data/scores.yaml` following [how-ranking-works.md](how-ranking-works.md).
+3. Leave the items in the watch file until December. A year is either watched or ranked, and `npm run validate` rejects a meme from a year that still has a watch file.
 4. Run `npm run media`, `npm run validate:online` and `npm run ci`, then push to `main`.
 
-In December, settle the year: every item in the watch file either gets its own entry and score or is dropped. Start the next year's file, and review the `lasting` score of every meme from the last ten years.
+In December, settle the year: every item in the watch file either gets its own entry following [adding-a-meme.md](adding-a-meme.md) and a score following [how-ranking-works.md](how-ranking-works.md), or is dropped. In the same commit, delete that watch file and start the next year's with at least one item, and review the `lasting` score of every meme from the last ten years.
 
 ## Where new memes show up
 

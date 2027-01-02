@@ -17,6 +17,8 @@ items:
     checked: 2027-01-02
     summary: { en: ..., ja: ... }   # what it is and how people do it, 1-3 sentences
     why: { en: ..., ja: ... }       # the evidence that it is moving: numbers with their date, who picked it up
+    media:                          # required, same rules as in adding-a-meme.md
+      - { type: youtube, id: abcdefghijk, channel: Exact channel name, alt: { en: ..., ja: ... } }
     sources:                        # 1 or more; the newest within the last 45 days
       - { title: ..., url: "https://..." }
 ```
