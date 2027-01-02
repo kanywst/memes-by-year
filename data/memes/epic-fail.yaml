@@ -20,10 +20,8 @@ usage:
   ja: 他人でも自分でも、失敗を見たら「フェイル」と言う。反対語は「エピック・ウィン」。「CNNfail」のように名前の後ろに付けることもある。
 media:
   - type: commons
-    file: File:Train wreck at Montparnasse 1895.jpg
-    alt:
-      en: The 1895 train wreck at Montparnasse station in Paris, an example of the kind of picture people stamp FAIL
-      ja: 1895年、パリのモンパルナス駅で起きた列車事故。「FAIL」と書き込まれる写真の一例
+    file: "File:New Cau Cau bridge in Valdivia. The two halves cannot engage.jpg"
+    alt: { en: "The Cau Cau bridge in Valdivia, Chile, whose two halves did not meet when it was built. It is the kind of picture people stamp FAIL", ja: "チリ、バルディビアのカウカウ橋。建設のミスで左右がかみ合わない。「FAIL」と書き込まれるのはこういう写真" }
 sources:
   - title: "Epic Win: Goodbye, schadenfreude; hello, fail - Slate (2008, archived)"
     url: https://web.archive.org/web/2009/http://www.slate.com/id/2202262/

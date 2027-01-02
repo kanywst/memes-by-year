@@ -1,7 +1,7 @@
 name: { en: NAFO Fellas, ja: NAFO（柴犬軍団） }
 year: 2022
 month: 5
-countries: [UA, INT]
+countries: [INT, UA]
 platform: Twitter
 kind: character
 labels: [politics, animals, internet-culture]

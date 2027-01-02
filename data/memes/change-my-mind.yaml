@@ -21,7 +21,7 @@ media:
   - type: youtube
     id: E7fXAYcMIhQ
     channel: "StevenCrowder"
-    alt: { en: "The original 2018 video, in which Steven Crowder debates passers-by under the sign \"Male privilege is a myth\"", ja: "元になった2018年の動画。スティーヴン・クラウダーが「男性の特権は神話だ」という看板の前で通行人と議論する" }
+    alt: { en: "The original 2018 video, in which Steven Crowder debates passers-by under the sign \"Male privilege is a myth\"", ja: "元になった2018年の動画。スティーヴン・クラウダーが「男性特権は作り話だ」という看板の前で通行人と議論する" }
 sources:
   - { title: "The Daily Dot: Steven Crowder's sign got parodied (2018)", url: "https://www.dailydot.com/unclick/steven-crowder-sign-meme/" }
   - { title: "Wikipedia: Steven Crowder", url: "https://en.wikipedia.org/wiki/Steven_Crowder" }

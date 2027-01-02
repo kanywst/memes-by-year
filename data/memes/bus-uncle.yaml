@@ -19,8 +19,8 @@ sample: |
   你有壓力，我有壓力
   未解決！
 note:
-  en: The man, Roger Chan, later gave press interviews. He was beaten up at his workplace in June 2006.
-  ja: 本人のロジャー・チャンは後に取材に応じた。2006年6月には職場で襲われてけがをしている。
+  en: The man later gave press interviews. He was beaten up at his workplace in June 2006.
+  ja: 本人は後に取材に応じた。2006年6月には職場で襲われてけがをしている。
 media:
   - type: commons
     file: "File:3ASV31 KMB 68X.jpg"

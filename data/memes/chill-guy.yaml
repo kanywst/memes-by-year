@@ -25,7 +25,7 @@ media:
   - type: youtube
     id: AcBBq5N4tcs
     channel: "CBC Kids News"
-    alt: { en: "CBC Kids News report on the artist's legal action over Chill Guy", ja: "チル・ガイの作者が法的措置に出たことを伝えるCBC Kids Newsの映像" }
+    alt: { en: "CBC Kids News report on the artist's legal action over Chill Guy", ja: "チルガイの作者が法的措置に出たことを伝えるCBC Kids Newsの映像" }
 sources:
   - title: Chill guy (Wikipedia)
     url: https://en.wikipedia.org/wiki/Chill_guy

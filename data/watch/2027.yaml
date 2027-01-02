@@ -1,7 +1,7 @@
 updated: 2027-01-02
 items:
   - id: huss-huss-huss
-    name: { en: "Huss Huss Huss", ja: "ハス・ハス・ハス (huss huss huss)" }
+    name: { en: "Huss Huss Huss", ja: "ハス・ハス・ハス（huss huss huss）" }
     countries: [US, INT]
     platform: TikTok
     kind: sound
@@ -27,7 +27,7 @@ items:
       - { title: "Zormeki: huss huss hussとは", url: "https://zormeki.com/ja/words/huss-huss-huss/" }
 
   - id: el-silbon
-    name: { en: "El Silbón (The Whistler)", ja: "エル・シルボン (口笛男)" }
+    name: { en: "El Silbón (The Whistler)", ja: "エル・シルボン（口笛男）" }
     original: "El Silbón"
     countries: [INT, VE, CO]
     platform: TikTok
@@ -51,7 +51,7 @@ items:
       - { title: "밈밈 연구소: 최신 밈 도감", url: "https://www.mimmimlab.com/memes.html" }
 
   - id: where-are-my-shoes-challenge
-    name: { en: "Shoe Challenge (Where Are My Shoes?)", ja: "靴チャレンジ (あれ、私の靴どこ?)" }
+    name: { en: "Shoe Challenge (Where Are My Shoes?)", ja: "靴チャレンジ（あれ、私の靴どこ？）" }
     original: "신발 챌린지 (어? 내 신발 어딨어?)"
     countries: [KR]
     platform: YouTube Shorts
@@ -62,7 +62,7 @@ items:
     checked: 2027-01-02
     summary:
       en: "A group skit of 10 to 20 seconds. Someone says \"Huh? Where are my shoes?\" and everyone hunts for their own pair. The last person is left with a missing or mismatched shoe, and says it is their own fault for being last."
-      ja: "10〜20秒ほどの集団コント。誰かが「あれ、私の靴どこ?」と言い、みんなで自分の靴を探す。最後の人だけ靴が片方なかったり左右ちぐはぐだったりして、「最後になった自分が悪い」と締める。"
+      ja: "10〜20秒ほどの集団コント。誰かが「あれ、私の靴どこ？」と言い、みんなで自分の靴を探す。最後の人だけ靴が片方なかったり左右ちぐはぐだったりして、「最後になった自分が悪い」と締める。"
     why:
       en: "A 16-second Short with an AI-made character, posted on December 27, 2026, passed 28 million views in two days and had 52.5 million on January 2, 2027. Cut Marketing's Korean Shorts list first included the challenge on December 29 and had it at the top on January 1, 2027."
       ja: "2026年12月27日に公開された、AIキャラクターによる16秒のショート動画が2日で2800万回を超え、2027年1月2日には5250万回に達した。Cut Marketingの韓国ショート動画の流行一覧には12月29日に初登場し、2027年1月1日の時点で先頭に載っている。"
@@ -77,7 +77,7 @@ items:
       - { title: "MuseJ (YouTube): 어? 내 신발 어딨어?", url: "https://www.youtube.com/watch?v=ESDH8vkTreo" }
 
   - id: i-make-this-choice
-    name: { en: "\"And Here I Go and Make This Choice\"", ja: "「私はここで? こんな選択をしちゃう」" }
+    name: { en: "\"And Here I Go and Make This Choice\"", ja: "「私はここで？ こんな選択をしちゃう」" }
     original: "난 여기서? 이런 선택을 해버려"
     countries: [KR]
     platform: YouTube
@@ -88,7 +88,7 @@ items:
     checked: 2027-01-02
     summary:
       en: "You say \"Me, here?\", pause as if facing a huge decision, then say \"I go and make this choice\" and do something tiny, like buying a second iced coffee. It copies a TV producer in a Korean mock documentary who explains a silly caption in a very serious voice."
-      ja: "「私はここで?」と大きな決断を迫られたように間を置き、「こんな選択をしちゃう」と続けて、アイスコーヒーをもう1杯買うようなささいなことをする。韓国のフェイクドキュメンタリーで、プロデューサーがしょうもない字幕の付け方を大まじめに語る場面のまね。"
+      ja: "「私はここで？」と大きな決断を迫られたように間を置き、「こんな選択をしちゃう」と続けて、アイスコーヒーをもう1杯買うようなささいなことをする。韓国のフェイクドキュメンタリーで、プロデューサーがしょうもない字幕の付け方を大まじめに語る場面のまね。"
     why:
       en: "The episode came out on November 18, 2026. A 40-second clip of the line had over 8.73 million views on January 2, 2027. Careet wrote on December 9 that baseball clubs and broadcasters were already using it in video titles."
       ja: "元の回は2026年11月18日に公開された。このセリフを切り抜いた40秒の動画は、2027年1月2日の時点で873万回を超えている。韓国のトレンドメディア「キャリット」は12月9日の記事で、プロ野球の球団やテレビ局の公式チャンネルも動画タイトルに使っていると紹介した。"
@@ -128,7 +128,7 @@ items:
       - { title: "IVE (YouTube): 떠의 하루하루 (December 19, 2026)", url: "https://www.youtube.com/watch?v=t3_oIjYY2-c" }
 
   - id: hyodo-jjal
-    name: { en: "Filial Piety GIFs (Hyodo-jjal)", ja: "親孝行画像 (ヒョドチャル)" }
+    name: { en: "Filial Piety GIFs (Hyodo-jjal)", ja: "親孝行画像（ヒョドチャル）" }
     original: "효도짤"
     countries: [KR]
     platform: X
@@ -152,7 +152,7 @@ items:
       - { title: "인스타공백닷컴: 효도짤, 뜻과 유래", url: "https://www.instablank.com/meme/378" }
 
   - id: koi-no-maenarae-dance
-    name: { en: "Mae-Narae Dance (Koi no Maenarae)", ja: "前ならえダンス (恋の前ならえ)" }
+    name: { en: "Mae-Narae Dance (Koi no Maenarae)", ja: "前ならえダンス（恋の前ならえ）" }
     countries: [JP]
     platform: TikTok
     kind: dance
@@ -225,7 +225,7 @@ items:
       - { title: "Trendhaus: Patrick Rabbit TikTok trend", url: "https://trendhaus.ai/tiktok-trends/patrick-rabbit-petryk" }
 
   - id: freekitiew
-    name: { en: "Freekitiew", ja: "フリーキティウ (Freekitiew)" }
+    name: { en: "Freekitiew", ja: "フリーキティウ（Freekitiew）" }
     countries: [ID]
     platform: Threads
     kind: phrase
@@ -235,7 +235,7 @@ items:
     checked: 2027-01-02
     summary:
       en: "\"Freekitiew\" is a new spelling of \"Prikitiw\", the old catchphrase of Indonesian comedian Sule, mixed with the English word \"free\". People paste an old photo of him in heavy makeup and headphones into offices, planes and cinemas. A common joke is a sarcastic reply to a boss who asks if you are free to do more work."
-      ja: "インドネシアのコメディアン、スレの決めゼリフ「プリキティウ (Prikitiw)」に、英語の「free (暇)」を掛けた言葉。濃いメイクにヘッドホン姿の昔の写真を、オフィスや飛行機、映画館の画像に貼り付ける。「今、手は空いてる?」と仕事を振ってくる上司への皮肉な返事としてもよく使われる。"
+      ja: "インドネシアのコメディアン、スレの決めゼリフ「プリキティウ（Prikitiw）」に、英語の「free（暇）」を掛けた言葉。濃いメイクにヘッドホン姿の昔の写真を、オフィスや飛行機、映画館の画像に貼り付ける。「今、手は空いてる？」と仕事を振ってくる上司への皮肉な返事としてもよく使われる。"
     why:
       en: "It spread on Threads in mid-December 2026. On December 18 Sule joined in and posted about 40 more funny photos of himself for people to use. By December 31 it had reached several platforms and brought his 2010s song \"Susis\" back on TikTok. None of the reports gives view counts."
       ja: "2026年12月半ばにThreadsで広がった。12月18日にはスレ本人が「素材に使って」と自分の変顔写真を約40枚追加で投稿した。12月31日の報道では複数のSNSに広がり、2010年代の曲「Susis」もTikTokで再び使われている。再生回数を示した記事はない。"
@@ -346,7 +346,7 @@ items:
       - { title: "Virlo: TikTok Trends This Week (January 2027)", url: "https://virlo.ai/trends" }
 
   - id: 2027-bird
-    name: { en: "2027 Bird (Opium Bird)", ja: "2027年の鳥 (オピウムバード)" }
+    name: { en: "2027 Bird (Opium Bird)", ja: "2027年の鳥（オピウムバード）" }
     countries: [INT]
     platform: TikTok
     kind: image
@@ -372,7 +372,7 @@ items:
       - { title: "Trendhaus: Erosion Bird / Opium Bird", url: "https://trendhaus.ai/tiktok-trends/erosion-bird-opium-bird" }
 
   - id: santa-mouse
-    name: { en: "Santa Mouse (\"I Will Read the Book Now\")", ja: "サンタマウス (メラニア夫人の読み聞かせ)" }
+    name: { en: "Santa Mouse (\"I Will Read the Book Now\")", ja: "サンタマウス（メラニア夫人の読み聞かせ）" }
     countries: [US]
     platform: TikTok
     kind: sound
@@ -476,7 +476,7 @@ items:
     checked: 2027-01-02
     summary:
       en: "You casually ask your boyfriend or husband, \"Did you see Santa Karina?\", meaning the aespa singer's stage in a Santa dress. Then you film whether he plays dumb or admits it. Some partners hit back by naming a male idol."
-      ja: "恋人や夫に「サンタ・カリナ、見た?」とさりげなく聞く。サンタ衣装で話題になったaespaのカリナのステージのことで、相手がとぼけるか、正直に認めるかを撮影する。男性アイドルの名前を出して言い返す人もいる。"
+      ja: "恋人や夫に「サンタ・カリナ、見た？」とさりげなく聞く。サンタ衣装で話題になったaespaのカリナのステージのことで、相手がとぼけるか、正直に認めるかを撮影する。男性アイドルの名前を出して言い返す人もいる。"
     why:
       en: "The stage was at a fan meeting on November 28 and 29, 2026, and one fan video passed 9.5 million views by December 8. Seoul Shinmun covered the test that day and Herald Muse on December 14. It was still in the news in late December."
       ja: "ステージは2026年11月28〜29日のファンミーティングで披露され、ファンが撮った動画の1本は12月8日までに950万回を超えた。同日にソウル新聞、14日にヘラルドミューズがこの遊びを取り上げ、12月下旬にも関連する報道が続いた。"
@@ -528,7 +528,7 @@ items:
     checked: 2027-01-02
     summary:
       en: "In the Hindi TV drama Anupamaa, the middle-aged heroine answers a student with a flood of Gen Z slang: \"rizz\", \"salty\", \"aura farming\" and finally \"no cap, bro\". People share it as a joke, act it out, and dance to a remix."
-      ja: "ヒンディー語の連続ドラマ『Anupamaa』で、中年の主人公が学生に「rizz」「salty」「aura farming」とZ世代の俗語を連発し、最後に「no cap, bro (うそじゃないよ)」と決める場面。ネタとして広まり、演技をまねたり、リミックスで踊ったりする。"
+      ja: "ヒンディー語の連続ドラマ『Anupamaa』で、中年の主人公が学生に「rizz」「salty」「aura farming」とZ世代の俗語を連発し、最後に「no cap, bro（うそじゃないよ）」と決める場面。ネタとして広まり、演技をまねたり、リミックスで踊ったりする。"
     why:
       en: "The scene spread in early December 2026. Music producer Yashraj Mukhate had turned it into a dance track by December 8, and Mumbai Police used it in an anti-drug message. On December 24 the official streaming service JioHotstar posted a compilation of her sharpest comebacks."
       ja: "2026年12月初めに広まり、12月8日までに音楽プロデューサーのヤシュラージ・ムカーテがダンス曲に仕立てた。ムンバイ警察も薬物防止の呼びかけに使っている。12月24日には公式の配信サービスJioHotstarが、彼女が言い返す場面をまとめた動画を公開した。"
