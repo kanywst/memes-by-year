@@ -4,6 +4,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync
 import { createHash } from 'node:crypto';
 import sharp from 'sharp';
 import { parse } from 'yaml';
+import { LICENSE_OK } from './licenses.mjs';
 
 const root = new URL('../', import.meta.url);
 const out = new URL('public/media/', root);
@@ -30,7 +31,7 @@ const get = async (u) => {
 
 let failed = 0;
 const result = {};
-for (const file of [...wanted].sort()) if (known[file]) result[file] = known[file];
+for (const file of [...wanted].sort()) if (known[file]?.remote || (known[file]?.src && existsSync(new URL(known[file].src, out)))) result[file] = known[file];
 const save = () => writeFileSync(index, JSON.stringify(Object.fromEntries(Object.entries(result).sort()), null, 2) + '\n');
 // A file narrower than 960 comes back as the original, which Commons serves far less freely than a thumbnail.
 const small = (u, width) => (u.includes('/thumb/') || u.endsWith('.gif') || width <= 500 ? u : u.replace('/commons/', '/commons/thumb/') + '/500px-' + u.split('/').pop());
@@ -47,6 +48,7 @@ for (let i = 0; i < unknown.length; i += 50) {
     const info = Object.values(query.pages).find((p) => p.title === (title.get(file) ?? file))?.imageinfo?.[0];
     if (!info) { failed++; console.error(`${file}: not on Commons`); continue; }
     const x = info.extmetadata;
+    if (!LICENSE_OK.test(plain(x.LicenseShortName?.value))) { failed++; console.error(`${file}: license "${plain(x.LicenseShortName?.value)}" not accepted`); continue; }
     const remote = small((info.mime === 'image/gif' ? info.url : info.thumburl).split('?')[0], info.width);
     result[file] = { src: null, remote, width: info.thumbwidth, height: info.thumbheight, author: plain(x.Artist?.value) || 'Unknown author', license: plain(x.LicenseShortName?.value), licenseUrl: x.LicenseUrl?.value ?? null, page: info.descriptionurl };
   }
@@ -69,6 +71,7 @@ if (!process.argv.includes('--credits')) {
     } catch (e) { failed++; console.error(`${file}: ${e.message}`); }
   }
 }
+if (!failed) save(); // drops the credits of pictures no entry uses any more
 const keep = new Set(Object.values(result).map((r) => r.src));
 if (!failed) for (const f of readdirSync(out)) if (!keep.has(f)) rmSync(new URL(f, out));
 process.exit(failed ? 1 : 0);
